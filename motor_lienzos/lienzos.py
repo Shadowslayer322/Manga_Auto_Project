@@ -115,6 +115,8 @@ def has_radial_rays(gray, core, band_width):
 
 def radial_balloon_interior(gray, mask, shape=None):
     """Conserva el centro claro hasta el nacimiento de los rayos."""
+    if shape in {"circular", "doble", "cadena", "nube", "pensamiento", "ondulado", "normal"}:
+        return mask
     x, y, w, h = cv2.boundingRect(mask)
     if min(w, h) < 32:
         return mask
