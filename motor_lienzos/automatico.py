@@ -248,12 +248,12 @@ def text_region(gray, mask, key, light_ratio, full_ink=None, rgb=None, forced_fo
     if len(poly_list) == 1:
         chosen_poly = poly_list[0]
     else:
-        # Si hay varios lóbulos con texto dentro de la misma pieza, envolverlos dentro de inner.
-        xs = [pt[0] for poly in poly_list for pt in poly]
-        ys = [pt[1] for poly in poly_list for pt in poly]
-        box_mask = np.zeros_like(inner)
-        cv2.rectangle(box_mask, (min(xs), min(ys)), (max(xs), max(ys)), 255, cv2.FILLED)
-        merged = contours(box_mask & inner, minimum=16, epsilon=1.0)
+        # Si hay varios lóbulos con texto dentro de la misma pieza, envolverlos con envolvente suave en lugar de una caja rectangular.
+        pts = np.array([[pt[0], pt[1]] for poly in poly_list for pt in poly], dtype=np.int32)
+        hull = cv2.convexHull(pts)
+        hull_mask = np.zeros_like(inner)
+        cv2.fillPoly(hull_mask, [hull], 255)
+        merged = contours(hull_mask & inner, minimum=16, epsilon=1.0)
         chosen_poly = merged[0] if merged else poly_list[0]
 
     if is_black or (rgb is not None and not light and flat_black_dialogue(gray, rgb, {"polygon": chosen_poly})):

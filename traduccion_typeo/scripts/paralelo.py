@@ -831,6 +831,8 @@ def aplicar_manifiesto(
                         "metodo_limpieza": metodo_limp,
                         "globo_perfil": bid,
                     }
+                    if "pos" in parte and isinstance(parte["pos"], (list, tuple)) and len(parte["pos"]) == 2:
+                        z["centro_composicion"] = [float(parte["pos"][0]) * w / 1000, float(parte["pos"][1]) * h / 1000]
                     if fondo == "negro":
                         z.setdefault("relleno_rgb", [255, 255, 255])
                         z.setdefault("trazo_px", 0)
@@ -867,6 +869,8 @@ def aplicar_manifiesto(
                     "metodo_limpieza": metodo_limp,
                     "globo_perfil": bid,
                 }
+                if "pos" in gcfg and isinstance(gcfg["pos"], (list, tuple)) and len(gcfg["pos"]) == 2:
+                    z["centro_composicion"] = [float(gcfg["pos"][0]) * w / 1000, float(gcfg["pos"][1]) * h / 1000]
                 if fondo == "negro":
                     z.setdefault("relleno_rgb", [255, 255, 255])
                     z.setdefault("trazo_px", 0)
@@ -945,10 +949,46 @@ def aplicar_manifiesto(
             elif est_name in {"negro", "luz_trama"}:
                 z.setdefault("relleno_rgb", [255, 255, 255])
                 z.setdefault("trazo_px", 0 if est_name == "negro" else 3)
+            if "pos" in rot and isinstance(rot["pos"], (list, tuple)) and len(rot["pos"]) == 2:
+                z["centro_composicion"] = [float(rot["pos"][0]) * w / 1000, float(rot["pos"][1]) * h / 1000]
             if rot.get("extra"):
                 z.update(rot["extra"])
             zonas.append(z)
             bloques.append(_bloque_traducido(rid, rot, rol_r))
+
+        # 3b. Textos de inventario con traducción que no se limpiaron o no tienen cuadro definido
+        zonas_ids = {z["id"] for z in zonas}
+        for item in cfg.get("inventario_raw") or []:
+            iid = item.get("id")
+            if iid and iid not in zonas_ids and item.get("es"):
+                pos = item.get("pos") or [500, 500]
+                px = float(pos[0]) * w / 1000
+                py = float(pos[1]) * h / 1000
+                hw, hh = max(60, int(w * 0.10)), max(80, int(h * 0.08))
+                x0, y0 = max(0, int(px - hw)), max(0, int(py - hh))
+                x1, y1 = min(w - 1, int(px + hw)), min(h - 1, int(py + hh))
+                rol_item = item.get("rol") or "dialogo"
+                z = {
+                    "id": iid,
+                    "texto_original": item.get("texto_original", ""),
+                    "rol_revisado": rol_item,
+                    "tipo_contenedor": "rotulo",
+                    "box_contenedor": [x0, y0, x1, y1],
+                    "box_composicion": [x0, y0, x1, y1],
+                    "centro_composicion": [px, py],
+                    "poligono_globo": None,
+                    "poligono_panel": _panel_poly(None),
+                    "forma_globo": None,
+                    "metodo_limpieza": "relleno_generativo",
+                    "globo_perfil": None,
+                    "trazo_px": 5,
+                    "trazo_rgb": [255, 255, 255],
+                    "relleno_rgb": [0, 0, 0],
+                    "permite_fuera_panel_raw": True,
+                }
+                zonas.append(z)
+                zonas_ids.add(iid)
+                bloques.append(_bloque_traducido(iid, item, rol_item))
 
         # 4. Zonas de solo limpieza (titulo_editorial, credito, autor, aviso_revista, folio)
         for cln in cfg.get("solo_limpieza") or []:

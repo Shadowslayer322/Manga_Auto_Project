@@ -100,7 +100,7 @@ def split_masks(folder, regions, fills=None):
         editable = crop & remaining[area]
         if key in fills:
             target = black if fills[key] == "negro" else white
-            target[area] |= editable
+            target[area] |= (editable & own_balloon) if (own_balloon is not None and fills[key] == "blanco") else editable
             remaining[area] &= ~editable
             continue
         inside = False if generative or own_balloon is None else own_balloon

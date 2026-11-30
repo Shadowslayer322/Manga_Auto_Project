@@ -586,6 +586,14 @@ def render(image_path, profile_path, out_dir, include_sfx=False, on_text_mask=No
             roi, protected = guard
             local_result = result[roi]
             local_result[protected > 0] = 0
+        if white_interior and key is not None:
+            balloon_mask = masks_by_id[key]
+            inner_safety = cv2.erode(balloon_mask, np.ones((5, 5), np.uint8), borderType=cv2.BORDER_CONSTANT, borderValue=0)
+            edge_zone = (balloon_mask > 0) & (inner_safety == 0)
+            border_ink = np.uint8((gray < 175) & edge_zone) * 255
+            if border_ink.any():
+                stroke_shield = grow(border_ink, 2)
+                result[stroke_shield > 0] = 0
         if not result.any():
             empty_regions.append(zone.get("id", zone["polygon"][0]))
             continue

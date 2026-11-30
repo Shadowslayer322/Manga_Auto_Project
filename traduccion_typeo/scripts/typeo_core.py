@@ -336,10 +336,34 @@ def bind_translation(translation, geometry, base=BASE, *, raw_dir=None, require_
                 continue
             uid = row.get('id') or ''
             if uid and uid not in zones:
-                if review is not None:
-                    raise TypeoError(f'{name}: la traducción de {uid} no tiene una zona editable.')
-                print(f'[TYPEO][OMITIDO] ID desconocido o de otra pagina: {uid} ({name})', flush=True)
-                continue
+                pos = row.get('pos') or (review.get(uid, {}).get('pos') if review else None)
+                if pos is not None and isinstance(pos, (list, tuple)) and len(pos) == 2:
+                    px = float(pos[0]) * pg['width'] / 1000
+                    py = float(pos[1]) * pg['height'] / 1000
+                else:
+                    px, py = pg['width'] / 2, pg['height'] / 2
+                hw, hh = max(60, int(pg['width'] * 0.10)), max(80, int(pg['height'] * 0.08))
+                x0, y0 = max(0, int(px - hw)), max(0, int(py - hh))
+                x1, y1 = min(pg['width'] - 1, int(px + hw)), min(pg['height'] - 1, int(py + hh))
+                fallback_zone = {
+                    'id': uid,
+                    'texto_original': row.get('texto_original', ''),
+                    'rol_revisado': row.get('rol_fuente') or 'dialogo',
+                    'tipo_contenedor': 'rotulo',
+                    'box_contenedor': [x0, y0, x1, y1],
+                    'box_composicion': [x0, y0, x1, y1],
+                    'centro_composicion': [px, py],
+                    'poligono_globo': None,
+                    'poligono_panel': [0, 0, pg['width'] - 1, pg['height'] - 1],
+                    'forma_globo': None,
+                    'metodo_limpieza': 'relleno_generativo',
+                    'globo_perfil': None,
+                    'trazo_px': 5,
+                    'trazo_rgb': [255, 255, 255],
+                    'relleno_rgb': [0, 0, 0],
+                    'permite_fuera_panel_raw': True,
+                }
+                zones[uid] = fallback_zone
             texto_fuente = original_key(row.get('texto_original', ''))
             candidatos = originals.get(texto_fuente, set())
             pos = row.get('pos')
@@ -976,13 +1000,50 @@ def build_items(contract, geometry, *, serie=None):
         zones = {z['id']: z for z in page['zonas']}
         items = []
         for row in p['bloques']:
-            zone = zones[row['id']]
+            zone = zones.get(row['id'])
+            if zone is None:
+                pos = row.get('pos')
+                pw = page.get('width', 1000)
+                ph = page.get('height', 1500)
+                if pos and isinstance(pos, (list, tuple)) and len(pos) == 2:
+                    px = float(pos[0]) * pw / 1000
+                    py = float(pos[1]) * ph / 1000
+                else:
+                    px, py = pw / 2, ph / 2
+                hw, hh = max(60, int(pw * 0.10)), max(80, int(ph * 0.08))
+                x0, y0 = max(0, int(px - hw)), max(0, int(py - hh))
+                x1, y1 = min(pw - 1, int(px + hw)), min(ph - 1, int(py + hh))
+                zone = {
+                    'id': row['id'],
+                    'texto_original': row.get('texto_original', ''),
+                    'rol_revisado': row.get('rol_fuente') or 'dialogo',
+                    'tipo_contenedor': 'rotulo',
+                    'box_contenedor': [x0, y0, x1, y1],
+                    'box_composicion': [x0, y0, x1, y1],
+                    'centro_composicion': [px, py],
+                    'poligono_globo': None,
+                    'poligono_panel': [0, 0, pw - 1, ph - 1],
+                    'forma_globo': None,
+                    'metodo_limpieza': 'relleno_generativo',
+                    'globo_perfil': None,
+                    'trazo_px': 5,
+                    'trazo_rgb': [255, 255, 255],
+                    'relleno_rgb': [0, 0, 0],
+                    'permite_fuera_panel_raw': True,
+                }
             if zone.get('no_procesar') or protected_reason(zone.get('texto_original'),zone.get('tipo_texto')):continue
             role = row['rol_fuente']
             spec = role_spec(role, serie=serie)
             try:
                 poly = zone.get('poligono_globo')
-                if zone.get('tipo_contenedor') == 'globo' and poly and not zone.get('box_composicion'):
+                pos_bloque = row.get('pos')
+                if pos_bloque and isinstance(pos_bloque, (list, tuple)) and len(pos_bloque) == 2:
+                    pw = page.get('width', 1000)
+                    ph = page.get('height', 1500)
+                    px = float(pos_bloque[0]) * pw / 1000
+                    py = float(pos_bloque[1]) * ph / 1000
+                    zone = {**zone, 'centro_composicion': [px, py]}
+                elif zone.get('tipo_contenedor') == 'globo' and poly and not zone.get('box_composicion') and not zone.get('centro_composicion'):
                     zone = {**zone, 'centro_composicion': balloon_center(poly, zone['box_contenedor'])}
                 font = resolve_font(role, serie=serie)
                 text = typography_text(opening_punctuation(row['traduccion_es']), font, case_mode=spec.get('caso'), serie=serie)
