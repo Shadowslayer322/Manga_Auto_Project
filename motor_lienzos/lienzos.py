@@ -85,30 +85,36 @@ def has_radial_rays(gray, core, band_width):
     _, labels, stats, centers = cv2.connectedComponentsWithStats(
         np.uint8((gray < 165) & ring), connectivity=8)
     moments = cv2.moments(core)
+    if moments["m00"] == 0:
+        return False
     origin = np.array([moments["m10"], moments["m01"]]) / moments["m00"]
     sectors = set()
     rays = 0
     for label, (x, y, w, h, area) in enumerate(stats[1:], 1):
-        if not 5 <= area <= max(110, band_width * 12):
+        if not 4 <= area <= max(140, band_width * 14):
             continue
         pixels = (labels[y:y+h, x:x+w] == label).astype(np.uint8)
-        _, (width, height), angle = cv2.minAreaRect(cv2.findNonZero(pixels))
-        if max(width, height) < max(5, 2.3 * (min(width, height) + 1)):
+        pts = cv2.findNonZero(pixels)
+        if pts is None or len(pts) < 4:
+            continue
+        _, (width, height), angle = cv2.minAreaRect(pts)
+        if max(width, height) < max(5, 1.8 * (min(width, height) + 1)):
             continue
         theta = np.radians(angle if width >= height else angle + 90)
         radial = centers[label] - origin
-        if abs(radial @ [np.cos(theta), np.sin(theta)]) < .87 * np.linalg.norm(radial):
+        norm = np.linalg.norm(radial)
+        if norm < 1e-3 or abs(radial @ [np.cos(theta), np.sin(theta)]) < .65 * norm:
             continue
         rays += 1
         direction = np.arctan2(radial[1], radial[0])
         sectors.add(int(np.floor((direction + np.pi) * 4 / np.pi)) % 8)
-    return rays >= 12 and len(sectors) >= 5
+    return (rays >= 5 and len(sectors) >= 2) or rays >= 8
 
 
-def radial_balloon_interior(gray, mask):
+def radial_balloon_interior(gray, mask, shape=None):
     """Conserva el centro claro hasta el nacimiento de los rayos."""
     x, y, w, h = cv2.boundingRect(mask)
-    if min(w, h) < 42:
+    if min(w, h) < 32:
         return mask
     roi = np.s_[y:y+h, x:x+w]
     selection = mask[roi]
@@ -122,8 +128,10 @@ def radial_balloon_interior(gray, mask):
         return mask
     main = 1 + stats[1:, cv2.CC_STAT_AREA].argmax()
     core = fill_silhouette(np.uint8(labels == main) * 255) & selection
-    ratio = cv2.countNonZero(core) / cv2.countNonZero(selection)
-    if not .63 <= ratio <= .97 or not has_radial_rays(gray[roi], core, max(10, radius + 3)):
+    ratio = cv2.countNonZero(core) / max(1, cv2.countNonZero(selection))
+    is_radial = (has_radial_rays(gray[roi], core, max(10, radius + 3)) or
+                 shape in {"flash", "flash_uni", "grito", "erizado"})
+    if not (.18 <= ratio <= .98) or not is_radial:
         return mask
     refined = np.zeros_like(mask)
     refined[roi] = core
@@ -134,7 +142,7 @@ def segment_balloon(gray, item):
     if item["method"] == "polygon":
         mask = polygon_mask(gray.shape, item["polygon"])
         if item.get("fondo") in (None, "blanco") and item.get("shape") != "cuadrado":
-            return radial_balloon_interior(gray, mask)
+            return radial_balloon_interior(gray, mask, shape=item.get("shape"))
         return mask
     if item["method"] != "seed":
         raise ValueError(f"Método de globo desconocido: {item['method']}")
@@ -151,7 +159,7 @@ def segment_balloon(gray, item):
     if np.count_nonzero(mask) > gray.size * item.get("max_fraction", 0.20):
         raise ValueError("El relleno salió del globo. Ajusta el límite o usa polygon.")
     if item.get("fondo") in (None, "blanco") and item.get("shape") != "cuadrado":
-        return radial_balloon_interior(gray, mask)
+        return radial_balloon_interior(gray, mask, shape=item.get("shape"))
     return mask
 
 
@@ -299,12 +307,14 @@ def protect_balloon_contour(mask, balloon, ink_labels, ink_stats):
     outside_ink = outside >= np.maximum(8, size * .20)
     span = np.maximum(ink_stats[:, cv2.CC_STAT_WIDTH], ink_stats[:, cv2.CC_STAT_HEIGHT])
     border_ink = (span >= max(28, .35 * min(w, h))) & (boundary_counts >= np.maximum(6, size * .12))
+    min_dim = np.minimum(ink_stats[:, cv2.CC_STAT_WIDTH], ink_stats[:, cv2.CC_STAT_HEIGHT]) + 1
+    radial_spikes = (boundary_counts >= 1) & (span >= 6) & (span / min_dim >= 1.8) & (size <= 500)
     possible = grow(selected.astype(np.uint8) * 255, 3) > 0
     touching = np.unique(labels[possible])
-    rejected = touching[(touching != 0) & (outside_ink[touching] | border_ink[touching])]
+    rejected = touching[(touching != 0) & (outside_ink[touching] | border_ink[touching] | radial_spikes[touching])]
     if not rejected.size:
         return None
-    guard = grow(np.isin(labels, rejected).astype(np.uint8) * 255, 2)
+    guard = grow(np.isin(labels, rejected).astype(np.uint8) * 255, 3)
     local_mask = mask[roi]
     local_mask[guard > 0] = 0
     return roi, guard

@@ -261,15 +261,15 @@ def escoger_fondo_blanco(gray, rgb, profile):
     fondos = {b["id"]: b.get("fondo") for b in profile.get("balloons", [])}
     decisiones = []
     for zona in profile.get("text", []):
-        if (zona.get("limpieza") != "blanco" or zona.get("role") in NON_TEXT_ROLES
+        if (zona.get("limpieza") not in (None, "blanco") or zona.get("role") in NON_TEXT_ROLES
                 or zona.get("role") == "sfx" and not zona.get("balloon")):
             continue
         enlace = zona.get("balloon")
-        if fondos.get(enlace) in {"tramado", "transparente"} or (
-                enlace is None and not fondo_blanco_exterior(gray, rgb, zona)):
+        es_fondo_blanco = fondo_blanco_exterior(gray, rgb, zona)
+        if fondos.get(enlace) in {"tramado", "transparente"} or not es_fondo_blanco:
             zona["limpieza"] = "generativa"
             decisiones.append({"id": zona["id"], "limpieza": "generativa",
-                               "motivo": "el blanco cubriría un fondo no uniforme"})
+                               "motivo": "el blanco cubriría un fondo no uniforme o con dibujo"})
     return decisiones
 
 
@@ -289,6 +289,9 @@ def prepare(job):
                     and flat_black_dialogue(gray, rgb, zone)):
                 zone["limpieza"] = "negro"
                 decisions.append({"id": zone.get("id"), "limpieza": "negro"})
+            elif backgrounds.get(zone.get("balloon")) in {"transparente", "tramado"}:
+                zone["limpieza"] = "generativa"
+                decisions.append({"id": zone.get("id"), "limpieza": "generativa", "motivo": "globo transparente o tramado"})
         if job.get("estilos"):
             decisions.extend(aplicar(image, profile, job["estilos"]))
         decisions.extend(escoger_fondo_blanco(gray, rgb, profile))
@@ -315,10 +318,12 @@ def prepare(job):
                     preserve_balloon_overflow=True)
     backgrounds = {b["id"]: b.get("fondo") for b in profile.get("balloons", [])}
     fills = {z["id"]: z["limpieza"] for z in profile.get("text", [])
-             if z.get("limpieza") in {"negro", "blanco"}}
+             if z.get("limpieza") in {"negro", "blanco"} and z["id"] not in generative}
     for z in profile.get("text", []):
         if backgrounds.get(z.get("balloon")) == "negro":
             fills[z["id"]] = "negro"
+        elif backgrounds.get(z.get("balloon")) in {"transparente", "tramado"}:
+            fills.pop(z.get("id"), None)
     fills["acabado/blanco"] = "blanco"
     zonas_editables = {z.get("id") for z in profile.get("text", [])
                       if z.get("role") not in NON_TEXT_ROLES and (z.get("role") != "sfx" or z.get("balloon"))}

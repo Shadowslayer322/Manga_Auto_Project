@@ -499,7 +499,14 @@ def _extract_yolo_proposals(gray, rgb, primary_frame, extra_seg_frame=None, extr
         polygons = contours(mask)
         if polygons:
             accepted_union |= mask > 0
-            fondo = "blanco" if light_ratio >= .58 else ("negro" if np.mean(rgb[mask > 0].max(axis=1) <= 22) >= .75 else "tramado")
+            vals = gray[mask > 0]
+            mid_tone_ratio = float(np.mean((vals >= 80) & (vals <= 224))) if vals.size else 0.0
+            if light_ratio < .58:
+                fondo = "negro" if np.mean(rgb[mask > 0].max(axis=1) <= 22) >= .75 else "tramado"
+            elif mid_tone_ratio > 0.12:
+                fondo = "transparente"
+            else:
+                fondo = "blanco"
             kept.append((y, x, score, light_ratio, mask, polygons, fondo))
 
     if extra_box_frame is not None and extra_box_frame.boxes is not None:
@@ -560,13 +567,13 @@ def build_profile_from_frames(path, primary_frame, extra_seg_frame=None, extra_b
         if np.count_nonzero((mask > 0) & margin_mask) > .85 * max(1, np.count_nonzero(mask)):
             continue
         original_shape = None
-        if fondo == "blanco":
+        if fondo in {"blanco", "transparente"}:
             main = polygon_mask(gray.shape, polygons[0])
             interior = radial_balloon_interior(gray, main)
             if interior is not main:
                 core = contours(interior)
                 if core:
-                    original_shape = ("flash_uni", "miedo")
+                    original_shape = ("flash_uni", "grito")
                     polygons = [core[0], *polygons[1:]]
                     mask = interior
                     for part in polygons[1:]:
@@ -602,15 +609,15 @@ def build_profile_from_frames(path, primary_frame, extra_seg_frame=None, extra_b
         bubbles.append(b_entry)
         for item in found:
             item["rol_fuente"] = rol_fuente
-            if fondo == "tramado" and "limpieza" not in item:
+            if fondo in {"tramado", "transparente"} and "limpieza" not in item:
                 item["limpieza"] = "generativa"
         texts.extend(found)
 
         reasons = []
         if score < .68:
             reasons.append("confianza moderada")
-        if fondo == "tramado":
-            reasons.append("interior oscuro o tramado")
+        if fondo in {"tramado", "transparente"}:
+            reasons.append(f"interior {fondo}")
         if reasons:
             notes.append(dict(globo=key, confianza=round(score, 3), motivo=", ".join(reasons)))
 

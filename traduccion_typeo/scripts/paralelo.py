@@ -782,7 +782,7 @@ def aplicar_manifiesto(
             rol_globo = gcfg.get("rol") or gcfg.get("rol_fuente") or b_base.get("rol_fuente") or "normal"
             b_base["rol_fuente"] = rol_globo
             fondo = b_base.get("fondo", "blanco")
-            estilo_fondo = "negro" if fondo == "negro" else "blanco"
+            estilo_fondo = "negro" if fondo == "negro" else ("generativa" if fondo in {"transparente", "tramado"} else "blanco")
             balloons.append(b_base)
 
             partes = gcfg.get("partes")
@@ -818,6 +818,7 @@ def aplicar_manifiesto(
                     box_cont = parte.get("box") or (lob_auto["box"] if lob_auto is not None else _poly_bbox(t_poly, w, h))
                     box_cont = [max(0, int(box_cont[0])), max(0, int(box_cont[1])), min(w, int(box_cont[2])), min(h, int(box_cont[3]))]
                     lobe_poly = _recortar_poligono_a_caja(b_base.get("polygon") or [], box_cont, w, h)
+                    metodo_limp = "negro" if est["limpieza"] == "negro" else ("relleno_generativo" if est["limpieza"] == "generativa" or fondo in {"transparente", "tramado"} else "blanco")
                     z = {
                         "id": tid,
                         "texto_original": parte["orig"],
@@ -827,7 +828,7 @@ def aplicar_manifiesto(
                         "poligono_globo": lobe_poly,
                         "poligono_panel": _panel_poly(parte.get("panel") or gcfg.get("panel")),
                         "forma_globo": b_base.get("shape"),
-                        "metodo_limpieza": "negro" if est["limpieza"] == "negro" else "blanco",
+                        "metodo_limpieza": metodo_limp,
                         "globo_perfil": bid,
                     }
                     if fondo == "negro":
@@ -853,6 +854,7 @@ def aplicar_manifiesto(
                     "id": tid, "balloon": bid, "role": "dialogo",
                     "rol_fuente": rol_globo, "polygon": t_poly, **est,
                 })
+                metodo_limp = "negro" if est["limpieza"] == "negro" else ("relleno_generativo" if est["limpieza"] == "generativa" or fondo in {"transparente", "tramado"} else "blanco")
                 z = {
                     "id": tid,
                     "texto_original": gcfg["orig"],
@@ -862,7 +864,7 @@ def aplicar_manifiesto(
                     "poligono_globo": b_base["polygon"],
                     "poligono_panel": _panel_poly(gcfg.get("panel")),
                     "forma_globo": b_base.get("shape"),
-                    "metodo_limpieza": "negro" if est["limpieza"] == "negro" else "blanco",
+                    "metodo_limpieza": metodo_limp,
                     "globo_perfil": bid,
                 }
                 if fondo == "negro":
@@ -886,13 +888,15 @@ def aplicar_manifiesto(
             b_obj = {"id": bid, "method": "polygon", "polygon": b_poly, "parts": [], "shape": shape, "rol_fuente": rol_g, "fondo": fondo}
             balloons.append(b_obj)
             tid = gnew.get("texto_id") or f"{bid}_texto"
-            est = dict(ESTILOS_LIMPIEZA[gnew.get("estilo") or ("negro" if fondo == "negro" else "blanco")])
+            estilo_default = "negro" if fondo == "negro" else ("generativa" if fondo in {"transparente", "tramado"} else "blanco")
+            est = dict(ESTILOS_LIMPIEZA[gnew.get("estilo") or estilo_default])
             t_poly = _resolver_poligono(
                 gnew, w, h,
                 clave_poly="texto_poly" if gnew.get("texto_poly") else "polygon",
                 clave_box="texto_box" if gnew.get("texto_box") else "box",
             ) if (gnew.get("texto_poly") or gnew.get("texto_box") or gnew.get("polygon") or gnew.get("box")) else b_poly
             texts.append({"id": tid, "balloon": bid, "role": "dialogo", "rol_fuente": rol_g, "polygon": t_poly, **est})
+            metodo_limp = "negro" if est["limpieza"] == "negro" else ("relleno_generativo" if est["limpieza"] == "generativa" or fondo in {"transparente", "tramado"} else "blanco")
             z = {
                 "id": tid,
                 "texto_original": gnew["orig"],
@@ -902,7 +906,7 @@ def aplicar_manifiesto(
                 "poligono_globo": b_poly,
                 "poligono_panel": _panel_poly(gnew.get("panel")),
                 "forma_globo": shape,
-                "metodo_limpieza": "negro" if est["limpieza"] == "negro" else "blanco",
+                "metodo_limpieza": metodo_limp,
                 "globo_perfil": bid,
             }
             if fondo == "negro":
