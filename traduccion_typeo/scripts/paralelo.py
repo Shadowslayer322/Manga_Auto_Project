@@ -24,6 +24,9 @@ from typeo_pipeline import compose_documents
 
 RAIZ = BASE.parent
 MOTOR = RAIZ / "motor_lienzos" / "crea_los_lienzos.py"
+if str(RAIZ / "motor_lienzos") not in sys.path:
+    sys.path.insert(0, str(RAIZ / "motor_lienzos"))
+from marcas_agua import detectar_marcas_agua_fijas
 
 
 def detectar_serie_y_modelo(identificador: str, serie_explicita: str | None = None) -> tuple[str, Path | None]:
@@ -995,6 +998,13 @@ def aplicar_manifiesto(
             est = dict(ESTILOS_LIMPIEZA[cln.get("estilo") or "generativa"])
             c_poly = _resolver_poligono(cln, w, h)
             texts.append({"id": cln["id"], "role": cln["role"], "polygon": c_poly, **est})
+
+        if not cfg.get("omitir_marcas_agua") and raw.is_file():
+            raw_bgr = cv2.imread(str(raw), cv2.IMREAD_COLOR)
+            if raw_bgr is not None:
+                raw_rgb = cv2.cvtColor(raw_bgr, cv2.COLOR_BGR2RGB)
+                raw_gray_wm = cv2.cvtColor(raw_bgr, cv2.COLOR_BGR2GRAY)
+                texts.extend(detectar_marcas_agua_fijas(raw_gray_wm, raw_rgb, existentes={t["id"] for t in texts}))
 
         # 5. Zonas protegidas (sfx / decoracion)
         for prot in cfg.get("protegidos") or []:

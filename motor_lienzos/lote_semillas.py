@@ -10,6 +10,7 @@ import cv2
 import numpy as np
 
 from lienzos import fill_silhouette
+from marcas_agua import detectar_marcas_agua_fijas
 
 
 def _rect_poly(box, w, h):
@@ -133,9 +134,11 @@ def _rotulo_entry(item, w, h):
 
 def build_page_profile(raw_path: Path, spec: dict, out_dir: Path):
     t0 = perf_counter()
-    gray = cv2.imread(str(raw_path), cv2.IMREAD_GRAYSCALE)
-    if gray is None:
+    bgr = cv2.imread(str(raw_path), cv2.IMREAD_COLOR)
+    if bgr is None:
         raise OSError(f"No se pudo leer {raw_path}")
+    rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
+    gray = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY)
     h, w = gray.shape
     balloons = []
     texts = []
@@ -181,6 +184,9 @@ def build_page_profile(raw_path: Path, spec: dict, out_dir: Path):
 
     for rot in spec.get("rotulos", []):
         texts.append(_rotulo_entry(rot, w, h))
+
+    if not spec.get("omitir_marcas_agua"):
+        texts.extend(detectar_marcas_agua_fijas(gray, rgb, existentes={t["id"] for t in texts}))
 
     out_dir.mkdir(parents=True, exist_ok=True)
     perfil_path = out_dir / f"{raw_path.stem}.json"
