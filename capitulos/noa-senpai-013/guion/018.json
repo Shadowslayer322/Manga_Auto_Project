@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "e973a3ed601cbb2c64211f22bdc02ffe3cac2ec8a4f8177c68576aa473036eb3",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "葱ちゃんとふたりでごはん行ったの!?",
+          "traduccion_es": "¡¡¿Fuiste a comer a solas con Negi-chan?!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "なんであたし置いてくの!?",
+          "traduccion_es": "¡¿Por qué me dejaste fuera?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "ひどいひどいひどい〜っ",
+          "traduccion_es": "¡Qué cruel, qué cruel, qué cruel~!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "なんで言うんだよあの人…",
+          "traduccion_es": "¿Y por qué se lo dice esa mujer...?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "のあ子今頃暴れとるやろなー",
+          "traduccion_es": "Noako ha de estar haciendo un berrinche ahorita...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ハハハ!",
+          "traduccion_es": "¡Jajaja!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

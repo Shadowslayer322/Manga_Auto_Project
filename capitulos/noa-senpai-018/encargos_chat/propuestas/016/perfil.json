@@ -1,0 +1,82 @@
+{
+  "size": [
+    1200,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "folio_01",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          1188,
+          1370
+        ],
+        [
+          1199,
+          1370
+        ],
+        [
+          1199,
+          1384
+        ],
+        [
+          1188,
+          1384
+        ]
+      ],
+      "limpieza": "blanco"
+    }
+  ],
+  "deteccion_raw": {
+    "bloques": [
+      {
+        "clase": 2,
+        "caja": [
+          26,
+          14,
+          242,
+          69
+        ],
+        "confianza": 0.774
+      },
+      {
+        "clase": 2,
+        "caja": [
+          958,
+          1533,
+          1182,
+          1582
+        ],
+        "confianza": 0.741
+      },
+      {
+        "clase": 1,
+        "caja": [
+          221,
+          949,
+          351,
+          1294
+        ],
+        "confianza": 0.661
+      }
+    ],
+    "lineas": [
+      [
+        165,
+        34,
+        191,
+        47
+      ],
+      [
+        125,
+        34,
+        168,
+        47
+      ]
+    ],
+    "detector_bloques_disponible": true
+  }
+}

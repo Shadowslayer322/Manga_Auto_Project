@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "98848d3e856a8c4eb569d5c4adad6ed1fdb45638ad38d5df31c58d6e54b1a002",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "うわぁ――― 恥ずか死ー!!!",
+          "traduccion_es": "¡¡¡Aaaahhh, me muero de vergüenza!!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "だから大丈夫でしたって",
+          "traduccion_es": "Por eso le digo que no pasó nada.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺のトウィッチ…",
+          "traduccion_es": "Mi Twiitch...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あ 大塚だ",
+          "traduccion_es": "Ah, ahí está Otsuka.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あっ",
+          "traduccion_es": "¡Ah!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "もういや〜 うわ〜ん",
+          "traduccion_es": "¡Qué horror~! ¡Buaaaah!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ねえ今 早乙女 すごい事叫んでたよね！",
+          "traduccion_es": "¡Oye, Saotome acaba de gritar algo increíble, ¿verdad?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "あ… 忘れてください…",
+          "traduccion_es": "Ah... por favor, olvídelo...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

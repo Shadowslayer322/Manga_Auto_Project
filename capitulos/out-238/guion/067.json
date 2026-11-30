@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "067.jpg",
+      "raw_sha256": "acf1ce0ac1ad3f5c2d0609d9fee672130b1298c4b69078f6c4bb204f80c3e13b",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第238話",
+          "traduccion_es": "Capítulo 238",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "一旦手を引いて斬人らに任せろだァ!?",
+          "traduccion_es": "¡¿Que me retire y se lo deje a los Kirihito?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "こっちゃあおつちゃんおばちゃえ...",
+          "traduccion_es": "¡Otsu-chan y las otras...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "店もボロボロにされてんだぞ!?",
+          "traduccion_es": "¡Hasta dejaron el bar hecho pedazos!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "グッ...",
+          "traduccion_es": "Ggh...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

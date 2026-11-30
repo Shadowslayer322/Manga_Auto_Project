@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "4f7ea782d4782d6630bdf96e567f0de27012072a2122727cbc1eeda79962ec3a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんも約束して!!",
+          "traduccion_es": "¡¡Tú también prométemelo, Rihito-kun!!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

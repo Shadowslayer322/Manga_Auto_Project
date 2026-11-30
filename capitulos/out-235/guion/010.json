@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "fe1ba1d990f75be2f96f3f4112c787072eb6c69723c290150c02996ca07ea64a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "おっと...二人共バカなマネはやめてくれよな...",
+          "traduccion_es": "Oigan... dejen de hacer estupideces...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "これ以上俺を...",
+          "traduccion_es": "No me...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "キレさせんな......ね?",
+          "traduccion_es": "No me hagan enojar... ¿vale?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "クッ…",
+          "traduccion_es": "Tsk…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "チッ...",
+          "traduccion_es": "Tsk...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

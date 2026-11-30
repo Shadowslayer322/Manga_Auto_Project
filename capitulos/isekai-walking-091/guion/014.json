@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.png",
+      "raw_sha256": "030809586369796d4c3453fe869ba85177339b8b1d91bc11ccb7b4801e3f5735",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "LET'S TAKE ADVANTAGE OF THIS SECOND WIND...",
+          "traduccion_es": "Aprovechemos este nuevo impulso...",
+          "rol_fuente": "normal",
+          "pos": [
+            783,
+            183
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...AND PRESS ON TO TITHE VILLAGE!",
+          "traduccion_es": "...¡y sigamos rumbo a la aldea Tithe!",
+          "rol_fuente": "normal",
+          "pos": [
+            140,
+            224
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YES...",
+          "traduccion_es": "¡Sí...",
+          "rol_fuente": "emocion",
+          "pos": [
+            793,
+            546
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...MISS LAYLA!",
+          "traduccion_es": "...señorita Layla!",
+          "rol_fuente": "emocion",
+          "pos": [
+            90,
+            615
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "LET'S TAKE ADVANTAGE OF THIS SECOND WIND...",
+          "pos": [
+            783,
+            183
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...AND PRESS ON TO TITHE VILLAGE!",
+          "pos": [
+            140,
+            224
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YES...",
+          "pos": [
+            793,
+            546
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...MISS LAYLA!",
+          "pos": [
+            90,
+            615
+          ]
+        },
+        {
+          "texto_original": "ぐっ CLENCH",
+          "pos": [
+            359,
+            160
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "090.jpg",
+      "raw_sha256": "0b2366be06025236b27f14737f46e8b2edcf740e8c1358178061651a85e3b552",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "この場所の周りにゃその上居家もねぇし、以前の5斬人と今はほとんど関係のある人間人も来ねェ...",
+          "traduccion_es": "No hay nadie cerca, ni casas, y casi nadie que tenga relación con los antiguos Kirihito viene por aquí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "とにかくこの場所「数日間は誰にもバレずに監禁できるはずだ...",
+          "traduccion_es": "En fin, deberíamos poder mantenerlos encerrados aquí unos días sin que nadie se dé cuenta...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なるほどな連中にじっくり話を聞くにゃうってつけの場所って訳だ...",
+          "traduccion_es": "Ya veo... así que es el lugar ideal para interrogarlos a fondo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "だけどよ...何であっちゃん達のいる丹沢スクラップに連れていかねェん手っ取りだよ?",
+          "traduccion_es": "Pero... ¿por qué no los llevamos a la chatarra de Tanzawa donde están Atsushi y los demás? Es más fácil.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

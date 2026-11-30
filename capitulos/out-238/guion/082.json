@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "082.jpg",
+      "raw_sha256": "7c4631e8fd5d62d36b942456a932fd1aad02dc2559dde81a8703758b28b6c343",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "〜〜〜っ",
+          "traduccion_es": "~~~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "た...確かに...",
+          "traduccion_es": "Es... es cierto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "オメェの言う通りだ...",
+          "traduccion_es": "Tienes razón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "た:達也くん誤解しないで下さい",
+          "traduccion_es": "Tatsuya, por favor, no te confundas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "要くんは斬人のためだけに動いてた訳じゃないんです!!",
+          "traduccion_es": "¡Kaname no se movió solo por Kirihito!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "愛くんは達也くんに状況を知ってもらった上でこうなったんです!!",
+          "traduccion_es": "¡Ai hizo esto después de que Tatsuya supiera la situación!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "だから...達也くんの事を考えてじゃなくてねェとか..",
+          "traduccion_es": "Así que... no es que no estuviera pensando en ti...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

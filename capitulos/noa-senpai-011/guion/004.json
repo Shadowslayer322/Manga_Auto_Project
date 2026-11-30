@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "f1388dd50d48c9b14f03d766524420bfd4f2d6caad1a4808143a8adfaa86f638",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "引越しの荷解きが…",
+          "traduccion_es": "Desempacar la mudanza...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "結構前に引越ししてませんでした？",
+          "traduccion_es": "¿No se había mudado hace ya bastante tiempo?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そうですケド…",
+          "traduccion_es": "Pues sí, pero...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "片付けって楽しくないじゃん！",
+          "traduccion_es": "¡Es que ordenar no es nada divertido!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "さっきまでの威厳が…",
+          "traduccion_es": "Y pensar que hace rato imponía respeto...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "でも夏近いし段ボールからG出たらやだし",
+          "traduccion_es": "¡Pero ya casi es verano y qué asco si salen cucarachas de las cajas!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "やらなきゃあ〜…",
+          "traduccion_es": "Tengo que hacerlo~...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "手伝ってくれる人とかいないんですか？",
+          "traduccion_es": "¿No tiene a nadie que le ayude?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

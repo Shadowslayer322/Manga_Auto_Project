@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "203.jpg",
+      "width": 1125,
+      "height": 1600,
+      "raw_sha256": "c88ffa1e1ee6a57d429c1bcdd83b2bfe5f1a4c06965bed9d84b16f8bf8a56569",
+      "zonas": [],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_00",
+          "poligono": [
+            [
+              106,
+              12
+            ],
+            [
+              292,
+              12
+            ],
+            [
+              292,
+              38
+            ],
+            [
+              106,
+              38
+            ]
+          ]
+        },
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              845,
+              1550
+            ],
+            [
+              1018,
+              1550
+            ],
+            [
+              1018,
+              1590
+            ],
+            [
+              845,
+              1590
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

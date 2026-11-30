@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "8a4cc87c25692fadfdc8f6e7facca42b31b415266c366013bf41272b68f6eb1b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くん 見て〜！",
+          "traduccion_es": "¡Mira, Rihito-kun~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "部屋 キレイになった〜！",
+          "traduccion_es": "¡Mi cuarto quedó súper limpio~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ほんとだ",
+          "traduccion_es": "Es verdad.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "画面はまだ汚いな…",
+          "traduccion_es": "La pantalla sigue toda estrellada...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "片付くとのあ先輩の部屋広いですね",
+          "traduccion_es": "Ya ordenado, su departamento se ve bastante amplio, Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "…元彼と住むために借りたから……",
+          "traduccion_es": "...Lo renté para vivir con mi exnovio...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "キレイになったしさ〜",
+          "traduccion_es": "Como ya quedó limpio~,",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "よかったら遊びきてよ〜！",
+          "traduccion_es": "¡si quieres ven de visita~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "…あ〜…",
+          "traduccion_es": "...Ah...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "俺あんま人んち…",
+          "traduccion_es": "No soy mucho de ir a casas ajenas...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

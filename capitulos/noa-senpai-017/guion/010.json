@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "def92b76ecf357ee83729325c2dbb5dd75b1b7596d87239ac7de8b7b2f3a68b7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "早乙女さんを舐めないでください",
+          "traduccion_es": "¡No subestime a Saotome-san!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "早乙女さんは凄いんだから",
+          "traduccion_es": "¡Saotome-san es extraordinaria!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "え… すいません……",
+          "traduccion_es": "Eh... perdón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "大塚さんのPJはベテランのおじさんが多い中…",
+          "traduccion_es": "En un proyecto donde casi todos son veteranos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "あの若さでアートディレクターですよ…",
+          "traduccion_es": "¡es directora de arte siendo tan joven...!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "凄まじい才能!!",
+          "traduccion_es": "¡¡Un talento descomunal!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "まあ それはそうですけど…",
+          "traduccion_es": "Bueno, eso sí es verdad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "それにッ",
+          "traduccion_es": "¡Y además!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "※PJ プロジェクト(チーム)の略だよ！",
+          "traduccion_es": "*PJ: abreviatura de proyecto (equipo).",
+          "rol_fuente": "impreso"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.png",
+      "raw_sha256": "013b4102675a22fef6dff1de11a8e6680d54bdd2ecb2342b57d41da08049e9da",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "SORA...",
+          "traduccion_es": "Sora...",
+          "rol_fuente": "normal",
+          "pos": [
+            862,
+            124
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "YOU'RE REALLY NICE.",
+          "traduccion_es": "Eres muy amable.",
+          "rol_fuente": "normal",
+          "pos": [
+            862,
+            303
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I...",
+          "traduccion_es": "Yo...",
+          "rol_fuente": "normal",
+          "pos": [
+            330,
+            137
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "I KEPT THINKING ALL THIS STUFF...",
+          "traduccion_es": "Estuve pensando puras tonterías...",
+          "rol_fuente": "normal",
+          "pos": [
+            194,
+            215
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "I'M SORRY.",
+          "traduccion_es": "Perdón.",
+          "rol_fuente": "normal",
+          "pos": [
+            123,
+            329
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "BUT...",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal",
+          "pos": [
+            714,
+            380
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ANYWAY, YOU SHOULD TRY ONE OF THESE KEBABS!",
+          "traduccion_es": "¡En fin, deberías probar una de estas brochetas!",
+          "rol_fuente": "normal",
+          "pos": [
+            217,
+            585
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "HM?",
+          "traduccion_es": "¿Mm?",
+          "rol_fuente": "normal",
+          "pos": [
+            867,
+            524
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "WHAT DO YOU MEAN?",
+          "traduccion_es": "¿A qué te refieres?",
+          "rol_fuente": "normal",
+          "pos": [
+            785,
+            591
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "MM-HMM!",
+          "traduccion_es": "¡Mm-hm!",
+          "rol_fuente": "normal",
+          "pos": [
+            860,
+            772
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "OH!",
+          "traduccion_es": "¡Oh!",
+          "rol_fuente": "normal",
+          "pos": [
+            116,
+            863
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "I WILL!",
+          "traduccion_es": "¡Claro!",
+          "rol_fuente": "normal",
+          "pos": [
+            533,
+            884
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Here!",
+          "traduccion_es": "¡Toma!",
+          "rol_fuente": "murmullo",
+          "pos": [
+            688,
+            513
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "They're made with wild herbs, too!",
+          "traduccion_es": "¡También llevan hierbas silvestres!",
+          "rol_fuente": "murmullo",
+          "pos": [
+            115,
+            590
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "SORA...",
+          "pos": [
+            862,
+            124
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "YOU'RE REALLY NICE.",
+          "pos": [
+            862,
+            303
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I...",
+          "pos": [
+            330,
+            137
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "I KEPT THINKING ALL THIS STUFF...",
+          "pos": [
+            194,
+            215
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "I'M SORRY.",
+          "pos": [
+            123,
+            329
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "BUT...",
+          "pos": [
+            714,
+            380
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ANYWAY, YOU SHOULD TRY ONE OF THESE KEBABS!",
+          "pos": [
+            217,
+            585
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "HM?",
+          "pos": [
+            867,
+            524
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "WHAT DO YOU MEAN?",
+          "pos": [
+            785,
+            591
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Here!",
+          "pos": [
+            688,
+            513
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "They're made with wild herbs, too!",
+          "pos": [
+            115,
+            590
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "MM-HMM!",
+          "pos": [
+            860,
+            772
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "OH!",
+          "pos": [
+            116,
+            863
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "I WILL!",
+          "pos": [
+            533,
+            884
+          ]
+        },
+        {
+          "texto_original": "うま MMM がつ CHOMP",
+          "pos": [
+            604,
+            820
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

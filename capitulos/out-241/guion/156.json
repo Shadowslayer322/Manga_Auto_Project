@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "156.jpg",
+      "raw_sha256": "c66804e7e3bde9d1d0e46b1758f20c7d5ef746f1d049828409e5e2f1377f8d81",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "アイツは仲間を傷付けた者を絶対に許さない...",
+          "traduccion_es": "Él nunca perdonará a quien lastime a sus compañeros...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺は...要に手を出した奴を...",
+          "traduccion_es": "Yo... a quien le ponga las manos encima a Kaname...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "絶対に許したりしない...",
+          "traduccion_es": "Jamás lo perdonaré...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そして..",
+          "traduccion_es": "Y además...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "表側の人間を絶対に信用しない...",
+          "traduccion_es": "Nunca confiaré en la gente de afuera...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "表側の人間を信用しない?",
+          "traduccion_es": "...en la gente de afuera?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "達也...オメェはあっちゃんに...",
+          "traduccion_es": "Tatsuya... ¿Acaso no confías...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "表側の人間...そう思われてる...",
+          "traduccion_es": "La gente de afuera... así es como nos ven...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

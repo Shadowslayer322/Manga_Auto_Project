@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "11.jpg",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "What about the keys?",
+          "traduccion_es": "¿Y mis llaves?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "Are they okay?",
+          "traduccion_es": "¿Estarán bien?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "That Morino...",
+          "traduccion_es": "Esa Morino…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "comentario_morino",
+          "texto_original": "I put it in. / 入れました。",
+          "traduccion_es": "Se lo puse yo.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I should just head home...",
+          "traduccion_es": "Mejor me voy a casa…",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

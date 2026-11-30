@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "18.jpg",
+      "raw_sha256": "1f6cf35a6cac2f1eeae9a18f8ca39b97e586982d60007c4932c2e8e26c97d17d",
+      "bloques": [
+        {
+          "id": "p18_01",
+          "texto_original": "ひ〜!!",
+          "traduccion_es": "¡Aaaah!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p18_02",
+          "texto_original": "カァ！",
+          "traduccion_es": "¡Craa!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p18_03",
+          "texto_original": "おちるううううう",
+          "traduccion_es": "¡Me caigoooo!",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p18_04",
+          "texto_original": "時間稼ぎは見破られた…頼むぜカラスさん!!",
+          "traduccion_es": "Descubrieron que ganaba tiempo… ¡Cuento contigo, señor Cuervo!",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p18_05",
+          "texto_original": "単行本情報アリ！ 第33話・完",
+          "traduccion_es": "¡Información del tomo! · Fin del capítulo 33",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

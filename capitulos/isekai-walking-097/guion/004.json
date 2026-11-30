@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "raw_sha256": "503ee3417c2df236175658a7812aad7a47c660e78a6de638a847b3d834e75c97",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "BUT... IF IT WILL LET ME PUT SMILES ON ALL THEIR FACES...!",
+          "traduccion_es": "¡Pero... si con eso puedo devolverles la sonrisa a todos...!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            860,
+            220
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "NEW! Engineering Lv. 1",
+          "traduccion_es": "¡NUEVA! Ingeniería Nv. 1",
+          "rol_fuente": "pantalla",
+          "pos": [
+            396,
+            280
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I CAN SEE PLANS FOR THE FORTIFICATIONS COMING TOGETHER IN MY HEAD...!",
+          "traduccion_es": "¡Puedo ver los planos de las fortificaciones formándose en mi mente...!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            745,
+            816
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "BUT... IF IT WILL LET ME PUT SMILES ON ALL THEIR FACES...!",
+          "pos": [
+            860,
+            220
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "NEW! Engineering Lv. 1",
+          "pos": [
+            396,
+            280
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I CAN SEE PLANS FOR THE FORTIFICATIONS COMING TOGETHER IN MY HEAD...!",
+          "pos": [
+            745,
+            816
+          ]
+        },
+        {
+          "texto_original": "ピロン♪ PA-DING",
+          "pos": [
+            475,
+            115
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐっ… CLENCH",
+          "pos": [
+            260,
+            455
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "!!!",
+          "pos": [
+            925,
+            695
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "size": [
+    960,
+    1378
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "titulo_01",
+      "role": "rotulo",
+      "rol_fuente": "titulo",
+      "polygon": [
+        [
+          525,
+          35
+        ],
+        [
+          905,
+          35
+        ],
+        [
+          905,
+          78
+        ],
+        [
+          525,
+          78
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    }
+  ],
+  "margenes_blancos": []
+}

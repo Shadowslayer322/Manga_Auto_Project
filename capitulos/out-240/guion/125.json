@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "125.jpg",
+      "raw_sha256": "d75bb92e1af8a8ef5ab90cd820568e9c5f7edf35a5c8739eeb142275abfeb79c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ふーん...まぁけど言われてみりゃ確かにそうすね...",
+          "traduccion_es": "Hmm... Bueno, ahora que lo dices, tienes razón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "だけど..",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "今の時代反社で飯食ってくってなりゃヤクザじゃなく半グレが基本すもんねェ...",
+          "traduccion_es": "Hoy en día, si alguien quiere vivir del crimen, lo normal es ser un \"han-gure\" y no un yakuza.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "やっぱ今の世の中でも...",
+          "traduccion_es": "Incluso en el mundo de hoy...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "絶対◯Bになりたいって若ェ奴とかいるんすかね?",
+          "traduccion_es": "¿Habrá jóvenes que quieran ser delincuentes a toda costa?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "俺は決して多くはないがお前は存在すると思ってるが...",
+          "traduccion_es": "No creo que sean muchos, pero estoy seguro de que existen...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "うーん...",
+          "traduccion_es": "Mmm...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

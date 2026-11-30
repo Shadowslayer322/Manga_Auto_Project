@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "130.jpg",
+      "raw_sha256": "d5b00c87f2a82763b9896a4115405e080e7718d2312dfa3fcc82b89c3732bc1c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "しかし当然不遇な環境でも立派に成長する人間もいますし...",
+          "traduccion_es": "Pero, por supuesto, hay personas que crecen bien a pesar de un entorno desfavorable...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ですが人間は環境の生き物っす悪環境に身をおけば不良になる可能性が高くなるのは否めねェし...",
+          "traduccion_es": "Aun así, somos seres de nuestro entorno. No se puede negar que estar en un mal ambiente aumenta las probabilidades de volverse delincuente...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そのほとんどが普通でまともに生活してます",
+          "traduccion_es": "La mayoría de ellos llevan una vida normal y decente.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "逆に恵まれた家庭で愛され育てられても不良が多い学校に行くと不良になる可能性は高くなるっす",
+          "traduccion_es": "Por el contrario, aunque alguien crezca amado en una familia privilegiada, si va a una escuela con muchos delincuentes, las probabilidades de que se vuelva uno también suben.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そんな環境要因を踏まえた上で個人的要因なのかっこいからも何人でみると...モテたいか5目立ちちいいかなどの決認欲求を求めるバターンと",
+          "traduccion_es": "Teniendo en cuenta esos factores ambientales, los factores personales se dividen en dos patrones: aquellos que buscan reconocimiento, como querer ser populares o destacar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "先天的もしくは後天的な反社会性人格障害のパターンに別れます",
+          "traduccion_es": "Y el patrón de",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "入金の承認欲求を求める「中学・高校等のアパンパーンは基本が本業のタイミングでファッション感覚ませになるので、「感覚」にもならね」:の不良なんで..",
+          "traduccion_es": "Los delincuentes de secundaria y preparatoria ven la moda como algo básico en su vida diaria, así que no es solo una cuestión de \"estilo\".",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ですが問題は反社会性人格障害パターンっすね",
+          "traduccion_es": "Pero el problema es el patrón de trastorno de personalidad antisocial.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

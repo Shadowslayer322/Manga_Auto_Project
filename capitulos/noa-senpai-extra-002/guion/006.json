@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "47b0688283e6e8d95206e8eb0158e316926fa35cced741ac71971d273349084a",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "皆にこんなカッコしてるのが",
+          "traduccion_es": "¡Todos me van a ver con esta pinta...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "バレちゃうっ!!!",
+          "traduccion_es": "¡Se van a dar cuenta!",
+          "rol_fuente": "miedo",
+          "pos": [
+            547.5,
+            578.75
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "あんな夢見るとか…",
+          "traduccion_es": "Soñar algo así...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "あたしって変態なのかな……",
+          "traduccion_es": "¿Será que soy una pervertida...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "どうしよう…",
+          "traduccion_es": "¿Qué hago...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "朝がくる",
+          "traduccion_es": "Ya va a amanecer...",
+          "rol_fuente": "miedo",
+          "pos": [
+            540.83,
+            165.0
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "バレちゃうよおっ",
+          "traduccion_es": "¡Me van a descubrir!",
+          "rol_fuente": "miedo",
+          "pos": [
+            460.42,
+            232.5
+          ]
+        }
+      ]
+    }
+  ]
+}

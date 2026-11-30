@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "8827c56a3fd86f3acac89f9d068f0ede94b1d8f07d250215966f5a5871933430",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "檸檬を使った紅茶です",
+          "traduccion_es": "Es té negro con limón.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "クシナダでは疲労回復によく飲まれるんです",
+          "traduccion_es": "En Kushinada solemos tomarlo para recuperar fuerzas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ズンっ",
+          "traduccion_es": "¡Pum!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "少しでも旅の疲れが取れると良いのですが…",
+          "traduccion_es": "Espero que le alivie un poco el cansancio del viaje…",
+          "rol_fuente": "normal"
+        }
+      ]
+    },
+    {
+      "archivo": "002.png",
+      "raw_sha256": "a337503eafd6be3a85ef123c1d282670c54b3985cc8cac06c76af8abcae70a4c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "グリード殿？",
+          "traduccion_es": "¿Señor Greed?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "exterior_01",
+          "texto_original": "直視できるか――!!",
+          "traduccion_es": "¡¿Cómo voy a sostenerle la mirada?!",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    },
+    {
+      "archivo": "003.png",
+      "raw_sha256": "536362c95ef6f93a999a84d8b6b6f2ce2a80f00a8f46543fc43d7afec2302768",
+      "bloques": [
+        {
+          "id": "exterior_01",
+          "texto_original": "第２話　夜の子供たち",
+          "traduccion_es": "Capítulo 2 · Los hijos de la noche",
+          "rol_fuente": "titulo"
+        }
+      ]
+    },
+    {
+      "archivo": "004.png",
+      "raw_sha256": "d6b0bb10661d7367fa60259271e1b3fef4c53065d1755ae25bf5a6bfd2f21574",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "神国クシナダへようこそ",
+          "traduccion_es": "Bienvenidos al reino sagrado de Kushinada.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "わが父アギナシ王に代わり挨拶を",
+          "traduccion_es": "Los saludo en nombre de mi padre, el rey Aginashi.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto_b",
+          "texto_original": "次期国王テナヅチだ",
+          "traduccion_es": "Soy Tenazuchi, el próximo rey.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "お前も挨拶なさい",
+          "traduccion_es": "Saluda tú también.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "はい！兄上",
+          "traduccion_es": "¡Sí, hermano!",
+          "rol_fuente": "normal"
+        }
+      ]
+    },
+    {
+      "archivo": "005.png",
+      "raw_sha256": "321c0e740c7a81586027ff806044192064416dba7127e775457f9f0bc733bcc1",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "大祭におきまして捧げ子の役を賜りました",
+          "traduccion_es": "Me han concedido el honor de ser el niño consagrado en la gran ceremonia.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ヴァンテと申します",
+          "traduccion_es": "Me llamo Vante.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "どうか栄誉ある捧げ子に祝福を！",
+          "traduccion_es": "¡Por favor, den su bendición al niño consagrado!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "この身は神の供物だから",
+          "traduccion_es": "Porque mi cuerpo es una ofrenda para los dioses.",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "どうしてお前が",
+          "traduccion_es": "¿Por qué precisamente tú…?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "『捧げ子』ってのはまさか…！",
+          "traduccion_es": "¿Y si «niño consagrado» significa que…?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "……ま",
+          "traduccion_es": "…ñor.",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

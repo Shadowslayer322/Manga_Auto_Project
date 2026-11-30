@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "033.jpg",
+      "raw_sha256": "0d404db71c3997f0ca8399e5e375a5aee5bf6c04eecaf2b4f3cd99e76c6e21bf",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "オラァ!!",
+          "traduccion_es": "¡¡Ora!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

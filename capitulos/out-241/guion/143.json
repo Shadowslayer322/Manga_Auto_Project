@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "143.jpg",
+      "raw_sha256": "d4688d6b5f9fc5952dcb9f268381db7ca2a59bc8d878c88bbaf1230612690f1a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "一言で言や......",
+          "traduccion_es": "En pocas palabras...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "極道一家の名前だ...",
+          "traduccion_es": "Es el nombre de una familia yakuza...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

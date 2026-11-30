@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.png",
+      "raw_sha256": "1052c09c2b176c52171c95a56fec4b1f0b1c3ef8a5cd8900fe684c42b30c9b4d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I HOPE YOU LEARN A LOT!",
+          "traduccion_es": "¡Espero que aprendas mucho!",
+          "rol_fuente": "normal",
+          "pos": [
+            845,
+            204
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'LL TRY TO STAY OUT OF YOUR WAY AS MUCH AS I CAN!",
+          "traduccion_es": "¡Intentaré estorbar lo menos posible!",
+          "rol_fuente": "normal",
+          "pos": [
+            548,
+            241
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THANK YOU FOR THIS OPPORTUNITY!",
+          "traduccion_es": "¡Gracias por esta oportunidad!",
+          "rol_fuente": "normal",
+          "pos": [
+            208,
+            242
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'LL DO MY BEST!",
+          "traduccion_es": "¡Haré mi mejor esfuerzo!",
+          "rol_fuente": "normal",
+          "pos": [
+            705,
+            355
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE!",
+          "traduccion_es": "¡Por supuesto!",
+          "rol_fuente": "normal",
+          "pos": [
+            823,
+            798
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I HOPE YOU LEARN A LOT!",
+          "pos": [
+            845,
+            204
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'LL DO MY BEST!",
+          "pos": [
+            705,
+            355
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'LL TRY TO STAY OUT OF YOUR WAY AS MUCH AS I CAN!",
+          "pos": [
+            548,
+            241
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THANK YOU FOR THIS OPPORTUNITY!",
+          "pos": [
+            208,
+            242
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE!",
+          "pos": [
+            823,
+            798
+          ]
+        },
+        {
+          "texto_original": "ペコっ BOW",
+          "pos": [
+            250,
+            475
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ててててて TIP TAP TIP TAP TIP TAP",
+          "pos": [
+            220,
+            725
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

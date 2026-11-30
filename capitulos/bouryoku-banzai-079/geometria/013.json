@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "width": 1127,
+      "height": 1600,
+      "raw_sha256": "433fe264a1298fe0b0d32a84b57d3b25deb6903c427d6308eb6da9f0b64953c4",
+      "zonas": [
+        {
+          "id": "p013_r01",
+          "texto_original": "クロスハイッ",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            165,
+            45,
+            356,
+            996
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1126,
+              0
+            ],
+            [
+              1126,
+              1000
+            ],
+            [
+              0,
+              1000
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 5
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "p013_sfx01",
+          "poligono": [
+            [
+              420,
+              480
+            ],
+            [
+              1090,
+              480
+            ],
+            [
+              1090,
+              990
+            ],
+            [
+              420,
+              990
+            ]
+          ]
+        },
+        {
+          "id": "p013_sfx02",
+          "poligono": [
+            [
+              920,
+              1215
+            ],
+            [
+              1040,
+              1215
+            ],
+            [
+              1040,
+              1570
+            ],
+            [
+              920,
+              1570
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

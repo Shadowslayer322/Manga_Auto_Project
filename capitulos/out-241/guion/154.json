@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "154.jpg",
+      "raw_sha256": "aeac82f0b94778783cd0952c5a6b335c6844468d50d02b2fc0e2b7cc670f1064",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "信用できねェ部外者は...",
+          "traduccion_es": "A un externo en el que no podemos confiar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "抗争に関わらせる訳にはいかねェ...",
+          "traduccion_es": "No podemos dejar que se involucre en la guerra...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "今回の抗争は自分達のこの先の人生が関わってくる...",
+          "traduccion_es": "Esta guerra va a decidir nuestro futuro...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "なるほど...生存競争ってのはそういう意味だったのか...",
+          "traduccion_es": "Ya veo... así es como funciona la lucha por la supervivencia...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

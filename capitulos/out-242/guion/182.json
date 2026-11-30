@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "182.jpg",
+      "raw_sha256": "9929a0d2f89c671aa6dbbafab8e8cff4add9b15d71e2bfc780bf3bdc3dcf6c1a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "要くん!!",
+          "traduccion_es": "¡¡Kaname!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "すみません要くん来て下さい...",
+          "traduccion_es": "Lo siento, Kaname, por favor ven...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "これ以上は俺らじゃもうどうにも...",
+          "traduccion_es": "Ya no podemos hacer nada más...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "チッ...",
+          "traduccion_es": "Tch...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "raw_sha256": "ad0845685cd710f344fb65696532b0726c6db46152d4d68dbcae9d9a4afb8200",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVEN THOUGH THEY'RE AFRAID...",
+          "traduccion_es": "Aunque tengan miedo...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            802,
+            100
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...LIFE GOES ON, HERE IN THE VILLAGE. THEY'RE ALL DOING THEIR BEST TO REBUILD.",
+          "traduccion_es": "...la vida sigue aquí en la aldea. Todos se esfuerzan al máximo para reconstruir.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            173,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "Engineering",
+          "traduccion_es": "Ingeniería",
+          "rol_fuente": "pantalla",
+          "pos": [
+            318,
+            578
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Spend 2 Skill Points to learn this skill?",
+          "traduccion_es": "¿Gastar 2 puntos de habilidad para aprenderla?",
+          "rol_fuente": "pantalla",
+          "pos": [
+            315,
+            655
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "Yes   No",
+          "traduccion_es": "Sí   No",
+          "rol_fuente": "pantalla",
+          "pos": [
+            312,
+            727
+          ]
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "Current Skill Points: 2",
+          "traduccion_es": "Puntos de habilidad: 2",
+          "rol_fuente": "pantalla",
+          "pos": [
+            315,
+            787
+          ]
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "AND SKILL POINTS ARE GETTING PRETTY PRECIOUS TO ME.",
+          "traduccion_es": "Y los puntos de habilidad ya me resultan bastante valiosos.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            419,
+            590
+          ]
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "THIS WOULD TAKE THE LAST TWO I HAVE.",
+          "traduccion_es": "Esto me costaría los dos últimos que tengo.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            174,
+            588
+          ]
+        },
+        {
+          "id": "rotulo_09",
+          "texto_original": "Learnable Skills:",
+          "traduccion_es": "Habilidades aprendibles:",
+          "rol_fuente": "pantalla",
+          "pos": [
+            750,
+            566
+          ]
+        },
+        {
+          "id": "rotulo_10",
+          "texto_original": "Strategy, Negotiation, Ora Engineering, Seamanship, Body Manipulation, Trick S Improved Riding, Iaijutsu, F Staff Fighting, Archery, Ill Block Perception, Scrying",
+          "traduccion_es": "Estrategia, Negociación, Orat Ingeniería, Navegación, Control Corporal, Tácticas Mejoradas, Monta, Iaijutsu, Bastón, Arquería, Ilusiones, Bloqueo, Clarividencia",
+          "rol_fuente": "pantalla",
+          "pos": [
+            722,
+            678
+          ]
+        },
+        {
+          "id": "rotulo_11",
+          "texto_original": "IF I'M BEING REALISTIC...",
+          "traduccion_es": "Si soy realista...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            849,
+            796
+          ]
+        },
+        {
+          "id": "rotulo_12",
+          "texto_original": "...THIS SKILL ISN'T HELPFUL FOR A WANDERER LIKE ME.",
+          "traduccion_es": "...esta habilidad no le sirve a un viajero como yo.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            601,
+            883
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVEN THOUGH THEY'RE AFRAID...",
+          "pos": [
+            802,
+            100
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...LIFE GOES ON, HERE IN THE VILLAGE. THEY'RE ALL DOING THEIR BEST TO REBUILD.",
+          "pos": [
+            173,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_09",
+          "texto_original": "Learnable Skills:",
+          "pos": [
+            750,
+            566
+          ]
+        },
+        {
+          "id": "rotulo_10",
+          "texto_original": "Strategy, Negotiation, Ora Engineering, Seamanship, Body Manipulation, Trick S Improved Riding, Iaijutsu, F Staff Fighting, Archery, Ill Block Perception, Scrying",
+          "pos": [
+            722,
+            678
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "Engineering",
+          "pos": [
+            318,
+            578
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Spend 2 Skill Points to learn this skill?",
+          "pos": [
+            315,
+            655
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "Yes   No",
+          "pos": [
+            312,
+            727
+          ]
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "Current Skill Points: 2",
+          "pos": [
+            315,
+            787
+          ]
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "AND SKILL POINTS ARE GETTING PRETTY PRECIOUS TO ME.",
+          "pos": [
+            419,
+            590
+          ]
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "THIS WOULD TAKE THE LAST TWO I HAVE.",
+          "pos": [
+            174,
+            588
+          ]
+        },
+        {
+          "id": "rotulo_11",
+          "texto_original": "IF I'M BEING REALISTIC...",
+          "pos": [
+            849,
+            796
+          ]
+        },
+        {
+          "id": "rotulo_12",
+          "texto_original": "...THIS SKILL ISN'T HELPFUL FOR A WANDERER LIKE ME.",
+          "pos": [
+            601,
+            883
+          ]
+        }
+      ]
+    }
+  ]
+}

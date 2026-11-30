@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "07.jpg",
+      "bloques": [
+        {
+          "id": "p07_01",
+          "texto_original": "Beep, beep, beep, beep.",
+          "traduccion_es": "Bip, bip, bip, bip.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p07_02",
+          "texto_original": "Beep... Beep... Beep...",
+          "traduccion_es": "Bip… bip… bip…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p07_03",
+          "texto_original": "Beep, beep, beep, beep.",
+          "traduccion_es": "Bip, bip, bip, bip.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p07_04",
+          "texto_original": "Don’t tell me...",
+          "traduccion_es": "No me digas que…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p07_05",
+          "texto_original": "Beep, beep, beep, beep.",
+          "traduccion_es": "Bip, bip, bip, bip.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p07_06",
+          "texto_original": "You have it on you?",
+          "traduccion_es": "¿Lo llevas encima?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p07_07",
+          "texto_original": "Bingo!",
+          "traduccion_es": "¡Bingo!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p07_08",
+          "texto_original": "Is that even allowed?",
+          "traduccion_es": "¿Y eso se vale?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p07_09",
+          "texto_original": "Even if I know where it is...",
+          "traduccion_es": "Aunque sepa dónde está…",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

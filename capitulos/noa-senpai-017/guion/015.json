@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "5f8aa3154a2d9295bc8b1647461cda53d4d0e4a712a17eedff59b05f3bad0ae9",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あっ 立花さんと一緒だったんだね…！",
+          "traduccion_es": "¡Ah, estabas con Tachibana-san...!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あっあっあっあっ ふあっふあふあ あっあっあっあっ",
+          "traduccion_es": "¡Ah, ah, ah! ¡F-fua, fua! ¡Ah, ah!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "やばそう",
+          "traduccion_es": "Se ve mal...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "早乙女さんお疲れ様です",
+          "traduccion_es": "Buenas tardes, Saotome-san.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "今 大塚さんに仕事の相談に乗っていただいてて",
+          "traduccion_es": "Otsuka-san justo me estaba aconsejando sobre el trabajo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あ〜 そうなんだ〜 なんか悩み？",
+          "traduccion_es": "¡Ah~ ya veo! ¿Algún problema?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "あっあっあっ えっと… あの… あ……",
+          "traduccion_es": "A-ah, esto... bueno... ah...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "持ちこたえた",
+          "traduccion_es": "Se contuvo.",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

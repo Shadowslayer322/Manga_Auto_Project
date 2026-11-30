@@ -1,0 +1,401 @@
+{
+  "size": [
+    1389,
+    2100
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "folio_01",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          94,
+          1435
+        ],
+        [
+          111,
+          1435
+        ],
+        [
+          111,
+          1449
+        ],
+        [
+          94,
+          1449
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_02",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          128,
+          1474
+        ],
+        [
+          148,
+          1474
+        ],
+        [
+          148,
+          1490
+        ],
+        [
+          128,
+          1490
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_03",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          78,
+          1509
+        ],
+        [
+          96,
+          1509
+        ],
+        [
+          96,
+          1525
+        ],
+        [
+          78,
+          1525
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_04",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          119,
+          1656
+        ],
+        [
+          144,
+          1656
+        ],
+        [
+          144,
+          1669
+        ],
+        [
+          119,
+          1669
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_05",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          150,
+          1662
+        ],
+        [
+          174,
+          1662
+        ],
+        [
+          174,
+          1678
+        ],
+        [
+          150,
+          1678
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_06",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          63,
+          1665
+        ],
+        [
+          85,
+          1665
+        ],
+        [
+          85,
+          1681
+        ],
+        [
+          63,
+          1681
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_07",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          82,
+          1666
+        ],
+        [
+          110,
+          1666
+        ],
+        [
+          110,
+          1686
+        ],
+        [
+          82,
+          1686
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_08",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          93,
+          1693
+        ],
+        [
+          134,
+          1693
+        ],
+        [
+          134,
+          1714
+        ],
+        [
+          93,
+          1714
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_09",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          54,
+          1694
+        ],
+        [
+          91,
+          1694
+        ],
+        [
+          91,
+          1719
+        ],
+        [
+          54,
+          1719
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_10",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          75,
+          1756
+        ],
+        [
+          88,
+          1756
+        ],
+        [
+          88,
+          1778
+        ],
+        [
+          75,
+          1778
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_11",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          32,
+          1764
+        ],
+        [
+          62,
+          1764
+        ],
+        [
+          62,
+          1783
+        ],
+        [
+          32,
+          1783
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_12",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          0,
+          1769
+        ],
+        [
+          19,
+          1769
+        ],
+        [
+          19,
+          1785
+        ],
+        [
+          0,
+          1785
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_13",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          0,
+          1785
+        ],
+        [
+          53,
+          1785
+        ],
+        [
+          53,
+          1834
+        ],
+        [
+          0,
+          1834
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_14",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          69,
+          1791
+        ],
+        [
+          119,
+          1791
+        ],
+        [
+          119,
+          1837
+        ],
+        [
+          69,
+          1837
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_15",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          49,
+          1836
+        ],
+        [
+          111,
+          1836
+        ],
+        [
+          111,
+          1868
+        ],
+        [
+          49,
+          1868
+        ]
+      ],
+      "limpieza": "blanco"
+    }
+  ],
+  "deteccion_raw": {
+    "bloques": [],
+    "lineas": [
+      [
+        656,
+        1316,
+        729,
+        1364
+      ]
+    ],
+    "detector_bloques_disponible": true
+  },
+  "margenes_blancos": [
+    [
+      [
+        1376,
+        0
+      ],
+      [
+        1388,
+        0
+      ],
+      [
+        1388,
+        2099
+      ],
+      [
+        1376,
+        2099
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "raw_sha256": "750ae70df6fed0d22f586dfde68493db5284a6db3144cda4192050585f57d262",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "LOCKE.",
+          "traduccion_es": "Locke.",
+          "rol_fuente": "normal",
+          "pos": [
+            858,
+            208
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I AM PLEASED THAT YOU ARE ALL SAFE.",
+          "traduccion_es": "Me alegra que todos estén a salvo.",
+          "rol_fuente": "normal",
+          "pos": [
+            606,
+            217
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "RIGHT.",
+          "traduccion_es": "Sí.",
+          "rol_fuente": "normal",
+          "pos": [
+            736,
+            204
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE WERE ATTACKED BY A TROOP OF 15 ORCS, LED BY A SINGLE ORC GENERAL.",
+          "traduccion_es": "Nos atacó un grupo de quince orcos liderado por un general orco.",
+          "rol_fuente": "normal",
+          "pos": [
+            170,
+            332
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "AND THAT TROOP WAS CHASING NONE OTHER THAN HENRIQUE AND HIS MEN.",
+          "traduccion_es": "Y ese grupo perseguía nada menos que a Henrique y a sus hombres.",
+          "rol_fuente": "normal",
+          "pos": [
+            327,
+            553
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "AND, JUST LIKE YOU SAID, YORU AND TRICIA HERE BOTH WERE INCREDIBLY CAPABLE!",
+          "traduccion_es": "¡Y, tal como dijiste, tanto Yoru como Tricia demostraron ser increíblemente capaces!",
+          "rol_fuente": "normal",
+          "pos": [
+            854,
+            602
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THEY WERE BOTH A HUGE HELP!",
+          "traduccion_es": "¡Las dos fueron de enorme ayuda!",
+          "rol_fuente": "normal",
+          "pos": [
+            470,
+            620
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "HEE HEE... WHAT DID I TELL YOU?",
+          "traduccion_es": "Je, je... ¿qué te dije?",
+          "rol_fuente": "normal",
+          "pos": [
+            854,
+            791
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "THESE TWO ARE THE PRIDE OF BLOODY ROSE!",
+          "traduccion_es": "¡Ellas dos son el orgullo de Rosa Sangrienta!",
+          "rol_fuente": "normal",
+          "pos": [
+            383,
+            843
+          ]
+        },
+        {
+          "id": "globo_10_1_texto",
+          "texto_original": "N-NO!",
+          "traduccion_es": "¡N-no!",
+          "rol_fuente": "normal",
+          "pos": [
+            397,
+            468
+          ]
+        },
+        {
+          "id": "globo_10_2_texto",
+          "texto_original": "WE ONLY PULLED THROUGH BECAUSE OF YOUR PARTY'S STRENGTH!",
+          "traduccion_es": "¡Solo lo logramos gracias a la fuerza de tu grupo!",
+          "rol_fuente": "normal",
+          "pos": [
+            306,
+            472
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "LOCKE.",
+          "pos": [
+            858,
+            208
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "RIGHT.",
+          "pos": [
+            736,
+            204
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I AM PLEASED THAT YOU ARE ALL SAFE.",
+          "pos": [
+            606,
+            217
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE WERE ATTACKED BY A TROOP OF 15 ORCS, LED BY A SINGLE ORC GENERAL.",
+          "pos": [
+            170,
+            332
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "AND THAT TROOP WAS CHASING NONE OTHER THAN HENRIQUE AND HIS MEN.",
+          "pos": [
+            327,
+            553
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "AND, JUST LIKE YOU SAID, YORU AND TRICIA HERE BOTH WERE INCREDIBLY CAPABLE!",
+          "pos": [
+            854,
+            602
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THEY WERE BOTH A HUGE HELP!",
+          "pos": [
+            470,
+            620
+          ]
+        },
+        {
+          "id": "globo_10_1_texto",
+          "texto_original": "N-NO!",
+          "pos": [
+            397,
+            468
+          ]
+        },
+        {
+          "id": "globo_10_2_texto",
+          "texto_original": "WE ONLY PULLED THROUGH BECAUSE OF YOUR PARTY'S STRENGTH!",
+          "pos": [
+            306,
+            472
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "HEE HEE... WHAT DID I TELL YOU?",
+          "pos": [
+            854,
+            791
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "THESE TWO ARE THE PRIDE OF BLOODY ROSE!",
+          "pos": [
+            383,
+            843
+          ]
+        },
+        {
+          "texto_original": "フン HMPH",
+          "pos": [
+            200,
+            150
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "コクコク NOD NOD",
+          "pos": [
+            160,
+            595
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐいっ TUG",
+          "pos": [
+            640,
+            725
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

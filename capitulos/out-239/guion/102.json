@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "102.jpg",
+      "raw_sha256": "d894a51fc271712eb80c5ee372b61819ecee6f019a6be56ada09d1b8af81549b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "保護司の石戸だ...",
+          "traduccion_es": "Ishido, el oficial de protección...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ちょっ...あょっと待て......",
+          "traduccion_es": "Espera... espera un segundo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "な...何で石戸が関係あんだよ!?",
+          "traduccion_es": "¡¿P-pero qué tiene que ver Ishido?!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

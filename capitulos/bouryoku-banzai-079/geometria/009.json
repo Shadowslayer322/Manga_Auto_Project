@@ -1,0 +1,400 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "width": 1127,
+      "height": 1600,
+      "raw_sha256": "a2d427fd9cd2cdfef0944cda7eabe557731fdee8dc807bdd078b5425c683390b",
+      "zonas": [
+        {
+          "id": "p009_b02_texto",
+          "texto_original": "グローブタッチ！？ うわ バカだアイツ",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            35,
+            479,
+            313,
+            763
+          ],
+          "poligono_globo": [
+            [
+              43,
+              502
+            ],
+            [
+              46,
+              545
+            ],
+            [
+              35,
+              581
+            ],
+            [
+              48,
+              630
+            ],
+            [
+              51,
+              696
+            ],
+            [
+              66,
+              709
+            ],
+            [
+              75,
+              736
+            ],
+            [
+              83,
+              731
+            ],
+            [
+              92,
+              734
+            ],
+            [
+              102,
+              744
+            ],
+            [
+              109,
+              759
+            ],
+            [
+              192,
+              695
+            ],
+            [
+              196,
+              697
+            ],
+            [
+              196,
+              724
+            ],
+            [
+              212,
+              731
+            ],
+            [
+              225,
+              748
+            ],
+            [
+              235,
+              745
+            ],
+            [
+              242,
+              762
+            ],
+            [
+              248,
+              742
+            ],
+            [
+              252,
+              739
+            ],
+            [
+              312,
+              737
+            ],
+            [
+              310,
+              479
+            ],
+            [
+              178,
+              479
+            ],
+            [
+              179,
+              490
+            ],
+            [
+              175,
+              494
+            ],
+            [
+              134,
+              507
+            ],
+            [
+              122,
+              506
+            ],
+            [
+              110,
+              495
+            ],
+            [
+              78,
+              503
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              466
+            ],
+            [
+              313,
+              466
+            ],
+            [
+              313,
+              1005
+            ],
+            [
+              0,
+              1005
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p009_b02"
+        },
+        {
+          "id": "p009_n01_texto",
+          "texto_original": "グローブタッチ",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            910,
+            1057,
+            1025,
+            1382
+          ],
+          "poligono_globo": [
+            [
+              910,
+              1057
+            ],
+            [
+              910,
+              1381
+            ],
+            [
+              916,
+              1381
+            ],
+            [
+              917,
+              1377
+            ],
+            [
+              1024,
+              1377
+            ],
+            [
+              1024,
+              1057
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              1038
+            ],
+            [
+              1046,
+              1038
+            ],
+            [
+              1046,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p009_n01"
+        },
+        {
+          "id": "p009_n02_texto",
+          "texto_original": "試合開始時に相手と拳を合わせて敬意を示す行為",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            690,
+            1146,
+            916,
+            1455
+          ],
+          "poligono_globo": [
+            [
+              915,
+              1146
+            ],
+            [
+              690,
+              1147
+            ],
+            [
+              690,
+              1454
+            ],
+            [
+              915,
+              1454
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              1038
+            ],
+            [
+              1046,
+              1038
+            ],
+            [
+              1046,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p009_n02"
+        },
+        {
+          "id": "p009_n03_texto",
+          "texto_original": "グローブタッチは任意であり要求に従う必要はない",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            146,
+            1057,
+            308,
+            1332
+          ],
+          "poligono_globo": [
+            [
+              146,
+              1057
+            ],
+            [
+              146,
+              1331
+            ],
+            [
+              307,
+              1331
+            ],
+            [
+              307,
+              1057
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              1038
+            ],
+            [
+              1046,
+              1038
+            ],
+            [
+              1046,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p009_n03"
+        },
+        {
+          "id": "p009_n04_texto",
+          "texto_original": "そして——",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            65,
+            1373,
+            168,
+            1558
+          ],
+          "poligono_globo": [
+            [
+              66,
+              1373
+            ],
+            [
+              65,
+              1557
+            ],
+            [
+              167,
+              1557
+            ],
+            [
+              167,
+              1373
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              1038
+            ],
+            [
+              1046,
+              1038
+            ],
+            [
+              1046,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p009_n04"
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "p009_sfx01",
+          "poligono": [
+            [
+              845,
+              195
+            ],
+            [
+              1005,
+              195
+            ],
+            [
+              1005,
+              385
+            ],
+            [
+              845,
+              385
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

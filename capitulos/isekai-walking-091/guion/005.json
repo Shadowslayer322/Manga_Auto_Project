@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "1fc39b5c2ae173d6283f517dbf85ed2da4bb26b39de9f43f6cef661c04c5413b",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "COME TO THINK, I'VE BEEN ACTIVE THROUGH THE NIGHT, HAVEN'T I?",
+          "traduccion_es": "Ahora que lo pienso, estuve activo toda la noche, ¿no?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            179,
+            258
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I MEAN IT, LADIES.",
+          "traduccion_es": "Lo digo en serio, señoritas.",
+          "rol_fuente": "normal",
+          "pos": [
+            215,
+            536
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "THANK YOU FOR CARING ABOUT OUR WELL-BEING, TOO.",
+          "traduccion_es": "Gracias por preocuparse también por nuestro bienestar.",
+          "rol_fuente": "normal",
+          "pos": [
+            825,
+            536
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ALL RIGHT. I ACCEPT YOUR KIND OFFER.",
+          "traduccion_es": "De acuerdo. Acepto su amable oferta.",
+          "rol_fuente": "normal",
+          "pos": [
+            858,
+            768
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "LET'S TAKE A REST, EVERYONE.",
+          "traduccion_es": "Tomemos un descanso todas.",
+          "rol_fuente": "normal",
+          "pos": [
+            467,
+            768
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "YES!",
+          "traduccion_es": "¡Sí!",
+          "rol_fuente": "normal",
+          "pos": [
+            260,
+            752
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "COME TO THINK, I'VE BEEN ACTIVE THROUGH THE NIGHT, HAVEN'T I?",
+          "pos": [
+            179,
+            258
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "THANK YOU FOR CARING ABOUT OUR WELL-BEING, TOO.",
+          "pos": [
+            825,
+            536
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I MEAN IT, LADIES.",
+          "pos": [
+            215,
+            536
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ALL RIGHT. I ACCEPT YOUR KIND OFFER.",
+          "pos": [
+            858,
+            768
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "LET'S TAKE A REST, EVERYONE.",
+          "pos": [
+            467,
+            768
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "YES!",
+          "pos": [
+            260,
+            752
+          ]
+        },
+        {
+          "texto_original": "はあ HUFF",
+          "pos": [
+            292,
+            62
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "へたっ FLUMP",
+          "pos": [
+            589,
+            156
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はあ HUFF",
+          "pos": [
+            500,
+            359
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "へたっ FLUMP",
+          "pos": [
+            750,
+            708
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

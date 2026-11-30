@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "042.jpg",
+      "raw_sha256": "f5d7c4c72781e4d422c3b6ee9eddf94f43c53fa7626f84c43db5fe84fa87cc39",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "っ!!!",
+          "traduccion_es": "¡¡¡...!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

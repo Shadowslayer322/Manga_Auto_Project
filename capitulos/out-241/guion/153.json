@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "153.jpg",
+      "raw_sha256": "8d97ea2a6df1d2a5c534316c8aa23b87fa037a803c60773ec0fc7b5cb49a99b1",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "プレイヤーではなく管理者になる...と",
+          "traduccion_es": "Dijo que en lugar de ser un jugador, sería un administrador...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "まァ...つまりは今回の抗争は皆川状介の弔い合戦ってだけじゃなく...",
+          "traduccion_es": "Bueno... en otras palabras, esta guerra no es solo una venganza por Kaname Minagawa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "7代目斬人メンバーの今後の人生を左右する抗争でもあるって事だ...",
+          "traduccion_es": "Es una batalla que decidirá el futuro de los miembros de la 7ma Generación de Kirihito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "だからこそあっちゃんはこう考えている......",
+          "traduccion_es": "Por eso, Acchan piensa así...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "今回の抗争は絶対に下手は打てない",
+          "traduccion_es": "No podemos permitirnos fallar en esta guerra.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2463 @@
+{
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "orig": "GLAD TO BE BACK, HIKARI!",
+          "es": "¡Qué bueno volver, Hikari!",
+          "pos": [
+            339,
+            120
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "YOU DID WELL!",
+          "es": "¡Lo hiciste muy bien!",
+          "pos": [
+            112,
+            105
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "SORA!",
+          "es": "¡SORA!",
+          "pos": [
+            865,
+            200
+          ],
+          "rol": "grito"
+        },
+        "globo_04": {
+          "orig": "WE'RE JUST GLAD TO SEE YOU AND MISS LAYLA SAFE!",
+          "es": "¡Nos alegra ver que usted y la señorita Layla están a salvo!",
+          "pos": [
+            85,
+            327
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "NICE WORK TAKING CARE OF THOSE FIVE ORCS!",
+          "es": "¡Buen trabajo encargándote de esos cinco orcos!",
+          "pos": [
+            328,
+            341
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "WELCOME BACK!",
+          "es": "¡BIENVENIDO DE VUELTA!",
+          "pos": [
+            458,
+            366
+          ],
+          "rol": "grito"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            148,
+            114,
+            232,
+            155
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "murmullo",
+          "orig": "Mm-hmm!",
+          "es": "Mm-hm.",
+          "pos": [
+            203,
+            98
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "titulo_01",
+          "box": [
+            14,
+            1320,
+            305,
+            1368
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "titulo",
+          "orig": "91st Step: A Filling Meal",
+          "es": "Paso 91: Una comida abundante",
+          "pos": [
+            161,
+            976
+          ],
+          "extra": {
+            "alineacion": "izquierda",
+            "trazo_px": 4,
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            600,
+            75,
+            770,
+            230
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            510,
+            670,
+            585,
+            895
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            315,
+            975,
+            385,
+            1060
+          ]
+        },
+        {
+          "id": "sfx_04",
+          "role": "sfx",
+          "box": [
+            175,
+            1215,
+            390,
+            1320
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SORA!",
+          "pos": [
+            865,
+            200
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "WELCOME BACK!",
+          "pos": [
+            458,
+            366
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "GLAD TO BE BACK, HIKARI!",
+          "pos": [
+            339,
+            120
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YOU DID WELL!",
+          "pos": [
+            112,
+            105
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Mm-hmm!",
+          "pos": [
+            203,
+            98
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "NICE WORK TAKING CARE OF THOSE FIVE ORCS!",
+          "pos": [
+            328,
+            341
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE'RE JUST GLAD TO SEE YOU AND MISS LAYLA SAFE!",
+          "pos": [
+            85,
+            327
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "91st Step: A Filling Meal",
+          "pos": [
+            161,
+            976
+          ]
+        },
+        {
+          "texto_original": "がばっ TACKLE",
+          "pos": [
+            714,
+            109
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "うと… GROGGY",
+          "pos": [
+            573,
+            566
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "あっ AH",
+          "pos": [
+            365,
+            737
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ダッ DASH",
+          "pos": [
+            292,
+            922
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "002": {
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            315,
+            65,
+            765,
+            205
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "うわ~~ん!!! WAAAHH",
+          "pos": [
+            562,
+            98
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_01": {
+          "shape": "circular",
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                800,
+                105,
+                887,
+                320
+              ],
+              "texto_box": [
+                812,
+                185,
+                876,
+                238
+              ],
+              "orig": "MISS LAYLA.",
+              "es": "Señorita Layla.",
+              "pos": [
+                880,
+                152
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                680,
+                105,
+                815,
+                461
+              ],
+              "texto_box": [
+                692,
+                225,
+                802,
+                340
+              ],
+              "orig": "WE'VE USED UP ALL OF OUR POTIONS...",
+              "es": "Ya nos acabamos todas las pociones...",
+              "pos": [
+                779,
+                203
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_3",
+              "box": [
+                514,
+                105,
+                695,
+                461
+              ],
+              "texto_box": [
+                538,
+                175,
+                672,
+                390
+              ],
+              "orig": "...BUT WE TOOK CARE OF THE WORST OF THE INJURIES FOR THE RESCUED HOSTAGES.",
+              "es": "...pero ya atendimos las heridas más graves de las rehenes rescatadas.",
+              "pos": [
+                630,
+                203
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "WE NEED TO GET THEM BACK TO THE VILLAGE QUICKLY SO TRICIA CAN USE HER HEALING MAGIC ON THEM!",
+          "es": "¡Tenemos que llevarlas rápido a la aldea para que Tricia use su magia curativa en ellas!",
+          "pos": [
+            224,
+            229
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "SORA, HIKARI. YOU TWO CAN STILL RUN, CAN'T YOU?",
+          "es": "Sora, Hikari. Ustedes dos aún pueden correr, ¿verdad?",
+          "pos": [
+            219,
+            493
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "shape": "circular",
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "box": [
+                765,
+                530,
+                863,
+                810
+              ],
+              "texto_box": [
+                778,
+                595,
+                850,
+                700
+              ],
+              "orig": "THANK YOU ALL.",
+              "es": "Gracias a todas.",
+              "pos": [
+                849,
+                472
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "box": [
+                620,
+                530,
+                775,
+                844
+              ],
+              "texto_box": [
+                648,
+                590,
+                762,
+                785
+              ],
+              "orig": "KACEY, THALIA, RUI-RUI, AND LITTLE HIKARI, TOO.",
+              "es": "Kacey, Thalia, Rui-Rui y también a ti, pequeña Hikari.",
+              "pos": [
+                734,
+                501
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "orig": "OF COURSE!",
+          "es": "¡Por supuesto!",
+          "pos": [
+            396,
+            784
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "I SURE CAN!",
+          "es": "¡Claro que sí!",
+          "pos": [
+            849,
+            787
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "WAIT, PLEASE!",
+          "es": "¡Esperen, por favor!",
+          "pos": [
+            238,
+            831
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "MISS LAYLA.",
+          "pos": [
+            880,
+            152
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "WE'VE USED UP ALL OF OUR POTIONS...",
+          "pos": [
+            779,
+            203
+          ]
+        },
+        {
+          "id": "globo_01_3",
+          "texto_original": "...BUT WE TOOK CARE OF THE WORST OF THE INJURIES FOR THE RESCUED HOSTAGES.",
+          "pos": [
+            630,
+            203
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE NEED TO GET THEM BACK TO THE VILLAGE QUICKLY SO TRICIA CAN USE HER HEALING MAGIC ON THEM!",
+          "pos": [
+            224,
+            229
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "THANK YOU ALL.",
+          "pos": [
+            849,
+            472
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "KACEY, THALIA, RUI-RUI, AND LITTLE HIKARI, TOO.",
+          "pos": [
+            734,
+            501
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SORA, HIKARI. YOU TWO CAN STILL RUN, CAN'T YOU?",
+          "pos": [
+            219,
+            493
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I SURE CAN!",
+          "pos": [
+            849,
+            787
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE!",
+          "pos": [
+            396,
+            784
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WAIT, PLEASE!",
+          "pos": [
+            238,
+            831
+          ]
+        }
+      ]
+    },
+    "004": {
+      "globos": {
+        "globo_01": {
+          "shape": "circular",
+          "orig": "WE'VE ALL BEEN PATCHED UP THANKS TO YOU.",
+          "es": "Ya nos curaron a todas gracias a ustedes.",
+          "pos": [
+            771,
+            196
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "shape": "circular",
+          "orig": "WE'LL BE FINE EVEN IF WE DON'T HURRY HOME.",
+          "es": "Estaremos bien aunque no nos apuremos a volver.",
+          "pos": [
+            175,
+            218
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "orig": "BUT YOU ADVENTURERS...",
+              "es": "Pero ustedes, los aventureros...",
+              "pos": [
+                828,
+                425
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_03_2",
+              "orig": "YOU FOUGHT ALL THOSE ORCS AND CARRIED US ALL OUT OF THE CAVE.",
+              "es": "Pelearon contra todos esos orcos y nos sacaron cargando de la cueva.",
+              "pos": [
+                665,
+                425
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_04": {
+          "orig": "YOU MUST BE EXHAUSTED, INSIDE AND OUT.",
+          "es": "Deben estar agotados por dentro y por fuera.",
+          "pos": [
+            182,
+            425
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "PLEASE REST!",
+          "es": "¡Por favor, descansen!",
+          "pos": [
+            823,
+            671
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "YOU NEED IT, ADVENTURERS!",
+          "es": "¡Lo necesitan, aventureros!",
+          "pos": [
+            140,
+            729
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WE'VE ALL BEEN PATCHED UP THANKS TO YOU.",
+          "pos": [
+            771,
+            196
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE'LL BE FINE EVEN IF WE DON'T HURRY HOME.",
+          "pos": [
+            175,
+            218
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "BUT YOU ADVENTURERS...",
+          "pos": [
+            828,
+            425
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "YOU FOUGHT ALL THOSE ORCS AND CARRIED US ALL OUT OF THE CAVE.",
+          "pos": [
+            665,
+            425
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU MUST BE EXHAUSTED, INSIDE AND OUT.",
+          "pos": [
+            182,
+            425
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "PLEASE REST!",
+          "pos": [
+            823,
+            671
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU NEED IT, ADVENTURERS!",
+          "pos": [
+            140,
+            729
+          ]
+        }
+      ]
+    },
+    "005": {
+      "globos": {
+        "globo_02": {
+          "shape": "pensamiento",
+          "orig": "COME TO THINK, I'VE BEEN ACTIVE THROUGH THE NIGHT, HAVEN'T I?",
+          "es": "Ahora que lo pienso, estuve activo toda la noche, ¿no?",
+          "pos": [
+            179,
+            258
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_03": {
+          "orig": "I MEAN IT, LADIES.",
+          "es": "Lo digo en serio, señoritas.",
+          "pos": [
+            215,
+            536
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "shape": "circular",
+          "orig": "THANK YOU FOR CARING ABOUT OUR WELL-BEING, TOO.",
+          "es": "Gracias por preocuparse también por nuestro bienestar.",
+          "pos": [
+            825,
+            536
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "ALL RIGHT. I ACCEPT YOUR KIND OFFER.",
+          "es": "De acuerdo. Acepto su amable oferta.",
+          "pos": [
+            858,
+            768
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "LET'S TAKE A REST, EVERYONE.",
+          "es": "Tomemos un descanso todas.",
+          "pos": [
+            467,
+            768
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "YES!",
+          "es": "¡Sí!",
+          "pos": [
+            260,
+            752
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            225,
+            20,
+            335,
+            160
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            525,
+            135,
+            605,
+            295
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            445,
+            435,
+            515,
+            560
+          ]
+        },
+        {
+          "id": "sfx_04",
+          "role": "sfx",
+          "box": [
+            675,
+            905,
+            765,
+            1050
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "COME TO THINK, I'VE BEEN ACTIVE THROUGH THE NIGHT, HAVEN'T I?",
+          "pos": [
+            179,
+            258
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "THANK YOU FOR CARING ABOUT OUR WELL-BEING, TOO.",
+          "pos": [
+            825,
+            536
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I MEAN IT, LADIES.",
+          "pos": [
+            215,
+            536
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ALL RIGHT. I ACCEPT YOUR KIND OFFER.",
+          "pos": [
+            858,
+            768
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "LET'S TAKE A REST, EVERYONE.",
+          "pos": [
+            467,
+            768
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "YES!",
+          "pos": [
+            260,
+            752
+          ]
+        },
+        {
+          "texto_original": "はあ HUFF",
+          "pos": [
+            292,
+            62
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "へたっ FLUMP",
+          "pos": [
+            589,
+            156
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はあ HUFF",
+          "pos": [
+            500,
+            359
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "へたっ FLUMP",
+          "pos": [
+            750,
+            708
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_02": {
+          "orig": "SO...",
+          "es": "Así que...",
+          "pos": [135, 298],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "WOULD YOU MIND...",
+          "es": "¿Les molestaría...",
+          "pos": [790, 669],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "...IF I COOKED FOR EVERYONE?",
+          "es": "...si cocinara para todos?",
+          "pos": [177, 771],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {"id": "sfx_01", "role": "sfx", "box": [125, 85, 280, 185]},
+        {"id": "sfx_02", "role": "sfx", "box": [580, 220, 700, 490]}
+      ],
+      "inventario_raw": [
+        {"texto_original": "...", "pos": [575, 185], "estado": "conservar", "motivo": "signo aislado"},
+        {"id": "globo_02_texto", "texto_original": "SO...", "pos": [135, 298]},
+        {"id": "globo_04_texto", "texto_original": "WOULD YOU MIND...", "pos": [790, 669]},
+        {"id": "globo_05_texto", "texto_original": "...IF I COOKED FOR EVERYONE?", "pos": [177, 771]},
+        {"texto_original": "そろ…… CREEP", "pos": [208, 98], "estado": "conservar", "motivo": "SFX"},
+        {"texto_original": "ぐうう GRRROWL", "pos": [667, 258], "estado": "conservar", "motivo": "SFX"}
+      ]
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "orig": "BAGUETTES WITH TOMATO-BASED MEAT SAUCE, TOPPED WITH CHEESE...",
+          "es": "Baguettes con salsa de carne y tomate, cubiertos de queso...",
+          "pos": [
+            724,
+            431
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "AND SAVORY BACON AND POTATO STEW!",
+          "es": "¡y un sabroso estofado de tocino con papas!",
+          "pos": [
+            223,
+            657
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            375,
+            145,
+            495,
+            250
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            590,
+            220,
+            720,
+            340
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "BAGUETTES WITH TOMATO-BASED MEAT SAUCE, TOPPED WITH CHEESE...",
+          "pos": [
+            724,
+            431
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AND SAVORY BACON AND POTATO STEW!",
+          "pos": [
+            223,
+            657
+          ]
+        },
+        {
+          "texto_original": "ホカ STEAM",
+          "pos": [
+            453,
+            142
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ホカ STEAM",
+          "pos": [
+            682,
+            203
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                728,
+                50,
+                893,
+                380
+              ],
+              "texto_box": [
+                740,
+                145,
+                882,
+                275
+              ],
+              "orig": "I REMEMBER THESE \"CHEESE\" AND \"BACON\" THINGS...",
+              "es": "Recuerdo eso del \"queso\" y el \"tocino\"...",
+              "pos": [
+                844,
+                152
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                569,
+                50,
+                735,
+                380
+              ],
+              "texto_box": [
+                586,
+                155,
+                720,
+                330
+              ],
+              "orig": "IT'S WHAT YOU FED US BEFORE WE ENTERED THE CAVERNS!",
+              "es": "¡Es lo que nos diste de comer antes de entrar a las cavernas!",
+              "pos": [
+                679,
+                174
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "THE VERY SAME!",
+          "es": "¡Justo eso!",
+          "pos": [
+            154,
+            158
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "IT'S TASTY ENOUGH AS-IS...",
+          "es": "Ya está delicioso así...",
+          "pos": [
+            850,
+            408
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "orig": "KEEP IT WEAK!",
+          "es": "¡Que salga débil!",
+          "pos": [
+            252,
+            383
+          ]
+        },
+        "globo_05": {
+          "rol": "emocion",
+          "orig": "\"SPELL OF FIRE-MAKING!\"",
+          "es": "\"¡Hechizo para hacer fuego!\"",
+          "pos": [
+            621,
+            389
+          ]
+        },
+        "globo_06": {
+          "orig": "...BUT WAIT FOR MY FINISHING TOUCH!",
+          "es": "...¡pero esperen mi toque final!",
+          "pos": [
+            740,
+            636
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "THE CHEESE! IT'S MELTING!",
+          "es": "¡El queso! ¡Se está derritiendo!",
+          "pos": [
+            835,
+            848
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "AND IT'S GIVING OFF SUCH A DELICIOUS, APPETIZING SCENT...!",
+          "es": "¡Y suelta un aroma tan delicioso y apetitoso...!",
+          "pos": [
+            194,
+            843
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            245,
+            235,
+            305,
+            305
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            125,
+            650,
+            275,
+            710
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            435,
+            845,
+            625,
+            920
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "I REMEMBER THESE \"CHEESE\" AND \"BACON\" THINGS...",
+          "pos": [
+            844,
+            152
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "IT'S WHAT YOU FED US BEFORE WE ENTERED THE CAVERNS!",
+          "pos": [
+            679,
+            174
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THE VERY SAME!",
+          "pos": [
+            154,
+            158
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "IT'S TASTY ENOUGH AS-IS...",
+          "pos": [
+            850,
+            408
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "\"SPELL OF FIRE-MAKING!\"",
+          "pos": [
+            621,
+            389
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "KEEP IT WEAK!",
+          "pos": [
+            252,
+            383
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...BUT WAIT FOR MY FINISHING TOUCH!",
+          "pos": [
+            740,
+            636
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THE CHEESE! IT'S MELTING!",
+          "pos": [
+            835,
+            848
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "AND IT'S GIVING OFF SUCH A DELICIOUS, APPETIZING SCENT...!",
+          "pos": [
+            194,
+            843
+          ]
+        },
+        {
+          "texto_original": "ボロ… DROOL",
+          "pos": [
+            286,
+            196
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ボウ… FWOOM",
+          "pos": [
+            208,
+            493
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "トロォ… MELT",
+          "pos": [
+            552,
+            639
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "shape": "explosivo",
+          "rol": "normal",
+          "orig": "YOU MUSTN'T, KACEY! IT'S NOT PROPER!",
+          "es": "¡No debes, Kacey! ¡Eso es de mala educación!",
+          "pos": [
+            575,
+            174
+          ]
+        },
+        "globo_02": {
+          "shape": "circular",
+          "rol": "normal",
+          "orig": "MISS LAYLA... I CAN'T HOLD BACK ANY LONGER...!",
+          "es": "¡Señorita Layla... ya no aguanto más...!",
+          "pos": [
+            870,
+            174
+          ]
+        },
+        "globo_03": {
+          "shape": "explosivo",
+          "rol": "normal",
+          "orig": "WAIT UNTIL WE ALL GIVE THANKS TOGETHER!",
+          "es": "¡Espera a que todas demos las gracias juntas!",
+          "pos": [
+            190,
+            189
+          ]
+        },
+        "globo_04": {
+          "shape": "explosivo",
+          "rol": "emocion",
+          "orig": "MISS LAYLA! YOUR OWN HAND IS REACHING, TOO!",
+          "es": "¡Señorita Layla, su mano también se está acercando!",
+          "pos": [
+            173,
+            334
+          ]
+        },
+        "globo_05": {
+          "orig": "HEE HEE...",
+          "es": "Je, je...",
+          "pos": [
+            808,
+            479
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "ALL RIGHT, EVERYONE!",
+          "es": "¡Muy bien, todos!",
+          "pos": [
+            242,
+            495
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            680,
+            910,
+            880,
+            1070
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "fuera_globo",
+          "orig": "Thanks for...",
+          "es": "¡Buen...",
+          "pos": [
+            812,
+            718
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            135,
+            1015,
+            330,
+            1185
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "fuera_globo",
+          "orig": "...the food!!",
+          "es": "...provecho!!",
+          "pos": [
+            240,
+            798
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            715,
+            245,
+            775,
+            355
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            725,
+            350,
+            895,
+            435
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MISS LAYLA... I CAN'T HOLD BACK ANY LONGER...!",
+          "pos": [
+            870,
+            174
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "YOU MUSTN'T, KACEY! IT'S NOT PROPER!",
+          "pos": [
+            575,
+            174
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WAIT UNTIL WE ALL GIVE THANKS TOGETHER!",
+          "pos": [
+            190,
+            189
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "MISS LAYLA! YOUR OWN HAND IS REACHING, TOO!",
+          "pos": [
+            173,
+            334
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HEE HEE...",
+          "pos": [
+            808,
+            479
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ALL RIGHT, EVERYONE!",
+          "pos": [
+            242,
+            495
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Thanks for...",
+          "pos": [
+            812,
+            718
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...the food!!",
+          "pos": [
+            240,
+            798
+          ]
+        },
+        {
+          "texto_original": "とろ… INCH",
+          "pos": [
+            776,
+            218
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ホカ ホカ STEAM STEAM",
+          "pos": [
+            844,
+            283
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_01": {
+          "orig": "AND THIS STEW! IT HAS THE SALTY-SAVORY BACON, PLUS THESE SOFT, CRUMBLY POTATOES! IT'S EXCELLENT!",
+          "es": "¡Y este estofado! Tiene tocino saladito y sabroso, además de estas papas suaves que se deshacen. ¡Está excelente!",
+          "pos": [
+            359,
+            207
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "orig": "THE ACIDITY OF THE SAUCE CREATES A PLEASANT DANCE WITH THE CHEESE IN MY MOUTH...",
+              "es": "La acidez de la salsa baila en armonía con el queso en mi boca...",
+              "pos": [
+                548,
+                163
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_02_2",
+              "orig": "NO MATTER HOW MANY TIMES I EAT IT, I JUST KEEP WANTING MORE!",
+              "es": "¡Por más veces que lo coma, sigo queriendo más!",
+              "pos": [
+                542,
+                363
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "I DON'T UNDERSTAND!",
+              "es": "¡No lo entiendo!",
+              "pos": [
+                901,
+                152
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "IT STRETCHES AND STRETCHES!",
+              "es": "¡Se estira y se estira!",
+              "pos": [
+                885,
+                330
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "shape": "circular",
+          "rol": "normal",
+          "orig": "I'M SO GLAD YOU LIKE IT!",
+          "es": "¡Me alegra mucho que les guste!",
+          "pos": [
+            818,
+            584
+          ]
+        },
+        "globo_06": {
+          "shape": "circular",
+          "rol": "normal",
+          "orig": "DON'T BE SHY! THERE'S PLENTY MORE!",
+          "es": "¡No sean tímidas! ¡Hay muchísimo más!",
+          "pos": [
+            172,
+            595
+          ]
+        },
+        "globo_07": {
+          "orig": "WILD GREENS?",
+          "es": "¿Hierbas silvestres?",
+          "pos": [
+            512,
+            836
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "IF ONLY MY VILLAGE'S WILD GREENS COULD BE MADE THIS DELICIOUS...",
+          "es": "Si tan solo las hierbas silvestres de mi aldea pudieran quedar así de deliciosas...",
+          "pos": [
+            871,
+            853
+          ],
+          "rol": "normal"
+        },
+        "globo_09": {
+          "orig": "YOUR VILLAGE HAS WILD GREENS?!",
+          "es": "¿En tu aldea hay hierbas silvestres?!",
+          "pos": [
+            127,
+            859
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            610,
+            12,
+            748,
+            132
+          ],
+          "estilo": "blanco",
+          "rol": "pensamiento",
+          "orig": "So warm and gooey!",
+          "es": "¡Tan calentito y elástico!",
+          "pos": [
+            708,
+            51
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            565,
+            1035,
+            660,
+            1140
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            335,
+            1035,
+            445,
+            1340
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "So warm and gooey!",
+          "pos": [
+            708,
+            51
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "I DON'T UNDERSTAND!",
+          "pos": [
+            901,
+            152
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "IT STRETCHES AND STRETCHES!",
+          "pos": [
+            885,
+            330
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "THE ACIDITY OF THE SAUCE CREATES A PLEASANT DANCE WITH THE CHEESE IN MY MOUTH...",
+          "pos": [
+            548,
+            163
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "NO MATTER HOW MANY TIMES I EAT IT, I JUST KEEP WANTING MORE!",
+          "pos": [
+            542,
+            363
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "AND THIS STEW! IT HAS THE SALTY-SAVORY BACON, PLUS THESE SOFT, CRUMBLY POTATOES! IT'S EXCELLENT!",
+          "pos": [
+            359,
+            207
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "I'M SO GLAD YOU LIKE IT!",
+          "pos": [
+            818,
+            584
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "DON'T BE SHY! THERE'S PLENTY MORE!",
+          "pos": [
+            172,
+            595
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "IF ONLY MY VILLAGE'S WILD GREENS COULD BE MADE THIS DELICIOUS...",
+          "pos": [
+            871,
+            853
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WILD GREENS?",
+          "pos": [
+            512,
+            836
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "YOUR VILLAGE HAS WILD GREENS?!",
+          "pos": [
+            127,
+            859
+          ]
+        },
+        {
+          "texto_original": "ぼそ… MURMUR",
+          "pos": [
+            638,
+            787
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "キラーン GLINT",
+          "pos": [
+            406,
+            864
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "011": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                740,
+                99,
+                886,
+                465
+              ],
+              "texto_box": [
+                755,
+                155,
+                876,
+                340
+              ],
+              "orig": "THERE'S A SPECIAL SPOT IN THE MOUNTAINS BEHIND THE VILLAGE WHERE THEY GROW!",
+              "es": "¡Hay un lugar especial en las montañas detrás de la aldea donde crecen!",
+              "pos": [
+                849,
+                178
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                591,
+                99,
+                745,
+                465
+              ],
+              "texto_box": [
+                612,
+                215,
+                730,
+                430
+              ],
+              "orig": "YOU CAN FIND LOTS OF HIGH QUALITY MEDICINAL HERBS THERE, AS WELL!",
+              "es": "¡También se pueden encontrar muchas hierbas medicinales de excelente calidad ahí!",
+              "pos": [
+                698,
+                232
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "HERBS, TOO?! IF THE MAYOR ALLOWS IT, I'D LOVE TO GO THERE TO FORAGE!",
+          "es": "¿Hierbas también?! ¡Si el alcalde me da permiso, me encantaría ir a recolectar!",
+          "pos": [
+            188,
+            224
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "WHY DON'T I ASK HIM ONCE WE GET BACK?",
+          "es": "¿Qué tal si le pregunto en cuanto volvamos?",
+          "pos": [
+            854,
+            461
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "OH, WOULD YOU?! THANK YOU SO MUCH!",
+          "es": "¿Ah, en serio?! ¡Muchas gracias!",
+          "pos": [
+            628,
+            454
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "box": [
+                400,
+                515,
+                523,
+                665
+              ],
+              "texto_box": [
+                418,
+                545,
+                512,
+                625
+              ],
+              "orig": "SAY, SORA...",
+              "es": "Oye, Sora...",
+              "pos": [
+                484,
+                425
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_05_2",
+              "box": [
+                373,
+                655,
+                500,
+                819
+              ],
+              "texto_box": [
+                388,
+                675,
+                488,
+                775
+              ],
+              "orig": "I'VE NEVER SEEN THESE INGREDIENTS BEFORE.",
+              "es": "Nunca había visto estos ingredientes.",
+              "pos": [
+                456,
+                526
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_06": {
+          "orig": "WHERE ARE THEY FROM?",
+          "es": "¿De dónde son?",
+          "pos": [
+            158,
+            508
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "THE BACON I LEARNED TO MAKE IN CYE VILLAGE, A SMALL SETTLEMENT NEAR THE CAPITAL CITY OF ELESIA...",
+          "es": "Aprendí a preparar el tocino en la aldea Cye, un pequeño asentamiento cerca de la capital, Elesia...",
+          "pos": [
+            794,
+            749
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "...AND THE CHEESE AND TOMATOES CAME FROM FOUSSE, A VILLAGE I STUMBLED ACROSS WHEN TRAVELING FROM FETHYS!",
+          "es": "...¡y el queso y los tomates vienen de Fousse, una aldea con la que me topé al viajar desde Fethys!",
+          "pos": [
+            394,
+            775
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            805,
+            845,
+            920,
+            915
+          ],
+          "estilo": "blanco",
+          "rol": "murmullo",
+          "orig": "Let's see...",
+          "es": "Veamos...",
+          "pos": [
+            896,
+            639
+          ],
+          "extra": {
+            "trazo_px": 0,
+            "rotacion": 35
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THERE'S A SPECIAL SPOT IN THE MOUNTAINS BEHIND THE VILLAGE WHERE THEY GROW!",
+          "pos": [
+            849,
+            178
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "YOU CAN FIND LOTS OF HIGH QUALITY MEDICINAL HERBS THERE, AS WELL!",
+          "pos": [
+            698,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HERBS, TOO?! IF THE MAYOR ALLOWS IT, I'D LOVE TO GO THERE TO FORAGE!",
+          "pos": [
+            188,
+            224
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHY DON'T I ASK HIM ONCE WE GET BACK?",
+          "pos": [
+            854,
+            461
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OH, WOULD YOU?! THANK YOU SO MUCH!",
+          "pos": [
+            628,
+            454
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "SAY, SORA...",
+          "pos": [
+            484,
+            425
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I'VE NEVER SEEN THESE INGREDIENTS BEFORE.",
+          "pos": [
+            456,
+            526
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "WHERE ARE THEY FROM?",
+          "pos": [
+            158,
+            508
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Let's see...",
+          "pos": [
+            896,
+            639
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THE BACON I LEARNED TO MAKE IN CYE VILLAGE, A SMALL SETTLEMENT NEAR THE CAPITAL CITY OF ELESIA...",
+          "pos": [
+            794,
+            749
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "...AND THE CHEESE AND TOMATOES CAME FROM FOUSSE, A VILLAGE I STUMBLED ACROSS WHEN TRAVELING FROM FETHYS!",
+          "pos": [
+            394,
+            775
+          ]
+        }
+      ]
+    },
+    "012": {
+      "globos": {
+        "globo_01": {
+          "orig": "FETHYS IS THE WAYPOINT CITY, RIGHT? THAT MAJOR TRADE HUB?",
+          "es": "Fethys es la ciudad de paso, ¿no? ¿Ese gran centro comercial?",
+          "pos": [
+            810,
+            187
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "YEAH! AND THE MINES AROUND THERE ARE SO HUGE!",
+          "es": "¡Sí! ¡Y las minas de por ahí son enormes!",
+          "pos": [
+            188,
+            176
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "BUT IF THAT'S TRUE, YOU'D NEED A...",
+          "es": "Pero si eso es cierto, necesitarías una...",
+          "pos": [
+            150,
+            470
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "YOU GOT THOSE INGREDIENTS BEFORE COMING TO FRIARA...",
+              "es": "Conseguiste esos ingredientes antes de venir a Friara...",
+              "pos": [
+                788,
+                454
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "AND THEY'RE STILL FRESH?",
+              "es": "¿...y siguen frescos?",
+              "pos": [
+                648,
+                461
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "shape": "explosivo",
+          "rol": "emocion",
+          "orig": "YOU DON'T JUST HAVE AN ITEM BAG! YOU HAVE AN INCREDIBLY RARE MAGIC BAG, DON'T YOU?!",
+          "es": "¡No tienes una simple bolsa de objetos! ¡Tienes una rarísima bolsa mágica, verdad?!",
+          "pos": [
+            797,
+            745
+          ]
+        },
+        "globo_06": {
+          "shape": "cuadrado",
+          "rol": "impreso",
+          "orig": "Magic-Bag Keeps contents fresh for a long time",
+          "es": "Bolsa mágica: Mantiene fresco su contenido por mucho tiempo.",
+          "pos": [
+            318,
+            631
+          ],
+          "extra": {
+            "alineacion": "izquierda"
+          }
+        },
+        "globo_07": {
+          "shape": "cuadrado",
+          "rol": "impreso",
+          "orig": "Item-Bag Doesn't preserve the contents",
+          "es": "Bolsa de objetos: No conserva el contenido.",
+          "pos": [
+            318,
+            702
+          ],
+          "extra": {
+            "alineacion": "izquierda"
+          }
+        },
+        "globo_08": {
+          "shape": "explosivo",
+          "rol": "emocion",
+          "orig": "NOT EVEN YORU, WHO IS SUPER RICH, CAN AFFORD ONE OF THOSE!",
+          "es": "¡Ni siquiera Yoru, que es superrica, puede permitirse una de esas!",
+          "pos": [
+            231,
+            862
+          ]
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "FETHYS IS THE WAYPOINT CITY, RIGHT? THAT MAJOR TRADE HUB?",
+          "pos": [
+            810,
+            187
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YEAH! AND THE MINES AROUND THERE ARE SO HUGE!",
+          "pos": [
+            188,
+            176
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "YOU GOT THOSE INGREDIENTS BEFORE COMING TO FRIARA...",
+          "pos": [
+            788,
+            454
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "AND THEY'RE STILL FRESH?",
+          "pos": [
+            648,
+            461
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT IF THAT'S TRUE, YOU'D NEED A...",
+          "pos": [
+            150,
+            470
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU DON'T JUST HAVE AN ITEM BAG! YOU HAVE AN INCREDIBLY RARE MAGIC BAG, DON'T YOU?!",
+          "pos": [
+            797,
+            745
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "Magic-Bag Keeps contents fresh for a long time",
+          "pos": [
+            318,
+            631
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "Item-Bag Doesn't preserve the contents",
+          "pos": [
+            318,
+            702
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "NOT EVEN YORU, WHO IS SUPER RICH, CAN AFFORD ONE OF THOSE!",
+          "pos": [
+            231,
+            862
+          ]
+        }
+      ]
+    },
+    "013": {
+      "globos": {
+        "globo_01": {
+          "shape": "explosivo",
+          "rol": "normal",
+          "orig": "THESE ARE JUST INGREDIENTS THAT KEEP REALLY WELL, THAT'S ALL!",
+          "es": "¡Son solo ingredientes que se conservan muy bien, eso es todo!",
+          "pos": [
+            173,
+            205
+          ]
+        },
+        "globo_02": {
+          "shape": "explosivo",
+          "rol": "normal",
+          "orig": "H-HUH? N-NO, TH-THAT'S RIDICULOUS!",
+          "es": "¿E-eh? ¡N-no, qué cosas dices!",
+          "pos": [
+            796,
+            171
+          ]
+        },
+        "globo_03": {
+          "orig": "FOR A MOMENT THERE, I THOUGHT YOU WERE ONE OF THE RICHEST MERCHANTS ON THE CONTINENT!",
+          "es": "¡Por un momento pensé que eras uno de los mercaderes más ricos del continente!",
+          "pos": [
+            180,
+            538
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "box": [
+                805,
+                564,
+                882,
+                780
+              ],
+              "texto_box": [
+                812,
+                633,
+                878,
+                735
+              ],
+              "orig": "OH, IS THAT ALL?",
+              "es": "¿Ah, solo era eso?",
+              "pos": [
+                880,
+                496
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "box": [
+                707,
+                564,
+                810,
+                822
+              ],
+              "texto_box": [
+                711,
+                640,
+                802,
+                750
+              ],
+              "orig": "JEEZ! YOU SCARED ME HALF TO DEATH!",
+              "es": "¡Cielos, me diste un susto de muerte!",
+              "pos": [
+                788,
+                504
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "orig": "OH, I SEE! THAT MAKES SENSE.",
+          "es": "¡Ah, ya veo! Tiene sentido.",
+          "pos": [
+            568,
+            490
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "shape": "circular",
+          "rol": "normal",
+          "orig": "SORRY ABOUT THAT!",
+          "es": "¡Perdón por eso!",
+          "pos": [
+            845,
+            811
+          ]
+        },
+        "globo_07": {
+          "orig": "...WE'VE HAD OUR SHORT BREAK.",
+          "es": "...ya tuvimos nuestro breve descanso.",
+          "pos": [
+            147,
+            829
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "NOW...",
+          "es": "Ahora...",
+          "pos": [
+            414,
+            780
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            855,
+            985,
+            920,
+            1075
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "H-HUH? N-NO, TH-THAT'S RIDICULOUS!",
+          "pos": [
+            796,
+            171
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THESE ARE JUST INGREDIENTS THAT KEEP REALLY WELL, THAT'S ALL!",
+          "pos": [
+            173,
+            205
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH, IS THAT ALL?",
+          "pos": [
+            880,
+            496
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "JEEZ! YOU SCARED ME HALF TO DEATH!",
+          "pos": [
+            788,
+            504
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH, I SEE! THAT MAKES SENSE.",
+          "pos": [
+            568,
+            490
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "FOR A MOMENT THERE, I THOUGHT YOU WERE ONE OF THE RICHEST MERCHANTS ON THE CONTINENT!",
+          "pos": [
+            180,
+            538
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "SORRY ABOUT THAT!",
+          "pos": [
+            845,
+            811
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "NOW...",
+          "pos": [
+            414,
+            780
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "...WE'VE HAD OUR SHORT BREAK.",
+          "pos": [
+            147,
+            829
+          ]
+        },
+        {
+          "texto_original": "はははは AH HA HA HA",
+          "pos": [
+            925,
+            747
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "014": {
+      "globos": {
+        "globo_01": {
+          "orig": "LET'S TAKE ADVANTAGE OF THIS SECOND WIND...",
+          "es": "Aprovechemos este nuevo impulso...",
+          "pos": [
+            783,
+            183
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "...AND PRESS ON TO TITHE VILLAGE!",
+          "es": "...¡y sigamos rumbo a la aldea Tithe!",
+          "pos": [
+            140,
+            224
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "YES...",
+          "es": "¡Sí...",
+          "pos": [
+            793,
+            546
+          ],
+          "rol": "emocion"
+        },
+        "globo_04": {
+          "orig": "...MISS LAYLA!",
+          "es": "...señorita Layla!",
+          "pos": [
+            90,
+            615
+          ],
+          "rol": "emocion"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            275,
+            115,
+            420,
+            325
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "LET'S TAKE ADVANTAGE OF THIS SECOND WIND...",
+          "pos": [
+            783,
+            183
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...AND PRESS ON TO TITHE VILLAGE!",
+          "pos": [
+            140,
+            224
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YES...",
+          "pos": [
+            793,
+            546
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...MISS LAYLA!",
+          "pos": [
+            90,
+            615
+          ]
+        },
+        {
+          "texto_original": "ぐっ CLENCH",
+          "pos": [
+            359,
+            160
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  }
+}

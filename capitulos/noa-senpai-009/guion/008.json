@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "d7512cdcc7673857c9f0bc49d5366b1792d3820ee5d99bc901d0e46801ac7785",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "今から写真撮るからっ",
+          "traduccion_es": "¡Ahora voy a tomar una foto!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "……何すかそれ…",
+          "traduccion_es": "...¿Qué es eso?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ハルくんのアクスタとぬいだょっ お出かけの時いつも一緒なの〜♡",
+          "traduccion_es": "¡El acrílico y el peluche de Haru-kun! ¡Siempre salen conmigo cuando paseo~ ♡",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "やばいかわちい〜！ヌンチャと合いまちゅね♡",
+          "traduccion_es": "¡Qué lindísimo~! Combina perfecto con el nuncha~ ♡",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "さっきの気弱っぷりはどこに",
+          "traduccion_es": "¿A dónde quedó esa timidez de hace un rato?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ちょっと待って!!!!",
+          "traduccion_es": "¡¡¡Un momento!!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "※ハルくん のあ先輩が大好きなノコギリマンのイケメンキャラ",
+          "traduccion_es": "*Haru-kun: El chico guapo de Nokogiriman que tanto le gusta a Noa-senpai.",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "…まぁ楽しそうだし いっか…",
+          "traduccion_es": "...Bueno, se ve feliz, qué más da...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

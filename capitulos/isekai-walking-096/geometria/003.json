@@ -1,0 +1,561 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "a002ded6026421b356a5e07ef961e6661fffeba32d603268324219816ceddf31",
+      "zonas": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I'M PUTTING MORE MANA INTO THESE ONES THAN I DID THE WALL AROUND THE INN.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            725,
+            112,
+            881,
+            434
+          ],
+          "poligono_globo": [
+            [
+              725,
+              112
+            ],
+            [
+              725,
+              433
+            ],
+            [
+              880,
+              433
+            ],
+            [
+              880,
+              112
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'LL MAKE THEM TALLER, THICKER, AND BUILT TO LAST.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            511,
+            289,
+            631,
+            597
+          ],
+          "poligono_globo": [
+            [
+              511,
+              289
+            ],
+            [
+              511,
+              596
+            ],
+            [
+              630,
+              596
+            ],
+            [
+              630,
+              289
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_02",
+          "minimo_px": 10
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            119,
+            369,
+            218,
+            589
+          ],
+          "poligono_globo": [
+            [
+              119,
+              369
+            ],
+            [
+              119,
+              588
+            ],
+            [
+              214,
+              588
+            ],
+            [
+              214,
+              399
+            ],
+            [
+              216,
+              398
+            ],
+            [
+              217,
+              392
+            ],
+            [
+              215,
+              395
+            ],
+            [
+              214,
+              394
+            ],
+            [
+              214,
+              369
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_03"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "TO MAKE IT EASIER TO KEEP WATCH AND TO FIGHT DEFENSIVELY IN CASE OF A MONSTER ATTACK...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            694,
+            660,
+            883,
+            1014
+          ],
+          "poligono_globo": [
+            [
+              694,
+              660
+            ],
+            [
+              694,
+              1013
+            ],
+            [
+              882,
+              1013
+            ],
+            [
+              882,
+              660
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_04"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I'LL ADD COVER POINTS ON THE TOP AND A WALKING PATH BEHIND THEM.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            115,
+            727,
+            296,
+            1068
+          ],
+          "poligono_globo": [
+            [
+              115,
+              727
+            ],
+            [
+              115,
+              1067
+            ],
+            [
+              295,
+              1067
+            ],
+            [
+              295,
+              727
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_05"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OOOH...",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            139,
+            1136,
+            266,
+            1281
+          ],
+          "poligono_globo": [
+            [
+              228,
+              1140
+            ],
+            [
+              221,
+              1138
+            ],
+            [
+              195,
+              1136
+            ],
+            [
+              194,
+              1137
+            ],
+            [
+              184,
+              1138
+            ],
+            [
+              172,
+              1141
+            ],
+            [
+              169,
+              1143
+            ],
+            [
+              161,
+              1145
+            ],
+            [
+              153,
+              1149
+            ],
+            [
+              149,
+              1154
+            ],
+            [
+              144,
+              1174
+            ],
+            [
+              141,
+              1203
+            ],
+            [
+              140,
+              1204
+            ],
+            [
+              140,
+              1217
+            ],
+            [
+              139,
+              1218
+            ],
+            [
+              140,
+              1219
+            ],
+            [
+              139,
+              1220
+            ],
+            [
+              139,
+              1240
+            ],
+            [
+              140,
+              1241
+            ],
+            [
+              140,
+              1246
+            ],
+            [
+              163,
+              1270
+            ],
+            [
+              176,
+              1279
+            ],
+            [
+              179,
+              1280
+            ],
+            [
+              209,
+              1279
+            ],
+            [
+              210,
+              1278
+            ],
+            [
+              231,
+              1275
+            ],
+            [
+              248,
+              1268
+            ],
+            [
+              251,
+              1265
+            ],
+            [
+              251,
+              1261
+            ],
+            [
+              250,
+              1260
+            ],
+            [
+              251,
+              1258
+            ],
+            [
+              255,
+              1256
+            ],
+            [
+              260,
+              1256
+            ],
+            [
+              264,
+              1251
+            ],
+            [
+              265,
+              1248
+            ],
+            [
+              265,
+              1239
+            ],
+            [
+              264,
+              1237
+            ],
+            [
+              257,
+              1236
+            ],
+            [
+              251,
+              1240
+            ],
+            [
+              248,
+              1237
+            ],
+            [
+              246,
+              1192
+            ],
+            [
+              245,
+              1191
+            ],
+            [
+              245,
+              1186
+            ],
+            [
+              244,
+              1185
+            ],
+            [
+              244,
+              1180
+            ],
+            [
+              243,
+              1179
+            ],
+            [
+              240,
+              1160
+            ],
+            [
+              235,
+              1146
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_06"
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "sfx_01",
+          "poligono": [
+            [
+              110,
+              125
+            ],
+            [
+              255,
+              125
+            ],
+            [
+              255,
+              345
+            ],
+            [
+              110,
+              345
+            ]
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "poligono": [
+            [
+              290,
+              560
+            ],
+            [
+              575,
+              560
+            ],
+            [
+              575,
+              710
+            ],
+            [
+              290,
+              710
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

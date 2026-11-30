@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "138.jpg",
+      "raw_sha256": "78297a0091005e9f2f4a096ac71e09879836feeaa94f548c94ce23c1b0d9e267",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "木村...行くぞ",
+          "traduccion_es": "Kimura... vamos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "え!?",
+          "traduccion_es": "¡¿Eh?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ちょっ...ヤバイっすよ!!",
+          "traduccion_es": "¡Oye... esto está mal!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "違法捜査になりますって!!",
+          "traduccion_es": "¡Esto se convierte en una investigación ilegal!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "木村...お前にはとても期待していたんだがな...",
+          "traduccion_es": "Kimura... tenía muchas expectativas en ti...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "全然余裕すけど何か?",
+          "traduccion_es": "¿Por qué dices que no estoy tranquilo?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

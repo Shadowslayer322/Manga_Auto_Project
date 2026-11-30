@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "123.jpg",
+      "raw_sha256": "1021b0987107ccdd4bbc7f1ab984e6f1d3c36595788cabf83d2470a6fba23515",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "えらくヤクザに同情的だな...",
+          "traduccion_es": "Eres bastante empático con los yakuza...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "別にそんな事ないっすよ○Bはクズとシャプ中ばっと嫌悪感っすわ...",
+          "traduccion_es": "No es eso. Odio a los basura y a los que solo buscan problemas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ですが;",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "自分達に都合良いルール作って暴力と代紋で飯食うのは...",
+          "traduccion_es": "Crear reglas que les convengan y vivir de la violencia y sus emblemas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "俺ら警察もヤクザと同じで目交鼻糞だなって思ってますがね...",
+          "traduccion_es": "Incluso nosotros, la policía, sentimos que somos igual de despreciables que ellos...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

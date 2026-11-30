@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "c92c3d82e421c02340c5ddbce51f07bbe59771f817680a32b1ea49a156f5aa0e",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "お前がダッシュする姿が横目に見えたからだ...",
+          "traduccion_es": "Es porque solo vi de reojo cómo corrías...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "クッ…",
+          "traduccion_es": "Tsk…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

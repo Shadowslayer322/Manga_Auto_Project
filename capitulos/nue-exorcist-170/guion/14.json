@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "14.jpg",
+      "raw_sha256": "037728a3b68556f41a4539685dcac80546c578960b19594514f86f8e7a48629c",
+      "bloques": [
+        {
+          "id": "signos_dialogo",
+          "texto_original": "!!",
+          "traduccion_es": "¡¡!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

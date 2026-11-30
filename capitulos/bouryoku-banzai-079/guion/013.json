@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "433fe264a1298fe0b0d32a84b57d3b25deb6903c427d6308eb6da9f0b64953c4",
+      "bloques": [
+        {
+          "id": "p013_r01",
+          "texto_original": "クロスハイッ",
+          "traduccion_es": "¡Cross High!",
+          "rol_fuente": "fuera_globo"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p013_r01",
+          "texto_original": "クロスハイッ",
+          "pos": [
+            231,
+            325
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "texto_original": "ボォッ",
+          "pos": [
+            670,
+            459
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de golpe"
+        },
+        {
+          "texto_original": "13",
+          "pos": [
+            920,
+            637
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "texto_original": "ヒュッ",
+          "pos": [
+            869,
+            870
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de esquiva"
+        },
+        {
+          "texto_original": "！？",
+          "pos": [
+            112,
+            896
+          ],
+          "estado": "conservar",
+          "motivo": "Signos aislados en globo"
+        }
+      ]
+    }
+  ]
+}

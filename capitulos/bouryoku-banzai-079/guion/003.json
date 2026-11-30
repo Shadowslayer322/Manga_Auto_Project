@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "8bb7f0fbec217cc182114c2eaa4b9939b372356086313ffe82bf3f8e1840eb20",
+      "bloques": [
+        {
+          "id": "p003_b01_texto",
+          "texto_original": "史上最強のセキュリティ",
+          "traduccion_es": "¡El guardia de seguridad más fuerte de la historia:",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p003_b02_texto",
+          "texto_original": "蘇条一虎ッ！",
+          "traduccion_es": "Kazutora Sojo!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p003_b03_texto",
+          "texto_original": "鬼堂流？の使い手… 高校生がこんなとこにいいのか",
+          "traduccion_es": "¿Un usuario del Estilo Kido...? ¿Qué hace un estudiante aquí?",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p003_b04_texto",
+          "texto_original": "秋田正道ィ！",
+          "traduccion_es": "¡Masamichi Akita!",
+          "rol_fuente": "grito"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p003_b01_texto",
+          "texto_original": "史上最強のセキュリティ",
+          "pos": [
+            785,
+            131
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p003_b02_texto",
+          "texto_original": "蘇条一虎ッ！",
+          "pos": [
+            730,
+            372
+          ],
+          "rol": "grito"
+        },
+        {
+          "texto_original": "ワァァァアア",
+          "pos": [
+            302,
+            188
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de ovación"
+        },
+        {
+          "id": "p003_b03_texto",
+          "texto_original": "鬼堂流？の使い手… 高校生がこんなとこにいいのか",
+          "pos": [
+            195,
+            566
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p003_b04_texto",
+          "texto_original": "秋田正道ィ！",
+          "pos": [
+            146,
+            828
+          ],
+          "rol": "grito"
+        },
+        {
+          "texto_original": "暴力万歳",
+          "pos": [
+            645,
+            886
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Logo de título editorial"
+        },
+        {
+          "texto_original": "原作：河本ほむら 漫画：なだいにし",
+          "pos": [
+            648,
+            962
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Créditos de autores"
+        }
+      ]
+    }
+  ]
+}

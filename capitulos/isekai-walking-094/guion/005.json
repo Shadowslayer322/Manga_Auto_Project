@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "89b04e63967a9fd29ffc3d50b58e7d9d925860ebc76f5a464240efd7a28528a3",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I WAS JUST LUCKY, THAT'S—",
+          "traduccion_es": "Solo tuve suerte, eso es...",
+          "rol_fuente": "normal",
+          "pos": [
+            290,
+            236
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "IT'S NOT LIKE I BEAT HIM ALL BY MYSELF!",
+          "traduccion_es": "¡Tampoco es que lo venciera yo solo!",
+          "rol_fuente": "normal",
+          "pos": [
+            846,
+            227
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "AND LAYLA WAS THE ONE WHO ACTUALLY STRUCK THE FINAL BLOW!",
+          "traduccion_es": "¡Y Layla fue quien en realidad dio el golpe de gracia!",
+          "rol_fuente": "normal",
+          "pos": [
+            701,
+            280
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "EXCUSE ME, EVERYONE.",
+          "traduccion_es": "Disculpen, todos.",
+          "rol_fuente": "normal",
+          "pos": [
+            156,
+            291
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE'VE GOT WARM SOUP FOR YOU.",
+          "traduccion_es": "Les trajimos sopa calientita.",
+          "rol_fuente": "normal",
+          "pos": [
+            821,
+            569
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HIKARI! YOU HELPED THEM MAKE IT?",
+          "traduccion_es": "¡Hikari! ¿Les ayudaste a prepararla?",
+          "rol_fuente": "normal",
+          "pos": [
+            856,
+            831
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I SURE DID!",
+          "traduccion_es": "¡Claro que sí!",
+          "rol_fuente": "normal",
+          "pos": [
+            508,
+            816
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "OOPS!",
+          "traduccion_es": "¡Ups!",
+          "rol_fuente": "normal",
+          "pos": [
+            72,
+            795
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "IT'S NOT LIKE I BEAT HIM ALL BY MYSELF!",
+          "pos": [
+            846,
+            227
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "AND LAYLA WAS THE ONE WHO ACTUALLY STRUCK THE FINAL BLOW!",
+          "pos": [
+            701,
+            280
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I WAS JUST LUCKY, THAT'S—",
+          "pos": [
+            290,
+            236
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "EXCUSE ME, EVERYONE.",
+          "pos": [
+            156,
+            291
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE'VE GOT WARM SOUP FOR YOU.",
+          "pos": [
+            821,
+            569
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HIKARI! YOU HELPED THEM MAKE IT?",
+          "pos": [
+            856,
+            831
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I SURE DID!",
+          "pos": [
+            508,
+            816
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "OOPS!",
+          "pos": [
+            72,
+            795
+          ]
+        },
+        {
+          "texto_original": "ゴツン THUD",
+          "pos": [
+            275,
+            755
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

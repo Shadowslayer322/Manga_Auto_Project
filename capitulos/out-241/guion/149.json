@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "149.jpg",
+      "raw_sha256": "b825c9a59a85057ca4f15e82885fee54cf609c523550e97db9f61f696f2d4147",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "...って笑いごっちゃねェんだよバカ城郎!!!真剣に話してんたよ!!",
+          "traduccion_es": "...¡No te rías, idiota de Jiro! ¡Te estaba hablando en serio!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "わかったわかつたちょっとイジっただけじゃねェかよ...",
+          "traduccion_es": "Ya entendí, ya entendí... Solo te estaba molestando un poco...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "けどよ...いきなりンな事言われても厳しいぞ",
+          "traduccion_es": "Pero... es difícil que me digas algo así de la nada.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "仮にガチな話だったとして絶対何か裏があるはずだしよ",
+          "traduccion_es": "Incluso si fuera en serio, seguro hay algo oculto detrás.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "それに今日びヤー公なる奴なんて頭おかしいだろ!?",
+          "traduccion_es": "¡Además, ese tipo que se hace llamar \"Beer-ko\" debe estar loco!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "修業とかマジでダルそうだし暴対法で何もできねェみたいだしよ...",
+          "traduccion_es": "Parece que le da mucha flojera entrenar y parece que no puede hacer nada con la Ley de Control de Violencia...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ああ...だから...",
+          "traduccion_es": "Sí... por eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "オイ...",
+          "traduccion_es": "Oye...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "選別者になった全員が良く思ってる訳じゃねぇ...",
+          "traduccion_es": "No todos los que se volvieron \"Seleccionados\" están de acuerdo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "マジかよ要...",
+          "traduccion_es": "¿En serio, Kaname...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

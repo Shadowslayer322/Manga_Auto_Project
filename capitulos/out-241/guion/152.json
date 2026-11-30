@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "152.jpg",
+      "raw_sha256": "556df0a863644f2880c420973f5eb02c9d9ee7735afbc7ef2d8ed4220eb116e4",
+      "bloques": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "け...けどその選別ってのをされて極道になって...",
+          "traduccion_es": "Pe... pero si te seleccionan para ser yakuza...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "今の世の中でいったい何の得があんだよ?",
+          "traduccion_es": "¿Qué beneficio tiene eso en el mundo de hoy?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "自分達は不良の世界で......",
+          "traduccion_es": "Nosotros, en el mundo de las pandillas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "その答えになるかわからないが...",
+          "traduccion_es": "No sé si esto sea la respuesta...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "状くんはこう俺達に話をしていた...",
+          "traduccion_es": "Sho-kun nos dijo esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "プレイヤーではなく...",
+          "traduccion_es": "En lugar de ser un jugador...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "管理者…？",
+          "traduccion_es": "¿Gestor…?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

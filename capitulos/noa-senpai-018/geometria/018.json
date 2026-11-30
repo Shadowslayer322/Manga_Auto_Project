@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "width": 1200,
+      "height": 1600,
+      "raw_sha256": "b25496c4ceed9bdba76f54aea0ae0090c4d3cc3f7a567af9066800813e1a1e63",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "確かにちょっと",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            920,
+            1000,
+            1110,
+            1265
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "健康にいいかもな…",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            185,
+            995,
+            370,
+            1345
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

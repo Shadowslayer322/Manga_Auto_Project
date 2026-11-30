@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.png",
+      "raw_sha256": "223f26abd2b8c1eb222de100a69bc9f3124ea0e586ff7bc468296aabc2accc3b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "YOU'LL REGRET TREATING ME LIKE THIS!",
+          "traduccion_es": "¡Se arrepentirán de haberme tratado así!",
+          "rol_fuente": "emocion",
+          "pos": [
+            773,
+            234
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "OH, SHUT UP!",
+          "traduccion_es": "¡Ay, ya cállate!",
+          "rol_fuente": "normal",
+          "pos": [
+            456,
+            165
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I SUPPOSE THAT PUTS AN END TO THAT CHAPTER.",
+          "traduccion_es": "Supongo que eso cierra ese capítulo.",
+          "rol_fuente": "normal",
+          "pos": [
+            793,
+            551
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THE VILLAGE HERE IS STILL IN DANGER.",
+          "traduccion_es": "La aldea sigue corriendo peligro.",
+          "rol_fuente": "normal",
+          "pos": [
+            578,
+            792
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "YEAH.",
+          "traduccion_es": "Sí.",
+          "rol_fuente": "normal",
+          "pos": [
+            839,
+            712
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "BUT...",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal",
+          "pos": [
+            858,
+            818
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Ow!",
+          "traduccion_es": "¡Ay!",
+          "rol_fuente": "emocion",
+          "pos": [
+            737,
+            270
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "YOU'LL REGRET TREATING ME LIKE THIS!",
+          "pos": [
+            773,
+            234
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Ow!",
+          "pos": [
+            737,
+            270
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "OH, SHUT UP!",
+          "pos": [
+            456,
+            165
+          ]
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            300,
+            385
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I SUPPOSE THAT PUTS AN END TO THAT CHAPTER.",
+          "pos": [
+            793,
+            551
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "YEAH.",
+          "pos": [
+            839,
+            712
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "BUT...",
+          "pos": [
+            858,
+            818
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THE VILLAGE HERE IS STILL IN DANGER.",
+          "pos": [
+            578,
+            792
+          ]
+        },
+        {
+          "texto_original": "ドゴッ THWAM",
+          "pos": [
+            610,
+            230
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

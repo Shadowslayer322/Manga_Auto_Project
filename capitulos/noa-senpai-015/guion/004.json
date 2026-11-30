@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "784f449e5df5b98c8cb04a9b8252e03feffc356071ebc3775a6239b7eacfc56d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "楽しい…",
+          "traduccion_es": "Qué divertido...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "こうやって友達と朝から晩までゲームするのも夢だったんだ…",
+          "traduccion_es": "También era mi sueño pasarme todo el día jugando con un amigo así...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "よかったですね…",
+          "traduccion_es": "Me alegro por usted...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ピザパもできたし… お泊まりもできたし…",
+          "traduccion_es": "Ya hicimos fiesta de pizza... y hasta pijamada...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "友達がいないとできない楽しいこといっぱいしてる…",
+          "traduccion_es": "Estoy haciendo muchas cosas divertidas que no se pueden hacer sin amigos...",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

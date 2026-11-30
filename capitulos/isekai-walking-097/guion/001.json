@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "aeed540cbd48ae8ba2fe1ef829704d4e7089e8b0b321c3d887d8fcd2eaa07a4e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HRAAH!",
+          "traduccion_es": "¡JAAH!",
+          "rol_fuente": "emocion",
+          "pos": [
+            865,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I SPENT HALF A DAY WORKING, BUT THIS IS ALL THAT'S DONE?!",
+          "traduccion_es": "¡Trabajé medio día y apenas avancé esto?!",
+          "rol_fuente": "normal",
+          "pos": [
+            646,
+            595
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "97th Step: Fruits of One's Labor",
+          "traduccion_es": "Paso 97: Los frutos del esfuerzo",
+          "rol_fuente": "titulo",
+          "pos": [
+            225,
+            972
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HRAAH!",
+          "pos": [
+            865,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I SPENT HALF A DAY WORKING, BUT THIS IS ALL THAT'S DONE?!",
+          "pos": [
+            646,
+            595
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "97th Step: Fruits of One's Labor",
+          "pos": [
+            225,
+            972
+          ]
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ RUMBLE",
+          "pos": [
+            165,
+            180
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はあ HUFF はあ HUFF",
+          "pos": [
+            380,
+            840
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ザワ ザワ MURMUR MURMUR",
+          "pos": [
+            610,
+            870
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

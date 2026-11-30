@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "071.jpg",
+      "raw_sha256": "eb04b0b4f5926c928ef92367f90fb53b7d4e8bd2669d70cccc2c6efa66a5681d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そりゃ落ち着くだろ...",
+          "traduccion_es": "Eso nos calmará...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺ら殴って憂さ晴らしすりゃあよ...",
+          "traduccion_es": "Si nos desahogamos dándole una paliza...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "要…オメェは武藤と沢村をさっきオレの護衛につけたと言って…",
+          "traduccion_es": "Kaname… Dijiste que mandaste a Muto y a Sawamura para protegerme…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そして斬人と狂乱鬼の抗争に俺を巻き込んだとも言ってた...",
+          "traduccion_es": "Y también dijiste que me involucraste en el conflicto entre Kirihito y Kyoranki...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "つまりオメェはハルケン達の襲撃を予期してたって事だよな?そうじゃねェとオメエらがここに来た説明がつかねェ...",
+          "traduccion_es": "En resumen, ¿sabías que Haruken y los demás iban a atacar? Si no, no tiene sentido que ustedes vinieran aquí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ああ...",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "結論から言えばそうだ......",
+          "traduccion_es": "Para ir directo al grano, así es......",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

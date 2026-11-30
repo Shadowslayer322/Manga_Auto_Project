@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "92bc7406bd9721dc61f4d5c2b5549068818630a4d99570f09834bdff58d2fe16",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だから… さ… 避けちゃったの…",
+          "traduccion_es": "Por eso... pues... te estuve evitando...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ごめんね…",
+          "traduccion_es": "Perdóname...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "この前通話で胸出しといて…？",
+          "traduccion_es": "¿Después de que el otro día enseñó el pecho en videollamada...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "恥ずかしい………？",
+          "traduccion_es": "¿Vergüenza...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

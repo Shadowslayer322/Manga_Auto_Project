@@ -1,0 +1,1982 @@
+{
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "orig": "HRAAH!",
+          "es": "¡JAAH!",
+          "pos": [
+            865,
+            232
+          ],
+          "rol": "emocion"
+        },
+        "globo_02": {
+          "orig": "I SPENT HALF A DAY WORKING, BUT THIS IS ALL THAT'S DONE?!",
+          "es": "¡Trabajé medio día y apenas avancé esto?!",
+          "pos": [
+            646,
+            595
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "titulo_01",
+          "box": [
+            18,
+            1312,
+            415,
+            1365
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "titulo",
+          "orig": "97th Step: Fruits of One's Labor",
+          "es": "Paso 97: Los frutos del esfuerzo",
+          "pos": [
+            225,
+            972
+          ],
+          "extra": {
+            "alineacion": "izquierda",
+            "trazo_px": 4,
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            65,
+            55,
+            265,
+            450
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            315,
+            1055,
+            415,
+            1255
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            525,
+            1140,
+            650,
+            1250
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HRAAH!",
+          "pos": [
+            865,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I SPENT HALF A DAY WORKING, BUT THIS IS ALL THAT'S DONE?!",
+          "pos": [
+            646,
+            595
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "97th Step: Fruits of One's Labor",
+          "pos": [
+            225,
+            972
+          ]
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ RUMBLE",
+          "pos": [
+            165,
+            180
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はあ HUFF はあ HUFF",
+          "pos": [
+            380,
+            840
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ザワ ザワ MURMUR MURMUR",
+          "pos": [
+            610,
+            870
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "002": {
+      "globos": {
+        "globo_01": {
+          "orig": "IF ONLY MY EARTH MAGIC WERE BETTER...",
+          "es": "Si tan solo mi magia de tierra fuera mejor...",
+          "pos": [
+            744,
+            505
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            650,
+            190,
+            845,
+            390
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "EVEN IF I TAKE MY SWEET TIME AND AM VERY METICULOUS AS I CREATE, I'LL FINISH BEFORE THE WALLS ARE NEEDED.",
+          "es": "Aunque me tome mi tiempo y sea muy minucioso al crearlas, terminaré antes de que hagan falta.",
+          "pos": [
+            778,
+            210
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            90,
+            180,
+            268,
+            405
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "BUT THE FASTER I CAN GET IT ALL DONE, THE SOONER I'LL BE ABLE TO DISPEL THE VILLAGERS' WORRIES.",
+          "es": "Pero cuanto más rápido termine todo, antes podré disipar la preocupación de los aldeanos.",
+          "pos": [
+            186,
+            212
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            520,
+            480,
+            595,
+            585
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            280,
+            625,
+            375,
+            770
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVEN IF I TAKE MY SWEET TIME AND AM VERY METICULOUS AS I CREATE, I'LL FINISH BEFORE THE WALLS ARE NEEDED.",
+          "pos": [
+            778,
+            210
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BUT THE FASTER I CAN GET IT ALL DONE, THE SOONER I'LL BE ABLE TO DISPEL THE VILLAGERS' WORRIES.",
+          "pos": [
+            186,
+            212
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IF ONLY MY EARTH MAGIC WERE BETTER...",
+          "pos": [
+            744,
+            505
+          ]
+        },
+        {
+          "texto_original": "はあ HUFF",
+          "pos": [
+            580,
+            390
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はあ HUFF",
+          "pos": [
+            345,
+            505
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "003": {
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            675,
+            50,
+            862,
+            225
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "EVEN THOUGH THEY'RE AFRAID...",
+          "es": "Aunque tengan miedo...",
+          "pos": [
+            802,
+            100
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            38,
+            48,
+            295,
+            340
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "...LIFE GOES ON, HERE IN THE VILLAGE. THEY'RE ALL DOING THEIR BEST TO REBUILD.",
+          "es": "...la vida sigue aquí en la aldea. Todos se esfuerzan al máximo para reconstruir.",
+          "pos": [
+            173,
+            140
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            210,
+            770,
+            400,
+            825
+          ],
+          "estilo": "generativa",
+          "rol": "pantalla",
+          "orig": "Engineering",
+          "es": "Ingeniería",
+          "pos": [
+            318,
+            578
+          ],
+          "extra": {
+            "alineacion": "centro",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            185,
+            840,
+            420,
+            965
+          ],
+          "estilo": "generativa",
+          "rol": "pantalla",
+          "orig": "Spend 2 Skill Points to learn this skill?",
+          "es": "¿Gastar 2 puntos de habilidad para aprenderla?",
+          "pos": [
+            315,
+            655
+          ],
+          "extra": {
+            "alineacion": "centro",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_05",
+          "box": [
+            220,
+            975,
+            380,
+            1030
+          ],
+          "estilo": "generativa",
+          "rol": "pantalla",
+          "orig": "Yes   No",
+          "es": "Sí   No",
+          "pos": [
+            312,
+            727
+          ],
+          "extra": {
+            "alineacion": "centro",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_06",
+          "box": [
+            185,
+            1045,
+            420,
+            1125
+          ],
+          "estilo": "generativa",
+          "rol": "pantalla",
+          "orig": "Current Skill Points: 2",
+          "es": "Puntos de habilidad: 2",
+          "pos": [
+            315,
+            787
+          ],
+          "extra": {
+            "alineacion": "centro",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_07",
+          "box": [
+            330,
+            740,
+            475,
+            885
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "AND SKILL POINTS ARE GETTING PRETTY PRECIOUS TO ME.",
+          "es": "Y los puntos de habilidad ya me resultan bastante valiosos.",
+          "pos": [
+            419,
+            590
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_08",
+          "box": [
+            110,
+            745,
+            225,
+            875
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "THIS WOULD TAKE THE LAST TWO I HAVE.",
+          "es": "Esto me costaría los dos últimos que tengo.",
+          "pos": [
+            174,
+            588
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_09",
+          "box": [
+            580,
+            750,
+            860,
+            810
+          ],
+          "estilo": "generativa",
+          "rol": "pantalla",
+          "orig": "Learnable Skills:",
+          "es": "Habilidades aprendibles:",
+          "pos": [
+            750,
+            566
+          ],
+          "extra": {
+            "alineacion": "centro",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_10",
+          "box": [
+            525,
+            830,
+            860,
+            1040
+          ],
+          "estilo": "generativa",
+          "rol": "pantalla",
+          "orig": "Strategy, Negotiation, Ora Engineering, Seamanship, Body Manipulation, Trick S Improved Riding, Iaijutsu, F Staff Fighting, Archery, Ill Block Perception, Scrying",
+          "es": "Estrategia, Negociación, Orat Ingeniería, Navegación, Control Corporal, Tácticas Mejoradas, Monta, Iaijutsu, Bastón, Arquería, Ilusiones, Bloqueo, Clarividencia",
+          "pos": [
+            722,
+            678
+          ],
+          "extra": {
+            "alineacion": "izquierda",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_11",
+          "box": [
+            740,
+            1060,
+            890,
+            1135
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "IF I'M BEING REALISTIC...",
+          "es": "Si soy realista...",
+          "pos": [
+            849,
+            796
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_12",
+          "box": [
+            500,
+            1145,
+            655,
+            1290
+          ],
+          "estilo": "blanco",
+          "rol": "pensamiento",
+          "orig": "...THIS SKILL ISN'T HELPFUL FOR A WANDERER LIKE ME.",
+          "es": "...esta habilidad no le sirve a un viajero como yo.",
+          "pos": [
+            601,
+            883
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVEN THOUGH THEY'RE AFRAID...",
+          "pos": [
+            802,
+            100
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...LIFE GOES ON, HERE IN THE VILLAGE. THEY'RE ALL DOING THEIR BEST TO REBUILD.",
+          "pos": [
+            173,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_09",
+          "texto_original": "Learnable Skills:",
+          "pos": [
+            750,
+            566
+          ]
+        },
+        {
+          "id": "rotulo_10",
+          "texto_original": "Strategy, Negotiation, Ora Engineering, Seamanship, Body Manipulation, Trick S Improved Riding, Iaijutsu, F Staff Fighting, Archery, Ill Block Perception, Scrying",
+          "pos": [
+            722,
+            678
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "Engineering",
+          "pos": [
+            318,
+            578
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Spend 2 Skill Points to learn this skill?",
+          "pos": [
+            315,
+            655
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "Yes   No",
+          "pos": [
+            312,
+            727
+          ]
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "Current Skill Points: 2",
+          "pos": [
+            315,
+            787
+          ]
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "AND SKILL POINTS ARE GETTING PRETTY PRECIOUS TO ME.",
+          "pos": [
+            419,
+            590
+          ]
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "THIS WOULD TAKE THE LAST TWO I HAVE.",
+          "pos": [
+            174,
+            588
+          ]
+        },
+        {
+          "id": "rotulo_11",
+          "texto_original": "IF I'M BEING REALISTIC...",
+          "pos": [
+            849,
+            796
+          ]
+        },
+        {
+          "id": "rotulo_12",
+          "texto_original": "...THIS SKILL ISN'T HELPFUL FOR A WANDERER LIKE ME.",
+          "pos": [
+            601,
+            883
+          ]
+        }
+      ]
+    },
+    "004": {
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            715,
+            210,
+            935,
+            395
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "BUT... IF IT WILL LET ME PUT SMILES ON ALL THEIR FACES...!",
+          "es": "¡Pero... si con eso puedo devolverles la sonrisa a todos...!",
+          "pos": [
+            860,
+            220
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            95,
+            290,
+            665,
+            480
+          ],
+          "estilo": "generativa",
+          "rol": "pantalla",
+          "orig": "NEW! Engineering Lv. 1",
+          "es": "¡NUEVA! Ingeniería Nv. 1",
+          "pos": [
+            396,
+            280
+          ],
+          "extra": {
+            "alineacion": "izquierda",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            520,
+            1040,
+            910,
+            1210
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "I CAN SEE PLANS FOR THE FORTIFICATIONS COMING TOGETHER IN MY HEAD...!",
+          "es": "¡Puedo ver los planos de las fortificaciones formándose en mi mente...!",
+          "pos": [
+            745,
+            816
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            275,
+            45,
+            635,
+            270
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            170,
+            560,
+            325,
+            695
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            845,
+            920,
+            930,
+            995
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "BUT... IF IT WILL LET ME PUT SMILES ON ALL THEIR FACES...!",
+          "pos": [
+            860,
+            220
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "NEW! Engineering Lv. 1",
+          "pos": [
+            396,
+            280
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I CAN SEE PLANS FOR THE FORTIFICATIONS COMING TOGETHER IN MY HEAD...!",
+          "pos": [
+            745,
+            816
+          ]
+        },
+        {
+          "texto_original": "ピロン♪ PA-DING",
+          "pos": [
+            475,
+            115
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐっ… CLENCH",
+          "pos": [
+            260,
+            455
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "!!!",
+          "pos": [
+            925,
+            695
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        }
+      ]
+    },
+    "005": {
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            545,
+            240,
+            880,
+            465
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "IN MY MIND'S EYE, I CAN SEE HOW TO CONSTRUCT THE WALLS EFFICIENTLY AND HOW TO MAKE THEM STRONG.",
+          "es": "En mi mente veo cómo construir las murallas con eficiencia y hacerlas resistentes.",
+          "pos": [
+            742,
+            255
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            15,
+            255,
+            335,
+            448
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "I CAN'T REALLY EXPLAIN IT OUT LOUD... BUT SOMEHOW, I JUST KNOW IT.",
+          "es": "No sabría explicarlo con palabras... pero de algún modo, simplemente lo sé.",
+          "pos": [
+            182,
+            255
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            625,
+            763,
+            876,
+            926
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "I'LL USE MY EARTH MAGIC TO ROUGH OUT THE SHAPE I NEED, THEN WEAVE EARTH AND FIRE TOGETHER TO BAKE THE CLAY AND STRENGTHEN THE WALL.",
+          "es": "Usaré magia de tierra para darles forma y luego combinaré tierra y fuego para cocer el barro y reforzar la muralla.",
+          "pos": [
+            782,
+            613
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            235,
+            755,
+            450,
+            905
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "THANKS TO MY NEW ENGINEERING SKILL, MY USE OF MANA IS MUCH MORE EFFICIENT AS WELL.",
+          "es": "Gracias a mi nueva habilidad de Ingeniería, mi consumo de maná también es mucho más eficiente.",
+          "pos": [
+            357,
+            602
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_05",
+          "box": [
+            22,
+            950,
+            204,
+            1060
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "I BET I CAN GET A TON DONE BEFORE SUNDOWN!",
+          "es": "¡Seguro podré avanzar muchísimo antes del anochecer!",
+          "pos": [
+            118,
+            728
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "IN MY MIND'S EYE, I CAN SEE HOW TO CONSTRUCT THE WALLS EFFICIENTLY AND HOW TO MAKE THEM STRONG.",
+          "pos": [
+            742,
+            255
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I CAN'T REALLY EXPLAIN IT OUT LOUD... BUT SOMEHOW, I JUST KNOW IT.",
+          "pos": [
+            182,
+            255
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'LL USE MY EARTH MAGIC TO ROUGH OUT THE SHAPE I NEED, THEN WEAVE EARTH AND FIRE TOGETHER TO BAKE THE CLAY AND STRENGTHEN THE WALL.",
+          "pos": [
+            782,
+            613
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "THANKS TO MY NEW ENGINEERING SKILL, MY USE OF MANA IS MUCH MORE EFFICIENT AS WELL.",
+          "pos": [
+            357,
+            602
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "I BET I CAN GET A TON DONE BEFORE SUNDOWN!",
+          "pos": [
+            118,
+            728
+          ]
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "SUNSET, THAT EVENING",
+          "es": "Al atardecer de ese día",
+          "pos": [
+            861,
+            140
+          ]
+        },
+        "globo_02": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "FORTIFICATION STATUS: 1/4 COMPLETE",
+          "es": "Avance de la fortificación: 1/4 completado",
+          "pos": [
+            180,
+            161
+          ],
+          "extra": {
+            "minimo_px": 10
+          }
+        },
+        "globo_03": {
+          "orig": "M—",
+          "es": "M—",
+          "pos": [
+            151,
+            459
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "MASTER!",
+          "es": "¡MAESTRO!",
+          "pos": [
+            854,
+            753
+          ],
+          "rol": "emocion"
+        },
+        "globo_05": {
+          "orig": "MASTER?!",
+          "es": "¡¿MAESTRO?!",
+          "pos": [
+            266,
+            639
+          ],
+          "rol": "emocion"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            735,
+            550,
+            815,
+            720
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            455,
+            1265,
+            895,
+            1345
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SUNSET, THAT EVENING",
+          "pos": [
+            861,
+            140
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "FORTIFICATION STATUS: 1/4 COMPLETE",
+          "pos": [
+            180,
+            161
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "M—",
+          "pos": [
+            151,
+            459
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "MASTER!",
+          "pos": [
+            854,
+            753
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "MASTER?!",
+          "pos": [
+            266,
+            639
+          ]
+        },
+        {
+          "texto_original": "ふう… WHEW",
+          "pos": [
+            805,
+            460
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "どーん!!! BAM",
+          "pos": [
+            705,
+            945
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "orig": "WE GOT TONS OF PLANTS FROM THE FOREST!",
+          "es": "¡Conseguimos un montón de plantas del bosque!",
+          "pos": [
+            372,
+            152
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "SORA!!",
+          "es": "¡¡SORA!!",
+          "pos": [
+            609,
+            155
+          ],
+          "rol": "emocion"
+        },
+        "globo_03": {
+          "orig": "OH, HIKARI!",
+          "es": "¡Ah, Hikari!",
+          "pos": [
+            157,
+            374
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "LET'S USE SOME TO MAKE DINNER FOR EVERYONE!",
+          "es": "¡Usemos algunas para preparar la cena de todos!",
+          "pos": [
+            533,
+            520
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "YOU AREN'T KIDDING! THIS IS A LOT! GOOD JOB!",
+          "es": "¡No exagerabas! ¡Es muchísimo! ¡Buen trabajo!",
+          "pos": [
+            859,
+            565
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "I SHALL ALLOW YOU TO GIVE ME HEADPATS.",
+          "es": "Te permito acariciarme la cabeza.",
+          "pos": [
+            173,
+            618
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            706,
+            288,
+            794,
+            335
+          ],
+          "estilo": "blanco",
+          "rol": "murmullo",
+          "orig": "Whoa...",
+          "es": "Vaya...",
+          "pos": [
+            781,
+            225
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            70,
+            55,
+            282,
+            175
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            255,
+            515,
+            355,
+            645
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            735,
+            1020,
+            895,
+            1345
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SORA!!",
+          "pos": [
+            609,
+            155
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Whoa...",
+          "pos": [
+            781,
+            225
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WE GOT TONS OF PLANTS FROM THE FOREST!",
+          "pos": [
+            372,
+            152
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "OH, HIKARI!",
+          "pos": [
+            157,
+            374
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU AREN'T KIDDING! THIS IS A LOT! GOOD JOB!",
+          "pos": [
+            859,
+            565
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "LET'S USE SOME TO MAKE DINNER FOR EVERYONE!",
+          "pos": [
+            533,
+            520
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I SHALL ALLOW YOU TO GIVE ME HEADPATS.",
+          "pos": [
+            173,
+            618
+          ]
+        },
+        {
+          "texto_original": "トトトトッ TIP TAP TIP TAP",
+          "pos": [
+            215,
+            85
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "むふん HEH HEH",
+          "pos": [
+            315,
+            420
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "よし RUB よし RUB",
+          "pos": [
+            845,
+            860
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                445,
+                108,
+                537,
+                366
+              ],
+              "texto_box": [
+                455,
+                166,
+                530,
+                285
+              ],
+              "orig": "THE TASTE AND TEXTURE...",
+              "es": "El sabor y la textura...",
+              "pos": [
+                513,
+                165
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                334,
+                108,
+                455,
+                366
+              ],
+              "texto_box": [
+                346,
+                166,
+                445,
+                297
+              ],
+              "orig": "ARE BOTH JUUUST RIGHT!",
+              "es": "¡están en su punto!",
+              "pos": [
+                412,
+                168
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "box": [
+            751,
+            225,
+            846,
+            407
+          ],
+          "texto_box": [
+            760,
+            240,
+            840,
+            340
+          ],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "COMMON ROOM AT THE INN",
+          "es": "Sala común de la posada",
+          "pos": [
+            832,
+            210
+          ]
+        },
+        "globo_03": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "THAT NIGHT",
+          "es": "Esa noche",
+          "pos": [
+            837,
+            125
+          ]
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "HEE HEE...",
+              "es": "Je, je...",
+              "pos": [
+                216,
+                138
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "I'M HAPPY TO HEAR THAT YOU LIKE THEM!",
+              "es": "¡Me alegra mucho que les gusten!",
+              "pos": [
+                172,
+                200
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "orig": "I LOVE THESE EDIBLE PLANTS!",
+          "es": "¡Me encantan estas plantas comestibles!",
+          "pos": [
+            712,
+            190
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "partes": [
+            {
+              "id": "globo_06_1",
+              "orig": "SORA!",
+              "es": "¡Sora!",
+              "pos": [
+                825,
+                551
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_06_2",
+              "orig": "I'M SO FULL! I CAN'T STAY AWAKE...",
+              "es": "¡Estoy tan llena! Ya no puedo quedarme despierta...",
+              "pos": [
+                671,
+                586
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_07": {
+          "orig": "LET'S GO LIE DOWN TOGETHER.",
+          "es": "Vamos a acostarnos juntos.",
+          "pos": [
+            754,
+            821
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "SORRY, HIKARI.",
+          "es": "Perdón, Hikari.",
+          "pos": [
+            156,
+            823
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            170,
+            1000,
+            260,
+            1085
+          ],
+          "estilo": "blanco",
+          "rol": "emocion",
+          "orig": "Oh!",
+          "es": "¡Oh!",
+          "pos": [
+            222,
+            755
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            90,
+            755,
+            195,
+            875
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THAT NIGHT",
+          "pos": [
+            837,
+            125
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "COMMON ROOM AT THE INN",
+          "pos": [
+            832,
+            210
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "I LOVE THESE EDIBLE PLANTS!",
+          "pos": [
+            712,
+            190
+          ]
+        },
+        {
+          "id": "globo_01_1",
+          "texto_original": "THE TASTE AND TEXTURE...",
+          "pos": [
+            513,
+            165
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "ARE BOTH JUUUST RIGHT!",
+          "pos": [
+            412,
+            168
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "HEE HEE...",
+          "pos": [
+            216,
+            138
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M HAPPY TO HEAR THAT YOU LIKE THEM!",
+          "pos": [
+            172,
+            200
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "SORA!",
+          "pos": [
+            825,
+            551
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "I'M SO FULL! I CAN'T STAY AWAKE...",
+          "pos": [
+            671,
+            586
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "LET'S GO LIE DOWN TOGETHER.",
+          "pos": [
+            754,
+            821
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Oh!",
+          "pos": [
+            222,
+            755
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "SORRY, HIKARI.",
+          "pos": [
+            156,
+            823
+          ]
+        },
+        {
+          "texto_original": "ふあああ YAAAWN",
+          "pos": [
+            145,
+            595
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "orig": "I WANT TO GET A LITTLE MORE WORK DONE ON THE WALL.",
+          "es": "Quiero avanzar un poco más en la muralla.",
+          "pos": [
+            867,
+            223
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "MM...",
+          "es": "Mm...",
+          "pos": [
+            451,
+            123
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "fondo": "tramado",
+          "estilo": "generativa",
+          "rol": "pensamiento",
+          "orig": "WHY DON'T YOU AND CIEL GO AHEAD AND GET SOME REST?",
+          "es": "¿Por qué no van tú y Ciel a descansar?",
+          "pos": [
+            596,
+            364
+          ]
+        },
+        "globo_04": {
+          "orig": "OKAY.",
+          "es": "Está bien.",
+          "pos": [
+            164,
+            377
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "SLEEP WELL, HIKARI.",
+          "es": "Que descanses, Hikari.",
+          "pos": [
+            687,
+            560
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "GOOD NIGHT!",
+          "es": "¡Buenas noches!",
+          "pos": [
+            878,
+            575
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "GOOD NIGHT...",
+          "es": "Buenas noches...",
+          "pos": [
+            194,
+            586
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "YOU NEED YOUR REST, TOO!",
+          "es": "¡Tú también necesitas descansar!",
+          "pos": [
+            571,
+            812
+          ],
+          "rol": "normal",
+          "extra": {
+            "minimo_px": 10
+          }
+        },
+        "globo_09": {
+          "orig": "YOU'RE PLANNING TO WORK EVEN MORE TODAY, MR. SORA?!",
+          "es": "¡¿Piensa seguir trabajando hoy, señor Sora?!",
+          "pos": [
+            867,
+            835
+          ],
+          "rol": "normal"
+        },
+        "globo_10": {
+          "partes": [
+            {
+              "id": "globo_10_1",
+              "orig": "I KNOW.",
+              "es": "Lo sé.",
+              "pos": [
+                494,
+                812
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_10_2",
+              "orig": "THANK YOU.",
+              "es": "Gracias.",
+              "pos": [
+                514,
+                886
+              ],
+              "rol": "normal"
+            }
+          ]
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I WANT TO GET A LITTLE MORE WORK DONE ON THE WALL.",
+          "pos": [
+            867,
+            223
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHY DON'T YOU AND CIEL GO AHEAD AND GET SOME REST?",
+          "pos": [
+            596,
+            364
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MM...",
+          "pos": [
+            451,
+            123
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OKAY.",
+          "pos": [
+            164,
+            377
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "GOOD NIGHT!",
+          "pos": [
+            878,
+            575
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "SLEEP WELL, HIKARI.",
+          "pos": [
+            687,
+            560
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "GOOD NIGHT...",
+          "pos": [
+            194,
+            586
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "YOU'RE PLANNING TO WORK EVEN MORE TODAY, MR. SORA?!",
+          "pos": [
+            867,
+            835
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YOU NEED YOUR REST, TOO!",
+          "pos": [
+            571,
+            812
+          ]
+        },
+        {
+          "id": "globo_10_1",
+          "texto_original": "I KNOW.",
+          "pos": [
+            494,
+            812
+          ]
+        },
+        {
+          "id": "globo_10_2",
+          "texto_original": "THANK YOU.",
+          "pos": [
+            514,
+            886
+          ]
+        }
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_02": {
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "box": [
+                505,
+                955,
+                597,
+                1130
+              ],
+              "texto_box": [
+                515,
+                1000,
+                592,
+                1065
+              ],
+              "orig": "HMM...?",
+              "es": "¿Mm...?",
+              "pos": [
+                576,
+                750
+              ],
+              "rol": "pensamiento"
+            },
+            {
+              "id": "globo_02_2",
+              "box": [
+                312,
+                942,
+                515,
+                1175
+              ],
+              "texto_box": [
+                360,
+                995,
+                495,
+                1112
+              ],
+              "orig": "WHY DO I FEEL SO UNEASY?",
+              "es": "¿Por qué me siento tan inquieta?",
+              "pos": [
+                445,
+                765
+              ],
+              "rol": "pensamiento"
+            }
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            800,
+            120,
+            865,
+            255
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            695,
+            175,
+            760,
+            295
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "HMM...?",
+          "pos": [
+            576,
+            750
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "WHY DO I FEEL SO UNEASY?",
+          "pos": [
+            445,
+            765
+          ]
+        },
+        {
+          "texto_original": "コッ TOK コッ TOK",
+          "pos": [
+            815,
+            155
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  }
+}

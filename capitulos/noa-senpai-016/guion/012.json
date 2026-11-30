@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "a2a889890cb78fa09c1ee14f24790eeb48e6403060346978202a93901d84d101",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "すいませんでした なのでまた仲良…",
+          "traduccion_es": "Perdóneme, así que volvamos a llevarnos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "違くて…!",
+          "traduccion_es": "¡No es eso...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "違くて… 理人くんが悪いんじゃなくて…",
+          "traduccion_es": "No es eso... No es que tú hayas hecho algo malo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "えっ じゃあ なんで避けてるんですか？",
+          "traduccion_es": "¿Eh? Entonces, ¿por qué me está evitando?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あう…",
+          "traduccion_es": "Auh...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "う… えと…",
+          "traduccion_es": "Mmm... esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "あの… あの",
+          "traduccion_es": "Bueno... es que...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "転んじゃったとき…",
+          "traduccion_es": "cuando nos caímos...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

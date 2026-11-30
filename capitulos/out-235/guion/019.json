@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "019.jpg",
+      "raw_sha256": "f91794dca583e7b6482ee56fdc4233a981bd4bf7a4562f6e80b6998aa0510984",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "コイツの強さは...",
+          "traduccion_es": "La fuerza de este tipo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "本物だ...",
+          "traduccion_es": "Es la real...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "だが...そんな奴が",
+          "traduccion_es": "Pero... ¿por qué alguien así...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "何で俺を狙って!?",
+          "traduccion_es": "¡¿Por qué me buscas a mí?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "井口達也...",
+          "traduccion_es": "Tatsuya Iguchi...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

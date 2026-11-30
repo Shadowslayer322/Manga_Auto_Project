@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "100.jpg",
+      "raw_sha256": "41edd802601e6343411e23a21ec0b734e0d10c8e065efe0bd5c288774dff96d1",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "はは...",
+          "traduccion_es": "Jaja...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そりゃ流石に大袈裟だろ?",
+          "traduccion_es": "Pero eso es exagerar, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オメェが俺をこの件から外してェのはわかっけどよ...",
+          "traduccion_es": "Sé que quieres dejarme fuera de esto, pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "確かにあっちゃんから今回の抗争には絶対関わるなって言われてっなかったしよ",
+          "traduccion_es": "Es verdad que Acchan me dijo que no me involucrara en este conflicto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いや...俺はガキの頃から丹沢教司がどういう人間かどうぃう〈間か行動しているのかおおよそ見当がつく..",
+          "traduccion_es": "No... desde que era niño, tengo una idea clara de qué clase de persona es Atsushi Tanzawa y cómo actúa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "それに...俺は斬人の副総だ常に現状は理解してるつもりだ...",
+          "traduccion_es": "Además... soy el sublíder de Kirihito. Intento entender siempre la situación...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "いいか達也......",
+          "traduccion_es": "Escucha bien, Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "今回の坑争は実はただの族同士の抗争じゃねェ...",
+          "traduccion_es": "Este conflicto no es solo una pelea entre bandas...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

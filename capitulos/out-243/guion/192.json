@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "192.jpg",
+      "raw_sha256": "a6514296e2417f468657cc192687af107dd12753d986e0d62620fadffbecd4b3",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "待たせたな......",
+          "traduccion_es": "Los hice esperar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "オメェらにラストチャンスをやる...",
+          "traduccion_es": "Les daré una última oportunidad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "本当の事を話せ...",
+          "traduccion_es": "Digan la verdad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "なぜ三塁を爆破したのか答えろ...",
+          "traduccion_es": "¡Digan por qué volaron el Sanrui!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

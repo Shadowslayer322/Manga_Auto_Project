@@ -1,0 +1,2126 @@
+{
+  "size": [
+    1448,
+    2100
+  ],
+  "balloons": [
+    {
+      "id": "izquierdo",
+      "method": "seed",
+      "seed": [
+        674,
+        1879
+      ],
+      "threshold": 180,
+      "type": "normal"
+    },
+    {
+      "id": "derecho",
+      "method": "seed",
+      "seed": [
+        1328,
+        1920
+      ],
+      "threshold": 180,
+      "type": "normal"
+    }
+  ],
+  "text": [
+    {
+      "id": "izq",
+      "method": "dark",
+      "balloon": "izquierdo",
+      "polygon": [
+        [
+          618,
+          1912
+        ],
+        [
+          730,
+          1912
+        ],
+        [
+          730,
+          1980
+        ],
+        [
+          618,
+          1980
+        ]
+      ],
+      "threshold": 160,
+      "margin": 3
+    },
+    {
+      "id": "der_1",
+      "method": "dark",
+      "balloon": "derecho",
+      "polygon": [
+        [
+          1214,
+          1753
+        ],
+        [
+          1384,
+          1753
+        ],
+        [
+          1384,
+          1830
+        ],
+        [
+          1214,
+          1830
+        ]
+      ],
+      "threshold": 160,
+      "margin": 3
+    },
+    {
+      "id": "der_2",
+      "method": "dark",
+      "balloon": "derecho",
+      "polygon": [
+        [
+          1213,
+          1829
+        ],
+        [
+          1385,
+          1829
+        ],
+        [
+          1385,
+          1898
+        ],
+        [
+          1213,
+          1898
+        ]
+      ],
+      "threshold": 160,
+      "margin": 3
+    },
+    {
+      "id": "creditos_1",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          926,
+          285
+        ],
+        [
+          1401,
+          285
+        ],
+        [
+          1401,
+          334
+        ],
+        [
+          926,
+          334
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "creditos_2",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          931,
+          334
+        ],
+        [
+          1395,
+          334
+        ],
+        [
+          1395,
+          377
+        ],
+        [
+          931,
+          377
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "titulo",
+      "method": "dark",
+      "polygon": [
+        [
+          39,
+          471
+        ],
+        [
+          999,
+          471
+        ],
+        [
+          999,
+          544
+        ],
+        [
+          39,
+          544
+        ]
+      ],
+      "threshold": 90,
+      "margin": 1,
+      "min_area": 14
+    },
+    {
+      "id": "aviso1",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1181,
+          710
+        ],
+        [
+          1379,
+          724
+        ],
+        [
+          1378,
+          763
+        ],
+        [
+          1179,
+          755
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "aviso2",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1100,
+          755
+        ],
+        [
+          1376,
+          770
+        ],
+        [
+          1375,
+          813
+        ],
+        [
+          1097,
+          796
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "aviso3",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1201,
+          811
+        ],
+        [
+          1374,
+          820
+        ],
+        [
+          1373,
+          860
+        ],
+        [
+          1198,
+          855
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "aviso4",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1029,
+          852
+        ],
+        [
+          1369,
+          869
+        ],
+        [
+          1368,
+          913
+        ],
+        [
+          1024,
+          896
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "aviso5",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1194,
+          913
+        ],
+        [
+          1368,
+          928
+        ],
+        [
+          1366,
+          963
+        ],
+        [
+          1191,
+          954
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "aviso6",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1140,
+          961
+        ],
+        [
+          1361,
+          973
+        ],
+        [
+          1361,
+          1013
+        ],
+        [
+          1139,
+          1003
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "capitulo",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          34,
+          1492
+        ],
+        [
+          574,
+          1492
+        ],
+        [
+          574,
+          1557
+        ],
+        [
+          34,
+          1557
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1
+    },
+    {
+      "id": "autor",
+      "method": "dark",
+      "polygon": [
+        [
+          1139,
+          1509
+        ],
+        [
+          1392,
+          1509
+        ],
+        [
+          1392,
+          1569
+        ],
+        [
+          1139,
+          1569
+        ]
+      ],
+      "threshold": 95,
+      "margin": 1,
+      "min_area": 15
+    },
+    {
+      "id": "bdmp_1",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          64,
+          1809
+        ],
+        [
+          127,
+          1787
+        ],
+        [
+          140,
+          1800
+        ],
+        [
+          138,
+          1833
+        ],
+        [
+          69,
+          1847
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 6,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            85
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            225,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "max_area": 1700,
+      "role": "sfx"
+    },
+    {
+      "id": "bdmp_2",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          515,
+          1777
+        ],
+        [
+          577,
+          1760
+        ],
+        [
+          593,
+          1767
+        ],
+        [
+          593,
+          1814
+        ],
+        [
+          517,
+          1825
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 6,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            85
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            225,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "max_area": 1700,
+      "role": "sfx"
+    },
+    {
+      "id": "bdmp_3",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          781,
+          1789
+        ],
+        [
+          844,
+          1771
+        ],
+        [
+          859,
+          1778
+        ],
+        [
+          860,
+          1820
+        ],
+        [
+          794,
+          1832
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 6,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            85
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            225,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "max_area": 1700,
+      "role": "sfx"
+    },
+    {
+      "id": "bdmp_4",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1089,
+          1784
+        ],
+        [
+          1169,
+          1803
+        ],
+        [
+          1176,
+          1813
+        ],
+        [
+          1165,
+          1848
+        ],
+        [
+          1085,
+          1830
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 6,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            85
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            225,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "max_area": 1700,
+      "role": "sfx"
+    },
+    {
+      "id": "bdmp_5",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          18,
+          2002
+        ],
+        [
+          84,
+          1983
+        ],
+        [
+          92,
+          1992
+        ],
+        [
+          87,
+          2028
+        ],
+        [
+          19,
+          2049
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 6,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            85
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            225,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "max_area": 1700,
+      "role": "sfx"
+    },
+    {
+      "id": "bdmp_6",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          482,
+          1976
+        ],
+        [
+          548,
+          1985
+        ],
+        [
+          557,
+          1994
+        ],
+        [
+          548,
+          2020
+        ],
+        [
+          478,
+          2009
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 6,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            85
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            225,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "max_area": 1700,
+      "role": "sfx"
+    },
+    {
+      "id": "bdmp_7",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          796,
+          2004
+        ],
+        [
+          852,
+          1984
+        ],
+        [
+          866,
+          1991
+        ],
+        [
+          863,
+          2028
+        ],
+        [
+          796,
+          2041
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 6,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            85
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            225,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "max_area": 1700,
+      "role": "sfx"
+    },
+    {
+      "id": "bdmp_8",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1332,
+          1964
+        ],
+        [
+          1408,
+          1978
+        ],
+        [
+          1415,
+          1990
+        ],
+        [
+          1403,
+          2020
+        ],
+        [
+          1322,
+          2005
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 6,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            85
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            225,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "max_area": 1700,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_01",
+      "method": "polygon",
+      "polygon": [
+        [
+          0,
+          1625
+        ],
+        [
+          23,
+          1617
+        ],
+        [
+          46,
+          1694
+        ],
+        [
+          100,
+          1695
+        ],
+        [
+          96,
+          1729
+        ],
+        [
+          61,
+          1731
+        ],
+        [
+          89,
+          1795
+        ],
+        [
+          40,
+          1807
+        ],
+        [
+          0,
+          1669
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_02",
+      "method": "polygon",
+      "polygon": [
+        [
+          70,
+          1629
+        ],
+        [
+          96,
+          1623
+        ],
+        [
+          112,
+          1689
+        ],
+        [
+          87,
+          1697
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_03",
+      "method": "polygon",
+      "polygon": [
+        [
+          102,
+          1624
+        ],
+        [
+          125,
+          1619
+        ],
+        [
+          135,
+          1685
+        ],
+        [
+          111,
+          1690
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_04",
+      "method": "polygon",
+      "polygon": [
+        [
+          98,
+          1744
+        ],
+        [
+          118,
+          1740
+        ],
+        [
+          127,
+          1773
+        ],
+        [
+          108,
+          1780
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_05",
+      "method": "polygon",
+      "polygon": [
+        [
+          119,
+          1741
+        ],
+        [
+          135,
+          1737
+        ],
+        [
+          142,
+          1770
+        ],
+        [
+          127,
+          1775
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_06",
+      "method": "polygon",
+      "polygon": [
+        [
+          139,
+          1736
+        ],
+        [
+          159,
+          1737
+        ],
+        [
+          153,
+          1790
+        ],
+        [
+          136,
+          1788
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_07",
+      "method": "polygon",
+      "polygon": [
+        [
+          165,
+          1751
+        ],
+        [
+          189,
+          1748
+        ],
+        [
+          198,
+          1774
+        ],
+        [
+          220,
+          1779
+        ],
+        [
+          216,
+          1801
+        ],
+        [
+          197,
+          1799
+        ],
+        [
+          204,
+          1826
+        ],
+        [
+          180,
+          1835
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_08",
+      "method": "polygon",
+      "polygon": [
+        [
+          196,
+          1731
+        ],
+        [
+          219,
+          1727
+        ],
+        [
+          228,
+          1769
+        ],
+        [
+          205,
+          1774
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_09",
+      "method": "polygon",
+      "polygon": [
+        [
+          220,
+          1730
+        ],
+        [
+          238,
+          1724
+        ],
+        [
+          246,
+          1766
+        ],
+        [
+          228,
+          1771
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_10",
+      "method": "polygon",
+      "polygon": [
+        [
+          473,
+          1619
+        ],
+        [
+          511,
+          1612
+        ],
+        [
+          533,
+          1685
+        ],
+        [
+          585,
+          1685
+        ],
+        [
+          584,
+          1723
+        ],
+        [
+          533,
+          1725
+        ],
+        [
+          548,
+          1774
+        ],
+        [
+          517,
+          1785
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_11",
+      "method": "polygon",
+      "polygon": [
+        [
+          540,
+          1624
+        ],
+        [
+          564,
+          1618
+        ],
+        [
+          575,
+          1680
+        ],
+        [
+          550,
+          1686
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_12",
+      "method": "polygon",
+      "polygon": [
+        [
+          562,
+          1615
+        ],
+        [
+          599,
+          1603
+        ],
+        [
+          607,
+          1667
+        ],
+        [
+          578,
+          1681
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_13",
+      "method": "polygon",
+      "polygon": [
+        [
+          563,
+          1728
+        ],
+        [
+          580,
+          1723
+        ],
+        [
+          588,
+          1765
+        ],
+        [
+          565,
+          1768
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_14",
+      "method": "polygon",
+      "polygon": [
+        [
+          584,
+          1723
+        ],
+        [
+          604,
+          1720
+        ],
+        [
+          610,
+          1761
+        ],
+        [
+          590,
+          1764
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_15",
+      "method": "polygon",
+      "polygon": [
+        [
+          606,
+          1724
+        ],
+        [
+          636,
+          1732
+        ],
+        [
+          620,
+          1788
+        ],
+        [
+          604,
+          1792
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_16",
+      "method": "polygon",
+      "polygon": [
+        [
+          739,
+          1611
+        ],
+        [
+          788,
+          1601
+        ],
+        [
+          797,
+          1671
+        ],
+        [
+          860,
+          1687
+        ],
+        [
+          856,
+          1720
+        ],
+        [
+          799,
+          1715
+        ],
+        [
+          810,
+          1779
+        ],
+        [
+          767,
+          1790
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_17",
+      "method": "polygon",
+      "polygon": [
+        [
+          830,
+          1603
+        ],
+        [
+          858,
+          1602
+        ],
+        [
+          866,
+          1681
+        ],
+        [
+          836,
+          1682
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_18",
+      "method": "polygon",
+      "polygon": [
+        [
+          867,
+          1610
+        ],
+        [
+          895,
+          1611
+        ],
+        [
+          895,
+          1688
+        ],
+        [
+          870,
+          1688
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_19",
+      "method": "polygon",
+      "polygon": [
+        [
+          822,
+          1747
+        ],
+        [
+          841,
+          1744
+        ],
+        [
+          848,
+          1788
+        ],
+        [
+          826,
+          1789
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_20",
+      "method": "polygon",
+      "polygon": [
+        [
+          843,
+          1743
+        ],
+        [
+          863,
+          1743
+        ],
+        [
+          866,
+          1787
+        ],
+        [
+          848,
+          1788
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_21",
+      "method": "polygon",
+      "polygon": [
+        [
+          867,
+          1754
+        ],
+        [
+          892,
+          1758
+        ],
+        [
+          889,
+          1815
+        ],
+        [
+          868,
+          1815
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_22",
+      "method": "polygon",
+      "polygon": [
+        [
+          1105,
+          1648
+        ],
+        [
+          1139,
+          1651
+        ],
+        [
+          1128,
+          1712
+        ],
+        [
+          1167,
+          1721
+        ],
+        [
+          1167,
+          1744
+        ],
+        [
+          1128,
+          1740
+        ],
+        [
+          1122,
+          1789
+        ],
+        [
+          1097,
+          1786
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_23",
+      "method": "polygon",
+      "polygon": [
+        [
+          1159,
+          1648
+        ],
+        [
+          1185,
+          1645
+        ],
+        [
+          1179,
+          1713
+        ],
+        [
+          1158,
+          1713
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_24",
+      "method": "polygon",
+      "polygon": [
+        [
+          1188,
+          1648
+        ],
+        [
+          1213,
+          1643
+        ],
+        [
+          1207,
+          1703
+        ],
+        [
+          1184,
+          1702
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_25",
+      "method": "polygon",
+      "polygon": [
+        [
+          1138,
+          1760
+        ],
+        [
+          1159,
+          1760
+        ],
+        [
+          1160,
+          1798
+        ],
+        [
+          1139,
+          1799
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_26",
+      "method": "polygon",
+      "polygon": [
+        [
+          1159,
+          1763
+        ],
+        [
+          1177,
+          1761
+        ],
+        [
+          1176,
+          1800
+        ],
+        [
+          1160,
+          1800
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_27",
+      "method": "polygon",
+      "polygon": [
+        [
+          1174,
+          1773
+        ],
+        [
+          1192,
+          1779
+        ],
+        [
+          1182,
+          1824
+        ],
+        [
+          1171,
+          1824
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_28",
+      "method": "polygon",
+      "polygon": [
+        [
+          491,
+          1835
+        ],
+        [
+          524,
+          1839
+        ],
+        [
+          519,
+          1890
+        ],
+        [
+          549,
+          1901
+        ],
+        [
+          542,
+          1925
+        ],
+        [
+          515,
+          1912
+        ],
+        [
+          511,
+          1968
+        ],
+        [
+          482,
+          1966
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_29",
+      "method": "polygon",
+      "polygon": [
+        [
+          523,
+          1848
+        ],
+        [
+          546,
+          1851
+        ],
+        [
+          540,
+          1887
+        ],
+        [
+          524,
+          1888
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_30",
+      "method": "polygon",
+      "polygon": [
+        [
+          549,
+          1833
+        ],
+        [
+          571,
+          1838
+        ],
+        [
+          560,
+          1873
+        ],
+        [
+          546,
+          1873
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_31",
+      "method": "polygon",
+      "polygon": [
+        [
+          19,
+          2042
+        ],
+        [
+          51,
+          2037
+        ],
+        [
+          59,
+          2099
+        ],
+        [
+          29,
+          2099
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_32",
+      "method": "polygon",
+      "polygon": [
+        [
+          74,
+          2031
+        ],
+        [
+          96,
+          2026
+        ],
+        [
+          107,
+          2081
+        ],
+        [
+          83,
+          2088
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_33",
+      "method": "polygon",
+      "polygon": [
+        [
+          96,
+          2031
+        ],
+        [
+          119,
+          2028
+        ],
+        [
+          129,
+          2075
+        ],
+        [
+          109,
+          2081
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_34",
+      "method": "polygon",
+      "polygon": [
+        [
+          475,
+          2007
+        ],
+        [
+          520,
+          2011
+        ],
+        [
+          514,
+          2099
+        ],
+        [
+          473,
+          2099
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_35",
+      "method": "polygon",
+      "polygon": [
+        [
+          527,
+          2030
+        ],
+        [
+          553,
+          2032
+        ],
+        [
+          549,
+          2099
+        ],
+        [
+          524,
+          2099
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_36",
+      "method": "polygon",
+      "polygon": [
+        [
+          558,
+          2033
+        ],
+        [
+          577,
+          2042
+        ],
+        [
+          581,
+          2078
+        ],
+        [
+          557,
+          2081
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_37",
+      "method": "polygon",
+      "polygon": [
+        [
+          839,
+          2026
+        ],
+        [
+          858,
+          2023
+        ],
+        [
+          862,
+          2077
+        ],
+        [
+          842,
+          2084
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_38",
+      "method": "polygon",
+      "polygon": [
+        [
+          856,
+          2027
+        ],
+        [
+          882,
+          2023
+        ],
+        [
+          888,
+          2070
+        ],
+        [
+          866,
+          2074
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_39",
+      "method": "polygon",
+      "polygon": [
+        [
+          796,
+          2034
+        ],
+        [
+          820,
+          2034
+        ],
+        [
+          821,
+          2099
+        ],
+        [
+          799,
+          2099
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_40",
+      "method": "polygon",
+      "polygon": [
+        [
+          1291,
+          2004
+        ],
+        [
+          1323,
+          2009
+        ],
+        [
+          1313,
+          2099
+        ],
+        [
+          1279,
+          2099
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_41",
+      "method": "polygon",
+      "polygon": [
+        [
+          1342,
+          2010
+        ],
+        [
+          1368,
+          2013
+        ],
+        [
+          1355,
+          2068
+        ],
+        [
+          1332,
+          2066
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "efecto_japones_42",
+      "method": "polygon",
+      "polygon": [
+        [
+          1377,
+          2015
+        ],
+        [
+          1409,
+          2020
+        ],
+        [
+          1387,
+          2076
+        ],
+        [
+          1367,
+          2074
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "role": "sfx"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "069.jpg",
+      "raw_sha256": "b0f8be680dde9da5a7475dc4200ea19124c216f0cf53e7343021cb350c3e0786",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "うわっと...!?",
+          "traduccion_es": "¡¿Waat...?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "な...何だ!?",
+          "traduccion_es": "¡¿Qu... qué?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ンな事ァわかってる...",
+          "traduccion_es": "Ya sé que es así...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "だがこれでオメェにも何かあったら",
+          "traduccion_es": "Pero si te pasa algo por esto,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "それこそおばちゃん達に顔向けできねぇだろが!!",
+          "traduccion_es": "¡No podrás volver a ver a las señoras a la cara!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ンな事ァ余計なお世話なんだよ馬鹿野郎!!",
+          "traduccion_es": "¡No me digas qué hacer, idiota!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ちょッ...二人共何やってんスか!?",
+          "traduccion_es": "¡Oigan... qué están haciendo los dos!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ンだとテメェ下手に出てりゃ調子コキャがって!!!",
+          "traduccion_es": "¡Si te humillas, te vas a creer que eres el jefe!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "落ち着いて下さい!!",
+          "traduccion_es": "¡Cálmense, por favor!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

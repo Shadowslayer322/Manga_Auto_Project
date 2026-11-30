@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "7a5431488bef25400a079e31daf9d2c9049345ac5f46e54f47f7c005aad1836c",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "めっちゃいい写真撮れたよ〜ありがと〜っ",
+          "traduccion_es": "¡Salió una foto buenísima~! ¡Graciaaas~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "食べよ食べよ〜っ",
+          "traduccion_es": "¡A comer, a comer~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そっすね…",
+          "traduccion_es": "Sí, claro...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "んっ！美味しい!!",
+          "traduccion_es": "¡Mmh! ¡Qué rico!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "こっちはサクラです",
+          "traduccion_es": "Este de aquí es de sakura.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "このマカロンバラの味がする〜！",
+          "traduccion_es": "¡Este macaron sabe a rosas~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "こちらへどうぞ〜",
+          "traduccion_es": "Pasen por aquí~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ねぇ ハルくんって紅茶飲みそうじゃない!?",
+          "traduccion_es": "Oye, ¿no te parece que Haru-kun tomaría té negro?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "確かにイメージありますね",
+          "traduccion_es": "Cierto, le pega bastante esa vibra.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "紅茶もめっちゃ美味しいよ〜",
+          "traduccion_es": "¡El té también está buenísimo~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "こちらへどうぞ",
+          "traduccion_es": "Por aquí, por favor.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "ハルくんてどんな紅茶が好きかなぁ…",
+          "traduccion_es": "¿Qué tipo de té le gustaría a Haru-kun...?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_12_texto",
+          "texto_original": "うーん…お茶系？",
+          "traduccion_es": "Mmm... ¿uno tradicional?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_13_texto",
+          "texto_original": "え〜！超わかるっ!!",
+          "traduccion_es": "¡Ay~! ¡Totalmenteee!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_14_texto",
+          "texto_original": "こちらへ",
+          "traduccion_es": "Por aquí.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

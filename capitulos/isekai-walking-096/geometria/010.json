@@ -1,0 +1,440 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "010.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "da8ef900c515876fa0a43c3b3dfbe390b897776899a9c3658d4f800aed894f06",
+      "zonas": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "INSTEAD OF LEARNING TO CONTROL MANA THE HARD WAY...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            725,
+            118,
+            844,
+            420
+          ],
+          "poligono_globo": [
+            [
+              725,
+              118
+            ],
+            [
+              725,
+              419
+            ],
+            [
+              843,
+              419
+            ],
+            [
+              843,
+              118
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...BY HONING THAT ABILITY HUNDREDS OF TIMES OVER, UNTIL IT WAS SECOND NATURE...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            550,
+            150,
+            730,
+            503
+          ],
+          "poligono_globo": [
+            [
+              550,
+              150
+            ],
+            [
+              550,
+              502
+            ],
+            [
+              729,
+              502
+            ],
+            [
+              729,
+              150
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...I GET ALL THE SAME BENEFITS THROUGH THE USE OF MY SKILL.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            88,
+            119,
+            225,
+            494
+          ],
+          "poligono_globo": [
+            [
+              88,
+              119
+            ],
+            [
+              88,
+              493
+            ],
+            [
+              224,
+              493
+            ],
+            [
+              224,
+              119
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_02"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "...THROUGH REPEATED, FOCUSED, DILIGENT TRAINING...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            180,
+            568,
+            329,
+            813
+          ],
+          "poligono_globo": [
+            [
+              180,
+              568
+            ],
+            [
+              180,
+              812
+            ],
+            [
+              185,
+              812
+            ],
+            [
+              186,
+              796
+            ],
+            [
+              328,
+              796
+            ],
+            [
+              328,
+              568
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_03"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...LEARN THESE SAME SKILLS.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            78,
+            595,
+            188,
+            813
+          ],
+          "poligono_globo": [
+            [
+              78,
+              595
+            ],
+            [
+              78,
+              812
+            ],
+            [
+              185,
+              812
+            ],
+            [
+              187,
+              595
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_03",
+          "minimo_px": 10
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SURE THAT AT A HIGH ENOUGH LEVEL OF MAGIC, SOME PEOPLE CAN, TO A CERTAIN EXTENT...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            621,
+            580,
+            832,
+            807
+          ],
+          "poligono_globo": [
+            [
+              621,
+              580
+            ],
+            [
+              621,
+              806
+            ],
+            [
+              831,
+              806
+            ],
+            [
+              831,
+              580
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_04"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "AND I THINK...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            735,
+            886,
+            839,
+            1110
+          ],
+          "poligono_globo": [
+            [
+              735,
+              886
+            ],
+            [
+              735,
+              1109
+            ],
+            [
+              762,
+              1109
+            ],
+            [
+              763,
+              1090
+            ],
+            [
+              838,
+              1090
+            ],
+            [
+              838,
+              886
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_05"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "...SOMEONE WITH YORU'S DEDICATION AND APTITUDE IS JUST THE PERSON TO DO IT.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            518,
+            920,
+            765,
+            1270
+          ],
+          "poligono_globo": [
+            [
+              518,
+              920
+            ],
+            [
+              518,
+              1269
+            ],
+            [
+              762,
+              1269
+            ],
+            [
+              764,
+              920
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_05"
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

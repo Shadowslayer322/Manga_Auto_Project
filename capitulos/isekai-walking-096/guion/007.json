@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.png",
+      "raw_sha256": "a454b0ea9ea6a40933ec56e0d72b1f3871c7e29a4a63f4a1fc34fa037c9895bc",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "EVERYONE TOLD ME HOW GREAT YOU WERE, FIGHTING OFF THOSE ORCS!",
+          "traduccion_es": "¡Todos me contaron lo genial que estuviste repeliendo a esos orcos!",
+          "rol_fuente": "normal",
+          "pos": [
+            210,
+            212
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "I SHOULD SAY THE SAME ABOUT YOU, YORU!",
+          "traduccion_es": "¡Yo debería decir lo mismo de ti, Yoru!",
+          "rol_fuente": "normal",
+          "pos": [
+            842,
+            212
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "I MEAN, THAT BATTLE?",
+          "traduccion_es": "Digo, ¿esa batalla?",
+          "rol_fuente": "normal",
+          "pos": [
+            712,
+            240
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "...BUT THAT JUST MEANS I KNOW HOW TO RECITE SPELLS.",
+          "traduccion_es": "...pero eso solo significa que sé recitar hechizos.",
+          "rol_fuente": "normal",
+          "pos": [
+            212,
+            495
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH, NO...",
+          "traduccion_es": "Ah, no...",
+          "rol_fuente": "normal",
+          "pos": [
+            876,
+            458
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M NOT IMPRESSIVE. I MAY HAVE THE TITLE OF \"MAGICIAN\"...",
+          "traduccion_es": "No soy nada impresionante. Puede que tenga el título de \"Maga\"...",
+          "rol_fuente": "normal",
+          "pos": [
+            745,
+            490
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "YOU DON'T REALIZE HOW AMAZING YOU REALLY ARE!",
+          "traduccion_es": "¡No se da cuenta de lo increíble que es!",
+          "rol_fuente": "emocion",
+          "pos": [
+            835,
+            805
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "DON'T YOU KNOW HOW VALUABLE A SKILL LIKE \"MANA CONTROL\" REALLY IS?!",
+          "traduccion_es": "¡¿Acaso no sabe lo valiosa que es una habilidad como \"Control de maná\"?!",
+          "rol_fuente": "emocion",
+          "pos": [
+            670,
+            815
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I'D LOVE TO KNOW IT MYSELF!",
+          "traduccion_es": "¡Me encantaría saber usarla!",
+          "rol_fuente": "emocion",
+          "pos": [
+            142,
+            820
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "I SHOULD SAY THE SAME ABOUT YOU, YORU!",
+          "pos": [
+            842,
+            212
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "I MEAN, THAT BATTLE?",
+          "pos": [
+            712,
+            240
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "EVERYONE TOLD ME HOW GREAT YOU WERE, FIGHTING OFF THOSE ORCS!",
+          "pos": [
+            210,
+            212
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH, NO...",
+          "pos": [
+            876,
+            458
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M NOT IMPRESSIVE. I MAY HAVE THE TITLE OF \"MAGICIAN\"...",
+          "pos": [
+            745,
+            490
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "...BUT THAT JUST MEANS I KNOW HOW TO RECITE SPELLS.",
+          "pos": [
+            212,
+            495
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "YOU DON'T REALIZE HOW AMAZING YOU REALLY ARE!",
+          "pos": [
+            835,
+            805
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "DON'T YOU KNOW HOW VALUABLE A SKILL LIKE \"MANA CONTROL\" REALLY IS?!",
+          "pos": [
+            670,
+            815
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I'D LOVE TO KNOW IT MYSELF!",
+          "pos": [
+            142,
+            820
+          ]
+        }
+      ]
+    }
+  ]
+}

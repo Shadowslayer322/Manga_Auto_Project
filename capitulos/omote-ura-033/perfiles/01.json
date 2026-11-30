@@ -1,0 +1,514 @@
+{
+  "size": [
+    1303,
+    2048
+  ],
+  "balloons": [
+    {
+      "id": "p01_01_area",
+      "method": "polygon",
+      "polygon": [
+        [
+          161,
+          40
+        ],
+        [
+          231,
+          40
+        ],
+        [
+          231,
+          358
+        ],
+        [
+          161,
+          358
+        ]
+      ],
+      "fondo": "blanco",
+      "shape": "cuadrado"
+    },
+    {
+      "id": "p01_02_area",
+      "method": "polygon",
+      "polygon": [
+        [
+          45,
+          980
+        ],
+        [
+          210,
+          980
+        ],
+        [
+          210,
+          1361
+        ],
+        [
+          45,
+          1361
+        ]
+      ],
+      "fondo": "blanco",
+      "shape": "cuadrado"
+    },
+    {
+      "id": "p01_03_area",
+      "method": "polygon",
+      "polygon": [
+        [
+          1077,
+          367
+        ],
+        [
+          1233,
+          367
+        ],
+        [
+          1233,
+          805
+        ],
+        [
+          1077,
+          805
+        ]
+      ],
+      "fondo": "blanco",
+      "shape": "cuadrado"
+    }
+  ],
+  "text": [
+    {
+      "id": "p01_01",
+      "role": "dialogo",
+      "rol_fuente": "titulo",
+      "polygon": [
+        [
+          165,
+          44
+        ],
+        [
+          227,
+          44
+        ],
+        [
+          227,
+          354
+        ],
+        [
+          165,
+          354
+        ]
+      ],
+      "method": "ink_and_halo",
+      "threshold": 162,
+      "min_area": 2,
+      "balloon": "p01_01_area",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            205
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1
+    },
+    {
+      "id": "p01_02",
+      "role": "dialogo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          49,
+          984
+        ],
+        [
+          206,
+          984
+        ],
+        [
+          206,
+          1357
+        ],
+        [
+          49,
+          1357
+        ]
+      ],
+      "method": "ink_and_halo",
+      "threshold": 162,
+      "min_area": 2,
+      "balloon": "p01_02_area",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            205
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1
+    },
+    {
+      "id": "p01_03",
+      "role": "dialogo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          1081,
+          371
+        ],
+        [
+          1229,
+          371
+        ],
+        [
+          1229,
+          801
+        ],
+        [
+          1081,
+          801
+        ]
+      ],
+      "method": "ink_and_halo",
+      "threshold": 162,
+      "min_area": 2,
+      "balloon": "p01_03_area",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            205
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1
+    },
+    {
+      "id": "autor_portada",
+      "role": "autor",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          46,
+          42
+        ],
+        [
+          140,
+          42
+        ],
+        [
+          140,
+          398
+        ],
+        [
+          46,
+          398
+        ]
+      ],
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            175
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            176,
+            225
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "promo_editorial",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          981,
+          23
+        ],
+        [
+          1222,
+          23
+        ],
+        [
+          1222,
+          359
+        ],
+        [
+          981,
+          359
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "logo_editorial",
+      "role": "titulo_editorial",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          476,
+          1892
+        ],
+        [
+          751,
+          1892
+        ],
+        [
+          751,
+          2023
+        ],
+        [
+          476,
+          2023
+        ]
+      ],
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            95
+          ]
+        },
+        {
+          "gray": [
+            232,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            96,
+            155
+          ]
+        }
+      ],
+      "halo_radius": 3,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "folio_01",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          93,
+          1049
+        ],
+        [
+          120,
+          1049
+        ],
+        [
+          120,
+          1067
+        ],
+        [
+          93,
+          1067
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_02",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          86,
+          1092
+        ],
+        [
+          137,
+          1092
+        ],
+        [
+          137,
+          1141
+        ],
+        [
+          86,
+          1141
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_03",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          119,
+          1194
+        ],
+        [
+          172,
+          1194
+        ],
+        [
+          172,
+          1244
+        ],
+        [
+          119,
+          1244
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_04",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          133,
+          1243
+        ],
+        [
+          184,
+          1243
+        ],
+        [
+          184,
+          1291
+        ],
+        [
+          133,
+          1291
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "sfx_rev_01",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          23,
+          27
+        ],
+        [
+          248,
+          27
+        ],
+        [
+          248,
+          385
+        ],
+        [
+          23,
+          385
+        ]
+      ]
+    },
+    {
+      "id": "sfx_rev_02",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          27,
+          958
+        ],
+        [
+          217,
+          958
+        ],
+        [
+          217,
+          1331
+        ],
+        [
+          27,
+          1331
+        ]
+      ]
+    }
+  ],
+  "margenes_blancos": [
+    [
+      [
+        1252,
+        0
+      ],
+      [
+        1252,
+        2047
+      ],
+      [
+        1302,
+        2047
+      ],
+      [
+        1302,
+        0
+      ]
+    ],
+    [
+      [
+        977,
+        0
+      ],
+      [
+        977,
+        28
+      ],
+      [
+        1139,
+        28
+      ],
+      [
+        1139,
+        0
+      ]
+    ]
+  ]
+}

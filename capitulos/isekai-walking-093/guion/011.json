@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.png",
+      "raw_sha256": "edb54efb82a68e560d1f719250ac3f0f447d471998519c6e829e63466aa3a439",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "タタタタタ… TIP TAP TIP TAP TIP",
+          "pos": [
+            240,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "くるっ TURN",
+          "pos": [
+            820,
+            840
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

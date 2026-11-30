@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "a07db7f3670ffbe8f0abd4b724c7be109f2da828e8dd5908ce958e43f71e277c",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "ここまで読んでいただきありがとうございました！ アイドルの、ファンに名前がついてる文化が良いなと思いますので、のあ先輩の読者にも名前を付けたいと思います。のあパイペンです。以上、のあパイペンの皆様、今後ともよろしくお願い致します。作画スタッフ：増田さん、伊原園さん / 色々と手助けいただいた友人たち / 担当編集：李さん / デザイン：キスケさん(BALCOLONY.) / 取材協力：株式会社ディースリー・パブリッシャー様、株式会社サイバーコネクトツー様",
+          "traduccion_es": "¡Muchas gracias por leer hasta aquí! Me encanta esa costumbre de ponerles nombre a los fans de idols, así que también quiero bautizar a los lectores de Noa-senpai:\nson «Noa-paipens». ¡Gracias por su apoyo continuo! Staff: Masuda-san, Ihara Sono-san / Amigos que ayudaron / Edición: Li-san / Diseño: Kisuke-san (BALCOLONY.) / Agradecimientos: D3PUBLISHER Inc., CyberConnect2 Co., Ltd.",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "1月なのでセーターをきてもらいました",
+          "traduccion_es": "Como sale en enero, la vestí con suéter.",
+          "rol_fuente": "impreso"
+        }
+      ]
+    }
+  ]
+}

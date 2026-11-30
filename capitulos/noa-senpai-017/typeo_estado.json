@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "paginas": {
+    "001.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/001.psd",
+      "raw_sha256": "d1f755bec85f97df858deddbd66e2934272a8aa830fd8964c22dc22bc5535b8e",
+      "items": 1
+    },
+    "002.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/002.psd",
+      "raw_sha256": "e5901a2d591c8646c3a11dacd7ac2f146f45b802f313599d73f643bb6c9619a0",
+      "items": 6
+    },
+    "003.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/003.psd",
+      "raw_sha256": "4193006874a60d8cfd518a2bd31627c7253dcbfb44fab791eeae70692a99c515",
+      "items": 9
+    },
+    "004.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/004.psd",
+      "raw_sha256": "80567321ec7da0d697b645b1664c1e95367d71d7f83ae286394fe0688f24bf50",
+      "items": 7
+    },
+    "005.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/005.psd",
+      "raw_sha256": "060d293472ff6f6fb07457e69f304b4b9be07efcdf7200322218ab6883c37421",
+      "items": 11
+    },
+    "006.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/006.psd",
+      "raw_sha256": "549e4bed0978b9ae5d49e88566a126a1fa7172a651cb60743396fdd2189573e8",
+      "items": 7
+    },
+    "007.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/007.psd",
+      "raw_sha256": "6e1dac548643648851a287bea99ea8e9b4b3a0b074f7dd518bef9fec2fb0ad62",
+      "items": 14
+    },
+    "008.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/008.psd",
+      "raw_sha256": "00abfa5f0fe3440f51a95ae76a772e429d4df0779ef7cd09608dfb53677fed7d",
+      "items": 3
+    },
+    "009.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/009.psd",
+      "raw_sha256": "66ae4a39547c07572c33eb4ac28f4dc84c79d2c56be222011dc800de3adbfa61",
+      "items": 9
+    },
+    "010.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/010.psd",
+      "raw_sha256": "def92b76ecf357ee83729325c2dbb5dd75b1b7596d87239ac7de8b7b2f3a68b7",
+      "items": 9
+    },
+    "011.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/011.psd",
+      "raw_sha256": "2cd186886e75d4ac8a2ce394efc9f4a98decf75a2a2d092cb7cf61bc55fe9712",
+      "items": 10
+    },
+    "012.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/012.psd",
+      "raw_sha256": "433c169bb4ccdc6ea25bc78be6307931ec3ac2b404a994590440224536fb57f4",
+      "items": 8
+    },
+    "013.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/013.psd",
+      "raw_sha256": "379e09c1cea1ef673c34e02d6c27ea41cf1ec1d6a38f85ad794fdd22554df71e",
+      "items": 8
+    },
+    "014.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/014.psd",
+      "raw_sha256": "d52d932c95c29360f2c398940765e15b8b069cad20fdbf323355358a04967b07",
+      "items": 2
+    },
+    "015.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/015.psd",
+      "raw_sha256": "5f8aa3154a2d9295bc8b1647461cda53d4d0e4a712a17eedff59b05f3bad0ae9",
+      "items": 8
+    },
+    "016.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/016.psd",
+      "raw_sha256": "cb33663a07cb8c53c1cf3809331ba4051c28eb08f0059e99dc809ce8b0fa513b",
+      "items": 4
+    },
+    "017.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/017.psd",
+      "raw_sha256": "ceedcaf2dadb6d9a1e455c751ba539dd09c8aae262918ab6c8fa1307b8e13a4d",
+      "items": 7
+    },
+    "018.jpg": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/noa-senpai-017/psd/018.psd",
+      "raw_sha256": "f2d50d05f3b1211fc1c7b20b7f5e3a3b12eff13ba6cffac2c8d2f071075e6134",
+      "items": 9
+    }
+  }
+}

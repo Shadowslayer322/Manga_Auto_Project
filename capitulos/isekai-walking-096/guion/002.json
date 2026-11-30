@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "c9e2e0a3630aa26404320bf2ce7324642ef2d316889cd2b25fdfd66267245ff1",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HERE I GO!",
+          "traduccion_es": "¡Allá voy!",
+          "rol_fuente": "normal",
+          "pos": [
+            208,
+            180
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HERE I GO!",
+          "pos": [
+            208,
+            180
+          ]
+        },
+        {
+          "texto_original": "...!!!",
+          "pos": [
+            456,
+            864
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ!!! RRRUUMMBBLLEE",
+          "pos": [
+            725,
+            490
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "キャー!!!!!! SQUEE",
+          "pos": [
+            885,
+            855
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

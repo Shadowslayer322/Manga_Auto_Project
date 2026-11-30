@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.png",
+      "raw_sha256": "a1d9879f49d256ea3bffb54f8dbfb38ed3691de94cd5c18a06350aab29ccff08",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "S-SORRY!",
+          "traduccion_es": "¡P-perdón!",
+          "rol_fuente": "normal",
+          "pos": [
+            150,
+            476
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SHE'S MAD AT ME?!",
+          "traduccion_es": "¡¿Está enojada conmigo?!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            382,
+            478
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "COME WITH ME.",
+          "traduccion_es": "Ven conmigo.",
+          "rol_fuente": "normal",
+          "pos": [
+            832,
+            698
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "JUST FOR A BIT.",
+          "traduccion_es": "Solo un momento.",
+          "rol_fuente": "normal",
+          "pos": [
+            534,
+            725
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "S-SORRY!",
+          "pos": [
+            150,
+            476
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SHE'S MAD AT ME?!",
+          "pos": [
+            382,
+            478
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "COME WITH ME.",
+          "pos": [
+            832,
+            698
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "JUST FOR A BIT.",
+          "pos": [
+            534,
+            725
+          ]
+        },
+        {
+          "texto_original": "ハッ GASP",
+          "pos": [
+            352,
+            73
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "むっ HMPH",
+          "pos": [
+            104,
+            290
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ばっ BLUSH",
+          "pos": [
+            570,
+            92
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ RUMBLE",
+          "pos": [
+            682,
+            434
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

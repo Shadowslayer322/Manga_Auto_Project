@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "eb6730501ad7b8f01bfee18fa392f6fdfad37aa52becd2c50891206e43112fdb",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "お前は中卒クソヤンキーだから知らねェだろうが…人間の目は遠くに見えるゆっくり動くモノには気づきにくく…",
+          "traduccion_es": "Como eres un matón que solo terminó secundaria, seguro no lo sabes… Al ojo humano le cuesta notar lo que se mueve despacio a lo lejos…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "逆に早く動くモノには反応しやすいんだ",
+          "traduccion_es": "En cambio, reacciona enseguida a lo que se mueve rápido.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "お前があの時ダッシュしてなけりゃ…俺は今もお前に気づけていなかったかもしれない…",
+          "traduccion_es": "Si no hubieras salido corriendo, quizá todavía no me habría dado cuenta de que estabas ahí…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "つまり情弱は早死にするって事だ…",
+          "traduccion_es": "O sea que los desinformados mueren antes…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

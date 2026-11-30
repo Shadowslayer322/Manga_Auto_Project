@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "565aa6b1bf41b83c6c40c579a3c64fa7dab41a9fc43b5dcc74c4136f78b35758",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "理人くんて大人数得意じゃないでしょ？",
+          "traduccion_es": "A ti tampoco te gustan las reuniones con mucha gente, ¿verdad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "はい ノリとかについていけなくて…",
+          "traduccion_es": "Sí, me cuesta seguirles el ritmo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "わかる〜！",
+          "traduccion_es": "¡Te entiendo~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "チームの飲みはさすがに付き合い行きますけど…",
+          "traduccion_es": "A las salidas del equipo sí voy por compromiso, pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あたしも あたしも〜！",
+          "traduccion_es": "¡Yo igual, yo igual~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "じゃあ今日はさ！",
+          "traduccion_es": "¡Entonces hoy...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ぼっち同士のピザパだね！",
+          "traduccion_es": "es fiesta de pizza entre solitarios!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "やっぱこうやってさ〜 仲いい人と2人で飲んだりしたいな〜",
+          "traduccion_es": "Al final, prefiero beber así, entre dos personas que se llevan bien~",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

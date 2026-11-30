@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "133.jpg",
+      "raw_sha256": "cabdaaaeaab7e456a3b1a6d03157d90757babff397e1735a39d55f75417b7cd5",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "十人十色でそれぞれに理由がある...",
+          "traduccion_es": "Cada quien es diferente y cada uno tiene sus razones...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "それが俺の答えっすね!",
+          "traduccion_es": "¡Esa es mi respuesta!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "なるほど...概ね俺も同感だ...",
+          "traduccion_es": "Ya veo... Básicamente estoy de acuerdo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "貧乏だからグレる逆に良い環境で片親だとダレる現実はそんな育っても屑になる人間もいればからな...",
+          "traduccion_es": "Hay quienes se vuelven delincuentes por la pobreza, otros se relajan por crecer con un solo padre... la realidad es que hay gente que se vuelve basura sin importar cómo crezcan...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だが話が長い割りには煮え切らんな......",
+          "traduccion_es": "Para ser alguien que habla tanto, no eres muy concreto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "はは...ですよねェ..",
+          "traduccion_es": "Jaja... tiene razón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "降参っす...",
+          "traduccion_es": "Me rindo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "萩原さんの答えを聞かせて下さい",
+          "traduccion_es": "Por favor, déjeme escuchar la respuesta de Hagihara.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

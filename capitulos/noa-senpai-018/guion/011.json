@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "966fa868f54f7aa3cae38e23dccd224cc0bd8f4d6bc0cca0f3c0ca0eb81a4ab9",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "あたしはさみしかったのに…",
+          "traduccion_es": "Yo aquí sintiéndome tan sola...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "理人くんは楽しかったんだ…",
+          "traduccion_es": "y tú pasándotela tan bien...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "あたしっていらない存在なんだ…",
+          "traduccion_es": "Resulta que no sirvo para nada...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "今 マンガの話しかしてないですよね？",
+          "traduccion_es": "¿No estamos hablando solo de un manga?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "うあ〜死にたい あたしっていっつもこうだ〜",
+          "traduccion_es": "¡Buaaa! ¡Me quiero morir, siempre soy igual~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "なにでスイッチ入るか分かんないな…",
+          "traduccion_es": "Nunca sé qué botón la enciende...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "もう飲むしかっっ!!",
+          "traduccion_es": "¡Solo queda beber!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

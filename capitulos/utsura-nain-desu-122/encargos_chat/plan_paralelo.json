@@ -1,0 +1,103 @@
+{
+  "capitulo": "utsura-nain-desu-122",
+  "serie": "utsura-nain-desu",
+  "modelo_estilos": "C:\\Users\\USER\\Desktop\\MANGAIA\\aprendizaje_series\\serie-utsura-nain-desu\\estilos_aprendidos.json",
+  "carpeta": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\utsura-nain-desu-122",
+  "raw_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\utsura-nain-desu-122\\raw",
+  "perfiles_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\utsura-nain-desu-122\\perfiles",
+  "geometria_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\utsura-nain-desu-122\\geometria",
+  "guion_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\utsura-nain-desu-122\\guion",
+  "propuestas_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\utsura-nain-desu-122\\encargos_chat\\propuestas",
+  "glosario_borrador": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\utsura-nain-desu-122\\encargos_chat\\glosario_y_guion_base.json",
+  "total_paginas": 18,
+  "paginas_todas": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018"
+  ],
+  "pendientes_lienzos_geometria": [],
+  "pendientes_guion": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018"
+  ],
+  "pendientes_totales": [
+    "001",
+    "002",
+    "003",
+    "004",
+    "005",
+    "006",
+    "007",
+    "008",
+    "009",
+    "010",
+    "011",
+    "012",
+    "013",
+    "014",
+    "015",
+    "016",
+    "017",
+    "018"
+  ],
+  "lote_prioritario": [
+    "001",
+    "002"
+  ],
+  "lotes_paralelos": [
+    [
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008"
+    ],
+    [
+      "009",
+      "010",
+      "011",
+      "012",
+      "013",
+      "014"
+    ],
+    [
+      "015",
+      "016",
+      "017",
+      "018"
+    ]
+  ],
+  "recortes_1a1": 0
+}

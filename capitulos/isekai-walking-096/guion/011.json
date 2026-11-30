@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.png",
+      "raw_sha256": "dd74315fcdb8563b0f88c3a8b1be70e3520bbcfde09b34976a08f8194d7820fe",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "DON'T WORRY.",
+          "traduccion_es": "No te preocupes.",
+          "rol_fuente": "normal",
+          "pos": [
+            865,
+            158
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "I'M SURE YOU'LL BE ABLE TO MASTER MANA CONTROL!",
+          "traduccion_es": "¡Estoy seguro de que podrás dominar el Control de maná!",
+          "rol_fuente": "normal",
+          "pos": [
+            735,
+            200
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HUH?!",
+          "traduccion_es": "¡¿Eh?!",
+          "rol_fuente": "normal",
+          "pos": [
+            142,
+            208
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU KNOW HOW TO USE DOMESTIC MAGIC, RIGHT?",
+          "traduccion_es": "Sabes usar magia doméstica, ¿verdad?",
+          "rol_fuente": "normal",
+          "pos": [
+            831,
+            470
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SHOW ME THE \"SPELL OF FIRE-MAKING.\"",
+          "traduccion_es": "Muéstrame el \"Hechizo para hacer fuego\".",
+          "rol_fuente": "normal",
+          "pos": [
+            340,
+            452
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "WELL, YEAH...",
+          "traduccion_es": "Pues sí...",
+          "rol_fuente": "normal",
+          "pos": [
+            508,
+            428
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "HERE I GO...",
+          "traduccion_es": "Allá voy...",
+          "rol_fuente": "normal",
+          "pos": [
+            244,
+            769
+          ]
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "OKAY...",
+          "traduccion_es": "Bien...",
+          "rol_fuente": "normal",
+          "pos": [
+            872,
+            756
+          ]
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "BUT...",
+          "traduccion_es": "pero...",
+          "rol_fuente": "normal",
+          "pos": [
+            805,
+            835
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "I'M NOT TOO GOOD AT DOMESTIC MAGIC...",
+          "traduccion_es": "No se me da muy bien la magia doméstica...",
+          "rol_fuente": "normal",
+          "pos": [
+            406,
+            828
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "DON'T WORRY.",
+          "pos": [
+            865,
+            158
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "I'M SURE YOU'LL BE ABLE TO MASTER MANA CONTROL!",
+          "pos": [
+            735,
+            200
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HUH?!",
+          "pos": [
+            142,
+            208
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU KNOW HOW TO USE DOMESTIC MAGIC, RIGHT?",
+          "pos": [
+            831,
+            470
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "WELL, YEAH...",
+          "pos": [
+            508,
+            428
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SHOW ME THE \"SPELL OF FIRE-MAKING.\"",
+          "pos": [
+            340,
+            452
+          ]
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "OKAY...",
+          "pos": [
+            872,
+            756
+          ]
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "BUT...",
+          "pos": [
+            805,
+            835
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "I'M NOT TOO GOOD AT DOMESTIC MAGIC...",
+          "pos": [
+            406,
+            828
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "HERE I GO...",
+          "pos": [
+            244,
+            769
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "03.jpg",
+      "raw_sha256": "a89be3289221954ce2768b7cdaa048480acbb8457b7d7369a1fb41c52ab5e002",
+      "bloques": [
+        {
+          "id": "p03_01",
+          "texto_original": "俺は体が弱く 本来は武術など出来ない運命だった…",
+          "traduccion_es": "Nací con un cuerpo tan débil que se suponía que jamás podría practicar artes marciales…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p03_02",
+          "texto_original": "…が、",
+          "traduccion_es": "…pero…",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p03_03",
+          "texto_original": "その運命の殻を打ち破り 今、達人を目指している!!",
+          "traduccion_es": "¡Rompí el cascarón de ese destino y ahora aspiro a convertirme en maestro!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p03_04",
+          "texto_original": "そして兼一！才能を持たなかったお前に、武人になる運命などあり得なかった…",
+          "traduccion_es": "¡Y tú, Kenichi! Sin talento para las artes marciales, jamás estuviste destinado a ser un guerrero…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p03_05",
+          "texto_original": "が、",
+          "traduccion_es": "Pero…",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p03_06",
+          "texto_original": "お前もまた その運命の殻を打ち破り 今、ここに立っている!!",
+          "traduccion_es": "¡Tú también rompiste el cascarón de tu destino, y aquí estás!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

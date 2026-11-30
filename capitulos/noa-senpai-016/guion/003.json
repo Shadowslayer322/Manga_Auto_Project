@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "1ee0070c98a01009a8cbbe154a4586aed49fb72439ec67582fac1b23d602822a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "最近昔の作品のリメイク多くて嬉しいねえ",
+          "traduccion_es": "Qué alegría que últimamente saquen tantos remakes de clásicos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ですね",
+          "traduccion_es": "Sí que sí.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あ",
+          "traduccion_es": "Ah.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "頼んで持ってきてもらうか…",
+          "traduccion_es": "Le pediré que me la traiga...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "のあせんぱ…",
+          "traduccion_es": "Noa-senpa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "のあ先輩んちにトウィッチ忘れた……",
+          "traduccion_es": "Olvidé mi Twiitch\nen casa de\nNoa-senpai...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

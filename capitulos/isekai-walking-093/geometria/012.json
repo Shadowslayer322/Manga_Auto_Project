@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "012.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "e1f98e70c9b31fb6ed8d2ae295e7e5b5d741aae0de6c13a396d97f7a2187f84a",
+      "zonas": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WELCOME BACK...",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            732,
+            379,
+            912,
+            760
+          ],
+          "poligono_globo": [
+            [
+              838,
+              379
+            ],
+            [
+              802,
+              382
+            ],
+            [
+              774,
+              409
+            ],
+            [
+              742,
+              479
+            ],
+            [
+              733,
+              515
+            ],
+            [
+              732,
+              663
+            ],
+            [
+              745,
+              708
+            ],
+            [
+              771,
+              759
+            ],
+            [
+              871,
+              759
+            ],
+            [
+              902,
+              660
+            ],
+            [
+              911,
+              544
+            ],
+            [
+              901,
+              462
+            ],
+            [
+              873,
+              404
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...MISS LAYLA!",
+          "rol_revisado": "emocion",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            657,
+            762,
+            896,
+            1258
+          ],
+          "poligono_globo": [
+            [
+              870,
+              762
+            ],
+            [
+              770,
+              762
+            ],
+            [
+              721,
+              832
+            ],
+            [
+              688,
+              923
+            ],
+            [
+              675,
+              1036
+            ],
+            [
+              680,
+              1109
+            ],
+            [
+              657,
+              1117
+            ],
+            [
+              684,
+              1140
+            ],
+            [
+              696,
+              1189
+            ],
+            [
+              714,
+              1222
+            ],
+            [
+              764,
+              1257
+            ],
+            [
+              792,
+              1257
+            ],
+            [
+              825,
+              1229
+            ],
+            [
+              858,
+              1176
+            ],
+            [
+              886,
+              1096
+            ],
+            [
+              895,
+              1020
+            ],
+            [
+              894,
+              923
+            ],
+            [
+              879,
+              854
+            ],
+            [
+              845,
+              795
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01"
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

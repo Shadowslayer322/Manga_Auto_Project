@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "169.jpg",
+      "raw_sha256": "afe1f2fcc000c856fca6c9784f623f16bc3e5729734424d5f8aac8087f686994",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "6代目斬人総長…",
+          "traduccion_es": "El líder de la sexta generación de Kirihito…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "弦巻良樹が原因だ…",
+          "traduccion_es": "Todo se debe a Yoshiki Tsurumaki…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "一体どういう事よ?",
+          "traduccion_es": "¿A qué te refieres?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "アイツは皆川状介を殺ったのは弦巻良樹だと確信している…",
+          "traduccion_es": "Está convencido de que Yoshiki Tsurumaki mató a Josuke Minagawa…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "その一番の理由は",
+          "traduccion_es": "Y la razón principal es...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

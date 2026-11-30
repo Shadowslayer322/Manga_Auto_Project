@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "9d1af721e0569845c58042bd6ea616653b16352bf43ad6394f8e19dc5bba8589",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "せやから誤解されたり",
+          "traduccion_es": "Por eso la malinterpretan muy fácil...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "引かれて嫌われたりすんのよな",
+          "traduccion_es": "o se asustan con ella y terminan odiándola.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いつもそうやねん",
+          "traduccion_es": "Siempre le pasa lo mismo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あ…",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "けど",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あんたはそれでええんや",
+          "traduccion_es": "tú pareces estar bien con eso.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "のあ子は…変やけど",
+          "traduccion_es": "Noako... es rara, sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "そこが魅力というか",
+          "traduccion_es": "pero justo eso es su encanto.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_3",
+          "texto_original": "すごいものつくるし…",
+          "traduccion_es": "Hace obras increíbles...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "仕事も趣味も頑張っとるし",
+          "traduccion_es": "y se esfuerza tanto en su trabajo como en sus gustos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "だから…",
+          "traduccion_es": "Por eso...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

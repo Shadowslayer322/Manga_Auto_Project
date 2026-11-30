@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "7132ad4b841b08818e03e7eb95a1a4199b7c0d5d8350f9032cea9301c70a9160",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "ゴゴゴゴゴ… RUMBLE",
+          "pos": [
+            785,
+            355
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

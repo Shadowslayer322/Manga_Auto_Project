@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.png",
+      "raw_sha256": "26e57c4a4ada7e945f4faa999b7fec02b6eb7e34b46597d9987268b4e130c268",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            220,
+            90
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            665,
+            325
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            195,
+            410
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ふんっ HMPH",
+          "pos": [
+            290,
+            635
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            590,
+            650
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

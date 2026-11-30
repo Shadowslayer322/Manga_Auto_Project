@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "8e2ea55241e914e86f9abd1da9283ef7ac5db29a6991f77785f5eebea1cd2ca7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そうなりゃ血ダルマにして攫っちまえっからヨォーーーッ!!",
+          "traduccion_es": "¡Así que los bañaré en sangre y los secuestraré!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

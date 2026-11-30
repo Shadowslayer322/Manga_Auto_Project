@@ -1,0 +1,919 @@
+{
+  "001": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2307
+      },
+      {
+        "box": [
+          964,
+          1537,
+          1177,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2369
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          964,
+          1537,
+          1177,
+          1575
+        ]
+      }
+    ]
+  },
+  "002": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2192
+      },
+      {
+        "box": [
+          965,
+          1538,
+          1176,
+          1574
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2083
+      }
+    ],
+    "header": null,
+    "folios": [
+      [
+        1033,
+        1491,
+        1095,
+        1518
+      ]
+    ],
+    "margenes_blancos_sugeridos": [
+      [
+        1033,
+        1491,
+        1095,
+        1518
+      ],
+      [
+        965,
+        1538,
+        1176,
+        1574
+      ]
+    ],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ]
+      }
+    ]
+  },
+  "003": {
+    "reds": [
+      {
+        "box": [
+          30,
+          21,
+          237,
+          67
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2668
+      },
+      {
+        "box": [
+          965,
+          1538,
+          1176,
+          1574
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2082
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [
+      [
+        965,
+        1538,
+        1176,
+        1574
+      ]
+    ],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          30,
+          21,
+          237,
+          67
+        ]
+      }
+    ]
+  },
+  "004": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2141
+      },
+      {
+        "box": [
+          965,
+          1538,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2099
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          965,
+          1538,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "005": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2206
+      },
+      {
+        "box": [
+          965,
+          1538,
+          1176,
+          1574
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2082
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [
+      [
+        965,
+        1538,
+        1176,
+        1574
+      ]
+    ],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ]
+      }
+    ]
+  },
+  "006": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          237,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2221
+      },
+      {
+        "box": [
+          964,
+          1537,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2224
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          237,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          964,
+          1537,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "007": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2117
+      },
+      {
+        "box": [
+          965,
+          1538,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2138
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [
+      [
+        31,
+        21,
+        236,
+        66
+      ]
+    ],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          965,
+          1538,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "008": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          237,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2426
+      },
+      {
+        "box": [
+          965,
+          1538,
+          1176,
+          1574
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2082
+      }
+    ],
+    "header": null,
+    "folios": [
+      [
+        1033,
+        1491,
+        1096,
+        1518
+      ]
+    ],
+    "margenes_blancos_sugeridos": [
+      [
+        1033,
+        1491,
+        1096,
+        1518
+      ],
+      [
+        965,
+        1538,
+        1176,
+        1574
+      ]
+    ],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          237,
+          66
+        ]
+      }
+    ]
+  },
+  "009": {
+    "reds": [
+      {
+        "box": [
+          30,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2426
+      },
+      {
+        "box": [
+          964,
+          1537,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2366
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          30,
+          21,
+          236,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          964,
+          1537,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "010": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          237,
+          67
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2389
+      },
+      {
+        "box": [
+          964,
+          1537,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2225
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          237,
+          67
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          964,
+          1537,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "011": {
+    "reds": [
+      {
+        "box": [
+          30,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2235
+      },
+      {
+        "box": [
+          965,
+          1538,
+          1176,
+          1574
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2101
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          30,
+          21,
+          236,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          965,
+          1538,
+          1176,
+          1574
+        ]
+      }
+    ]
+  },
+  "012": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2141
+      },
+      {
+        "box": [
+          964,
+          1537,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2468
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          964,
+          1537,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "013": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2117
+      },
+      {
+        "box": [
+          965,
+          1538,
+          1176,
+          1574
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2082
+      }
+    ],
+    "header": [
+      103,
+      76,
+      496,
+      126
+    ],
+    "folios": [],
+    "margenes_blancos_sugeridos": [
+      [
+        103,
+        76,
+        496,
+        126
+      ],
+      [
+        31,
+        21,
+        236,
+        66
+      ],
+      [
+        965,
+        1538,
+        1176,
+        1574
+      ]
+    ],
+    "solo_limpieza_watermarks": []
+  },
+  "014": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2117
+      },
+      {
+        "box": [
+          964,
+          1538,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2107
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [
+      [
+        31,
+        21,
+        236,
+        66
+      ]
+    ],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          964,
+          1538,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "015": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2276
+      },
+      {
+        "box": [
+          964,
+          1538,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2153
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          964,
+          1538,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "016": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          237,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2403
+      },
+      {
+        "box": [
+          965,
+          1537,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2251
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          237,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          965,
+          1537,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "017": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          236,
+          66
+        ],
+        "en_margen_blanco": true,
+        "red_px": 2117
+      },
+      {
+        "box": [
+          965,
+          1537,
+          1176,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2128
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [
+      [
+        31,
+        21,
+        236,
+        66
+      ]
+    ],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          965,
+          1537,
+          1176,
+          1575
+        ]
+      }
+    ]
+  },
+  "018": {
+    "reds": [
+      {
+        "box": [
+          31,
+          21,
+          237,
+          66
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2399
+      },
+      {
+        "box": [
+          964,
+          1537,
+          1177,
+          1575
+        ],
+        "en_margen_blanco": false,
+        "red_px": 2220
+      }
+    ],
+    "header": null,
+    "folios": [],
+    "margenes_blancos_sugeridos": [],
+    "solo_limpieza_watermarks": [
+      {
+        "id": "limp_watermark_01",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          31,
+          21,
+          237,
+          66
+        ]
+      },
+      {
+        "id": "limp_watermark_02",
+        "role": "aviso_revista",
+        "estilo": "polygon_generativa",
+        "box": [
+          964,
+          1537,
+          1177,
+          1575
+        ]
+      }
+    ]
+  }
+}

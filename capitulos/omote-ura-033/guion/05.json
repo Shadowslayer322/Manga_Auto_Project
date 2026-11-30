@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "05.jpg",
+      "raw_sha256": "87bd8ccb4b8e9cf7e4d30196dbabd859721ce402903e60fc854fbff747aec7fd",
+      "bloques": [
+        {
+          "id": "p05_01",
+          "texto_original": "表裏一体の存在なんだ!!!",
+          "traduccion_es": "¡Dos caras de la misma moneda!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

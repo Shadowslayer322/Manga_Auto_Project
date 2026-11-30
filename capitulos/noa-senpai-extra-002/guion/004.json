@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "85fd34aad63e21e6633e129859b05964fbe8eff9597f269ca97e2967a6757928",
+      "bloques": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "そんなことはどうでもいいですよ",
+          "traduccion_es": "Eso es lo de menos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "さて どうしよっかな",
+          "traduccion_es": "Ahora bien, ¿qué hago con usted?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "殺すのは後処理が面倒ですし…",
+          "traduccion_es": "Matarla daría mucho trabajo para deshacerse del cuerpo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "うぅ…",
+          "traduccion_es": "Ugh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あっ そうだ",
+          "traduccion_es": "Ah, ya sé.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "えっ えっ？",
+          "traduccion_es": "¿Eh? ¿Eh?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "んえ!?",
+          "traduccion_es": "¡¿Neh?!",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "width": 1114,
+      "height": 1600,
+      "raw_sha256": "3ac23181d48ccd94a934d6a8d29f57e0ae8fac1cc6e10bd5a5a28faf89c3bf4b",
+      "zonas": [
+        {
+          "id": "texto_01",
+          "texto_original": "",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            57,
+            115,
+            113,
+            234
+          ],
+          "poligono_globo": [
+            [
+              57,
+              115
+            ],
+            [
+              57,
+              233
+            ],
+            [
+              112,
+              233
+            ],
+            [
+              112,
+              115
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1113,
+              0
+            ],
+            [
+              1113,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "fondo_texto_01"
+        },
+        {
+          "id": "texto_02",
+          "texto_original": "",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            54,
+            235,
+            118,
+            680
+          ],
+          "poligono_globo": [
+            [
+              58,
+              235
+            ],
+            [
+              57,
+              236
+            ],
+            [
+              55,
+              236
+            ],
+            [
+              55,
+              237
+            ],
+            [
+              54,
+              238
+            ],
+            [
+              54,
+              676
+            ],
+            [
+              55,
+              677
+            ],
+            [
+              55,
+              678
+            ],
+            [
+              57,
+              678
+            ],
+            [
+              58,
+              679
+            ],
+            [
+              113,
+              679
+            ],
+            [
+              114,
+              678
+            ],
+            [
+              116,
+              678
+            ],
+            [
+              116,
+              677
+            ],
+            [
+              117,
+              676
+            ],
+            [
+              117,
+              238
+            ],
+            [
+              116,
+              237
+            ],
+            [
+              116,
+              236
+            ],
+            [
+              114,
+              236
+            ],
+            [
+              113,
+              235
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1113,
+              0
+            ],
+            [
+              1113,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "fondo_texto_02"
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "064.jpg",
+      "raw_sha256": "dff9272bb8fff7ec9480eba4092e5b35b9c9a26bb9ad2b7a20cd92cbffaebb98",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "...て事は....",
+          "traduccion_es": "...Eso significa que...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "やっぱそれって...",
+          "traduccion_es": "Al final, eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そうだ...",
+          "traduccion_es": "Es cierto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "昨日起きた三塁の件でだ...",
+          "traduccion_es": "Sobre lo que pasó ayer en el Sanrui...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "すまねェ達也!!!",
+          "traduccion_es": "¡Perdóname, Tatsuya!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "無関係のオメェを斬人の抗争に巻き込んじまった!!",
+          "traduccion_es": "¡Te arrastré a la guerra de Kirihito sin que tuvieras nada que ver!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

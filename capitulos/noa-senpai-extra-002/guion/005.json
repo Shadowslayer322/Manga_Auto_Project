@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "cc7ff662ec572fac7af87bfd9f7644998b8de664d2d2e7e884d5b49b6d4f58fd",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "何これぇ",
+          "traduccion_es": "¿Qué es esto?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ほどいてよぉ！",
+          "traduccion_es": "¡Desátame ya!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "ここで朝の出社まで縛られておいて",
+          "traduccion_es": "Quédese amarrada aquí hasta la hora de entrada,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "皆に見られて社会的に死んでください",
+          "traduccion_es": "para que todos la vean y muera socialmente.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "これも貼っておきますね",
+          "traduccion_es": "También le pondré esto.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "私は自らを縛って興奮してる変態です♡",
+          "traduccion_es": "Soy una pervertida que se excita atándose sola ♡",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "やめて〜っ",
+          "traduccion_es": "¡Para~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "俺も遠隔で監視してますね 逃げても無駄ですよ",
+          "traduccion_es": "La estaré vigilando a distancia; es inútil escapar.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "じゃ",
+          "traduccion_es": "Me voy.",
+          "rol_fuente": "murmullo",
+          "pos": [
+            857.5,
+            621.56
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "鬼!!!",
+          "traduccion_es": "¡¡¡Demonio!!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "う…うう！",
+          "traduccion_es": "U... ¡Uu!",
+          "rol_fuente": "miedo",
+          "pos": [
+            620.42,
+            544.06
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "どうしよお…",
+          "traduccion_es": "¿Qué hago...?",
+          "rol_fuente": "miedo",
+          "pos": [
+            592.5,
+            680.62
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "全然ほどけない…！",
+          "traduccion_es": "¡No se desata para nada...!",
+          "rol_fuente": "miedo",
+          "pos": [
+            629.58,
+            872.81
+          ]
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "理火くん縛るの上手すぎるよぉ",
+          "traduccion_es": "Rihito-kun, eres demasiado bueno atando...",
+          "rol_fuente": "miedo",
+          "pos": [
+            161.67,
+            571.25
+          ]
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "擦れてやだぁ……",
+          "traduccion_es": "Qué incómodo el roce...",
+          "rol_fuente": "miedo",
+          "pos": [
+            112.08,
+            736.25
+          ]
+        }
+      ]
+    }
+  ]
+}

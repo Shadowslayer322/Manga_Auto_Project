@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "raw_sha256": "aedb6c98f0c92fbd044a15ba30237f746ad7c2f699c582e95f20bfb1558e4d6d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HURRY UP, THALIA, RUI-RUI! LET'S GET GOING!",
+          "traduccion_es": "¡Apúrense, Thalia, Rui-Rui! ¡Vámonos ya!",
+          "rol_fuente": "emocion",
+          "pos": [
+            775,
+            251
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HURRY UP, THALIA, RUI-RUI! LET'S GET GOING!",
+          "pos": [
+            775,
+            251
+          ]
+        },
+        {
+          "texto_original": "ふふふふふふ HEE HEE HEE HEE HEE HEE",
+          "pos": [
+            375,
+            100
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドスドス!!! STOMP STOMP",
+          "pos": [
+            185,
+            810
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

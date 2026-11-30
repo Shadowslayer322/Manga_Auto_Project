@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "58153ee298ab2f2b47212c832e5857cfac8d3c4f5a4b06335428a337fd4ae8a1",
+      "bloques": [
+        {
+          "id": "ficha_nombre",
+          "texto_original": "早乙女望愛",
+          "traduccion_es": "Noa Saotome",
+          "rol_fuente": "impreso",
+          "pos": [
+            780.42,
+            464.06
+          ]
+        },
+        {
+          "id": "ficha_01",
+          "texto_original": "年齢 27歳",
+          "traduccion_es": "Edad: 27 años",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            577.19
+          ]
+        },
+        {
+          "id": "ficha_02",
+          "texto_original": "誕生日 11月9日 さそり座",
+          "traduccion_es": "Cumpleaños: 9 de noviembre (Escorpio)",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            599.06
+          ]
+        },
+        {
+          "id": "ficha_03",
+          "texto_original": "血液型 B型",
+          "traduccion_es": "Grupo sanguíneo: B",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            621.88
+          ]
+        },
+        {
+          "id": "ficha_04",
+          "texto_original": "MBTI ENFP",
+          "traduccion_es": "MBTI: ENFP",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            643.75
+          ]
+        },
+        {
+          "id": "ficha_05",
+          "texto_original": "身長 155cm（厚底5cm込み）",
+          "traduccion_es": "Altura: 155 cm (con 5 cm de plataforma)",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            666.25
+          ]
+        },
+        {
+          "id": "ficha_06",
+          "texto_original": "体重 ひみつ",
+          "traduccion_es": "Peso: secreto",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            688.12
+          ]
+        },
+        {
+          "id": "ficha_07",
+          "texto_original": "骨格 骨格ストレート",
+          "traduccion_es": "Complexión: recta",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            710.0
+          ]
+        },
+        {
+          "id": "ficha_08",
+          "texto_original": "パーソナルカラー ブルベ夏",
+          "traduccion_es": "Paleta personal: verano frío",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            731.88
+          ]
+        },
+        {
+          "id": "ficha_09",
+          "texto_original": "家族構成 パパ、ママ",
+          "traduccion_es": "Familia: mamá y papá",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            754.06
+          ]
+        },
+        {
+          "id": "ficha_10",
+          "texto_original": "出身地 埼玉",
+          "traduccion_es": "Origen: Saitama",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            776.25
+          ]
+        },
+        {
+          "id": "ficha_11",
+          "texto_original": "好きなゲーム FF8、ディシディアFF、キングダムハーツ チェインオブメモリーズ",
+          "traduccion_es": "Juegos favoritos: FF VIII, Dissidia FF y Kingdom Hearts: Chain of Memories",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            819.38
+          ]
+        },
+        {
+          "id": "ficha_12",
+          "texto_original": "好きな食べ物 パフェ、ストゼロ、サーロイン",
+          "traduccion_es": "Favoritos: parfait, Strong Zero y solomillo",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            885.62
+          ]
+        },
+        {
+          "id": "ficha_13",
+          "texto_original": "職業 アートディレクター",
+          "traduccion_es": "Profesión: directora de arte",
+          "rol_fuente": "impreso",
+          "pos": [
+            752.5,
+            930.0
+          ]
+        }
+      ]
+    }
+  ]
+}

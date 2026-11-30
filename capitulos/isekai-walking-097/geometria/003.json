@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "ad0845685cd710f344fb65696532b0726c6db46152d4d68dbcae9d9a4afb8200",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVEN THOUGH THEY'RE AFRAID...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            675,
+            50,
+            863,
+            226
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 4
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...LIFE GOES ON, HERE IN THE VILLAGE. THEY'RE ALL DOING THEIR BEST TO REBUILD.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            38,
+            48,
+            296,
+            341
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 4
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "Engineering",
+          "rol_revisado": "pantalla",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            210,
+            770,
+            401,
+            826
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Spend 2 Skill Points to learn this skill?",
+          "rol_revisado": "pantalla",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            185,
+            840,
+            421,
+            966
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "Yes   No",
+          "rol_revisado": "pantalla",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            220,
+            975,
+            381,
+            1031
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "Current Skill Points: 2",
+          "rol_revisado": "pantalla",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            185,
+            1045,
+            421,
+            1126
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "AND SKILL POINTS ARE GETTING PRETTY PRECIOUS TO ME.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            330,
+            740,
+            476,
+            886
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "THIS WOULD TAKE THE LAST TWO I HAVE.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            110,
+            745,
+            226,
+            876
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rotulo_09",
+          "texto_original": "Learnable Skills:",
+          "rol_revisado": "pantalla",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            580,
+            750,
+            861,
+            811
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_10",
+          "texto_original": "Strategy, Negotiation, Ora Engineering, Seamanship, Body Manipulation, Trick S Improved Riding, Iaijutsu, F Staff Fighting, Archery, Ill Block Perception, Scrying",
+          "rol_revisado": "pantalla",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            525,
+            830,
+            861,
+            1041
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_11",
+          "texto_original": "IF I'M BEING REALISTIC...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            740,
+            1060,
+            891,
+            1136
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3
+        },
+        {
+          "id": "rotulo_12",
+          "texto_original": "...THIS SKILL ISN'T HELPFUL FOR A WANDERER LIKE ME.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            500,
+            1145,
+            656,
+            1291
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "trazo_px": 0
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

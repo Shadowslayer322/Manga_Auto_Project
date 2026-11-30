@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "2a336ee6c5e065f4f2da0f69de01fc264e12e3a98b4875f992b26c3424873b80",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんはあたしよりゲームのが大事なんだ!?",
+          "traduccion_es": "¡¿Para ti los videojuegos son más importantes que yo, Rihito-kun?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "でも のあ先輩にもちゃんと付き合…",
+          "traduccion_es": "Pero también paso tiempo con usted, Noa-senpai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "まあゲーム会社勤務なんで…",
+          "traduccion_es": "Bueno, trabajo en una empresa de videojuegos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あたしなんかよりゲームで遊ぶ方が楽しいんだっ!?",
+          "traduccion_es": "¡¿Te diviertes más jugando videojuegos que estando conmigo?!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

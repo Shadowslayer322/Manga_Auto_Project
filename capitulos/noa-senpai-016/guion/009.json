@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "31ed2e3c1c4c1264647ff7f7a3e649719cfe9fd7cc440b33c3f927263581225a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "でもこのままだと俺のトウィッチが帰ってこない… マリ男RPGのリメイクができない…",
+          "traduccion_es": "Pero así no recuperaré mi Twiitch... ¡No podré jugar al remake de Marío RPG!",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "翌日",
+          "traduccion_es": "Al día siguiente",
+          "rol_fuente": "narrador"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "853ed890b8f455675932063739b3047272f9241986f2c59803b0401a5154b33a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ウチにもそんな感じやもん〜",
+          "traduccion_es": "Conmigo siempre es igual~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "例えば…",
+          "traduccion_es": "Por ejemplo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "ちょっと喋っただけで",
+          "traduccion_es": "con solo platicar un poco,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "返事遅いだけで病んだり",
+          "traduccion_es": "si no le respondía rápido se ponía mal,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_3",
+          "texto_original": "知らん漫画にハマっただけで泣いたり…",
+          "traduccion_es": "y si me enganchaba con otro manga que ella no conocía, hasta lloraba...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "のあ先輩…ヤバすぎでは…",
+          "traduccion_es": "Noa-senpai... sí que se pasa...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ネッ友のウチですらこれなんやから",
+          "traduccion_es": "Y si conmigo, que soy su ciberamiga, es así...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "職場で会う大塚のが大変ちゃうん？",
+          "traduccion_es": "ha de ser peor para ti que la ves en el trabajo, ¿no, Otsuka?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "まあ…そうですね…",
+          "traduccion_es": "Bueno... digamos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "たしかに…",
+          "traduccion_es": "Sí, es cierto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "なのになんで",
+          "traduccion_es": "Y aun así...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "あいつと付き合い続けんの？",
+          "traduccion_es": "¿por qué sigues saliendo con ella?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

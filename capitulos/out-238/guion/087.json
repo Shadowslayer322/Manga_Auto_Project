@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "087.jpg",
+      "raw_sha256": "1cc6a7133f4d00022bda171e5b606233469fc560bc8b7edf21cbf7ec2fa31182",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "当然俺も.......",
+          "traduccion_es": "Por supuesto, yo también...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "付き合わせてもらうからよ......",
+          "traduccion_es": "...me acompañarán.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "166.jpg",
+      "raw_sha256": "97380dfb86194cfcadf6a823033f028623e6e5521e1a606584ccf036bc85417b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "俺が..",
+          "traduccion_es": "Yo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "表側の人間...",
+          "traduccion_es": "La gente de afuera...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "爆羅漢との抗争後まだ俺が入院していた時......",
+          "traduccion_es": "Cuando todavía estaba hospitalizado después de la guerra con Bakurahan...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "実は俺とあっちゃんはオメェの事について色々と話をしていたんだ...",
+          "traduccion_es": "La verdad es que Acchan y yo hablábamos mucho sobre ti...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

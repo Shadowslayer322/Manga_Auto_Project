@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "e169893c23aeda00e19d9d28efa2d11af2598680ab67fc16450ea709bcbffdab",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HA!!",
+          "traduccion_es": "¡Jaa!!",
+          "rol_fuente": "emocion",
+          "pos": [
+            661,
+            257
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WHY DO I FEEL LIKE THIS?",
+          "traduccion_es": "¿Por qué me siento así?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            836,
+            571
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I DON'T LIKE IT...",
+          "traduccion_es": "No me gusta...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            123,
+            644
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "I KNOW BUILDING THE WALL IS IMPORTANT.",
+          "traduccion_es": "Sé que construir la muralla es importante.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            809,
+            144
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I REALLY DO.",
+          "traduccion_es": "De verdad lo sé.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            133,
+            144
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "I KNOW BUILDING THE WALL IS IMPORTANT.",
+          "pos": [
+            809,
+            144
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I REALLY DO.",
+          "pos": [
+            133,
+            144
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HA!!",
+          "pos": [
+            661,
+            257
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WHY DO I FEEL LIKE THIS?",
+          "pos": [
+            836,
+            571
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I DON'T LIKE IT...",
+          "pos": [
+            123,
+            644
+          ]
+        }
+      ]
+    }
+  ]
+}

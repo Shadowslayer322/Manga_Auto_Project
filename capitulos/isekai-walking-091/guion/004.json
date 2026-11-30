@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "raw_sha256": "e632b0f48caf503cdfacc13d4c9f5e31349eceeeabf8029fb5450dce1f34a34c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WE'VE ALL BEEN PATCHED UP THANKS TO YOU.",
+          "traduccion_es": "Ya nos curaron a todas gracias a ustedes.",
+          "rol_fuente": "normal",
+          "pos": [
+            771,
+            196
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE'LL BE FINE EVEN IF WE DON'T HURRY HOME.",
+          "traduccion_es": "Estaremos bien aunque no nos apuremos a volver.",
+          "rol_fuente": "normal",
+          "pos": [
+            175,
+            218
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "BUT YOU ADVENTURERS...",
+          "traduccion_es": "Pero ustedes, los aventureros...",
+          "rol_fuente": "normal",
+          "pos": [
+            828,
+            425
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "YOU FOUGHT ALL THOSE ORCS AND CARRIED US ALL OUT OF THE CAVE.",
+          "traduccion_es": "Pelearon contra todos esos orcos y nos sacaron cargando de la cueva.",
+          "rol_fuente": "normal",
+          "pos": [
+            665,
+            425
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU MUST BE EXHAUSTED, INSIDE AND OUT.",
+          "traduccion_es": "Deben estar agotados por dentro y por fuera.",
+          "rol_fuente": "normal",
+          "pos": [
+            182,
+            425
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "PLEASE REST!",
+          "traduccion_es": "¡Por favor, descansen!",
+          "rol_fuente": "normal",
+          "pos": [
+            823,
+            671
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU NEED IT, ADVENTURERS!",
+          "traduccion_es": "¡Lo necesitan, aventureros!",
+          "rol_fuente": "normal",
+          "pos": [
+            140,
+            729
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WE'VE ALL BEEN PATCHED UP THANKS TO YOU.",
+          "pos": [
+            771,
+            196
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE'LL BE FINE EVEN IF WE DON'T HURRY HOME.",
+          "pos": [
+            175,
+            218
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "BUT YOU ADVENTURERS...",
+          "pos": [
+            828,
+            425
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "YOU FOUGHT ALL THOSE ORCS AND CARRIED US ALL OUT OF THE CAVE.",
+          "pos": [
+            665,
+            425
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU MUST BE EXHAUSTED, INSIDE AND OUT.",
+          "pos": [
+            182,
+            425
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "PLEASE REST!",
+          "pos": [
+            823,
+            671
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU NEED IT, ADVENTURERS!",
+          "pos": [
+            140,
+            729
+          ]
+        }
+      ]
+    }
+  ]
+}

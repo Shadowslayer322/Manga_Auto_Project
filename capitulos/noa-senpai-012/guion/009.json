@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "6f9e13adbaed6fa7dbcd0158eb923e7643087536b19362b040aabe60e3cb47a2",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "…年取るのって",
+          "traduccion_es": "...Qué pesado...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "やだなぁ…",
+          "traduccion_es": "esto de cumplir años...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "27になっても中身が全然釣り合わない… もっと大人にならなきゃなのに…",
+          "traduccion_es": "Aunque ya tenga 27, por dentro no estoy a la altura... y eso que ya debería ser más madura...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "えっ…な…なに…？",
+          "traduccion_es": "¿Eh...? ¿Q-Qué pasa...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "急に引かないでよぉ〜!?",
+          "traduccion_es": "¡¡No se decepcione así de repente!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "大人になろうと…",
+          "traduccion_es": "Conque quería ser más madura...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "思ってたのか…そっか…",
+          "traduccion_es": "Ya veo...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

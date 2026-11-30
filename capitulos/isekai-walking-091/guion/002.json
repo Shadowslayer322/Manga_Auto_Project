@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "2263c2ccd6a1a2d1f04b9dd1a7184169fba6cc1aa4bae9a5df455c9c9a2cebb3",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "うわ~~ん!!! WAAAHH",
+          "pos": [
+            562,
+            98
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

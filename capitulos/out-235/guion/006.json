@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "e3ea1c0aab4145892cf2dbb41e0e0eddca3bd4553d4b155fb406f0287cdae8ce",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "正直言って俺は最初この場に来た時……",
+          "traduccion_es": "Para ser sincero, cuando llegué aquí…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "お前の存在に気づいてなかったよ…",
+          "traduccion_es": "Ni me había dado cuenta de que estabas ahí…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "存在に気づいたのは俺がさっき威嚇射撃した後…",
+          "traduccion_es": "Solo te vi después de disparar para intimidarlos…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

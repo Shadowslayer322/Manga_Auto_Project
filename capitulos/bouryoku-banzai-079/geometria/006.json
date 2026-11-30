@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "width": 1127,
+      "height": 1600,
+      "raw_sha256": "a7298737b037c4e076ed633f8c7d0a2a2ac008119f9e50a407b89085d2ed95be",
+      "zonas": [
+        {
+          "id": "p006_r01",
+          "texto_original": "てめーは死ぬ",
+          "rol_revisado": "emocion",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            740,
+            100,
+            1046,
+            906
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              75,
+              0
+            ],
+            [
+              1126,
+              0
+            ],
+            [
+              1126,
+              1100
+            ],
+            [
+              75,
+              1100
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 5
+        },
+        {
+          "id": "p006_r02",
+          "texto_original": "落ち着け 冷静に考えろ",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            265,
+            1175,
+            406,
+            1511
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              75,
+              1135
+            ],
+            [
+              425,
+              1135
+            ],
+            [
+              425,
+              1599
+            ],
+            [
+              75,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "p006_r03",
+          "texto_original": "殺せー！",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            990,
+            1315,
+            1091,
+            1486
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              440,
+              1135
+            ],
+            [
+              1126,
+              1135
+            ],
+            [
+              1126,
+              1599
+            ],
+            [
+              440,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "negro",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "p006_r04",
+          "texto_original": "殺せー！",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            795,
+            1350,
+            896,
+            1506
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              440,
+              1135
+            ],
+            [
+              1126,
+              1135
+            ],
+            [
+              1126,
+              1599
+            ],
+            [
+              440,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "negro",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "p006_r05",
+          "texto_original": "殺せ！",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            442,
+            1425,
+            531,
+            1561
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              440,
+              1135
+            ],
+            [
+              1126,
+              1135
+            ],
+            [
+              1126,
+              1599
+            ],
+            [
+              440,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "negro",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "p006_sfx01",
+          "poligono": [
+            [
+              520,
+              1140
+            ],
+            [
+              1085,
+              1140
+            ],
+            [
+              1085,
+              1390
+            ],
+            [
+              520,
+              1390
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

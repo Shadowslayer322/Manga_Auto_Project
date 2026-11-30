@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "085.jpg",
+      "raw_sha256": "3f416f5afcb72155d51604f7e3740a85546d912cdfc72419699cf97fe89fec36",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "結果的に俺らのオメェを巻き込んじまったのには変わりねぇ...",
+          "traduccion_es": "Al final, no cambia el hecho de que los metimos en esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "本当に:・",
+          "traduccion_es": "De verdad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "すまない...",
+          "traduccion_es": "Lo siento...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

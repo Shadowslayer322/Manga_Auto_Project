@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.png",
+      "raw_sha256": "29d7d62f88c909a7d116f5380afba0e10aaf586eec16e65c2a767f4112d7eaa7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "traduccion_es": "La señorita Layla no está conmigo hoy.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            838,
+            168
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "NEITHER ARE THE OTHER MEMBERS OF BLOODY ROSE.",
+          "traduccion_es": "Tampoco están las demás integrantes de Rosa Sangrienta.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            240,
+            192
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVER SINCE I FIRST BECAME AN ADVENTURER...",
+          "traduccion_es": "Desde que me convertí en aventurera...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            892,
+            735
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...THEY'VE ALWAYS FOUGHT AT MY SIDE.",
+          "traduccion_es": "...siempre han peleado a mi lado.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            555,
+            862
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "CAN I REALLY...",
+          "traduccion_es": "¿De verdad podré...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            405,
+            713
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "...GET THROUGH THIS?",
+          "traduccion_es": "...superar esto?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            141,
+            716
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "pos": [
+            838,
+            168
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "NEITHER ARE THE OTHER MEMBERS OF BLOODY ROSE.",
+          "pos": [
+            240,
+            192
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVER SINCE I FIRST BECAME AN ADVENTURER...",
+          "pos": [
+            892,
+            735
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...THEY'VE ALWAYS FOUGHT AT MY SIDE.",
+          "pos": [
+            555,
+            862
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "CAN I REALLY...",
+          "pos": [
+            405,
+            713
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "...GET THROUGH THIS?",
+          "pos": [
+            141,
+            716
+          ]
+        }
+      ]
+    }
+  ]
+}

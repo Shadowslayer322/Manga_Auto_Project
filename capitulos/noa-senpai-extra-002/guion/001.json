@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "f6fd21565a196b0741a6295d008c34dcc6ae6cfd315a8f47e37200fbc54ae5e8",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "EXTRA.002 スパイ",
+          "traduccion_es": "Espía",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あたし 早乙女望愛！ 昼間はゲーム会社のデザイナー",
+          "traduccion_es": "¡Soy Noa Saotome! De día soy diseñadora en una empresa de videojuegos...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "でも夜は",
+          "traduccion_es": "Pero de noche...",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "極秘企業スパイなのです!!",
+          "traduccion_es": "¡una espía ultrasecreta!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

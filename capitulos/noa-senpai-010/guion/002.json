@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "cfd305a57f28e70e18ec63efde540773fefb71c2811547d0c8fdb95327dcbfe6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんもコンビニランチ〜？",
+          "traduccion_es": "¿Tú también compraste almuerzo del súper, Rihito-kun~?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "のあ先輩",
+          "traduccion_es": "Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あ〜！理人くんだ〜",
+          "traduccion_es": "¡Ah~! ¡Si es Rihito-kun~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "はい",
+          "traduccion_es": "Sí.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "今日 同期とププラすることになって…",
+          "traduccion_es": "Hoy quedé en jugar Pplatoon con los de mi generación...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "あー…",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "てか丁度よかった！夜ご飯行かない〜？",
+          "traduccion_es": "¡Justo a tiempo! ¿Vamos a cenar~?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ププラトゥーン 4対4のシューティングゲーム",
+          "traduccion_es": "Pplatoon: Un juego de disparos 4 contra 4.",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "俺たち同期の間でブーム中",
+          "traduccion_es": "Está de moda entre los de mi generación.",
+          "rol_fuente": "narrador"
+        }
+      ]
+    }
+  ]
+}

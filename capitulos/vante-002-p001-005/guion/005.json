@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "321c0e740c7a81586027ff806044192064416dba7127e775457f9f0bc733bcc1",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "大祭におきまして捧げ子の役を賜りました",
+          "traduccion_es": "Me han concedido el honor de ser el niño consagrado en la gran ceremonia.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ヴァンテと申します",
+          "traduccion_es": "Me llamo Vante.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "どうか栄誉ある捧げ子に祝福を！",
+          "traduccion_es": "¡Por favor, den su bendición al niño consagrado!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "この身は神の供物だから",
+          "traduccion_es": "Porque mi cuerpo es una ofrenda para los dioses.",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "どうしてお前が",
+          "traduccion_es": "¿Por qué precisamente tú…?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "『捧げ子』ってのはまさか…！",
+          "traduccion_es": "¿Y si «niño consagrado» significa que…?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "……ま",
+          "traduccion_es": "…ñor.",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

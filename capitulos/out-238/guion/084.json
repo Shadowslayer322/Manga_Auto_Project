@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "084.jpg",
+      "raw_sha256": "921f70184a3a5568fedb74964a2c7f3a15d99f1fd47bd9d87f31ed48211e9d91",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "武藤と沢村を俺の護衛に付けてた理由はわかった…",
+          "traduccion_es": "Ya sé por qué mandaste a Muto y a Sawamura a protegerme…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "だが疑問なのは ナゼ狂乱鬼が俺や三塁を狙ったのか…その理由だ",
+          "traduccion_es": "Lo que quiero saber es por qué los Kyoranki nos atacaron a mí y al Sanrui.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そもそも俺はこの抗争には一切関わらねぇって…楽崎海と約束したし あっちゃんにもそう言ってある…",
+          "traduccion_es": "Le prometí a Kai Rakuzaki que no me metería en esta guerra. También se lo dije a Acchan…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "俺を狙っても全く意味がねぇのに...ワケがわからねぇ...",
+          "traduccion_es": "No tiene sentido que me ataquen... No lo entiendo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "詳しい話は直接奴らに聞くしかねェ...",
+          "traduccion_es": "No me queda de otra que preguntarles directamente...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だが狂乱鬼らが達也達を狙った理由はどうあれ…もっと早く俺が大島に気づいていりゃ…",
+          "traduccion_es": "Sea cual sea el motivo de Kyoranki para atacarlos, si hubiera visto antes a Oshima…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "きっとこんな事にはなってなかったはずなんだ...",
+          "traduccion_es": "Seguramente no habría terminado así...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "94e4a23c3d19054f407cfd99d1f318de661d75929fe637a163e10be38f873f8e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "さ！ 食べよ食べよ〜",
+          "traduccion_es": "¡Vamos! ¡A comer, a comer~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "お…",
+          "traduccion_es": "Oh...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "おいひい〜…！",
+          "traduccion_es": "¡Está delifiofa~...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "コッテリしてて美味しい… 生地分厚い…",
+          "traduccion_es": "Qué rica y cargadita está... y qué masa tan gruesa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "いいですよね テリヤキ",
+          "traduccion_es": "Está buenísima la de teriyaki, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "あ〜 めちゃうれしい…",
+          "traduccion_es": "Ah~ qué feliz estoy...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "…あれ…",
+          "traduccion_es": "...Oye...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

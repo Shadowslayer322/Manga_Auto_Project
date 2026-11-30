@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "36826bb1c16f2cc6826ebca307e2e3d8bf0d37f19b9d413b81a590d0e8e67f82",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "えっ なんか",
+          "traduccion_es": "Eh, es que...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "……何照れてるんすか…",
+          "traduccion_es": "...¿Y ahora por qué se sonroja?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "えっ え？",
+          "traduccion_es": "¿Eh? ¿Eh?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "理人くんがそーゆーこと言うんだって",
+          "traduccion_es": "Que Rihito-kun diga algo así...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "ビックリしてぇ…",
+          "traduccion_es": "me tomó por sorpresa...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "アハ！",
+          "traduccion_es": "¡Ajá!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "アハハ!!",
+          "traduccion_es": "¡¡Ajajaja!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "言われてみればそうだよね〜！",
+          "traduccion_es": "¡Ahora que lo dices, es cierto~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "じゃ大丈夫かっ!!",
+          "traduccion_es": "¡¡Entonces todo bien!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_09_1",
+          "texto_original": "見えなくもないか〜…",
+          "traduccion_es": "Supongo que sí podríamos parecerlo~...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_09_2",
+          "texto_original": "ちょっと歳離れてるけどぉ〜…",
+          "traduccion_es": "Aunque nos llevemos unos añitos~...",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.png",
+      "raw_sha256": "3d95e917a0d65dee9acde4fce06f59ad9856006c7152d5fe5d6f9637a86519ac",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "LOCKE AND HIS PARTY TAGGED ALONG TO KEEP HIM UNDER WATCH...",
+          "traduccion_es": "Locke y su grupo los acompañaron para vigilarlo...",
+          "rol_fuente": "narrador",
+          "pos": [
+            320,
+            220
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...WHILE BLOODY ROSE, RITT'S COMPANY, AND HYLE STAYED IN THE VILLAGE WITH ME AND HIKARI.",
+          "traduccion_es": "...mientras que Rosa Sangrienta, la compañía de Ritt y Hyle se quedaron en la aldea conmigo y con Hikari.",
+          "rol_fuente": "narrador",
+          "pos": [
+            170,
+            320
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HENRIQUE AND THE CARAVAN PASSENGERS BOARDED THE WAGON TRAIN HEADING FOR LENT AND LEFT THE VILLAGE.",
+          "traduccion_es": "Henrique y los pasajeros de la caravana subieron al convoy rumbo a Lent y abandonaron la aldea.",
+          "rol_fuente": "narrador",
+          "pos": [
+            769,
+            242
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'LL REMEMBER THIS, CRETINS!",
+          "traduccion_es": "¡Me las van a pagar, cretinos!",
+          "rol_fuente": "emocion",
+          "pos": [
+            819,
+            658
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU WON'T GET AWAY WITH THIS!",
+          "traduccion_es": "¡No se saldrán con la suya!",
+          "rol_fuente": "emocion",
+          "pos": [
+            533,
+            680
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU'VE MADE AN ENEMY OF THE AURORA COMPANY, MARK MY WORDS!",
+          "traduccion_es": "¡Se ganaron a la Compañía Aurora como enemiga, recuérdenlo bien!",
+          "rol_fuente": "emocion",
+          "pos": [
+            164,
+            724
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HENRIQUE AND THE CARAVAN PASSENGERS BOARDED THE WAGON TRAIN HEADING FOR LENT AND LEFT THE VILLAGE.",
+          "pos": [
+            769,
+            242
+          ]
+        },
+        {
+          "id": "globo_01_1",
+          "texto_original": "LOCKE AND HIS PARTY TAGGED ALONG TO KEEP HIM UNDER WATCH...",
+          "pos": [
+            320,
+            220
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...WHILE BLOODY ROSE, RITT'S COMPANY, AND HYLE STAYED IN THE VILLAGE WITH ME AND HIKARI.",
+          "pos": [
+            170,
+            320
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'LL REMEMBER THIS, CRETINS!",
+          "pos": [
+            819,
+            658
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU WON'T GET AWAY WITH THIS!",
+          "pos": [
+            533,
+            680
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU'VE MADE AN ENEMY OF THE AURORA COMPANY, MARK MY WORDS!",
+          "pos": [
+            164,
+            724
+          ]
+        }
+      ]
+    }
+  ]
+}

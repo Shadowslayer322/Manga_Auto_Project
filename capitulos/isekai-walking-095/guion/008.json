@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.png",
+      "raw_sha256": "7721fa3ef7173af946d23ee77fb6e05172f677b5d3f46e524518e9ca5e07810e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S ALL RIGHT.",
+          "traduccion_es": "Está bien.",
+          "rol_fuente": "normal",
+          "pos": [
+            560,
+            149
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'M NOT GOING TO STEAL HIM FROM YOU.",
+          "traduccion_es": "No te lo voy a robar.",
+          "rol_fuente": "normal",
+          "pos": [
+            182,
+            213
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "NOT WORRIED AT ALL!",
+          "traduccion_es": "¡No estoy preocupada para nada!",
+          "rol_fuente": "normal",
+          "pos": [
+            195,
+            796
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "I—",
+          "traduccion_es": "N-",
+          "rol_fuente": "normal",
+          "pos": [
+            846,
+            701
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M NOT WORRIED!",
+          "traduccion_es": "¡No estoy preocupada!",
+          "rol_fuente": "normal",
+          "pos": [
+            812,
+            825
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S ALL RIGHT.",
+          "pos": [
+            560,
+            149
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'M NOT GOING TO STEAL HIM FROM YOU.",
+          "pos": [
+            182,
+            213
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "I—",
+          "pos": [
+            846,
+            701
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M NOT WORRIED!",
+          "pos": [
+            812,
+            825
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "NOT WORRIED AT ALL!",
+          "pos": [
+            195,
+            796
+          ]
+        },
+        {
+          "texto_original": "ふふっ HEE HEE",
+          "pos": [
+            695,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "カアアアア BLUUUSH",
+          "pos": [
+            775,
+            465
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

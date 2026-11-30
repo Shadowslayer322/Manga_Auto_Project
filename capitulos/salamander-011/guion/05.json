@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "05.jpg",
+      "raw_sha256": "fe7ea7ebd031f883fad2384364d2d775270d64fbd9dd5a45f3944486b33a04f0",
+      "bloques": [
+        {
+          "id": "rotulo_no",
+          "texto_original": "NO...",
+          "traduccion_es": "No…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "rotulo_love_lives",
+          "texto_original": "THIS IS NO TIME TO BE WATCHING OTHER PEOPLE'S LOVE LIVES...",
+          "traduccion_es": "No es momento para andar viendo la vida amorosa de otros…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "rotulo_saving_manda",
+          "texto_original": "HONESTLY, I'D RATHER BE OUT SAVING MANDA...",
+          "traduccion_es": "La verdad, preferiría estar allá afuera salvando a Manda…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "rotulo_what_doing",
+          "texto_original": "WHAT AM I EVEN DOING?",
+          "traduccion_es": "¿Qué rayos estoy haciendo?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THEY'VE BEEN POSTING VIDEOS SINCE BEFORE THEY STARTED DATING!",
+          "traduccion_es": "¡Llevan subiendo videos desde antes de empezar a salir!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ANYWAY, THEY MAKE YOUR HEART FLUTTER! THEY ARE SOOO CUTE!",
+          "traduccion_es": "¡En fin, te aceleran el corazón! ¡Son taaan lindos!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "MY HEART SERIOUSLY CAN'T TAKE IT!",
+          "traduccion_es": "¡Mi corazón ya no aguanta!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "RYUGA-KUN, YOU'VE GOTTA WATCH TOO!",
+          "traduccion_es": "¡Ryuga-kun, tú también tienes que verlos!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I'LL SEND YOU THE LINK!",
+          "traduccion_es": "¡Te paso el link!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "S-SURE...",
+          "traduccion_es": "C-claro…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_oshidori",
+          "texto_original": "OSHIDORI CHANNEL",
+          "traduccion_es": "CANAL OSHIDORI",
+          "rol_fuente": "cartel"
+        },
+        {
+          "id": "rotulo_how_we_met",
+          "texto_original": "HOW WE MET #1",
+          "traduccion_es": "CÓMO NOS CONOCIMOS #1",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "LET'S START!☆",
+          "traduccion_es": "¡Empecemos! ☆",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "HEY, WE KINDA LOOK LIKE WE'RE DATING, DON'T WE?",
+          "traduccion_es": "Oye, parecemos novios, ¿no crees?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_12_texto",
+          "texto_original": "...I'D LIKE THAT, THOUGH?",
+          "traduccion_es": "…¿Acaso me gustaría algo así?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

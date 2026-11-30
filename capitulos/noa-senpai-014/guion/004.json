@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "e38f34d86b54459cf09c7437224ee0efa49801cff6de385a9d3859719c868807",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "じゃ じゃ〜んっ",
+          "traduccion_es": "¡Ta-ta-chán~!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ピザパ で〜す!!",
+          "traduccion_es": "¡¡Es fiesta de pizza!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "子供っぽ…",
+          "traduccion_es": "Qué infantil...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "はわぁ… 夢に見た景色…!!",
+          "traduccion_es": "Hawaah... ¡Es una escena sacada de mis sueños...!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "良すぎ…！",
+          "traduccion_es": "¡Está genial...!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "これですか？",
+          "traduccion_es": "¿Esto era lo que querías?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

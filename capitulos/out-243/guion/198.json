@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "198.jpg",
+      "raw_sha256": "f1af1ec55a60983893289d7db30b4ea3a586e3e96657b74b4daea6fb34f16a82",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "沢村...そこにいる一人誰でもいい立たせろ...",
+          "traduccion_es": "Sawamura... haz que cualquiera de los que estén ahí se levante...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "え!!誰でもって誰で...!?",
+          "traduccion_es": "¡¿Eh?! ¡¿Cualquiera?! ¡¿Quién...?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そうだ誰でもいい...",
+          "traduccion_es": "Así es, cualquiera está bien...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "か...要くんこれって..",
+          "traduccion_es": "Ka... Kaname-kun, esto es...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "んーーーッ!!!",
+          "traduccion_es": "¡Nnggh...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "んーーーッ!!",
+          "traduccion_es": "¡Nnggh!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

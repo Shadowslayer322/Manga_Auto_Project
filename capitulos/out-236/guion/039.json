@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "039.jpg",
+      "raw_sha256": "59f58760faef9309a8215c17b986573c2ae3a686943c248eb43481a16ede56c4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "うっせェンだよ!!",
+          "traduccion_es": "¡Cállate la boca!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ったく小心者がヨォ!!",
+          "traduccion_es": "¡Rayos, qué cobarde eres!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "グッ...この...",
+          "traduccion_es": "Guh... maldito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そんなんだからボクシングでもダメだったんだよ!!",
+          "traduccion_es": "¡Por eso nunca pudiste en el boxeo!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "おぐっ!?",
+          "traduccion_es": "¡¿Qué?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ク......クソ野郎っ..",
+          "traduccion_es": "M... maldito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "こんなチビ秒で終わらしたらァアアアーーーッ!!",
+          "traduccion_es": "¡No me vas a ganar en un segundo, maldita sea!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

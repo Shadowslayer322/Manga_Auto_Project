@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "raw_sha256": "352dcb903c346613cef9b510903998c66443fbae0b6c88aa5b692d46eb707897",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "YOU MUSTN'T, KACEY! IT'S NOT PROPER!",
+          "traduccion_es": "¡No debes, Kacey! ¡Eso es de mala educación!",
+          "rol_fuente": "normal",
+          "pos": [
+            575,
+            174
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MISS LAYLA... I CAN'T HOLD BACK ANY LONGER...!",
+          "traduccion_es": "¡Señorita Layla... ya no aguanto más...!",
+          "rol_fuente": "normal",
+          "pos": [
+            870,
+            174
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WAIT UNTIL WE ALL GIVE THANKS TOGETHER!",
+          "traduccion_es": "¡Espera a que todas demos las gracias juntas!",
+          "rol_fuente": "normal",
+          "pos": [
+            190,
+            189
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "MISS LAYLA! YOUR OWN HAND IS REACHING, TOO!",
+          "traduccion_es": "¡Señorita Layla, su mano también se está acercando!",
+          "rol_fuente": "emocion",
+          "pos": [
+            173,
+            334
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HEE HEE...",
+          "traduccion_es": "Je, je...",
+          "rol_fuente": "normal",
+          "pos": [
+            808,
+            479
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ALL RIGHT, EVERYONE!",
+          "traduccion_es": "¡Muy bien, todos!",
+          "rol_fuente": "normal",
+          "pos": [
+            242,
+            495
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Thanks for...",
+          "traduccion_es": "¡Buen...",
+          "rol_fuente": "fuera_globo",
+          "pos": [
+            812,
+            718
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...the food!!",
+          "traduccion_es": "...provecho!!",
+          "rol_fuente": "fuera_globo",
+          "pos": [
+            240,
+            798
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MISS LAYLA... I CAN'T HOLD BACK ANY LONGER...!",
+          "pos": [
+            870,
+            174
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "YOU MUSTN'T, KACEY! IT'S NOT PROPER!",
+          "pos": [
+            575,
+            174
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WAIT UNTIL WE ALL GIVE THANKS TOGETHER!",
+          "pos": [
+            190,
+            189
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "MISS LAYLA! YOUR OWN HAND IS REACHING, TOO!",
+          "pos": [
+            173,
+            334
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HEE HEE...",
+          "pos": [
+            808,
+            479
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ALL RIGHT, EVERYONE!",
+          "pos": [
+            242,
+            495
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Thanks for...",
+          "pos": [
+            812,
+            718
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...the food!!",
+          "pos": [
+            240,
+            798
+          ]
+        },
+        {
+          "texto_original": "とろ… INCH",
+          "pos": [
+            776,
+            218
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ホカ ホカ STEAM STEAM",
+          "pos": [
+            844,
+            283
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

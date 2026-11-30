@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "width": 1200,
+      "height": 1600,
+      "raw_sha256": "a07db7f3670ffbe8f0abd4b724c7be109f2da828e8dd5908ce958e43f71e277c",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "ここまで読んでいただきありがとうございました！ アイドルの、ファンに名前がついてる文化が良いなと思いますので、のあ先輩の読者にも名前を付けたいと思います。のあパイペンです。以上、のあパイペンの皆様、今後ともよろしくお願い致します。作画スタッフ：増田さん、伊原園さん / 色々と手助けいただいた友人たち / 担当編集：李さん / デザイン：キスケさん(BALCOLONY.) / 取材協力：株式会社ディースリー・パブリッシャー様、株式会社サイバーコネクトツー様",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            550,
+            215,
+            1065,
+            1345
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "derecha"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "1月なのでセーターをきてもらいました",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            125,
+            1425,
+            420,
+            1510
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "izquierda"
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

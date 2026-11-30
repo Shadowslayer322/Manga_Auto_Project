@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "3ec623d2cd0a5332a013e57a8ced8aa5e04641a69c1bc1f21c33fe6e8ec87fc4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんとふたりじゃないとやだ",
+          "traduccion_es": "Si no es solo contigo, Rihito-kun, no quiero.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そっすか…",
+          "traduccion_es": "Ya veo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "その後 同期は別のゲームにはまり…",
+          "traduccion_es": "Después de eso, mis compañeros se viciaron con otro juego...",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "結局 俺とのあ先輩の2人ですることになった…",
+          "traduccion_es": "Y al final terminamos jugando solo Noa-senpai y yo...",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "今日もやろ！",
+          "traduccion_es": "¡Juguemos hoy también!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "またですか…",
+          "traduccion_es": "¿Otra vez...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

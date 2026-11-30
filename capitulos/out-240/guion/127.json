@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "127.jpg",
+      "raw_sha256": "37f6a11e4184474a4b74b366a3702dfd495a8699741b7007c823b2f567a8614a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "それは行き場のない若者や不良達の...",
+          "traduccion_es": "Es para los jóvenes sin rumbo y los delincuentes...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "以前はそのセーフティネットが基本的にヤクザ一択だった...",
+          "traduccion_es": "Antes, la yakuza era básicamente la única red de seguridad.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "セーフティネットとしての役割も同じだ",
+          "traduccion_es": "Cumplen el mismo rol como red de seguridad.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "半ゾレは目新しく世間からは聞こえるかもだがヤグになれないずっと昔から存在半端者くそう認識していて...されていた",
+          "traduccion_es": "Los \"han-gure\" pueden sonar nuevos para la gente, pero los \"hanzai-sha\" han existido desde hace mucho tiempo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だが今の時代木村の言う通り、半グレの方が修業や板に色々と都合が縛られたヤクザより...",
+          "traduccion_es": "Pero en la era actual, como dice Kimura, los \"han-gure\" son más convenientes que la",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "半グレ組織は仲間とツルんで不良やってりゃ修業期間無く誰でもなれるしルールもユルい...",
+          "traduccion_es": "En las bandas de delincuentes menores, cualquiera puede unirse y volverse un delincuente sin entrenamiento y con reglas laxas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "つまり不良のセーフティネットという役割もヤクザの専売特許ではなくなった",
+          "traduccion_es": "En otras palabras, el papel de \"red de seguridad\" para los delincuentes ya no es exclusividad de la yakuza.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

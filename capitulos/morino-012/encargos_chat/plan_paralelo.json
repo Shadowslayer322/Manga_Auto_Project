@@ -1,0 +1,85 @@
+{
+  "capitulo": "morino-012",
+  "serie": "morino",
+  "modelo_estilos": null,
+  "carpeta": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\morino-012",
+  "raw_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\morino-012\\raw",
+  "perfiles_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\morino-012\\perfiles",
+  "geometria_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\morino-012\\geometria",
+  "guion_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\morino-012\\guion",
+  "propuestas_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\morino-012\\encargos_chat\\propuestas",
+  "glosario_borrador": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\morino-012\\encargos_chat\\glosario_y_guion_base.json",
+  "total_paginas": 11,
+  "paginas_todas": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11"
+  ],
+  "pendientes_lienzos_geometria": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11"
+  ],
+  "pendientes_guion": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11"
+  ],
+  "pendientes_totales": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11"
+  ],
+  "lote_prioritario": [
+    "01",
+    "02"
+  ],
+  "lotes_paralelos": [
+    [
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    [
+      "09",
+      "10",
+      "11"
+    ]
+  ],
+  "recortes_1a1": 18
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "b4a82888b2493148dbcf9f2c51276762ba6592379741a9d819e660e30bf81ded",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "展開がもう全然読めなくて",
+          "traduccion_es": "¡Es imposible predecir qué va a pasar después!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "それがクセになるというか…",
+          "traduccion_es": "Y justo eso te engancha muchísimo...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ね！ 1巻の最後とかヤバすぎたよねっ！",
+          "traduccion_es": "¡¿Verdad?! ¡El final del primer tomo fue una locura!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あたし主人公リアコかも〜",
+          "traduccion_es": "Creo que me enamoré del protagonista~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "えっ マジすか",
+          "traduccion_es": "¿Eh? ¿En serio?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "やっぱ頼れそうな強い子しゅき…",
+          "traduccion_es": "Definitivamente me encantan los chicos fuertes y confiables...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "はぁ〜っ！ 理人くんのおすすめ全部おもしろいから",
+          "traduccion_es": "¡Aah~! ¡Todo lo que me recomiendas está buenísimo,",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "もっと沢山教えてほしい！",
+          "traduccion_es": "quiero que me recomiendes mucho más!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "いいですよ",
+          "traduccion_es": "Claro.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "それでまた語り合う会しよっ！",
+          "traduccion_es": "¡Y así hacemos otra reunión para charlar!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "はい",
+          "traduccion_es": "Sí.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

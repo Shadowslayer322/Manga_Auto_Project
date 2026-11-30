@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "5338be0f93fab7e22f129f35964a35718dcc6120f8e9bf40336b8f3fe3bc0e88",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "うわぁ…キレイなとこですね",
+          "traduccion_es": "Vaya... Qué lugar tan elegante.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "うん…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "装飾も豪華ですし…",
+          "traduccion_es": "Hasta la decoración es lujosa...",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "メニューもフランス語…",
+          "traduccion_es": "Y el menú está en francés...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "紅茶も種類が多くておしゃれな味がしそう…",
+          "traduccion_es": "También hay muchísimos tipos de té, seguro saben súper sofisticados...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "初めてです こういうとこ……",
+          "traduccion_es": "Es mi primera vez en un sitio así...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "なんかテンション低くないですか？",
+          "traduccion_es": "¿No está un poco apagada, senpai?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "………う…",
+          "traduccion_es": "...Uh...",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

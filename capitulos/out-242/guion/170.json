@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "170.jpg",
+      "raw_sha256": "bb0112c492250117822aff66b8f1cc713c657e30e1254a195a7b1291e7dca946",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "アイツ自身が昔川状介の死に際に本人から直接...",
+          "traduccion_es": "Que él mismo escuchó directamente de la boca de Shosuke Minagawa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "襲撃者は弦巻良樹だったと聞いたからなんだ...",
+          "traduccion_es": "En sus últimos momentos, que el atacante era Yoshiki Tsurumaki...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そして皆川状介は...",
+          "traduccion_es": "Y que Shosuke Minagawa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "こうも言っていたらしい...",
+          "traduccion_es": "Supuestamente dijo esto...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "140.jpg",
+      "raw_sha256": "78f67ccc492ff0437ac3d3f79dd79aee40cb707022f9f48d1a095552f196f6c6",
+      "bloques": [
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ど...どうなの良樹!?",
+          "traduccion_es": "¿Y... qué pasa, Yoshiki?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "海...",
+          "traduccion_es": "Umi...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "達也の言ってる事は......",
+          "traduccion_es": "Lo que dice Tatsuya es...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "本当だ...",
+          "traduccion_es": "Es verdad...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "162.jpg",
+      "raw_sha256": "e22de51894fceb73c61a4b7ba4e2cf7f040cacd57740ebe0899fbb60c7eee24d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オメェらが三塁を吹き飛ばしたのはわかってる...",
+          "traduccion_es": "Sé que ustedes fueron quienes volaron el Sanrui...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いい加減話せ誰の指示で何の為にあんな事やったんだ!?",
+          "traduccion_es": "¡Ya habla de una vez! ¿Quién te dio la orden y para qué hicieron eso!?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "へっ...へへ...だ..誰の指示でもねぇ.....",
+          "traduccion_es": "Je... je... No... no fue nadie...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "オ...俺らが勝手にやったんだ...",
+          "traduccion_es": "Lo... lo hicimos por nuestra cuenta...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "い...井口の野郎が...き..気に入らなくてヨォ..",
+          "traduccion_es": "Es que... ese maldito de Iguchi... no nos caía bien...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "くっ…!!",
+          "traduccion_es": "¡Tsk!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

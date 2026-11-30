@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "e6702e52838397acce7dd57f6cde4e2569ce0c471426741d5a0d618e68591c10",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WE HAVE SEVERAL VILLAGERS WHO ARE GOOD AT IDENTIFYING EDIBLE PLANTS. I'LL SEND THEM WITH YOU TO GUIDE YOU.",
+          "traduccion_es": "Tenemos varios aldeanos expertos en identificar plantas comestibles. Los enviaré con ustedes para guiarlos.",
+          "rol_fuente": "normal",
+          "pos": [
+            850,
+            185
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "THE HERBS AND PLANTS HERE KEEP WELL WHEN DRIED...",
+          "traduccion_es": "Las hierbas y plantas de aquí se conservan bien al secarlas...",
+          "rol_fuente": "normal",
+          "pos": [
+            705,
+            220
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...SO, SINCE YOU HAVE AN ITEM BAG, YOU'LL BE ABLE TO TAKE A LARGE AMOUNT WITH YOU.",
+          "traduccion_es": "...así que, como tienes una bolsa de objetos, podrás llevarte una gran cantidad.",
+          "rol_fuente": "normal",
+          "pos": [
+            338,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THANK YOU SO MUCH!",
+          "traduccion_es": "¡Muchas gracias!",
+          "rol_fuente": "normal",
+          "pos": [
+            175,
+            225
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "FORAGING FOR FOOD SOUNDS FUN!",
+          "traduccion_es": "¡Recolectar comida suena divertido!",
+          "rol_fuente": "normal",
+          "pos": [
+            855,
+            450
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HIKA-RI.",
+          "traduccion_es": "Hikari.",
+          "rol_fuente": "normal",
+          "pos": [
+            469,
+            412
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I WANT TO PUT UP THE WALLS RIGHT AWAY, OKAY?",
+          "traduccion_es": "Quiero levantar las murallas de inmediato, ¿sí?",
+          "rol_fuente": "normal",
+          "pos": [
+            435,
+            501
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "CAN YOU TAKE CIEL AND GO WITHOUT ME?",
+          "traduccion_es": "¿Puedes llevar a Ciel e ir sin mí?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            185,
+            445
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I'LL GATHER MORE THAN YOU, SORA!",
+          "traduccion_es": "¡Voy a juntar más que tú, Sora!",
+          "rol_fuente": "normal",
+          "pos": [
+            578,
+            541
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "AWW... YOU'RE NOT COMING?",
+          "traduccion_es": "Oh... ¿no vas a venir?",
+          "rol_fuente": "normal",
+          "pos": [
+            152,
+            592
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "WE'LL COME FORAGING WITH YOU!",
+          "traduccion_es": "¡Nosotras iremos a recolectar contigo!",
+          "rol_fuente": "normal",
+          "pos": [
+            838,
+            786
+          ]
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "IT'LL BE SAFER WITH US ALONG IF A MONSTER ATTACKS!",
+          "traduccion_es": "¡Será más seguro si vamos nosotras por si ataca algún monstruo!",
+          "rol_fuente": "normal",
+          "pos": [
+            228,
+            785
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WE HAVE SEVERAL VILLAGERS WHO ARE GOOD AT IDENTIFYING EDIBLE PLANTS. I'LL SEND THEM WITH YOU TO GUIDE YOU.",
+          "pos": [
+            850,
+            185
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "THE HERBS AND PLANTS HERE KEEP WELL WHEN DRIED...",
+          "pos": [
+            705,
+            220
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...SO, SINCE YOU HAVE AN ITEM BAG, YOU'LL BE ABLE TO TAKE A LARGE AMOUNT WITH YOU.",
+          "pos": [
+            338,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THANK YOU SO MUCH!",
+          "pos": [
+            175,
+            225
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "FORAGING FOR FOOD SOUNDS FUN!",
+          "pos": [
+            855,
+            450
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HIKARI.",
+          "pos": [
+            469,
+            412
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I WANT TO PUT UP THE WALLS RIGHT AWAY, OKAY?",
+          "pos": [
+            435,
+            501
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I'LL GATHER MORE THAN YOU, SORA!",
+          "pos": [
+            578,
+            541
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "CAN YOU TAKE CIEL AND GO WITHOUT ME?",
+          "pos": [
+            185,
+            445
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "AWW... YOU'RE NOT COMING?",
+          "pos": [
+            152,
+            592
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "WE'LL COME FORAGING WITH YOU!",
+          "pos": [
+            838,
+            786
+          ]
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "IT'LL BE SAFER WITH US ALONG IF A MONSTER ATTACKS!",
+          "pos": [
+            228,
+            785
+          ]
+        },
+        {
+          "texto_original": "ぶー HMPH",
+          "pos": [
+            215,
+            530
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

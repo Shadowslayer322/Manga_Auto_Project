@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "113.jpg",
+      "raw_sha256": "ed7fae913cbcd50a240b54cf956b5211c75c2d4df0b4a29a8f86c9b8d40ee80f",
+      "bloques": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "フン...忙し過ぎて...",
+          "traduccion_es": "Hmph... Estoy demasiado ocupado...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "俺の電話にも出れんか...",
+          "traduccion_es": "Ni siquiera puedes contestar mi llamada...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

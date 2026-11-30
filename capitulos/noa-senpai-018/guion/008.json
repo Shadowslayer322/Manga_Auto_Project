@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "ca7ca87fc38d5d89afe195ae5bbf068351d723cca622038ce4bc4d77d59f7eb0",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "あ〜 うれしい",
+          "traduccion_es": "Ah~ qué felicidad~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "理人くんと久々飲みっ",
+          "traduccion_es": "Al fin salimos a beber otra vez~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "一週間空けたくらいですけど",
+          "traduccion_es": "Solo pasó como una semana...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "一週間は長いよ!!",
+          "traduccion_es": "¡¡Una semana es muchísimo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ほら 独り暮らしだと 人と喋らないと病むじゃん？",
+          "traduccion_es": "Cuando vives sola, si no hablas con nadie te deprimes, ¿no?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "だからめっちゃつらかったよ〜！",
+          "traduccion_es": "¡Por eso la pasé fatal~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "昼とか軽く喋ってません？",
+          "traduccion_es": "¿No charla un poco al mediodía y así?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "2時間以上じゃないとやなのっ!!",
+          "traduccion_es": "¡¡Si no son más de dos horas no me sirve!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "会社の人達と…",
+          "traduccion_es": "Con la gente de la oficina...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "業務連絡じゃん それはっ!!",
+          "traduccion_es": "¡¡Eso son solo avisos de trabajo!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

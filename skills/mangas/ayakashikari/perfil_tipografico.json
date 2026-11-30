@@ -1,0 +1,139 @@
+{
+  "serie": "ayakashikari",
+  "titulo_es": "KANOKA: EL CAZADOR DE DEMONIOS",
+  "scan_referencia": "C:\\Users\\USER\\Desktop\\SCAN\\AYAKASHIKARI",
+  "logo_png": "C:\\Users\\USER\\Desktop\\SCAN\\AYAKASHIKARI\\titulo.png",
+  "resolucion_estandar": [2000, 2839],
+  "resolucion_doble": [4000, 2836],
+  "roles_fuentes": {
+    "normal": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Jaws Comic Pro JY.ttf",
+      "postscript": "LaffayetteComicPro",
+      "nombre_familia": "Laffayette Comic Pro",
+      "tamano_px_rango": [52, 60],
+      "interlineado_ratio": 1.08,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pensamiento": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Astro City Int Italic.ttf",
+      "postscript": "CCAstroCityIntItalic",
+      "nombre_familia": "CC Astro City Int Italic",
+      "tamano_px_rango": [46, 54],
+      "interlineado_ratio": 1.1,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px_sobre_trama": 6,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "fuera_globo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Astro City Int Bold Italic.ttf",
+      "postscript": "CCAstroCityInt-BoldItalic",
+      "nombre_familia": "CC Astro City Int Bold Italic",
+      "tamano_px_rango": [46, 58],
+      "interlineado_ratio": 1.1,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 6,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "grito": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Hot Potato.ttf",
+      "postscript": "HotPotatoRegular",
+      "nombre_familia": "Hot Potato",
+      "alternativa_panico_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Slaphappy.otf",
+      "alternativa_panico_postscript": "CCSlaphappy",
+      "tamano_px_rango": [68, 115],
+      "interlineado_ratio": 1.02,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "emocion": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\KGLETHERGOSOLID.ttf",
+      "postscript": "KGLETHERGOSOLID",
+      "nombre_familia": "KG LET HER GO SOLID",
+      "tamano_px_rango": [90, 135],
+      "interlineado_ratio": 1.0,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "miedo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\KomikaBoo.ttf",
+      "postscript": "KomikaBoo",
+      "nombre_familia": "Komika Boo",
+      "alternativa_demonio_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\BeelzebrushBlackBB_italic.otf",
+      "alternativa_demonio_postscript": "BeelzebrushBlackBB-Italic",
+      "fuente_visual_demonio_manual": "CCPrimalScreamIntRegular.ttf",
+      "tamano_px_rango": [38, 120],
+      "interlineado_ratio": 1.05,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "narrador": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Slaphappy.otf",
+      "postscript": "CCSlaphappy",
+      "alternativa_accion_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCTimSaleBrush Italic.ttf",
+      "alternativa_accion_postscript": "CCTimSaleBrush-Italic",
+      "alternativa_memoria_archivo": "C:\\Windows\\Fonts\\cambriab.ttf",
+      "alternativa_memoria_postscript": "Cambria-Bold",
+      "tamano_px_rango": [38, 80],
+      "interlineado_ratio": 1.08,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "impreso": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "nombre_familia": "Bebas Neue",
+      "tamano_px_rango": [44, 62],
+      "interlineado_ratio": 1.08,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "cartel": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [36, 60],
+      "interlineado_ratio": 1.05,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pantalla": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [38, 52],
+      "interlineado_ratio": 1.1,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "titulo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Agency FB Bold.TTF",
+      "postscript": "AgencyFB-Bold",
+      "alternativa_lore_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\go3v2.ttf",
+      "alternativa_lore_postscript": "GangofThree",
+      "tamano_px_rango": [85, 145],
+      "interlineado_ratio": 1.05,
+      "caso": "upper",
+      "relleno_rgb": [255, 255, 255],
+      "trazo_px": 7,
+      "trazo_rgb": [0, 0, 0]
+    },
+    "murmullo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\NeetsHand-Modificado.otf",
+      "postscript": "NeetsHandRegular",
+      "tamano_px_rango": [36, 44],
+      "interlineado_ratio": 1.1,
+      "caso": "mixed",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    }
+  }
+}

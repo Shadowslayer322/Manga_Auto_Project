@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "14.jpg",
+      "raw_sha256": "8b380183613f1605397d1362fc846380090db92865a8e6e3794ee96b55347926",
+      "bloques": [
+        {
+          "id": "globo_02_a",
+          "texto_original": "WAIT, WAIT, WAIT, WAIT!",
+          "traduccion_es": "¡ESPERA, ESPERA, ESPERA, ESPERA!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_b",
+          "texto_original": "WERE YOU EVEN LISTENING?!",
+          "traduccion_es": "¿¡SIQUIERA ESTABAS ESCUCHANDO?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_01_a",
+          "texto_original": "WE CAN'T GO THERE!",
+          "traduccion_es": "¡NO PODEMOS IR ALLÁ!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_01_b",
+          "texto_original": "I'M NOT GOING!",
+          "traduccion_es": "¡NO VOY A IR!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_a",
+          "texto_original": "RYUGA-KUN.",
+          "traduccion_es": "Ryuga-kun.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_b",
+          "texto_original": "SPLENDID WORK ON THE CHAT ABOUT LOVE WITH THE GALS.",
+          "traduccion_es": "Espléndido trabajo en esa charla de amor con las chicas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AND WELL... WHAT'S OUR OBJECTIVE?",
+          "traduccion_es": "Y bien… ¿cuál es nuestro objetivo?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "IT'S TO BUILD A SAFE HAVEN FOR MANDA-SAN.",
+          "traduccion_es": "Es construir un refugio seguro para Manda-san.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

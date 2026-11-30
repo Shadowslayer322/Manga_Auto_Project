@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "022ebbb0a4049915c88a6be4ab86aaebee7dcf49b2fa2a465cd7dc4f707970c7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ふぁ…",
+          "traduccion_es": "Buaa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "おっ 大塚ー おはよー",
+          "traduccion_es": "¡Oh, Otsuka! ¡Buenos días!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "豊武さん… おはようございます",
+          "traduccion_es": "Toyotake-san... Buenos días.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "ねえ昨日配信見た？",
+          "traduccion_es": "Oye, ¿viste el directo de ayer?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "マリ男RPGリメイク発売だって！",
+          "traduccion_es": "¡Dicen que van a sacar un remake de Marío RPG!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "えっ マジすか",
+          "traduccion_es": "¿Eh? ¿En serio?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "買わないと",
+          "traduccion_es": "Tengo que comprarlo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "トウィッチだよね",
+          "traduccion_es": "Sale en Twiitch, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "楽しみだなぁ〜",
+          "traduccion_es": "Qué emoción~",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

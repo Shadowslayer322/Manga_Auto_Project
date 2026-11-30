@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "07.jpg",
+      "raw_sha256": "344153e27c3e90ef25faceb03ac416ac72dddb6c1560acf31166f742fbd3a59a",
+      "bloques": [
+        {
+          "id": "globo_post_texto",
+          "texto_original": "POST",
+          "traduccion_es": "PUBLICACIÓN",
+          "rol_fuente": "pantalla"
+        },
+        {
+          "id": "globo_tweet_texto",
+          "texto_original": "FAN PILGRIMAGE!☆ EVEN RYUGA-KUN, THE TRANSFER STUDENT, IS TOTALLY HOOKED ON OSHIDORI CHANNEL. I'M DEAD LOL.",
+          "traduccion_es": "¡PEREGRINACIÓN DE FANS! ☆ HASTA RYUGA-KUN, EL ESTUDIANTE NUEVO, ESTÁ SÚPER ENGANCHADO AL CANAL OSHIDORI. ME MUERO JAJA.",
+          "rol_fuente": "pantalla"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "LET'S SIT WHERE THOSE TWO ATE IN SEASON 6 AND ORDER THE SAME THING!",
+          "traduccion_es": "¡Sentémonos donde ellos comieron en la temporada 6 y pidamos lo mismo!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YEAAH!☆",
+          "traduccion_es": "¡SÍII! ☆",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "433c169bb4ccdc6ea25bc78be6307931ec3ac2b404a994590440224536fb57f4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "…俺から声かけましょうか？ 立花さんが仲良くなりたがって…",
+          "traduccion_es": "...¿Quiere que hable yo con ella? Le digo que quieres acercarte...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いやいやいやいやいや… 大丈夫です大丈夫です大丈夫です",
+          "traduccion_es": "¡No, no, no, no, no! ¡Estoy bien, estoy bien, de verdad estoy bien!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なんでだよ…",
+          "traduccion_es": "¿Por qué...?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "別に… そこまでビビるほどの人じゃ…",
+          "traduccion_es": "Tampoco es como para tenerle tanto miedo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "緊張するので自分のタイミングで行かせてくださいッ",
+          "traduccion_es": "Me pongo nerviosa, ¡así que déjeme ir a mi propio ritmo!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "…そうですか…",
+          "traduccion_es": "...¿En serio...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "……なんですか大塚さん さっきから…",
+          "traduccion_es": "...¿Qué le pasa, Otsuka-san? Desde hace rato...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "はい？",
+          "traduccion_es": "¿Sí?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

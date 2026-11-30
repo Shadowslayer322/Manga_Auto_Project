@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "serie": "noa-senpai",
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "理人くん…",
+          "es": "Rihito-kun...",
+          "texto_box": [625, 102, 698, 280],
+          "panel": [76, 0, 767, 562]
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "ごはんを奢って差し上げます…",
+          "es": "Permíteme invitarte a comer...",
+          "texto_box": [86, 133, 262, 408],
+          "panel": [76, 0, 767, 562]
+        },
+        "globo_03": {
+          "rol": "normal",
+          "shape": "circular",
+          "panel": [479, 578, 698, 949],
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "orig": "えっ のあ先輩",
+              "es": "¿Eh? Noa-senpai..."
+            },
+            {
+              "id": "globo_03_2",
+              "orig": "なんすか急に",
+              "es": "¿y eso tan de repente?"
+            }
+          ]
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "shape": "circular",
+          "panel": [76, 578, 472, 1023],
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "えっと…",
+              "es": "Esto..."
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "この前色々話聞いてくれたからお礼したくて…",
+              "es": "Quería agradecerte por haberme escuchado el otro día..."
+            }
+          ]
+        },
+        "globo_05": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "あぁ",
+          "es": "Ah...",
+          "texto_box": [110, 829, 150, 894],
+          "panel": [76, 578, 472, 1023]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "fuera_globo",
+          "estilo": "generativa",
+          "box": [93, 703, 156, 723],
+          "orig": "※8話",
+          "es": "*Cap. 8",
+          "panel": [76, 578, 472, 1023],
+          "extra": {
+            "box_contenedor": [82, 690, 185, 734],
+            "relleno_rgb": [0, 0, 0],
+            "trazo_rgb": [255, 255, 255],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_top",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [26, 17, 146, 39]
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [110, 400, 335, 515]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [535, 360, 765, 480]
+        }
+      ],
+      "margenes_blancos": [
+        [0, 0, 73, 1023],
+        [701, 565, 767, 952],
+        [475, 952, 767, 1023]
+      ]
+    },
+    "002": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "別にいいですよ",
+          "es": "No hace falta, de verdad.",
+          "texto_box": [589, 78, 657, 201],
+          "panel": [343, 0, 691, 302]
+        },
+        "globo_02": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "飲むときいつも多めに出してもらってますし",
+          "es": "Siempre paga de más cuando salimos a tomar.",
+          "texto_box": [348, 91, 470, 258],
+          "panel": [343, 0, 691, 302]
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "いや 行こ？",
+          "es": "No, vamos, ¿sí?",
+          "texto_box": [252, 92, 315, 168],
+          "panel": [70, 81, 334, 302],
+          "extra": {
+            "box_contenedor": [244, 88, 326, 174]
+          }
+        },
+        "globo_04": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "でも",
+          "es": "Pero...",
+          "texto_box": [143, 126, 178, 181],
+          "panel": [70, 81, 334, 302]
+        },
+        "globo_05": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "行こ⁉",
+          "es": "¡Que vamos!",
+          "texto_box": [84, 206, 124, 288],
+          "panel": [70, 81, 334, 302]
+        },
+        "globo_06": {
+          "rol": "grito",
+          "shape": "explosivo",
+          "orig": "めっちゃおススメのとこなのっ!!",
+          "es": "¡¡Es un lugar que recomiendo un montón!!",
+          "texto_box": [502, 328, 669, 574],
+          "panel": [24, 319, 691, 690]
+        },
+        "globo_07": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "奢りたいというか行きたいんですよね？",
+          "es": "Más que invitarme, lo que quiere es ir, ¿verdad?",
+          "texto_box": [46, 481, 209, 642],
+          "panel": [24, 319, 691, 690]
+        },
+        "globo_08": {
+          "rol": "narrador",
+          "shape": "cuadrado",
+          "orig": "土曜日",
+          "es": "Sábado",
+          "texto_box": [587, 757, 628, 843],
+          "panel": [0, 707, 691, 1016]
+        }
+      },
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_bot",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [621, 985, 749, 1007]
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [218, 168, 264, 198]
+        }
+      ],
+      "margenes_blancos": [
+        [0, 0, 339, 78],
+        [0, 78, 67, 458],
+        [694, 0, 767, 983],
+        [694, 1009, 767, 1023],
+        [0, 1019, 694, 1023]
+      ]
+    }
+  }
+}

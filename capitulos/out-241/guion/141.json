@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "141.jpg",
+      "raw_sha256": "ece7ac0217344c79d16884d1ef4401212c10c741d94003d3fae4dad54cc8f9df",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "フッ",
+          "traduccion_es": "Je.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "サンパツカイ?",
+          "traduccion_es": "¿Sanpakukai?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

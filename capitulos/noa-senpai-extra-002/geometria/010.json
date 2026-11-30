@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "width": 1200,
+      "height": 1600,
+      "raw_sha256": "654ee03ca909264acd3b5045e73eb6cf688fd672da9b3ebfcd63b94a9a221fb9",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "のあ先輩が『ノコギリマン』の世界にいたら…という妄想から生まれた姿",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            905,
+            195,
+            1140,
+            365
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "ficha_nombre",
+          "texto_original": "雲母のあ子",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            113,
+            29,
+            941,
+            258
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 3,
+          "margen_revision_px": 2
+        },
+        {
+          "id": "ficha_edad",
+          "texto_original": "17歳",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            974,
+            33,
+            1154,
+            143
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 3,
+          "margen_revision_px": 2
+        },
+        {
+          "id": "ficha_pareja",
+          "texto_original": "お相手様 早海ハル",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            678,
+            369,
+            1002,
+            457
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0,
+          "margen_revision_px": 2
+        },
+        {
+          "id": "ficha_personalidad",
+          "texto_original": "性格 ハルくんが大好き。幼い頃、悪魔に襲われている所をハルくんに助けられた。そんな姿に感銘を受け、自分もデビルハンターとなる。寂しがり屋、泣き虫でメンタル弱い、好きな人には甘えがち、性格を変えたいと頑張ってる",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            602,
+            479,
+            1082,
+            785
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0,
+          "margen_revision_px": 2
+        },
+        {
+          "id": "ficha_apariencia",
+          "texto_original": "容姿 155cm（身長差27cm）、ピンク髪 ウルフカット、瞳の色 紫、ピアスあり、骨格ウェーブ 細身、ブルベ夏",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            639,
+            810,
+            1072,
+            1078
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0,
+          "margen_revision_px": 2
+        },
+        {
+          "id": "ficha_ropa",
+          "texto_original": "服装 地雷系、コケットスタイル",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            646,
+            1106,
+            1058,
+            1189
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0,
+          "margen_revision_px": 2
+        },
+        {
+          "id": "ficha_gustos",
+          "texto_original": "好きな物 ハルくん、甘いもの、かわいいもの",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            645,
+            1215,
+            1057,
+            1366
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0,
+          "margen_revision_px": 2
+        },
+        {
+          "id": "ficha_demonio",
+          "texto_original": "契約している悪魔 うさぎの悪魔",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            641,
+            1389,
+            1062,
+            1473
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0,
+          "margen_revision_px": 2
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

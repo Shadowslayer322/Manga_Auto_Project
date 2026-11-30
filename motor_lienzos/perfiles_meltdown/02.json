@@ -1,0 +1,578 @@
+{
+  "size": [
+    1448,
+    2100
+  ],
+  "balloons": [
+    {
+      "id": "cant",
+      "method": "seed",
+      "seed": [
+        1174,
+        185
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          1032,
+          66
+        ],
+        [
+          1304,
+          66
+        ],
+        [
+          1304,
+          448
+        ],
+        [
+          1032,
+          448
+        ]
+      ]
+    },
+    {
+      "id": "hey",
+      "method": "seed",
+      "seed": [
+        1199,
+        674
+      ],
+      "shape": "explosivo",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          943,
+          614
+        ],
+        [
+          1333,
+          614
+        ],
+        [
+          1333,
+          979
+        ],
+        [
+          943,
+          979
+        ]
+      ]
+    },
+    {
+      "id": "why",
+      "method": "seed",
+      "seed": [
+        771,
+        673
+      ],
+      "shape": "ondulado",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "type": "normal",
+      "limit": [
+        [
+          730,
+          651
+        ],
+        [
+          830,
+          651
+        ],
+        [
+          830,
+          797
+        ],
+        [
+          730,
+          797
+        ]
+      ]
+    },
+    {
+      "id": "wake",
+      "method": "seed",
+      "seed": [
+        401,
+        772
+      ],
+      "shape": "explosivo",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          146,
+          646
+        ],
+        [
+          595,
+          646
+        ],
+        [
+          595,
+          1126
+        ],
+        [
+          146,
+          1126
+        ]
+      ]
+    },
+    {
+      "id": "sorry",
+      "method": "seed",
+      "seed": [
+        339,
+        1506
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          140,
+          1409
+        ],
+        [
+          511,
+          1409
+        ],
+        [
+          511,
+          1885
+        ],
+        [
+          140,
+          1885
+        ]
+      ]
+    }
+  ],
+  "text": [
+    {
+      "id": "cant",
+      "method": "dark",
+      "polygon": [
+        [
+          1059,
+          221
+        ],
+        [
+          1280,
+          221
+        ],
+        [
+          1280,
+          271
+        ],
+        [
+          1059,
+          271
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "cant"
+    },
+    {
+      "id": "hey",
+      "method": "dark",
+      "polygon": [
+        [
+          1072,
+          703
+        ],
+        [
+          1274,
+          703
+        ],
+        [
+          1274,
+          839
+        ],
+        [
+          1072,
+          839
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "hey"
+    },
+    {
+      "id": "why",
+      "method": "dark",
+      "polygon": [
+        [
+          743,
+          684
+        ],
+        [
+          808,
+          684
+        ],
+        [
+          808,
+          765
+        ],
+        [
+          743,
+          765
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "why"
+    },
+    {
+      "id": "wake",
+      "method": "dark",
+      "polygon": [
+        [
+          240,
+          803
+        ],
+        [
+          487,
+          803
+        ],
+        [
+          487,
+          970
+        ],
+        [
+          240,
+          970
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "wake"
+    },
+    {
+      "id": "sorry",
+      "method": "dark",
+      "polygon": [
+        [
+          185,
+          1524
+        ],
+        [
+          470,
+          1524
+        ],
+        [
+          470,
+          1720
+        ],
+        [
+          185,
+          1720
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "sorry"
+    },
+    {
+      "id": "thud",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          717,
+          381
+        ],
+        [
+          819,
+          381
+        ],
+        [
+          819,
+          440
+        ],
+        [
+          717,
+          440
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 3,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            87
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            227,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 4,
+      "transition": 1,
+      "role": "sfx"
+    },
+    {
+      "id": "sfx1",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          499,
+          0
+        ],
+        [
+          824,
+          0
+        ],
+        [
+          824,
+          373
+        ],
+        [
+          499,
+          373
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 95,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            48
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            224,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 6,
+      "transition": 1,
+      "role": "sfx"
+    },
+    {
+      "id": "sfx2",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          726,
+          189
+        ],
+        [
+          937,
+          189
+        ],
+        [
+          937,
+          400
+        ],
+        [
+          726,
+          400
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 110,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            48
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            224,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 6,
+      "transition": 1,
+      "role": "sfx"
+    },
+    {
+      "id": "sfx3",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          932,
+          349
+        ],
+        [
+          1003,
+          341
+        ],
+        [
+          1029,
+          359
+        ],
+        [
+          1064,
+          388
+        ],
+        [
+          1003,
+          457
+        ],
+        [
+          978,
+          454
+        ],
+        [
+          940,
+          419
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 70,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            48
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            224,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 5,
+      "transition": 1,
+      "role": "sfx"
+    },
+    {
+      "id": "wah1",
+      "method": "dark",
+      "polygon": [
+        [
+          564,
+          1075
+        ],
+        [
+          635,
+          1075
+        ],
+        [
+          635,
+          1117
+        ],
+        [
+          564,
+          1117
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "panic1",
+      "method": "dark",
+      "polygon": [
+        [
+          677,
+          1009
+        ],
+        [
+          774,
+          1009
+        ],
+        [
+          774,
+          1161
+        ],
+        [
+          677,
+          1161
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "wah2",
+      "method": "dark",
+      "polygon": [
+        [
+          848,
+          1044
+        ],
+        [
+          917,
+          1044
+        ],
+        [
+          917,
+          1085
+        ],
+        [
+          848,
+          1085
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "panic2",
+      "method": "dark",
+      "polygon": [
+        [
+          980,
+          1002
+        ],
+        [
+          1067,
+          1002
+        ],
+        [
+          1067,
+          1137
+        ],
+        [
+          980,
+          1137
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "role": "sfx"
+    }
+  ]
+}

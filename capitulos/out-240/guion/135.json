@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "135.jpg",
+      "raw_sha256": "2a426d8aab8ad3f7cb36b4d05c0d032d682b7c2aa87d90888fd63f08d65b18b5",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ち...地位的欲求!?",
+          "traduccion_es": "¡¿Deseo de estatus?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "何故現在でも極道が日本の裏社会で",
+          "traduccion_es": "¿Por qué los yakuza siguen en el submundo de Japón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "階層最上位に君臨し続けられるのか?",
+          "traduccion_es": "...reynando en la cima de la jerarquía?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "それは我々警察等の法執行機関に見つかる事なく...",
+          "traduccion_es": "Es porque tienen métodos para matar y deshacerse de cuerpos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "人を殺し遺体を処理する方法とネットワークを確立しているからだ...",
+          "traduccion_es": "...y redes establecidas sin ser detectados por las autoridades como nosotros.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "その様な強力な暴力を有しているからこそ...",
+          "traduccion_es": "Precisamente porque poseen esa violencia tan poderosa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "極道は現在でもその他のアウトロー達に階層最上位に君臨し続けている...",
+          "traduccion_es": "Los yakuza siguen en la cima de la jerarquía sobre otros delincuentes...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_91_texto",
+          "texto_original": "極道",
+          "traduccion_es": "Yakuza",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_92_texto",
+          "texto_original": "半グレ・ギャング",
+          "traduccion_es": "Hangure y pandillas",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_71_texto",
+          "texto_original": "暴走族・愚連隊",
+          "traduccion_es": "Pandillas motorizadas y bandas callejeras",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_70_texto",
+          "texto_original": "中学・高校・ヤンキー・不良少年",
+          "traduccion_es": "Secundaria, preparatoria, pandilleros juveniles y jóvenes problemáticos",
+          "rol_fuente": "impreso"
+        }
+      ]
+    }
+  ]
+}

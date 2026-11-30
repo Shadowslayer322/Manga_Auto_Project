@@ -1,0 +1,172 @@
+{
+  "size": [
+    1127,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "p013_r01",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          210,
+          45
+        ],
+        [
+          355,
+          45
+        ],
+        [
+          355,
+          875
+        ],
+        [
+          220,
+          995
+        ],
+        [
+          165,
+          995
+        ],
+        [
+          165,
+          860
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "p013_c01",
+      "role": "folio",
+      "polygon": [
+        [
+          1025,
+          1005
+        ],
+        [
+          1048,
+          1005
+        ],
+        [
+          1048,
+          1032
+        ],
+        [
+          1025,
+          1032
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "p013_sfx01",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          420,
+          480
+        ],
+        [
+          1090,
+          480
+        ],
+        [
+          1090,
+          990
+        ],
+        [
+          420,
+          990
+        ]
+      ]
+    },
+    {
+      "id": "p013_sfx02",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          920,
+          1215
+        ],
+        [
+          1040,
+          1215
+        ],
+        [
+          1040,
+          1570
+        ],
+        [
+          920,
+          1570
+        ]
+      ]
+    }
+  ],
+  "margenes_blancos": [
+    [
+      [
+        0,
+        1003
+      ],
+      [
+        1126,
+        1003
+      ],
+      [
+        1126,
+        1032
+      ],
+      [
+        0,
+        1032
+      ]
+    ]
+  ]
+}

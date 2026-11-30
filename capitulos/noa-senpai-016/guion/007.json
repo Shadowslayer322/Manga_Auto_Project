@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "c67d4e4bc56392f001d309945b023dcd22991fae49ea0b6e1ac9150c33de8e43",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "避けられてる…？",
+          "traduccion_es": "¿Me está evitando...?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "まあ RINE送っておくか…",
+          "traduccion_es": "Bueno, mejor le mando un RINE...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "お疲れ様です。先日のあ先輩の家にトウィッチを置いてきてしまったので お手数ですが持ってきていただけるとありがたいです。よろしくお願い致します。",
+          "traduccion_es": "Buen día. El otro día olvidé mi Twiitch en su casa, Noa-senpai. Disculpe la molestia, ¿podría traérmela cuando pueda? Muchas gracias.",
+          "rol_fuente": "pantalla"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "いや 考えすぎか",
+          "traduccion_es": "No, pienso\nde más.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "普通に忙しいだけかもしれない",
+          "traduccion_es": "Quizá solo esté\nmuy ocupada.",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

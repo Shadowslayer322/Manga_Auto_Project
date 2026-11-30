@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.png",
+      "raw_sha256": "6bfe6e66802a52c15daacdc3f234a67b20853056dc1a9a3226373abeb9ebaeec",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "...WOULD YOU GRANT ME THE RIGHT TO HARVEST A PORTION OF THE HERBS AND FOODSTUFFS IN THE FOREST?!",
+          "traduccion_es": "...¿me concedería el derecho de cosechar una parte de las hierbas y alimentos del bosque?!",
+          "rol_fuente": "normal",
+          "pos": [
+            167,
+            253
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AS REPAYMENT FOR THE WALLS...",
+          "traduccion_es": "Como pago por las murallas...",
+          "rol_fuente": "normal",
+          "pos": [
+            838,
+            218
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "OF...",
+          "traduccion_es": "Por...",
+          "rol_fuente": "normal",
+          "pos": [
+            354,
+            565
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "THAT'S IT?!!",
+          "traduccion_es": "¡¿SOLO ESO?!!",
+          "rol_fuente": "emocion",
+          "pos": [
+            533,
+            586
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE! TAKE ALL YOU WANT!",
+          "traduccion_es": "¡POR SUPUESTO! ¡TOMA TODO LO QUE QUIERAS!",
+          "rol_fuente": "emocion",
+          "pos": [
+            838,
+            803
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "TH-THANK YOU!",
+          "traduccion_es": "¡Gracias!",
+          "rol_fuente": "normal",
+          "pos": [
+            414,
+            821
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I APPRECIATE IT!",
+          "traduccion_es": "¡Se lo agradezco mucho!",
+          "rol_fuente": "normal",
+          "pos": [
+            84,
+            831
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AS REPAYMENT FOR THE WALLS...",
+          "pos": [
+            838,
+            218
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "...WOULD YOU GRANT ME THE RIGHT TO HARVEST A PORTION OF THE HERBS AND FOODSTUFFS IN THE FOREST?!",
+          "pos": [
+            167,
+            253
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "THAT'S IT?!!",
+          "pos": [
+            533,
+            586
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "OF...",
+          "pos": [
+            354,
+            565
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE! TAKE ALL YOU WANT!",
+          "pos": [
+            838,
+            803
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "TH-THANK YOU!",
+          "pos": [
+            414,
+            821
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I APPRECIATE IT!",
+          "pos": [
+            84,
+            831
+          ]
+        },
+        {
+          "texto_original": "嬉しいです!!",
+          "pos": [
+            305,
+            860
+          ],
+          "estado": "conservar",
+          "motivo": "SFX / texto manuscrito japonés"
+        }
+      ]
+    }
+  ]
+}

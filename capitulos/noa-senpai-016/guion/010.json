@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "3a512889521a1eb405559657f8b0e0adc66af17f5ef97b1db2844c553c2e47d5",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "のあ先輩",
+          "traduccion_es": "Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ぎゃ",
+          "traduccion_es": "¡Aah!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "やっと追いつきました",
+          "traduccion_es": "Por fin la alcanzo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "…う ごめん あたし",
+          "traduccion_es": "Ugh... perdón, yo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "行かなきゃ…",
+          "traduccion_es": "tengo que irme...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "えっ なっ…何 こわい…",
+          "traduccion_es": "¿Eh? Q-qué... qué miedo...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ちょっとぉ やめてよぉ!!",
+          "traduccion_es": "¡Oye, ya basta!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

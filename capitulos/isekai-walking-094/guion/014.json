@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.png",
+      "raw_sha256": "caf8a545c48bf1b0695060301da745ad81269b2f2c6fafb2469838a6094f3286",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MAYOR.",
+          "traduccion_es": "Alcalde.",
+          "rol_fuente": "normal",
+          "pos": [
+            606,
+            151
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I HAVE A PROPOSAL FOR YOU.",
+          "traduccion_es": "Tengo una propuesta para usted.",
+          "rol_fuente": "normal",
+          "pos": [
+            154,
+            196
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHAT DO YOU THINK ABOUT ME BUILDING A WALL...",
+          "traduccion_es": "¿Qué le parecería que construyera una muralla...",
+          "rol_fuente": "normal",
+          "pos": [
+            789,
+            623
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...SURROUNDING THE ENTIRE VILLAGE?",
+          "traduccion_es": "...que rodee toda la aldea?",
+          "rol_fuente": "normal",
+          "pos": [
+            190,
+            655
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MAYOR.",
+          "pos": [
+            606,
+            151
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I HAVE A PROPOSAL FOR YOU.",
+          "pos": [
+            154,
+            196
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHAT DO YOU THINK ABOUT ME BUILDING A WALL...",
+          "pos": [
+            789,
+            623
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...SURROUNDING THE ENTIRE VILLAGE?",
+          "pos": [
+            190,
+            655
+          ]
+        }
+      ]
+    }
+  ]
+}

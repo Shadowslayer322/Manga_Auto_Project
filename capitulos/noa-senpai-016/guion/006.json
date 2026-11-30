@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "60ccee1fd2ce7c7a307f202bc2a145734181ff70c80b6adb9bc5db33bf0a9920",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "夜",
+          "traduccion_es": "Noche",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "お疲れ様です",
+          "traduccion_es": "Buen trabajo hoy.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "お疲れー",
+          "traduccion_es": "Igualmente~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "のあ先輩…",
+          "traduccion_es": "Noa-senpai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "今日は…",
+          "traduccion_es": "Hoy...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ごめん 今日は…",
+          "traduccion_es": "Perdón, hoy...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "終わらせたい仕事あるから…",
+          "traduccion_es": "tengo un trabajo que quiero terminar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "そすか…",
+          "traduccion_es": "Ya veo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "お疲れ様です…",
+          "traduccion_es": "Buen trabajo...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

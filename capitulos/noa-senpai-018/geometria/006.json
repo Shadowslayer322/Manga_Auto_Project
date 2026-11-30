@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "width": 1200,
+      "height": 1600,
+      "raw_sha256": "84bdf05144040fa6f9d82cee371dc389ffda75491f4ed2d7f27225a4f21a28af",
+      "zonas": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "フー…",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            780,
+            1150,
+            898,
+            1291
+          ],
+          "poligono_globo": [
+            [
+              825,
+              1150
+            ],
+            [
+              811,
+              1154
+            ],
+            [
+              804,
+              1158
+            ],
+            [
+              794,
+              1168
+            ],
+            [
+              786,
+              1179
+            ],
+            [
+              782,
+              1191
+            ],
+            [
+              781,
+              1203
+            ],
+            [
+              780,
+              1204
+            ],
+            [
+              780,
+              1230
+            ],
+            [
+              781,
+              1231
+            ],
+            [
+              781,
+              1238
+            ],
+            [
+              783,
+              1243
+            ],
+            [
+              783,
+              1247
+            ],
+            [
+              786,
+              1256
+            ],
+            [
+              795,
+              1272
+            ],
+            [
+              804,
+              1281
+            ],
+            [
+              811,
+              1286
+            ],
+            [
+              819,
+              1289
+            ],
+            [
+              842,
+              1290
+            ],
+            [
+              860,
+              1285
+            ],
+            [
+              869,
+              1280
+            ],
+            [
+              871,
+              1280
+            ],
+            [
+              876,
+              1276
+            ],
+            [
+              880,
+              1270
+            ],
+            [
+              880,
+              1266
+            ],
+            [
+              885,
+              1262
+            ],
+            [
+              890,
+              1262
+            ],
+            [
+              897,
+              1264
+            ],
+            [
+              884,
+              1253
+            ],
+            [
+              884,
+              1251
+            ],
+            [
+              891,
+              1244
+            ],
+            [
+              894,
+              1234
+            ],
+            [
+              895,
+              1223
+            ],
+            [
+              896,
+              1222
+            ],
+            [
+              896,
+              1199
+            ],
+            [
+              892,
+              1187
+            ],
+            [
+              892,
+              1184
+            ],
+            [
+              887,
+              1174
+            ],
+            [
+              880,
+              1166
+            ],
+            [
+              869,
+              1160
+            ],
+            [
+              867,
+              1160
+            ],
+            [
+              850,
+              1152
+            ],
+            [
+              847,
+              1152
+            ],
+            [
+              843,
+              1150
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_03"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あ",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            244,
+            1282,
+            365,
+            1375
+          ],
+          "poligono_globo": [
+            [
+              250,
+              1287
+            ],
+            [
+              245,
+              1302
+            ],
+            [
+              245,
+              1308
+            ],
+            [
+              244,
+              1309
+            ],
+            [
+              244,
+              1325
+            ],
+            [
+              245,
+              1326
+            ],
+            [
+              246,
+              1335
+            ],
+            [
+              252,
+              1347
+            ],
+            [
+              260,
+              1355
+            ],
+            [
+              279,
+              1366
+            ],
+            [
+              294,
+              1372
+            ],
+            [
+              303,
+              1372
+            ],
+            [
+              305,
+              1370
+            ],
+            [
+              311,
+              1368
+            ],
+            [
+              324,
+              1374
+            ],
+            [
+              322,
+              1372
+            ],
+            [
+              325,
+              1369
+            ],
+            [
+              329,
+              1369
+            ],
+            [
+              331,
+              1367
+            ],
+            [
+              335,
+              1366
+            ],
+            [
+              351,
+              1351
+            ],
+            [
+              361,
+              1335
+            ],
+            [
+              364,
+              1325
+            ],
+            [
+              364,
+              1315
+            ],
+            [
+              363,
+              1314
+            ],
+            [
+              362,
+              1304
+            ],
+            [
+              359,
+              1294
+            ],
+            [
+              350,
+              1282
+            ],
+            [
+              253,
+              1282
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_04"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "3Dってなんでこんなバグ多いんだ データ書き出しし直したし編集履歴も消したのに…",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            410,
+            95,
+            760,
+            330
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "残業………",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            175,
+            710,
+            345,
+            860
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 4,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ],
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "なんとかなってよかった…",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            395,
+            1135,
+            595,
+            1365
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "prot_01",
+          "poligono": [
+            [
+              970,
+              720
+            ],
+            [
+              1004,
+              720
+            ],
+            [
+              1004,
+              866
+            ],
+            [
+              970,
+              866
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

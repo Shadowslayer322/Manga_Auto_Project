@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "316520e718bf9505ee63a917439ed92bf3a423081a95c3fde13c046439964056",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I JUST NEED TO NOT PANIC.",
+          "traduccion_es": "Solo tengo que mantener la calma.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            199,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "IT'S ALL RIGHT...",
+          "traduccion_es": "Está bien...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            786,
+            142
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I MAY BE FIGHTING ALONGSIDE MR. LOCKE TODAY, BUT THAT DOESN'T CHANGE ANYTHING.",
+          "traduccion_es": "Puede que hoy esté peleando junto al señor Locke, pero eso no cambia nada.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            767,
+            512
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'LL USE MY MAGIC TO HELP OUT LIKE I ALWAYS DO.",
+          "traduccion_es": "Usaré mi magia para apoyar como siempre lo hago.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            190,
+            512
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "JUST LIKE I DO WITH MISS LAYLA.",
+          "traduccion_es": "Igual que cuando estoy con la señorita Layla.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            783,
+            766
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "I'LL JUST WAIT A BEAT AFTER MR. LOCKE OPENS UP SOME DISTANCE TO LAY DOWN SOME COVER FIRE, AND...",
+          "traduccion_es": "Solo esperaré un instante tras que el señor Locke abra distancia para lanzar fuego de cobertura, y...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            200,
+            766
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "IT'S ALL RIGHT...",
+          "pos": [
+            786,
+            142
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I JUST NEED TO NOT PANIC.",
+          "pos": [
+            199,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I MAY BE FIGHTING ALONGSIDE MR. LOCKE TODAY, BUT THAT DOESN'T CHANGE ANYTHING.",
+          "pos": [
+            767,
+            512
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'LL USE MY MAGIC TO HELP OUT LIKE I ALWAYS DO.",
+          "pos": [
+            190,
+            512
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "JUST LIKE I DO WITH MISS LAYLA.",
+          "pos": [
+            783,
+            766
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "I'LL JUST WAIT A BEAT AFTER MR. LOCKE OPENS UP SOME DISTANCE TO LAY DOWN SOME COVER FIRE, AND...",
+          "pos": [
+            200,
+            766
+          ]
+        }
+      ]
+    }
+  ]
+}

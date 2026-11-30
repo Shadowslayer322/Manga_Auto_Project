@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "117.jpg",
+      "raw_sha256": "d9e373482d6fa0865f0f2196b2bb22939a68afe85b740b777d388ce4828eba1b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "し...しかし石戸さん",
+          "traduccion_es": "P-pero, Sr. Ishido...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "萩原:今更言い訳は聞かんぞ...",
+          "traduccion_es": "Hagiwara: No quiero escuchar excusas ahora...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "お前は俺に借りがあるはずだ...",
+          "traduccion_es": "Tú me debes algo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "大きな借りがな...",
+          "traduccion_es": "Una deuda grande...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "それに例の件それはお前自身も...",
+          "traduccion_es": "Además, en ese asunto, tú mismo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "一人の刑事として放っておけないはずだ...",
+          "traduccion_es": "Como detective, no puedes simplemente dejarlo pasar...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

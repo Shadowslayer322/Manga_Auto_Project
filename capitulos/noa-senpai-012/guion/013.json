@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "9ce445c363afeb2ffbba74c70f8b6da220d28760de025c91e66c629506075ba7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "とりあえず出会いでも探してみたらどうですか？",
+          "traduccion_es": "Por lo pronto, ¿por qué no intenta buscar pareja?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "のあ先輩の素の姿まで",
+          "traduccion_es": "Hasta que encuentre a alguien...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "いいって言ってくれる人に会えるまで",
+          "traduccion_es": "...que acepte su verdadero yo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "会える…かなぁ…",
+          "traduccion_es": "¿Crees que... lo encuentre...?",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "まぁ人類80億人いますし確率的に",
+          "traduccion_es": "Bueno, somos ocho mil millones en el mundo; por mera probabilidad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "あ…地球規模なんだ…？",
+          "traduccion_es": "Ah... ¿es a escala global...?",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

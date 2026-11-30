@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "038.jpg",
+      "raw_sha256": "f7ed5bd779d60681bb129ab08c6f6a746d984e8f1c76648f06c6f0671362a7c3",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "とりあえずクリーニング出すから...",
+          "traduccion_es": "Voy a dejar esto en la tintorería...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "オメェはサイフ漫収な...",
+          "traduccion_es": "Tú quédate con la cartera...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "コニヤロ...!!俺様にカッアゲか!?",
+          "traduccion_es": "¡Maldito...! ¡¿Te atreves a insultarme?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ハ..ハルケンもうよせ挑発に乗るな...",
+          "traduccion_es": "H... Haruken, ya basta, no caigas en su provocación...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ああ!?",
+          "traduccion_es": "¡¿Ah?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "い...以前もこんな事してる間に警察が来たする...",
+          "traduccion_es": "L... la última vez la policía llegó mientras hacíamos esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "さ...さっさと全員でボコッて揚っちまおう!!",
+          "traduccion_es": "¡D... de una, vamos a darles una paliza a todos!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "fd55f9341022017d7964c265704fdd9c776ddaa5fc7b7fb686bf3acb8f93a0b4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "FILE.018 のあ先輩と健康",
+          "traduccion_es": "Archivo 018: Noa-senpai y la salud",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

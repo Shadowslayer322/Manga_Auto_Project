@@ -1,0 +1,81 @@
+{
+  "size": [
+    1125,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "aviso_revista_reserva_00",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          106,
+          12
+        ],
+        [
+          292,
+          12
+        ],
+        [
+          292,
+          38
+        ],
+        [
+          106,
+          38
+        ]
+      ],
+      "limpieza": "negro"
+    },
+    {
+      "id": "aviso_revista_reserva_01",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          845,
+          1550
+        ],
+        [
+          1018,
+          1550
+        ],
+        [
+          1018,
+          1590
+        ],
+        [
+          845,
+          1590
+        ]
+      ],
+      "limpieza": "negro"
+    },
+    {
+      "id": "folio_03",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          115,
+          1128
+        ],
+        [
+          144,
+          1128
+        ],
+        [
+          144,
+          1146
+        ],
+        [
+          115,
+          1146
+        ]
+      ],
+      "limpieza": "blanco"
+    }
+  ]
+}

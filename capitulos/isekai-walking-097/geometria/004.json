@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "503ee3417c2df236175658a7812aad7a47c660e78a6de638a847b3d834e75c97",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "BUT... IF IT WILL LET ME PUT SMILES ON ALL THEIR FACES...!",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            715,
+            210,
+            936,
+            396
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "NEW! Engineering Lv. 1",
+          "rol_revisado": "pantalla",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            95,
+            290,
+            666,
+            481
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I CAN SEE PLANS FOR THE FORTIFICATIONS COMING TOGETHER IN MY HEAD...!",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            520,
+            1040,
+            911,
+            1211
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "sfx_01",
+          "poligono": [
+            [
+              275,
+              45
+            ],
+            [
+              635,
+              45
+            ],
+            [
+              635,
+              270
+            ],
+            [
+              275,
+              270
+            ]
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "poligono": [
+            [
+              170,
+              560
+            ],
+            [
+              325,
+              560
+            ],
+            [
+              325,
+              695
+            ],
+            [
+              170,
+              695
+            ]
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "poligono": [
+            [
+              845,
+              920
+            ],
+            [
+              930,
+              920
+            ],
+            [
+              930,
+              995
+            ],
+            [
+              845,
+              995
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

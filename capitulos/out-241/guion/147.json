@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "147.jpg",
+      "raw_sha256": "c3a75aca1765f0a3c4d3ca46c3518f3be8de457728613996e848ea8f2406ff96",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "よ...用意されてるってお前..",
+          "traduccion_es": "¿Dices que... fue preparada?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "何だそのバカみてェな話...",
+          "traduccion_es": "¿Qué clase de estupidez es esa...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "事の始まりは5代目斬人総長 皆川状介が…",
+          "traduccion_es": "Todo empezó cuando Josuke Minagawa, líder de la quinta generación de Kirihito…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ケツ持ちである力重さんに話を持ちかけたことから始まったって聞いてる…",
+          "traduccion_es": "Según me contaron, le hizo la propuesta a Rikishige, su protector…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "元々斬伐会は氷極会の二次団体として存在していたらしいんだが…",
+          "traduccion_es": "Según parece, el Zanbatsukai era una rama del Hyogokukai…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_71_texto",
+          "texto_original": "氷極会",
+          "traduccion_es": "Hyogokukai",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_70_texto",
+          "texto_original": "斬伐会",
+          "traduccion_es": "Zanbatsukai",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "抗争と暴対法の煽りで人数が減り現在はほぼ開店休業状態って事になってるらしい...",
+          "traduccion_es": "Pero debido a los enfrentamientos y a la Ley de Medidas contra la Violencia, sus números bajaron y ahora están casi inactivos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "じゃ...じゃあ何か?その選別された連中はその後...",
+          "traduccion_es": "¿En... entonces qué? ¿Qué pasó con esos tipos seleccionados...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "ご...極道になんのかよ!?",
+          "traduccion_es": "¡¿Se... se volvieron yakuza?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "まぁ...",
+          "traduccion_es": "Bueno...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "そういう事になる..",
+          "traduccion_es": "Eso es lo que pasó...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

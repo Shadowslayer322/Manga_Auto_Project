@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "12.jpg",
+      "raw_sha256": "c3f2ace47138e702ebf9032cd4cccdbdfe2c943587d1f18da5ad9a9fdf8dcbde",
+      "bloques": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "HUFF",
+          "traduccion_es": "Jaa…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "OH, RYUGA-KUN.",
+          "traduccion_es": "Oh, Ryuga-kun.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WHAT'S THE MATTER? YOU LOOK SO PALE.",
+          "traduccion_es": "¿Qué pasa? Te ves muy pálido.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "HUFF",
+          "traduccion_es": "Jaa…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HAVE YOU NOT SEEN THE OSHIDORI CHANNEL?!",
+          "traduccion_es": "¿¡Acaso no has visto el Canal Oshidori?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "IT BLEW UP!",
+          "traduccion_es": "¡Se volvió viral!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "OH, YES, YOU WENT VIRAL TOO, RYUGA-KUN.",
+          "traduccion_es": "Ah, sí, tú también te hiciste viral, Ryuga-kun.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "I SAW IT.",
+          "traduccion_es": "Lo vi.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "NONE OF THAT MATTERS RIGHT NOW!",
+          "traduccion_es": "¡Nada de eso importa ahora!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

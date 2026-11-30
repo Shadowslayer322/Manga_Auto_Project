@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "raw_sha256": "d6b0bb10661d7367fa60259271e1b3fef4c53065d1755ae25bf5a6bfd2f21574",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "神国クシナダへようこそ",
+          "traduccion_es": "Bienvenidos al reino sagrado de Kushinada.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "わが父アギナシ王に代わり挨拶を",
+          "traduccion_es": "Los saludo en nombre de mi padre, el rey Aginashi.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto_b",
+          "texto_original": "次期国王テナヅチだ",
+          "traduccion_es": "Soy Tenazuchi, el próximo rey.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "お前も挨拶なさい",
+          "traduccion_es": "Saluda tú también.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "はい！兄上",
+          "traduccion_es": "¡Sí, hermano!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

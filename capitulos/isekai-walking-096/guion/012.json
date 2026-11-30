@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.png",
+      "raw_sha256": "d5d646ae483c4cece7902dd4f42fcf1be8f56ca03864c3906bc28fe3b6d8a030",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HA!",
+          "traduccion_es": "¡Ja!",
+          "rol_fuente": "normal",
+          "pos": [
+            486,
+            173
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S TINY!",
+          "traduccion_es": "¡Es diminuta!",
+          "rol_fuente": "emocion",
+          "pos": [
+            670,
+            637
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AH!",
+          "traduccion_es": "¡Ah!",
+          "rol_fuente": "normal",
+          "pos": [
+            818,
+            815
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "AH...",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "normal",
+          "pos": [
+            756,
+            875
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AH...!",
+          "traduccion_es": "¡Ah...!",
+          "rol_fuente": "normal",
+          "pos": [
+            148,
+            840
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HA!",
+          "pos": [
+            486,
+            173
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S TINY!",
+          "pos": [
+            670,
+            637
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AH!",
+          "pos": [
+            818,
+            815
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "AH...",
+          "pos": [
+            756,
+            875
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AH...!",
+          "pos": [
+            148,
+            840
+          ]
+        },
+        {
+          "texto_original": "ぽ FOOF",
+          "pos": [
+            260,
+            165
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ユラ… WOBBLE",
+          "pos": [
+            285,
+            915
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

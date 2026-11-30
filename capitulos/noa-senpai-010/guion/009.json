@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "eeffa13261061699ddcea949e8dd239b0760830f539e299c6add412def182e19",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "まあ最初はこうですよ…",
+          "traduccion_es": "Bueno, al principio siempre es así...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "理人くんにとっては弱い相手ってこと…？",
+          "traduccion_es": "¿Eso quiere decir que para ti son rivales fáciles...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "てことは…",
+          "traduccion_es": "O sea que...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "今 俺Aランクでのあ先輩がDランクですから 敵も間取ってBランクくらいで強いかもしれませんし…",
+          "traduccion_es": "Como yo soy rango A y usted es rango D, tal vez nos emparejan con rivales promedio de rango B y sí sean fuertes...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "え？",
+          "traduccion_es": "¿Eh?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

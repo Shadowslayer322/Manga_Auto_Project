@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "04.jpg",
+      "raw_sha256": "f2794be76128ca63d2321354c6e78a64eba094aece54bb971476c821c4b2fbdb",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "OSHI... DORI CHANNEL?",
+          "traduccion_es": "¿Canal… Oshidori?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "YOU WATCH THEM?",
+          "traduccion_es": "¿Los ves?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "OSHIDORI CHANNEL",
+          "traduccion_es": "CANAL OSHIDORI",
+          "rol_fuente": "pantalla"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU DON'T KNOW THEM?! SERIOUSLY?!",
+          "traduccion_es": "¿¡No los conoces?! ¿¡En serio?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "THEY'RE THIS SCHOOL'S HOTTEST INFLUENCER COUPLE!",
+          "traduccion_es": "¡Son la pareja de influencers más popular de la escuela!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I-INFLU-ENCER?",
+          "traduccion_es": "¿Influencer?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "MISAKI OSHIDA-CHAN AND ERU TORIGOSHI-KUN.",
+          "traduccion_es": "Misaki Oshida-chan y Eru Torigoshi-kun.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "TAKE PART OF THEIR LAST NAMES AND YOU GET OSHIDORI CHANNEL!",
+          "traduccion_es": "¡Si juntas parte de sus apellidos, sale el Canal Oshidori!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "I SWEAR THEY'RE THE SCHOOL'S REALEST COUPLE!",
+          "traduccion_es": "¡Te juro que son la pareja más real de la escuela!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_13_texto",
+          "texto_original": "R-REALEST COUPLE?",
+          "traduccion_es": "¿P-pareja más real?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

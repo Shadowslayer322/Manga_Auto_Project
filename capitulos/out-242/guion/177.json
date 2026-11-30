@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "177.jpg",
+      "raw_sha256": "2b90836885c9b5186d067fcbfd5e5d9312802d7adc16a659671b264fbd83abd6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "石戸...そしてヤクザ...良樹と斬伐会...皆川状介の死の",
+          "traduccion_es": "Ishido... y la yakuza... Yoshiki y la Zanbatsukai... La muerte de Shosuke Minagawa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ようやくあっちゃんや理解したオメェが今回の抗争に首を突っ込ませたくねェ理由がよ...",
+          "traduccion_es": "Finalmente, Acchan... Entiendo por qué no quieres que te metas en este conflicto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺の存在は斬人にとってリスクでしかねェ...",
+          "traduccion_es": "Mi existencia no es más que un riesgo para los Kirihito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "確かに要の言う通り今回の抗争に関わった場合:",
+          "traduccion_es": "Es cierto lo que dice Kaname: si nos involucramos en este conflicto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "俺は最悪あっちゃんにブッ殺されちまうのかもしれねェな...",
+          "traduccion_es": "Lo peor es que Atsushi podría acabar matándome...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

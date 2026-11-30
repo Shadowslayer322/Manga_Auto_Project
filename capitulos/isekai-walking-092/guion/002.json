@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "24649d9b1053c7110e4e27dec8a62653d10b2297c4dd586676803e3f0678e386",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "KEEP SEARCHING...",
+          "traduccion_es": "Sigue buscando...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            526,
+            109
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "KEEP SEARCHING...",
+          "traduccion_es": "Sigue buscando...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            805,
+            109
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "KEEP SEARCHING...",
+          "traduccion_es": "Sigue buscando...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            251,
+            109
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "FOUND ONE!",
+          "traduccion_es": "¡Encontré uno!",
+          "rol_fuente": "emocion",
+          "pos": [
+            862,
+            655
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "KEEP SEARCHING...",
+          "pos": [
+            805,
+            109
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "KEEP SEARCHING...",
+          "pos": [
+            526,
+            109
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "KEEP SEARCHING...",
+          "pos": [
+            251,
+            109
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "FOUND ONE!",
+          "pos": [
+            862,
+            655
+          ]
+        }
+      ]
+    }
+  ]
+}

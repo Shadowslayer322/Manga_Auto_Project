@@ -1,0 +1,58 @@
+{
+  "size": [
+    1200,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "limp_watermark_01",
+      "role": "aviso_revista",
+      "polygon": [
+        [
+          31,
+          21
+        ],
+        [
+          236,
+          21
+        ],
+        [
+          236,
+          66
+        ],
+        [
+          31,
+          66
+        ]
+      ],
+      "method": "polygon",
+      "limpieza": "generativa"
+    },
+    {
+      "id": "limp_watermark_02",
+      "role": "aviso_revista",
+      "polygon": [
+        [
+          965,
+          1538
+        ],
+        [
+          1176,
+          1538
+        ],
+        [
+          1176,
+          1575
+        ],
+        [
+          965,
+          1575
+        ]
+      ],
+      "method": "polygon",
+      "limpieza": "generativa"
+    }
+  ],
+  "margenes_blancos": []
+}

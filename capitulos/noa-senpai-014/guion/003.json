@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "e8de3e3c804323490404b52dea048d4188fa8d7e873bd317e19656c509aa54c2",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "遊ぼ？",
+          "traduccion_es": "¿Salimos?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "いや だから…",
+          "traduccion_es": "No, por eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "この前 来たじゃん",
+          "traduccion_es": "Si ya fui hace poco.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あれは掃除だったんで…",
+          "traduccion_es": "Eso fue solo para limpiar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "土曜日 遊ぼっか!!",
+          "traduccion_es": "¡¡Hagamos algo el sábado!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "強制？",
+          "traduccion_es": "¿A la fuerza?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "お願い…！",
+          "traduccion_es": "¡Por favor...!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "理人くんとしたいことがあるの…",
+          "traduccion_es": "Hay algo que quiero hacer contigo, Rihito-kun...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "したいこと…？",
+          "traduccion_es": "¿Algo que quieres... hacer?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

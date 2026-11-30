@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "2ebad1ff54922087471d2fe04d87707386f82a8f7ba1ed2562e08ac853cf05ed",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "わかったよぉ…掃除するよぉ……",
+          "traduccion_es": "Está bien... ya voy a limpiar...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "これ見てもいいですか？",
+          "traduccion_es": "¿Puedo ver este libro?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あっ のあ先輩",
+          "traduccion_es": "Ah, Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "え！いいよ〜！それめっちゃおすすめ!!",
+          "traduccion_es": "¡Eh, claro~! ¡Ese lo recomiendo un montón!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ありがとうございます…",
+          "traduccion_es": "Muchas gracias...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "そだ！理人くんキャラモデラーだから〜",
+          "traduccion_es": "¡Cierto! Como tú eres modelador de personajes~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "これもいいかも！",
+          "traduccion_es": "¡este también te podría servir!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "うわ…沢山ありますね",
+          "traduccion_es": "Vaya... tiene un montón.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "うん",
+          "traduccion_es": "Ajá.",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

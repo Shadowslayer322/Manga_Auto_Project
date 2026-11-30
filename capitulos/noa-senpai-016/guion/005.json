@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "3366749215060936bf819ea0910b06132b55691d4c06992d743169c0f952355b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "のあ先輩… あの…",
+          "traduccion_es": "Noa-senpai... esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ごめんっ",
+          "traduccion_es": "¡Perdón!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "あ…昼だ…",
+          "traduccion_es": "Ah... Ya es\nmediodía...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "え…？",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

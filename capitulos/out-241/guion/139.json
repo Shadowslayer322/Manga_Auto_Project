@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "139.jpg",
+      "raw_sha256": "c21406315af178b0792e7ea29d0afbebb2d3bdc592030a841a1197b6b45441ec",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第241話",
+          "traduccion_es": "Capítulo 241",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "達也...",
+          "traduccion_es": "Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あったから言ってんだろが!!",
+          "traduccion_es": "¡Por eso te lo estoy diciendo!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "本当に三塁でガス爆破があったのか!?",
+          "traduccion_es": "¿¡De verdad hicieron explotar el Sanrui con gas!?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "疑ってんならテメェのスマホで調べてみろ!!!",
+          "traduccion_es": "¡Si lo dudas, búscalo tú mismo en tu celular!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

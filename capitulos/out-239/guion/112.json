@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "112.jpg",
+      "raw_sha256": "aa2a9b5f7430977701ce523fd16017eed720cf944c878d5cbf1765a399fbeefa",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "今からする話は7代目線長と斬人幹部連しか知らない...",
+          "traduccion_es": "Lo que voy a contarles solo lo saben el séptimo líder y los ejecutivos de los Kirihito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺らの支援者と斬伐会という組織の話だ...",
+          "traduccion_es": "Se trata de nuestros aliados y de una organización llamada Zanbatsukai...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

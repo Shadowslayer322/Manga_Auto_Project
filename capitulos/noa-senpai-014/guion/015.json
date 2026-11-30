@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "c527e7424e2545eaa3b5d88bbf194282a58409c3dab4f16c894e508f9e5956b4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ププラトゥーンターイム!!",
+          "traduccion_es": "¡¡Hora de Pplatún!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "理人くん ソフト持ってきた〜？",
+          "traduccion_es": "¿Trajiste el juego, Rihito-kun~?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "はい 言われた通りに…",
+          "traduccion_es": "Sí, tal como me pidió...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "今ランクいくつだっけ",
+          "traduccion_es": "¿En qué rango estabas?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "SSです",
+          "traduccion_es": "En SS.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "じゃ SSSになるまで頑張ろ〜！",
+          "traduccion_es": "¡Pues a darle hasta llegar a SSS~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いいですね",
+          "traduccion_es": "Me parece bien.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "あっ そうだ〜",
+          "traduccion_es": "¡Ah, cierto~!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

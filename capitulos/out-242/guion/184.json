@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "184.jpg",
+      "raw_sha256": "8bcc948f70dcb95b36204aed4f85d83059eff0bc06154ab4aaf15653756f3abe",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "こっからは......",
+          "traduccion_es": "A partir de ahora...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺も参加させてもらうからよ...",
+          "traduccion_es": "Yo también voy a participar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺が本当に表側の人間かどうか...",
+          "traduccion_es": "Si de verdad soy alguien de la superficie...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "よォーくその目に焼き付けとくんだな...",
+          "traduccion_es": "Grábenselo bien en sus ojos...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

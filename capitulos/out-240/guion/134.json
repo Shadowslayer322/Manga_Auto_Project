@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "134.jpg",
+      "raw_sha256": "43e13326547c659b1ec097dae702fe1803d1fd70964e6b007da5b64d4bf9c991",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "まぁ今まで色んなガキどもを見てきた限り極道になる...タイプの人間",
+          "traduccion_es": "Basado en todos los mocosos que he visto hasta ahora...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そんな傾向が他者より強い者は少数ながら今でも存在する",
+          "traduccion_es": "Todavía existen unos pocos tipos con una tendencia más fuerte que el resto a convertirse en yakuza.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "凶暴性と高い知能を同時に有して人を導くいて...カリスマ性があり...",
+          "traduccion_es": "Gente con violencia y alta inteligencia que guía a otros... con carisma...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "その上で何よりも..",
+          "traduccion_es": "Y por encima de todo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "地位的欲求が異常に強いタイプの人間だ...",
+          "traduccion_es": "Tipos con un deseo de estatus anormalmente fuerte...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

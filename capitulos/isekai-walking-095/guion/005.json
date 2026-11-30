@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "4f3348f63e6e6a674e7fd21550290eceb149bcf498f2a770f6478062f93b6b62",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "OF COURSE NOT! YOU'RE VERY CURIOUS ABOUT SORA'S MAGIC, AREN'T YOU?",
+          "traduccion_es": "¡Claro que no! Te da mucha curiosidad la magia de Sora, ¿verdad?",
+          "rol_fuente": "normal",
+          "pos": [
+            768,
+            165
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "NOT AT ALL!",
+          "traduccion_es": "¡Para nada!",
+          "rol_fuente": "normal",
+          "pos": [
+            418,
+            160
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT I'M NOT SURE HOW MUCH VALUE \"OBSERVING\" ME WOULD BE...",
+          "traduccion_es": "Pero no estoy seguro de qué tanto sirva \"observarme\"...",
+          "rol_fuente": "normal",
+          "pos": [
+            152,
+            295
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SORA, DO YOU MIND IF SHE ACCOMPANIES YOU?",
+          "traduccion_es": "Sora, ¿te molesta que te acompañe?",
+          "rol_fuente": "normal",
+          "pos": [
+            565,
+            380
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "IT'S GOOD TO BE HUMBLE, SORA...",
+          "traduccion_es": "Es bueno ser humilde, Sora...",
+          "rol_fuente": "normal",
+          "pos": [
+            774,
+            590
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "...BUT DOING SO WHEN YOU'RE AS STRONG AS YOU ARE CAN COME OFF THE WRONG WAY.",
+          "traduccion_es": "...pero serlo cuando eres tan fuerte puede malinterpretarse.",
+          "rol_fuente": "normal",
+          "pos": [
+            580,
+            592
+          ]
+        },
+        {
+          "id": "globo_05_3",
+          "texto_original": "ALL RIGHT, SORA?",
+          "traduccion_es": "¿Entendido, Sora?",
+          "rol_fuente": "normal",
+          "pos": [
+            460,
+            610
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OKAY. YORU WILL ACCOMPANY SORA TO OBSERVE HIS WORK.",
+          "traduccion_es": "Bien. Yoru acompañará a Sora para observar su trabajo.",
+          "rol_fuente": "normal",
+          "pos": [
+            703,
+            830
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "OF COURSE NOT! YOU'RE VERY CURIOUS ABOUT SORA'S MAGIC, AREN'T YOU?",
+          "pos": [
+            768,
+            165
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SORA, DO YOU MIND IF SHE ACCOMPANIES YOU?",
+          "pos": [
+            565,
+            380
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "NOT AT ALL!",
+          "pos": [
+            418,
+            160
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT I'M NOT SURE HOW MUCH VALUE \"OBSERVING\" ME WOULD BE...",
+          "pos": [
+            152,
+            295
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "IT'S GOOD TO BE HUMBLE, SORA...",
+          "pos": [
+            774,
+            590
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "...BUT DOING SO WHEN YOU'RE AS STRONG AS YOU ARE CAN COME OFF THE WRONG WAY.",
+          "pos": [
+            580,
+            592
+          ]
+        },
+        {
+          "id": "globo_05_3",
+          "texto_original": "ALL RIGHT, SORA?",
+          "pos": [
+            460,
+            610
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OKAY. YORU WILL ACCOMPANY SORA TO OBSERVE HIS WORK.",
+          "pos": [
+            703,
+            830
+          ]
+        }
+      ]
+    }
+  ]
+}

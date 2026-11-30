@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "11.jpg",
+      "raw_sha256": "45834f7c77911d42856a61c0b40aced1cd289d6eb6bd624fdd536835e9f1ac1d",
+      "bloques": [
+        {
+          "id": "p11_01",
+          "texto_original": "気の炸裂による経絡の一時的遮断現象を狙った技だ！",
+          "traduccion_es": "¡Esa técnica usa un estallido de ki para bloquear temporalmente los meridianos!",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p11_02",
+          "texto_original": "…しかも前より明らかにパワーアップしてる!! こんなもの頭に喰らったら確実に…",
+          "traduccion_es": "¡Y es mucho más poderosa que antes! Si me da en la cabeza, seguro que…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p11_03",
+          "texto_original": "終わりだ!!!",
+          "traduccion_es": "¡Se acabó!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p11_04",
+          "texto_original": "ぬおおお!!",
+          "traduccion_es": "¡Uoooh!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

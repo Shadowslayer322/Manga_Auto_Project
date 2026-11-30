@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "8f93f6055eaa6a9c905199cf95cf67e7fed8dc9874919d93ff1ffc235f274c82",
+      "bloques": [
+        {
+          "id": "p010_n01_texto",
+          "texto_original": "鬼堂流相手に無防備に手を差し出すのは自殺行為である",
+          "traduccion_es": "Extender la mano sin defensa ante el Estilo Kido es un suicidio.",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "p010_n02_texto",
+          "texto_original": "初撃は一虎だった",
+          "traduccion_es": "El primer golpe fue de Kazutora.",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "p010_r01",
+          "texto_original": "小手投げ",
+          "traduccion_es": "Kotenage",
+          "rol_fuente": "fuera_globo"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p010_n01_texto",
+          "texto_original": "鬼堂流相手に無防備に手を差し出すのは自殺行為である",
+          "pos": [
+            812,
+            159
+          ],
+          "rol": "narrador"
+        },
+        {
+          "texto_original": "ガツ",
+          "pos": [
+            333,
+            131
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de agarre"
+        },
+        {
+          "texto_original": "ベオッ",
+          "pos": [
+            461,
+            437
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de proyección"
+        },
+        {
+          "id": "p010_r01",
+          "texto_original": "小手投げ",
+          "pos": [
+            204,
+            550
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "texto_original": "10",
+          "pos": [
+            76,
+            790
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p010_n02_texto",
+          "texto_original": "初撃は一虎だった",
+          "pos": [
+            733,
+            892
+          ],
+          "rol": "narrador"
+        }
+      ]
+    }
+  ]
+}

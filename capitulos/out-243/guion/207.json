@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "207.jpg",
+      "raw_sha256": "abeba1dd35eaf125b8378f96951c29f90e3c2b0a2612557ab4aac72a2d821187",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ひっ...!!",
+          "traduccion_es": "¡Hic...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_70_texto",
+          "texto_original": "人は誰でも簡単に…",
+          "traduccion_es": "Cualquiera puede cruzarla…",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "死んだ...!!",
+          "traduccion_es": "¡Murió...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "線を超える事ができる...",
+          "traduccion_es": "Cualquiera puede cruzar la línea...",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "し...し...",
+          "traduccion_es": "M... m...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "116.jpg",
+      "raw_sha256": "19b10e53e1282e5e1288ed1fe187c25bbfe23d527099fe8ec64fa6a5f7865a8a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "すみません......",
+          "traduccion_es": "Lo siento...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そっちの様子はどうだ?",
+          "traduccion_es": "¿Cómo va la situación por allá?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "今現着したところです",
+          "traduccion_es": "Acabo de llegar.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "外から見た分にはコレといってこの場所はヤードと工場が併設されていてかなり大きい...",
+          "traduccion_es": "A simple vista, el lugar es enorme; tiene un patio y una fábrica integrados...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "やはり中に入らないと何とも言えません:",
+          "traduccion_es": "Pero no puedo asegurar nada sin entrar.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "情報ではその中で狂乱鬼と斬人が認めとるんだろ?調べんとな",
+          "traduccion_es": "Según la información, Kyoranki y Kirihito están ahí, ¿no? Hay que investigar.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "...ですが私有地に捜索令状もなく入って連中をバクったところで",
+          "traduccion_es": "...Pero si entramos en propiedad privada sin una orden de registro y nos enfrentamos a ellos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "フフッ...そこは上手くやらんとな萩原警部:",
+          "traduccion_es": "Jajaja... tendrás que manejar eso con astucia, Inspector Hagiwara.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

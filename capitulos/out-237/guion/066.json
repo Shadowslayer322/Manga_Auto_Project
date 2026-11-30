@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "066.jpg",
+      "raw_sha256": "7ecbe1b0210b44b9d3698c9fa1ec2b023617be0a117776f31ef03d2ac8cebd14",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "フザけた事抜かしてんじゃねェゾテメェ..",
+          "traduccion_es": "Kaname...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ブチ殺スぞコラ!?",
+          "traduccion_es": "No digas estupideces...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "グッ.:グクッ...",
+          "traduccion_es": "¡Te voy a matar, idiota!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "width": 1127,
+      "height": 1600,
+      "raw_sha256": "d76846f15145d952c0340afe55c721cd87a91174c42d63bc093e259df17352d5",
+      "zonas": [],
+      "zonas_protegidas": [
+        {
+          "id": "p015_sfx01",
+          "poligono": [
+            [
+              65,
+              240
+            ],
+            [
+              600,
+              240
+            ],
+            [
+              600,
+              1520
+            ],
+            [
+              65,
+              1520
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

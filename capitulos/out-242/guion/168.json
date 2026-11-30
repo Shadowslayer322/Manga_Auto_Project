@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "168.jpg",
+      "raw_sha256": "7f469b933106e54844779eefd50f6f4cc3c9240cd6ed46a8add14c6672d120eb",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "達也オメェが斬人入りを断ったから...",
+          "traduccion_es": "Tatsuya, porque rechazaste entrar en el mundo del crimen...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そう言っていた...",
+          "traduccion_es": "Eso fue lo que dijo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なるほどなそう思われん”実際俺は今ものも無理は保護委託で君生中って事になってるしな..",
+          "traduccion_es": "Ya veo, tiene sentido. Después de todo, ahora estoy bajo protección y técnicamente soy un civil...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "今の俺は表側の人間って言われりゃそうかもしれねェ...",
+          "traduccion_es": "Si me dicen que soy de la \"cara pública\", tal vez sea cierto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "けどよ...何であっちゃんはそんなに...",
+          "traduccion_es": "Pero... ¿por qué Acchan se puso así...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "表側の人間ってヤツを信用しなくなったんだ?",
+          "traduccion_es": "¿Ya no confía en nadie de ese lado?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "丹沢敦司は表側の人間を絶対に信用しない...",
+          "traduccion_es": "Atsushi Tanzawa jamás confiará en la gente de la \"cara pública\"...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "そのルールができた一番の理由は...",
+          "traduccion_es": "La razón principal por la que se creó esa regla...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "aa0cccc019819984ccefec6aa52684e709dd34ed6600f6bc06905e99b116ca2f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "これからも 友達でいたってな？",
+          "traduccion_es": "sigue siendo su amigo de aquí en adelante, ¿sí?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "はい…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

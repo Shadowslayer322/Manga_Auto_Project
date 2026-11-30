@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "e68b70ddce0740d191a24418118d3b30f9a92b31ebf6669231063ecce165cdf7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あれ のあ先輩",
+          "traduccion_es": "Ah, Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あ〜理人くん…",
+          "traduccion_es": "Ah~ Rihito-kun...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ププラしすぎですか？",
+          "traduccion_es": "¿Jugó demasiado Pplatoon?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "顔色ヤバいですよ",
+          "traduccion_es": "Tiene una cara terrible.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "う…",
+          "traduccion_es": "Uh...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ちがう…",
+          "traduccion_es": "No es eso...",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

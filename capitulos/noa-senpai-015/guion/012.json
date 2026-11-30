@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "d5a4c3252e5bf0923775d6d101ad92faadc34a258be896f0bcc00c4d2898108d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あ…",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "02.jpg",
+      "raw_sha256": "0024442ab7490078367f6ea43df5138163697ba6cbac780ce8f6bd149712e7c1",
+      "bloques": [
+        {
+          "id": "p02_01",
+          "texto_original": "暗鶚にさらわれた兼一…助かる道は過去最強の敵・鍛治摩に勝つこと…!?",
+          "traduccion_es": "Kuremisago secuestró a Kenichi. ¿Para salvarse tendrá que vencer a Kajima, el rival más fuerte al que se ha enfrentado?",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "p02_02",
+          "texto_original": "おおー いてぇー!!",
+          "traduccion_es": "¡Aaah, cómo duele!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p02_03",
+          "texto_original": "さすがにお前も力をつけてるな！うれしいぜ〜",
+          "traduccion_es": "¡Veo que tú también te has hecho más fuerte! ¡Eso me alegra!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p02_04",
+          "texto_original": "白浜兼一!!",
+          "traduccion_es": "¡Kenichi Shirahama!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "4a24397c4076b0bce247b33cdc879fcae0524fa4c5ae1d8b7b623f9052714e2d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんと遊びたくて頑張ったぁ…",
+          "traduccion_es": "Me esforcé mucho porque quería jugar contigo, Rihito-kun...",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

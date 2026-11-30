@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "c8cde270db3b468a7088d1d2f251c9c0fc0db33e12241d66f9027ac4397ad6b4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "なんか全部どーでもよくなったぁ…",
+          "traduccion_es": "De pronto... ya nada de eso me importa...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "ここのヌンチャずっと来たかったんだけどね〜 予約が2人からだったのっ！理人くんほんとにありがとねっ！",
+          "traduccion_es": "Siempre quise venir al nuncha de este lugar~ ¡pero las reservas eran mínimo para dos! ¡De verdad muchas gracias, Rihito-kun!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "やっぱ来たかったんですね",
+          "traduccion_es": "Conque sí quería venir.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "よかったですね",
+          "traduccion_es": "Qué bueno.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "単純…",
+          "traduccion_es": "Qué simple...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "……でもいいですね",
+          "traduccion_es": "...Pero se ve bien.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "……でもいいっすね",
+          "traduccion_es": "...Pero está genial.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "これとかうまそ…",
+          "traduccion_es": "Esto se ve delicioso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ヌンチャって何ですか？",
+          "traduccion_es": "¿Qué es «nuncha»?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "アフタヌーンティーの略だよ！",
+          "traduccion_es": "¡Es la abreviatura de «afternoon tea»!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "待ってっ!!",
+          "traduccion_es": "¡¡Espera!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "変な略称…",
+          "traduccion_es": "Qué abreviatura tan rara...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "アフタヌーンティー→ヌン茶",
+          "traduccion_es": "Afternoon tea\n=\nNuncha",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

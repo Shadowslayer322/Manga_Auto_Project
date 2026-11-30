@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "062.jpg",
+      "raw_sha256": "317b56d8810fada324b4b86fabd8aa4cd06c7697618377ad7a829cad9e3e2606",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ハルケンブッちめたのはあの人だろ!?",
+          "traduccion_es": "¡Fue esa persona quien le dio el golpe a Harken, ¿verdad?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "どーやったか教えろ...",
+          "traduccion_es": "Dime cómo fue...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "釘が少し当たって...",
+          "traduccion_es": "Le dio un golpe leve...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "なるほどそれで...",
+          "traduccion_es": "Ya veo, por eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "えっ!?",
+          "traduccion_es": "¡¿Eh?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "コ::コメカミに一撃だけ!?",
+          "traduccion_es": "¡¿Solo un golpe en la cabeza?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "マジか...あのハルケンを一発で...",
+          "traduccion_es": "No puede ser... ¿A Harken con un solo golpe...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_70_texto",
+          "texto_original": "やっぱあの人…",
+          "traduccion_es": "Tal como pensaba, ese tipo…",
+          "rol_fuente": "narrador"
+        }
+      ]
+    }
+  ]
+}

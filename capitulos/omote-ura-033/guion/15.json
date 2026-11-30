@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "15.jpg",
+      "raw_sha256": "851ca6fe4d74fe56c981d58c1830783b9c92ba5f67c49930855bfe725f10d80f",
+      "bloques": [
+        {
+          "id": "p15_01",
+          "texto_original": "あの方は「翎」！ 俺たち「新戴天派」の頭目だ。",
+          "traduccion_es": "¡Es Rei! El líder de nuestra facción, Shintaiten.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p15_02",
+          "texto_original": "穿彗様が身罷られた後、多くの混乱と衝突があったが、",
+          "traduccion_es": "Al morir el señor Sensui, hubo caos y luchas internas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p15_03",
+          "texto_original": "その中を生き延びてきた男…いずれは…",
+          "traduccion_es": "Él sobrevivió a todo eso… y algún día…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p15_04",
+          "texto_original": "暗鶚を統べる方だ!!",
+          "traduccion_es": "¡Liderará Kuremisago!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

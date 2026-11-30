@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "raw_sha256": "00c62452b860d313301c8eff927dab6d1dd7738c4cc7ab8e5ab74fa4ae51a6af",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "MISS LAYLA.",
+          "traduccion_es": "Señorita Layla.",
+          "rol_fuente": "normal",
+          "pos": [
+            880,
+            152
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "WE'VE USED UP ALL OF OUR POTIONS...",
+          "traduccion_es": "Ya nos acabamos todas las pociones...",
+          "rol_fuente": "normal",
+          "pos": [
+            779,
+            203
+          ]
+        },
+        {
+          "id": "globo_01_3",
+          "texto_original": "...BUT WE TOOK CARE OF THE WORST OF THE INJURIES FOR THE RESCUED HOSTAGES.",
+          "traduccion_es": "...pero ya atendimos las heridas más graves de las rehenes rescatadas.",
+          "rol_fuente": "normal",
+          "pos": [
+            630,
+            203
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE NEED TO GET THEM BACK TO THE VILLAGE QUICKLY SO TRICIA CAN USE HER HEALING MAGIC ON THEM!",
+          "traduccion_es": "¡Tenemos que llevarlas rápido a la aldea para que Tricia use su magia curativa en ellas!",
+          "rol_fuente": "normal",
+          "pos": [
+            224,
+            229
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SORA, HIKARI. YOU TWO CAN STILL RUN, CAN'T YOU?",
+          "traduccion_es": "Sora, Hikari. Ustedes dos aún pueden correr, ¿verdad?",
+          "rol_fuente": "normal",
+          "pos": [
+            219,
+            493
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "THANK YOU ALL.",
+          "traduccion_es": "Gracias a todas.",
+          "rol_fuente": "normal",
+          "pos": [
+            849,
+            472
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "KACEY, THALIA, RUI-RUI, AND LITTLE HIKARI, TOO.",
+          "traduccion_es": "Kacey, Thalia, Rui-Rui y también a ti, pequeña Hikari.",
+          "rol_fuente": "normal",
+          "pos": [
+            734,
+            501
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE!",
+          "traduccion_es": "¡Por supuesto!",
+          "rol_fuente": "normal",
+          "pos": [
+            396,
+            784
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I SURE CAN!",
+          "traduccion_es": "¡Claro que sí!",
+          "rol_fuente": "normal",
+          "pos": [
+            849,
+            787
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WAIT, PLEASE!",
+          "traduccion_es": "¡Esperen, por favor!",
+          "rol_fuente": "normal",
+          "pos": [
+            238,
+            831
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "MISS LAYLA.",
+          "pos": [
+            880,
+            152
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "WE'VE USED UP ALL OF OUR POTIONS...",
+          "pos": [
+            779,
+            203
+          ]
+        },
+        {
+          "id": "globo_01_3",
+          "texto_original": "...BUT WE TOOK CARE OF THE WORST OF THE INJURIES FOR THE RESCUED HOSTAGES.",
+          "pos": [
+            630,
+            203
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE NEED TO GET THEM BACK TO THE VILLAGE QUICKLY SO TRICIA CAN USE HER HEALING MAGIC ON THEM!",
+          "pos": [
+            224,
+            229
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "THANK YOU ALL.",
+          "pos": [
+            849,
+            472
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "KACEY, THALIA, RUI-RUI, AND LITTLE HIKARI, TOO.",
+          "pos": [
+            734,
+            501
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SORA, HIKARI. YOU TWO CAN STILL RUN, CAN'T YOU?",
+          "pos": [
+            219,
+            493
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I SURE CAN!",
+          "pos": [
+            849,
+            787
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE!",
+          "pos": [
+            396,
+            784
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WAIT, PLEASE!",
+          "pos": [
+            238,
+            831
+          ]
+        }
+      ]
+    }
+  ]
+}

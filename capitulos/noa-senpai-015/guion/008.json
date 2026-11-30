@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "74907cca2376b2817e29a375ea00289714639690a4663147303fbb8942855845",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "うん？",
+          "traduccion_es": "¿Mmh?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "!? 何してんですか",
+          "traduccion_es": "¡¿Eh?! ¿Qué está haciendo?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "寝顔撮ってる",
+          "traduccion_es": "Te tomo fotos dormido.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "寝てていいよ いっぱい撮るから",
+          "traduccion_es": "Sigue durmiendo, voy a tomar muchas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "やめてください",
+          "traduccion_es": "Por favor, pare.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "いいじゃん 別に",
+          "traduccion_es": "¿Qué tiene de malo?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "よくないです",
+          "traduccion_es": "Claro que está mal.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "前一緒に撮ってくれたじゃん！ なんで!!",
+          "traduccion_es": "¡Si el otro día nos tomamos fotos juntos! ¡¿Por qué ahora no?!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

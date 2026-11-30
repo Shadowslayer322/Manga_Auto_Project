@@ -1,0 +1,343 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "width": 1200,
+      "height": 1600,
+      "raw_sha256": "0dafb1e90cb30716fe53008ee36ab63d89a362bbef1009dac2aeb060c2badaec",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "最近読んだマンガがめちゃくちゃおもしろくて…",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            780,
+            60,
+            1055,
+            365
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "えー！ どんな？",
+          "rol_revisado": "emocion",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            415,
+            130,
+            565,
+            315
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "近未来SFで",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            140,
+            130,
+            320,
+            365
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "世界観かなり凝ってて展開もいいし",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            135,
+            310,
+            385,
+            535
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "あ でも 喋りすぎるとネタバレに…",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            370,
+            550,
+            550,
+            745
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "へ〜",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            155,
+            645,
+            320,
+            795
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "久々にテンション上がりましたね",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            880,
+            880,
+            1085,
+            1140
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "おもしろすぎて…",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            550,
+            915,
+            760,
+            1170
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

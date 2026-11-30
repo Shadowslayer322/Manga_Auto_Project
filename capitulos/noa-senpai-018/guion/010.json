@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "0dafb1e90cb30716fe53008ee36ab63d89a362bbef1009dac2aeb060c2badaec",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "最近読んだマンガがめちゃくちゃおもしろくて…",
+          "traduccion_es": "El manga que leí últimamente estuvo buenísimo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "えー！ どんな？",
+          "traduccion_es": "¡Eh~! ¿De qué va?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "近未来SFで",
+          "traduccion_es": "Es de ciencia ficción futurista,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "世界観かなり凝ってて展開もいいし",
+          "traduccion_es": "tiene un mundo súper trabajado y un gran ritmo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "あ でも 喋りすぎるとネタバレに…",
+          "traduccion_es": "Ah, aunque si hablo de más hago spoiler...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "へ〜",
+          "traduccion_es": "Vaya~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "久々にテンション上がりましたね",
+          "traduccion_es": "Hacía mucho que no me emocionaba tanto así.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "おもしろすぎて…",
+          "traduccion_es": "Es demasiado bueno...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

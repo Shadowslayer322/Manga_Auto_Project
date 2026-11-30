@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "adcfcd20c58595c08eeb29dcf12e461216a70f222f028fbe322558f7b8ccbb0b",
+      "bloques": [
+        {
+          "id": "p011_n01_texto",
+          "texto_original": "そして",
+          "traduccion_es": "Y entonces...",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "p011_b01_texto",
+          "texto_original": "着地！？",
+          "traduccion_es": "¿¡De pie?!",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p011_b02_texto",
+          "texto_original": "投げられることを読んでた！？",
+          "traduccion_es": "¿¡Previó el lance!?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p011_b03_texto",
+          "texto_original": "着地した！？",
+          "traduccion_es": "¡¿Aterrizó?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p011_b04_texto",
+          "texto_original": "ウソだろ",
+          "traduccion_es": "¡No puede ser!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p011_n02_texto",
+          "texto_original": "……秋田の初撃が繰り出された",
+          "traduccion_es": "...Se desató el primer golpe de Akita.",
+          "rol_fuente": "narrador"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p011_n01_texto",
+          "texto_original": "そして",
+          "pos": [
+            761,
+            126
+          ],
+          "rol": "narrador"
+        },
+        {
+          "id": "p011_b01_texto",
+          "texto_original": "着地！？",
+          "pos": [
+            225,
+            61
+          ],
+          "rol": "pensamiento"
+        },
+        {
+          "id": "p011_b02_texto",
+          "texto_original": "投げられることを読んでた！？",
+          "pos": [
+            154,
+            107
+          ],
+          "rol": "pensamiento"
+        },
+        {
+          "texto_original": "ザッ",
+          "pos": [
+            643,
+            226
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de aterrizaje"
+        },
+        {
+          "texto_original": "ダッ",
+          "pos": [
+            688,
+            519
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de embestida"
+        },
+        {
+          "texto_original": "11",
+          "pos": [
+            919,
+            790
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p011_b03_texto",
+          "texto_original": "着地した！？",
+          "pos": [
+            858,
+            888
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p011_b04_texto",
+          "texto_original": "ウソだろ",
+          "pos": [
+            499,
+            886
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p011_n02_texto",
+          "texto_original": "……秋田の初撃が繰り出された",
+          "pos": [
+            223,
+            885
+          ],
+          "rol": "narrador"
+        },
+        {
+          "texto_original": "オオ",
+          "pos": [
+            82,
+            898
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de impulso"
+        }
+      ]
+    }
+  ]
+}

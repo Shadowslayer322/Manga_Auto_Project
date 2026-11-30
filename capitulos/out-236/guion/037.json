@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "037.jpg",
+      "raw_sha256": "f52beb769833767ee113296449c5bafbe3e39d6e40afa255d4060164f710056b",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "おおっ!!",
+          "traduccion_es": "¡Oh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "チッ...",
+          "traduccion_es": "Tch...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "掠っただけかよ...",
+          "traduccion_es": "Solo fue un rasguño...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ったく...パーカーに皿がついちまった...",
+          "traduccion_es": "Rayos... se me manchó la sudadera.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "これスゲェ高ェのにヨ...",
+          "traduccion_es": "Y esto fue carísimo...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

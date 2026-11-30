@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "173.jpg",
+      "raw_sha256": "4fdcbc1aceff7519f41dbd4e9edc2a2d5ead6b10b100351c3fff3f3516972578",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "け・けどよ俺にはやっぱ良樹がそんな事する人間にゃんだよ!?",
+          "traduccion_es": "¡P-pero para mí, Yoshiki no es el tipo de persona que haría algo así!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "それは以前オメェに言った通り俺にはわからねェ...",
+          "traduccion_es": "Como ya te dije antes, yo no lo sé...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "俺の知る良樹くんは仲間を裏切るような男じゃなんでよねェし...",
+          "traduccion_es": "El Yoshiki que yo conozco no es alguien que traicionaría a sus compañeros...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "だが同時に...状くんが死に際にそんな嘘を言うとも思えねェんだ...",
+          "traduccion_es": "Pero al mismo tiempo... no puedo creer que Sho dijera esa mentira antes de morir...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だ...だけど今の話の様子じゃその事を皆川状介だったんだけから聞いたのはだろ!?",
+          "traduccion_es": "¡P-pero por cómo fluyó la conversación, es porque escuchaste eso de Sho Minagawa, ¿verdad?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "だったらあっちゃんが、例えば良樹達を嘘を言ってる。凛す為にチームをとぼ考えらん一つにまとめて、引っ張っていくね〜ためにとかよ...",
+          "traduccion_es": "Entonces, tal vez At-chan dijo que Yoshiki y los demás mentían para unir al equipo y liderarlo por el bien de Rin...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

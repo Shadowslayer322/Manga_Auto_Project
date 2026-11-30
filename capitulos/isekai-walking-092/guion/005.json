@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "e7e85b65e5e72936a91c9ac2d3533462e82e8f273636213b5ce068a6305206ad",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I SEE IT!",
+          "traduccion_es": "¡Lo veo!",
+          "rol_fuente": "emocion",
+          "pos": [
+            172,
+            167
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "HENRIQUE'S CARAVAN WAS ATTACKED BY ORCS.",
+          "traduccion_es": "La caravana de Henrique fue atacada por orcos.",
+          "rol_fuente": "normal",
+          "pos": [
+            835,
+            480
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "HIS PARTY ABANDONED THE WAGONS AND IS RETURNING TO THE VILLAGE ON FOOT.",
+          "traduccion_es": "Su grupo abandonó las carretas y está regresando a pie a la aldea.",
+          "rol_fuente": "normal",
+          "pos": [
+            673,
+            540
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT 15 ORCS ARE HEADED FOR THE VILLAGE, FOLLOWING AFTER THEM!",
+          "traduccion_es": "¡Pero quince orcos van rumbo a la aldea, persiguiéndolos!",
+          "rol_fuente": "normal",
+          "pos": [
+            355,
+            508
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M GLAD LOCKE AND THE OTHERS ARE THERE TO FEND OFF THE ORCS...",
+          "traduccion_es": "Me alegra que Locke y los demás estén allí para repeler a los orcos...",
+          "rol_fuente": "normal",
+          "pos": [
+            870,
+            818
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "THE VILLAGE IS PROTECTED BY THE FORTIFICATIONS SORA MADE.",
+          "traduccion_es": "La aldea está protegida por las fortificaciones que hizo Sora.",
+          "rol_fuente": "normal",
+          "pos": [
+            255,
+            805
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "AND YORU IS A SEASONED ADVENTURER, JUST LIKE THE REST OF US.",
+          "traduccion_es": "Y Yoru es una aventurera experimentada, igual que el resto de nosotros.",
+          "rol_fuente": "normal",
+          "pos": [
+            120,
+            818
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...BUT I'M NERVOUS ABOUT YORU BEING WITHOUT US.",
+          "traduccion_es": "...pero me pone nerviosa que Yoru esté sin nosotras.",
+          "rol_fuente": "normal",
+          "pos": [
+            649,
+            843
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "DON'T WORRY.",
+          "traduccion_es": "No te preocupes.",
+          "rol_fuente": "normal",
+          "pos": [
+            551,
+            852
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I SEE IT!",
+          "pos": [
+            172,
+            167
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "HENRIQUE'S CARAVAN WAS ATTACKED BY ORCS.",
+          "pos": [
+            835,
+            480
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "HIS PARTY ABANDONED THE WAGONS AND IS RETURNING TO THE VILLAGE ON FOOT.",
+          "pos": [
+            673,
+            540
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT 15 ORCS ARE HEADED FOR THE VILLAGE, FOLLOWING AFTER THEM!",
+          "pos": [
+            355,
+            508
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M GLAD LOCKE AND THE OTHERS ARE THERE TO FEND OFF THE ORCS...",
+          "pos": [
+            870,
+            818
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...BUT I'M NERVOUS ABOUT YORU BEING WITHOUT US.",
+          "pos": [
+            649,
+            843
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "DON'T WORRY.",
+          "pos": [
+            551,
+            852
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "THE VILLAGE IS PROTECTED BY THE FORTIFICATIONS SORA MADE.",
+          "pos": [
+            255,
+            805
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "AND YORU IS A SEASONED ADVENTURER, JUST LIKE THE REST OF US.",
+          "pos": [
+            120,
+            818
+          ]
+        },
+        {
+          "texto_original": "ばっ FWIP",
+          "pos": [
+            775,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ざわ… SHUDDER",
+          "pos": [
+            105,
+            420
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

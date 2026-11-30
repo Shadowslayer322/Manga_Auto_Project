@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "01.jpg",
+      "raw_sha256": "1ffb00c1184d71ddb3cef02a50c186a65edd401e7677f7ab0a9b471b52d7a11e",
+      "bloques": [
+        {
+          "id": "p01_01",
+          "texto_original": "第33話 表と裏",
+          "traduccion_es": "Capítulo 33. Anverso y reverso",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "p01_02",
+          "texto_original": "狙いを定めて。",
+          "traduccion_es": "Con el blanco en la mira.",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "p01_03",
+          "texto_original": "愛蔵版最新第5巻 大好評発売中!!",
+          "traduccion_es": "¡Ya a la venta el tomo 5 de la edición de colección!",
+          "rol_fuente": "impreso"
+        }
+      ]
+    }
+  ]
+}

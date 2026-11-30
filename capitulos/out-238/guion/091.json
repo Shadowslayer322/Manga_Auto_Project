@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "091.jpg",
+      "raw_sha256": "d79eaa80dc271178ae4b7f5c5c222c1f07714bb58f2543375062e065b954343a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "それは;.",
+          "traduccion_es": "Eso es...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "この件を丹沢教司に知られるのを避ける為だ...",
+          "traduccion_es": "Para evitar que Atsushi Tanzawa se entere de esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "オイそれっていったいどういう話した通りもう部外者とは言えねぇぞ!?",
+          "traduccion_es": "¡Oye, eso es... ya no puedes decir que eres un extraño!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "それはわかってる..",
+          "traduccion_es": "Lo sé...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "だが...どんな理由があっても丹沢敦司は...",
+          "traduccion_es": "Pero... sin importar la razón, Atsushi Tanzawa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "オメェがこの抗争に関わってしてくる事を",
+          "traduccion_es": "Lo que hagas involucrándote en este conflicto...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

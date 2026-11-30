@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "636c8569e9f7a3f6efc381ddf3f4b774a1f2a23b0c75ee6c80d41868c2163460",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "コイツのヤバさは",
+          "traduccion_es": "Lo de este tipo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "既にわかってる…",
+          "traduccion_es": "Ya lo sé…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "以前 狂乱鬼の決起集会で良樹と勝負してた",
+          "traduccion_es": "Ya se enfrentó a Yoshiki en la reunión de los Kyoranki.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "爆神蜘の大将にして爪フェチのサイコ野郎だ",
+          "traduccion_es": "Es el líder de los Bakushin-gumo y un psicópata con fetiche por las uñas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "二カクくんあの時良樹はいわく海くんの作戦で手を抜いてたって話だったが...",
+          "traduccion_es": "Nikaku-kun, me dijeron que Yoshiki se estaba guardando en el plan de Iwaku-kun...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "俺はそう言われるまで気づかねェぐれェ滅り合いだった...",
+          "traduccion_es": "Fue una pelea a muerte que no me di cuenta hasta que me lo dijeron...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "あの時のタイマンでの拳骨が響き合う音...",
+          "traduccion_es": "Pero el sonido de nuestros puños chocando en ese duelo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "間近で見たからよくわかる",
+          "traduccion_es": "Lo vi de cerca, así que lo sé bien.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

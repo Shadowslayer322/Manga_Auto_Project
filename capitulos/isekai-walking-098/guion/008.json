@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.png",
+      "raw_sha256": "8e59ec1d4570a3224f2ed8aa90869c39122b75d7f13ce7a687364b11f4696a09",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "IT WON'T BE LONG NOW.",
+          "traduccion_es": "Ya falta poco.",
+          "rol_fuente": "normal",
+          "pos": [
+            798,
+            817
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "ARE YOU EXCITED, HIKARI?",
+          "traduccion_es": "¿Estás emocionada, Hikari?",
+          "rol_fuente": "normal",
+          "pos": [
+            676,
+            837
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "IT WON'T BE LONG NOW.",
+          "pos": [
+            798,
+            817
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "ARE YOU EXCITED, HIKARI?",
+          "pos": [
+            676,
+            837
+          ]
+        },
+        {
+          "texto_original": "スッ SHF",
+          "pos": [
+            203,
+            773
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

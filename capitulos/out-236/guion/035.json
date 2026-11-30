@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "035.jpg",
+      "raw_sha256": "1a340c70249819f33479030b474084bb55f33aa31b682ebc65800f7b99876929",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "おっ!!",
+          "traduccion_es": "¡Oh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "クッ！！",
+          "traduccion_es": "¡Tsk!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

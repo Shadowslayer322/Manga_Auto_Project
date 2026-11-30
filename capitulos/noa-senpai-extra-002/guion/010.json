@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "654ee03ca909264acd3b5045e73eb6cf688fd672da9b3ebfcd63b94a9a221fb9",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "のあ先輩が『ノコギリマン』の世界にいたら…という妄想から生まれた姿",
+          "traduccion_es": "Forma nacida de imaginar\na Noa-senpai dentro\ndel mundo de «Nokogiriman».",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "ficha_nombre",
+          "texto_original": "雲母のあ子",
+          "traduccion_es": "Kirara Noako",
+          "rol_fuente": "impreso",
+          "pos": [
+            438.75,
+            90.0
+          ]
+        },
+        {
+          "id": "ficha_edad",
+          "texto_original": "17歳",
+          "traduccion_es": "17 años",
+          "rol_fuente": "impreso",
+          "pos": [
+            889.17,
+            54.06
+          ]
+        },
+        {
+          "id": "ficha_pareja",
+          "texto_original": "お相手様 早海ハル",
+          "traduccion_es": "Pareja\nHaru Hayami",
+          "rol_fuente": "impreso",
+          "pos": [
+            697.5,
+            260.0
+          ]
+        },
+        {
+          "id": "ficha_personalidad",
+          "texto_original": "性格 ハルくんが大好き。幼い頃、悪魔に襲われている所をハルくんに助けられた。そんな姿に感銘を受け、自分もデビルハンターとなる。寂しがり屋、泣き虫でメンタル弱い、好きな人には甘えがち、性格を変えたいと頑張ってる",
+          "traduccion_es": "Personalidad\nAdora a Haru. Él la salvó de un demonio cuando era niña y la inspiró a convertirse en cazadora de demonios. Se siente sola fácilmente, es llorona y sensible, y busca que la mimen las personas que quiere. Se esfuerza por cambiar.",
+          "rol_fuente": "impreso",
+          "pos": [
+            697.92,
+            397.19
+          ]
+        },
+        {
+          "id": "ficha_apariencia",
+          "texto_original": "容姿 155cm（身長差27cm）、ピンク髪 ウルフカット、瞳の色 紫、ピアスあり、骨格ウェーブ 細身、ブルベ夏",
+          "traduccion_es": "Apariencia\nMide 155 cm (27 cm menos que Haru). Pelo rosa con corte wolf, ojos violetas, piercings, complexión ondulada y delgada. Paleta de verano frío.",
+          "rol_fuente": "impreso",
+          "pos": [
+            701.67,
+            592.5
+          ]
+        },
+        {
+          "id": "ficha_ropa",
+          "texto_original": "服装 地雷系、コケットスタイル",
+          "traduccion_es": "Ropa\nJirai-kei y estilo coquette",
+          "rol_fuente": "impreso",
+          "pos": [
+            698.33,
+            717.5
+          ]
+        },
+        {
+          "id": "ficha_gustos",
+          "texto_original": "好きな物 ハルくん、甘いもの、かわいいもの",
+          "traduccion_es": "Le gustan\nHaru, los dulces y las cosas lindas",
+          "rol_fuente": "impreso",
+          "pos": [
+            702.5,
+            805.62
+          ]
+        },
+        {
+          "id": "ficha_demonio",
+          "texto_original": "契約している悪魔 うさぎの悪魔",
+          "traduccion_es": "Contrato\nDemonio Conejo",
+          "rol_fuente": "impreso",
+          "pos": [
+            700.42,
+            891.56
+          ]
+        }
+      ]
+    }
+  ]
+}

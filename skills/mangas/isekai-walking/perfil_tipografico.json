@@ -1,0 +1,150 @@
+{
+  "serie": "isekai-walking",
+  "aliases": [
+    "isekai-walking",
+    "isekai-que-caminas",
+    "isekaiwalking",
+    "lets-take-a-walk-in-another-world"
+  ],
+  "titulo_es": "ISEKAI WALKING",
+  "titulo_en": "Let's Take a Walk in Another World",
+  "scan_referencia": "C:\\Users\\USER\\Desktop\\SCAN\\ISEKAI QUE CAMINAS",
+  "resolucion_estandar": [960, 1378],
+  "resolucion_doble": [1920, 1378],
+  "dpi_referencia": 72,
+  "fuente_simbolos": {
+    "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\NeetsHand-Modificado.otf",
+    "postscript": "NeetsHandRegular",
+    "notas": "Respaldo para símbolos como ♡ y ☆"
+  },
+  "roles_fuentes": {
+    "normal": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Jaws Comic Pro JY.ttf",
+      "postscript": "LaffayetteComicPro",
+      "tamano_px_rango": [12, 24],
+      "interlineado_ratio": 1.12,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 3,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "pensamiento": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Astro City Int Italic.ttf",
+      "postscript": "CCAstroCityIntItalic",
+      "tamano_px_rango": [12, 24],
+      "interlineado_ratio": 1.14,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 3,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "fuera_globo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Astro City Int Bold Italic.ttf",
+      "postscript": "CCAstroCityInt-BoldItalic",
+      "tamano_px_rango": [12, 26],
+      "interlineado_ratio": 1.14,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 4,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "grito": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Hot Potato.ttf",
+      "postscript": "HotPotatoRegular",
+      "tamano_px_rango": [14, 42],
+      "interlineado_ratio": 1.02,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 4,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "emocion": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-KISSANDTELL-BOLD-ITALIC.TTF",
+      "postscript": "CCKissAndTell-BoldItalic",
+      "tamano_px_rango": [13, 38],
+      "interlineado_ratio": 1.05,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 4,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "miedo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\KomikaBoo.ttf",
+      "postscript": "KomikaBoo",
+      "tamano_px_rango": [12, 28],
+      "interlineado_ratio": 1.08,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 3,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "narrador": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Astro City Int Italic.ttf",
+      "postscript": "CCAstroCityIntItalic",
+      "tamano_px_rango": [12, 24],
+      "interlineado_ratio": 1.14,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 3,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "murmullo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Augie.ttf",
+      "postscript": "Augie",
+      "tamano_px_rango": [11, 20],
+      "interlineado_ratio": 1.15,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 3,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "cartel": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [13, 30],
+      "interlineado_ratio": 1.06,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 3,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "impreso": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [12, 28],
+      "interlineado_ratio": 1.08,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pantalla": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [12, 24],
+      "interlineado_ratio": 1.10,
+      "caso": "upper",
+      "alineacion": "izquierda",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "titulo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Proxima Nova Soft W03 Bold.ttf",
+      "postscript": "ProximaNovaSoftW03-Bold",
+      "tamano_px_rango": [16, 30],
+      "interlineado_ratio": 1.10,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px_sobre_trama": 4,
+      "trazo_rgb": [255, 255, 255]
+    }
+  }
+}

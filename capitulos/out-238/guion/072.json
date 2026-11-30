@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "072.jpg",
+      "raw_sha256": "fc3da2425df919b645c4642005d25521246603523783d5ac9e4444b1733ebdf0",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だが誤解がないよう",
+          "traduccion_es": "Para evitar confusiones…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "順を追って説明させてくれ:",
+          "traduccion_es": "déjame explicarte paso a paso:",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "わかった...",
+          "traduccion_es": "Entiendo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "俺が三塁の事故の詳細を知ったのは今日の昼頃だった…",
+          "traduccion_es": "Me enteré de los detalles del incidente del Sanrui hoy cerca del mediodía…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "今日の昼?",
+          "traduccion_es": "¿Hoy al mediodía?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

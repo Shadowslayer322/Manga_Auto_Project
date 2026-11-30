@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "d82df169267037b1d13b4e14dd743ac81b87bafde3d987e3ba0d3f292dc849c2",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ガチめに死にたい",
+          "traduccion_es": "Me quiero morir en serio.",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "周りの人達が結婚してく!!",
+          "traduccion_es": "¡Todo el mundo a mi alrededor se está casando!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "あたしは今彼氏もいないっ!!",
+          "traduccion_es": "¡Y yo ni siquiera tengo novio!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "うわ〜〜〜ん！",
+          "traduccion_es": "¡¡Buaaaah!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "今日はその話ですか",
+          "traduccion_es": "¿Hoy toca ese tema?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

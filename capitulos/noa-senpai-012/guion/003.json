@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "66980966a90cc8b394c30f559477df2f4e947f0e9d00af3231584445156f81e0",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "もちろんです！時間あけておきますね!!",
+          "traduccion_es": "¡Por supuesto! ¡Dejo un espacio libre!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "早乙女さ〜 今度モデルに使うシェーダーの相談してもいいかな〜 お昼後にでも",
+          "traduccion_es": "Saotome~ ¿Podría consultarte después del almuerzo sobre el shader para los modelos?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あ あと〜",
+          "traduccion_es": "Ah, y otra cosa~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "諸星さん結婚したらしいね〜！",
+          "traduccion_es": "¡Parece que Moroboshi-san se casó~!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "早乙女と同期の！",
+          "traduccion_es": "¡La que entró contigo!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "めでたいな〜",
+          "traduccion_es": "Qué buena noticia~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "えっ…",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "※シェーダー 3Dの影などをつけるプログラムのことだよ！",
+          "traduccion_es": "*Shader: programa que da sombras y luz en 3D.",
+          "rol_fuente": "pantalla"
+        }
+      ]
+    }
+  ]
+}

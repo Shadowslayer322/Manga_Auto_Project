@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "120.jpg",
+      "raw_sha256": "1af95b5491b45f252554b591aa3b850f4536654c7bc5dbaf0d81bf55f0ffee11",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "なぁ木村...お前確か今25だったよな...",
+          "traduccion_es": "Oye, Kimura... Tenías 25 años, ¿verdad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ウィッス今年で26の年になります",
+          "traduccion_es": "Sí, este año cumplo 26.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "もし仮にお前が10代でかなりヤンチャしてて○日になったり旅や患連隊の頭するか?して...",
+          "traduccion_es": "Si hubieras sido un rebelde en tu adolescencia y hubieras terminado muerto, ¿te habrías convertido en el jefe de una pandilla o algo así?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "秒でありえないっすね...",
+          "traduccion_es": "Ni de broma...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ははっ...即答だな...",
+          "traduccion_es": "Jaja... Respuesta inmediata...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "なぜだ?",
+          "traduccion_es": "¿Por qué?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "なぜって...そりゃ当たり前っすよ...",
+          "traduccion_es": "¿Por qué? Pues... es obvio...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "今の世の中で○Bやっても何の得にもなんないじゃないすか...",
+          "traduccion_es": "En el mundo de hoy, no ganas nada haciendo cosas de delincuente...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

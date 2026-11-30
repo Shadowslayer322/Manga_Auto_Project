@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "188.jpg",
+      "raw_sha256": "1f268eababfe8608b4fb614c1b0028729ecf3ec15bc81c8ee4c7906d8b41ae10",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "コラ要...オメェはさっき俺に本当にすまないってワビ入れてたよな?",
+          "traduccion_es": "Oye, Kaname... ¿No me pediste perdón hace un momento?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あの言葉はフカシだったのか...あ?",
+          "traduccion_es": "¿Así que esas palabras eran una mentira...? ¿Ah?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "い...いやそういう訳じゃねェ...",
+          "traduccion_es": "N... no es eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "コレはマジでオメェの為に言ってんだ!!",
+          "traduccion_es": "¡Te lo digo en serio, es por tu bien!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "フン...斬人の為に...だろがよ",
+          "traduccion_es": "Hmph... es por sake de Zanto... ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "い...いやそれだけじゃなくてマジで...",
+          "traduccion_es": "N... no, no es solo eso, de verdad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ちょっと達也くん要くんはそんなつもりじゃねェ事くらいわかってんでしょ!?",
+          "traduccion_es": "¡Oigan, Tatsuya, Kaname! ¡Saben perfectamente que no fue con esa intención!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "オイ...勘違いしてんじゃねェぞオメェら...",
+          "traduccion_es": "Oigan... no se confundan...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "俺がここまで大人しく立て立て主人の顔を立ててやってことがまだわかんねェ",
+          "traduccion_es": "Todavía no entienden que me he mantenido tranquilo hasta ahora para no hacer perder la cara a mi jefe.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

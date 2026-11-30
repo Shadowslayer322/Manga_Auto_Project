@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "77bb8ba680de48b3b7af13ffb824d4c99c5b42139bc4da4dfd22833641f03776",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IF ONLY MY EARTH MAGIC WERE BETTER...",
+          "traduccion_es": "Si tan solo mi magia de tierra fuera mejor...",
+          "rol_fuente": "normal",
+          "pos": [
+            744,
+            505
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVEN IF I TAKE MY SWEET TIME AND AM VERY METICULOUS AS I CREATE, I'LL FINISH BEFORE THE WALLS ARE NEEDED.",
+          "traduccion_es": "Aunque me tome mi tiempo y sea muy minucioso al crearlas, terminaré antes de que hagan falta.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            778,
+            210
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BUT THE FASTER I CAN GET IT ALL DONE, THE SOONER I'LL BE ABLE TO DISPEL THE VILLAGERS' WORRIES.",
+          "traduccion_es": "Pero cuanto más rápido termine todo, antes podré disipar la preocupación de los aldeanos.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            186,
+            212
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVEN IF I TAKE MY SWEET TIME AND AM VERY METICULOUS AS I CREATE, I'LL FINISH BEFORE THE WALLS ARE NEEDED.",
+          "pos": [
+            778,
+            210
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BUT THE FASTER I CAN GET IT ALL DONE, THE SOONER I'LL BE ABLE TO DISPEL THE VILLAGERS' WORRIES.",
+          "pos": [
+            186,
+            212
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IF ONLY MY EARTH MAGIC WERE BETTER...",
+          "pos": [
+            744,
+            505
+          ]
+        },
+        {
+          "texto_original": "はあ HUFF",
+          "pos": [
+            580,
+            390
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はあ HUFF",
+          "pos": [
+            345,
+            505
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

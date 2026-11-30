@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "9a05d144f45828b7268b3db11474ae3fe0c7b4b15a62d9d6ae8419829dbd9b74",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SORA...",
+          "traduccion_es": "Sora...",
+          "rol_fuente": "normal",
+          "pos": [
+            589,
+            149
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MM... HNNGH...",
+          "traduccion_es": "Mm... Mgh...",
+          "rol_fuente": "normal",
+          "pos": [
+            722,
+            160
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "GOOD MORNING...",
+          "traduccion_es": "Buenos días...",
+          "rol_fuente": "normal",
+          "pos": [
+            179,
+            177
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "98th Step: Hikari's Jealousy",
+          "traduccion_es": "Paso 98: Los celos de Hikari",
+          "rol_fuente": "titulo",
+          "pos": [
+            765,
+            51
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "98th Step: Hikari's Jealousy",
+          "pos": [
+            765,
+            51
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MM... HNNGH...",
+          "pos": [
+            722,
+            160
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SORA...",
+          "pos": [
+            589,
+            149
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "GOOD MORNING...",
+          "pos": [
+            179,
+            177
+          ]
+        },
+        {
+          "texto_original": "もぞ… RUSTLE",
+          "pos": [
+            297,
+            149
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            168,
+            844
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        }
+      ]
+    }
+  ]
+}

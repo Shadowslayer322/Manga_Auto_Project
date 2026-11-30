@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.png",
+      "raw_sha256": "bb739748939013517e127dcdfdfb8172ecb67c0e8fa8bded0d40ef67616520e6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THAT SAID...",
+          "traduccion_es": "Dicho eso...",
+          "rol_fuente": "normal",
+          "pos": [
+            851,
+            184
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...WE CAN'T JUST LEAVE HENRIQUE AND HIS MEN HERE IN THE VILLAGE. THAT WOULD UPSET THE VILLAGERS.",
+          "traduccion_es": "...no podemos dejar a Henrique y a sus hombres aquí en la aldea. Eso incomodaría a los aldeanos.",
+          "rol_fuente": "normal",
+          "pos": [
+            464,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "IN MY OPINION...",
+          "traduccion_es": "En mi opinión...",
+          "rol_fuente": "normal",
+          "pos": [
+            816,
+            572
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...WE SHOULD TAKE HIM TO A NEARBY CITY AND DEPOSIT HIM WITH THE CITY GUARD WITH ALL DUE HASTE.",
+          "traduccion_es": "...deberíamos llevarlo a una ciudad cercana y entregarlo a la guardia sin demora.",
+          "rol_fuente": "normal",
+          "pos": [
+            615,
+            583
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "DON'T MAKE ME LAUGH!",
+          "traduccion_es": "¡No me hagan reír!",
+          "rol_fuente": "emocion",
+          "pos": [
+            511,
+            840
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "YOU THINK MERE ADVENTURERS LIKE YOU CAN JUST LEAVE THE GREAT HENRIQUE TO ROT IN A CITY GUARD'S CELL?!",
+          "traduccion_es": "¡¿Creen que unos simples aventureros como ustedes pueden encerrar al gran Henrique en una celda de la guardia?!",
+          "rol_fuente": "emocion",
+          "pos": [
+            325,
+            840
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "D—",
+          "traduccion_es": "¡N—",
+          "rol_fuente": "emocion",
+          "pos": [
+            836,
+            813
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "IN ALL FAIRNESS, MR. HENRIQUE...",
+          "traduccion_es": "Siendo justos, señor Henrique...",
+          "rol_fuente": "normal",
+          "pos": [
+            136,
+            853
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THAT SAID...",
+          "pos": [
+            851,
+            184
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...WE CAN'T JUST LEAVE HENRIQUE AND HIS MEN HERE IN THE VILLAGE. THAT WOULD UPSET THE VILLAGERS.",
+          "pos": [
+            464,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "IN MY OPINION...",
+          "pos": [
+            816,
+            572
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...WE SHOULD TAKE HIM TO A NEARBY CITY AND DEPOSIT HIM WITH THE CITY GUARD WITH ALL DUE HASTE.",
+          "pos": [
+            615,
+            583
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "D—",
+          "pos": [
+            836,
+            813
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "DON'T MAKE ME LAUGH!",
+          "pos": [
+            511,
+            840
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "YOU THINK MERE ADVENTURERS LIKE YOU CAN JUST LEAVE THE GREAT HENRIQUE TO ROT IN A CITY GUARD'S CELL?!",
+          "pos": [
+            325,
+            840
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "IN ALL FAIRNESS, MR. HENRIQUE...",
+          "pos": [
+            136,
+            853
+          ]
+        }
+      ]
+    }
+  ]
+}

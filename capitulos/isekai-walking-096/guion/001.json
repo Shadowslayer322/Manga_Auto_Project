@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "dd4437960966c2d8e26d6e7cb3b8bae0f715830c11b6da2f5defce27d46bd235",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "I'LL COME THROUGH ON THIS ROUTE...",
+          "traduccion_es": "Pasaré por esta ruta...",
+          "rol_fuente": "normal",
+          "pos": [
+            805,
+            255
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...AND COMPLETELY SURROUND THE VILLAGE WITH FORTIFICATIONS!",
+          "traduccion_es": "...¡y rodearé por completo la aldea con fortificaciones!",
+          "rol_fuente": "normal",
+          "pos": [
+            635,
+            295
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THANK YOU! PLEASE DO!",
+          "traduccion_es": "¡Muchas gracias! ¡Por favor!",
+          "rol_fuente": "normal",
+          "pos": [
+            215,
+            748
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "96th Step: Mana Control",
+          "traduccion_es": "Paso 96: Control de maná",
+          "rol_fuente": "titulo",
+          "pos": [
+            770,
+            915
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "I'LL COME THROUGH ON THIS ROUTE...",
+          "pos": [
+            805,
+            255
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...AND COMPLETELY SURROUND THE VILLAGE WITH FORTIFICATIONS!",
+          "pos": [
+            635,
+            295
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THANK YOU! PLEASE DO!",
+          "pos": [
+            215,
+            748
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "96th Step: Mana Control",
+          "pos": [
+            770,
+            915
+          ]
+        }
+      ]
+    }
+  ]
+}

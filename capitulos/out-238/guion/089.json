@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "089.jpg",
+      "raw_sha256": "606e47682028195a75189a6defcf4011becdc4a27c4c50b02017b531a0852828",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "要...この場所は?",
+          "traduccion_es": "Kaname... ¿qué lugar es este?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ここは以前5・6代目斬人が溜まり場に使ってた資材置き場だ...",
+          "traduccion_es": "Es el depósito de materiales que usaban como hangout los 5.º y 6.º Kirihito...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

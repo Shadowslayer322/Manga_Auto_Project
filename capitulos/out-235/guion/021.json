@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "021.jpg",
+      "raw_sha256": "a62254610bd9cce7c0b00e581a7a3532cdb34e72c743e6d6df79e74e85e94cb3",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "お♡",
+          "traduccion_es": "¡Oh!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ケッ...スカしやがって...",
+          "traduccion_es": "Tsk... se están haciendo los valientes...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "頭の悪ィ不良漫画の読み過ぎなんだよ!",
+          "traduccion_es": "¡Es porque leen demasiados mangas de delincuentes estúpidos!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "オメェらさっさとボコッちまえ",
+          "traduccion_es": "¡Ya denles una paliza!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "うィーっス!!",
+          "traduccion_es": "¡¡Wiii!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "オラどーしたァ急にフリーズしちゃってんじゃんかヨォ~!?",
+          "traduccion_es": "¡¿Qué pasa?! ¡¿Por qué se quedaron congelados de repente?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "さっきのイキリはハッタリかコラ!?",
+          "traduccion_es": "¡¿Esa actitud de hace un momento era pura pose?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ビビってんのかァオイ",
+          "traduccion_es": "¿Están asustados?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

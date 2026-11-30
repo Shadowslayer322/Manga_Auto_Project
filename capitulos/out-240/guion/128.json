@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "128.jpg",
+      "raw_sha256": "785da854cb7a2698d73e92551b2fadeffbcd0ea256040f5ba16d5b64c75fcde6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そのような現状を踏まえると...",
+          "traduccion_es": "Teniendo eso en cuenta...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "はは...確かにそうすね...",
+          "traduccion_es": "Ja... Tienes razón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "現状の若者にとって極道の存在意義など無いに等しい",
+          "traduccion_es": "Para los jóvenes de hoy, la razón de ser de la yakuza es prácticamente inexistente.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "オイオイ同期で一番早く刑事になったんだろ?",
+          "traduccion_es": "Oye, oye, ¿no fuiste el primero de tu generación en volverte detective?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "だったら余計に若い奴がヤクザになるのが意味わかんねェ~~~っ...",
+          "traduccion_es": "Entonces, ¡no tiene ningún sentido que los jóvenes se vuelvan yakuza todavía!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "お前の意見には..",
+          "traduccion_es": "Tenía expectativas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "期待してたんだがな...",
+          "traduccion_es": "...sobre tu opinión.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

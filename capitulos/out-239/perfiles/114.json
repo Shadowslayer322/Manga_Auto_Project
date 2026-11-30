@@ -1,0 +1,171 @@
+{
+  "size": [
+    1125,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "aviso_revista_reserva_00",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          106,
+          12
+        ],
+        [
+          292,
+          12
+        ],
+        [
+          292,
+          38
+        ],
+        [
+          106,
+          38
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "aviso_revista_reserva_01",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          845,
+          1550
+        ],
+        [
+          1018,
+          1550
+        ],
+        [
+          1018,
+          1590
+        ],
+        [
+          845,
+          1590
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "reserva_02",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          871,
+          416
+        ],
+        [
+          978,
+          416
+        ],
+        [
+          978,
+          775
+        ],
+        [
+          871,
+          775
+        ]
+      ]
+    },
+    {
+      "id": "reserva_03",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          159,
+          903
+        ],
+        [
+          266,
+          903
+        ],
+        [
+          266,
+          1262
+        ],
+        [
+          159,
+          1262
+        ]
+      ]
+    },
+    {
+      "id": "folio_01",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          996,
+          1274
+        ],
+        [
+          1012,
+          1274
+        ],
+        [
+          1012,
+          1286
+        ],
+        [
+          996,
+          1286
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_02",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          122,
+          1387
+        ],
+        [
+          140,
+          1387
+        ],
+        [
+          140,
+          1400
+        ],
+        [
+          122,
+          1400
+        ]
+      ],
+      "limpieza": "blanco"
+    }
+  ],
+  "margenes_blancos": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1599
+      ],
+      [
+        1124,
+        1599
+      ],
+      [
+        1124,
+        0
+      ]
+    ]
+  ]
+}

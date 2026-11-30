@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "bb190e0b69c37c41fcefffcd7c5f84c34bbcb64ceaa27f2b9cb378996ca60ab4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ちょっと",
+          "traduccion_es": "me da un poco",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "恥ずかしくって…",
+          "traduccion_es": "de vergüenza...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

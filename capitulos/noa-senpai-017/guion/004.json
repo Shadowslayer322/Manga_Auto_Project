@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "80567321ec7da0d697b645b1664c1e95367d71d7f83ae286394fe0688f24bf50",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "立花さんは… まだ入って2ヶ月くらいでしたっけ…",
+          "traduccion_es": "Tachibana-san... ¿llevas apenas unos dos meses en la empresa, no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "はい 5月からなので",
+          "traduccion_es": "Sí, empecé en mayo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "UI班 新人 立花りりな",
+          "traduccion_es": "Equipo de UI · Nueva ingreso\nRirina Tachibana",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "仕事 どうですか？",
+          "traduccion_es": "¿Qué tal el trabajo?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そうですね…",
+          "traduccion_es": "Pues...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "自分ってまだまだだなと痛感してばかりです",
+          "traduccion_es": "me doy cuenta todos los días de lo mucho que me falta por aprender.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "早くチームの役に立ちたいのですが…",
+          "traduccion_es": "Quisiera poder aportar al equipo cuanto antes, pero...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

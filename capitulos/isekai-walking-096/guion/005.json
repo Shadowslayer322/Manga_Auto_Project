@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "e789b951b34825084e12c3b292e912b3bd12966f670a67d8e8688043c3e373a5",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THERE'S NO MISTAKING IT! MR. SORA...",
+          "traduccion_es": "¡No cabe duda! El señor Sora...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            785,
+            295
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...MUST BE A MASTER OF THE \"MANA CONTROL\" SKILL!",
+          "traduccion_es": "...¡debe dominar la habilidad \"Control de maná\"!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            785,
+            520
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THERE'S NO MISTAKING IT! MR. SORA...",
+          "pos": [
+            785,
+            295
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...MUST BE A MASTER OF THE \"MANA CONTROL\" SKILL!",
+          "pos": [
+            785,
+            520
+          ]
+        },
+        {
+          "texto_original": "ザワ SHIKK ザワ… SHAKK",
+          "pos": [
+            410,
+            225
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.png",
+      "raw_sha256": "ce69fbd9071893294d90919c52f76564d5e19f0f15ccffd38f48ddb399b6dc96",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WHEW...",
+          "traduccion_es": "Uf...",
+          "rol_fuente": "normal",
+          "pos": [
+            868,
+            146
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "TIME FOR A BREAK...",
+          "traduccion_es": "Hora de un descanso...",
+          "rol_fuente": "normal",
+          "pos": [
+            758,
+            134
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "I'M BARELY A TENTH OF THE WAY THROUGH...",
+          "traduccion_es": "Apenas llevo una décima parte...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            435,
+            240
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "...AND ALREADY OUT OF MP.",
+          "traduccion_es": "...y ya me quedé sin PM.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            390,
+            355
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "COSTS SCALE WAY UP WITH SIZE, HUH...?",
+          "traduccion_es": "El costo sube muchísimo con el tamaño, ¿eh...?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            126,
+            266
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "VERY NICE WORK...",
+          "traduccion_es": "Muy buen trabajo...",
+          "rol_fuente": "normal",
+          "pos": [
+            755,
+            578
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "...MR. SORA.",
+          "traduccion_es": "...señor Sora.",
+          "rol_fuente": "normal",
+          "pos": [
+            625,
+            595
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THANKS, YORU!",
+          "traduccion_es": "¡Gracias, Yoru!",
+          "rol_fuente": "normal",
+          "pos": [
+            188,
+            584
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU'RE INCREDIBLE, MR. SORA.",
+          "traduccion_es": "Es increíble, señor Sora.",
+          "rol_fuente": "normal",
+          "pos": [
+            616,
+            794
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "YOU'RE GOOD ENOUGH THAT I ALMOST WANT TO INVITE YOU INTO OUR PARTY.",
+          "traduccion_es": "Es tan bueno que casi dan ganas de invitarlo a nuestro grupo.",
+          "rol_fuente": "normal",
+          "pos": [
+            135,
+            833
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WHEW...",
+          "pos": [
+            868,
+            146
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "TIME FOR A BREAK...",
+          "pos": [
+            758,
+            134
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "I'M BARELY A TENTH OF THE WAY THROUGH...",
+          "pos": [
+            435,
+            240
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "...AND ALREADY OUT OF MP.",
+          "pos": [
+            390,
+            355
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "COSTS SCALE WAY UP WITH SIZE, HUH...?",
+          "pos": [
+            126,
+            266
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "VERY NICE WORK...",
+          "pos": [
+            755,
+            578
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "...MR. SORA.",
+          "pos": [
+            625,
+            595
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THANKS, YORU!",
+          "pos": [
+            188,
+            584
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU'RE INCREDIBLE, MR. SORA.",
+          "pos": [
+            616,
+            794
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "YOU'RE GOOD ENOUGH THAT I ALMOST WANT TO INVITE YOU INTO OUR PARTY.",
+          "pos": [
+            135,
+            833
+          ]
+        },
+        {
+          "texto_original": "はあ HUFF はあ HUFF",
+          "pos": [
+            600,
+            80
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はあ HUFF はあ HUFF",
+          "pos": [
+            250,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "よいしょ HUP",
+          "pos": [
+            330,
+            830
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

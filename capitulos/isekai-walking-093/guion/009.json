@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "raw_sha256": "2af66a818911e841d3e5fffecdd073330370adb609e498c4709ce931e093f089",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MR. LOCKE! BEHIND YOU!",
+          "traduccion_es": "¡Señor Locke! ¡Detrás de usted!",
+          "rol_fuente": "emocion",
+          "pos": [
+            640,
+            308
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THANKS FOR THE HEADS-UP!",
+          "traduccion_es": "¡Gracias por el aviso!",
+          "rol_fuente": "normal",
+          "pos": [
+            832,
+            630
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU'RE A LIFESAVER!",
+          "traduccion_es": "¡Me salvaste la vida!",
+          "rol_fuente": "normal",
+          "pos": [
+            166,
+            635
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "NOT AT ALL!",
+          "traduccion_es": "¡Para nada!",
+          "rol_fuente": "emocion",
+          "pos": [
+            552,
+            866
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MR. LOCKE! BEHIND YOU!",
+          "pos": [
+            640,
+            308
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THANKS FOR THE HEADS-UP!",
+          "pos": [
+            832,
+            630
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU'RE A LIFESAVER!",
+          "pos": [
+            166,
+            635
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "NOT AT ALL!",
+          "pos": [
+            552,
+            866
+          ]
+        },
+        {
+          "texto_original": "ガキィィィーン KA-TEEEENG",
+          "pos": [
+            225,
+            225
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ズバッ SNAKK",
+          "pos": [
+            670,
+            475
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

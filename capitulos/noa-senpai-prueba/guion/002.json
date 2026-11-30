@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "97dc79acff8b4a9109f8da7a72ad759f8096e8ceabf53bd84a47eda942a80212",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "別にいいですよ",
+          "traduccion_es": "No hace falta, de verdad.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "飲むときいつも多めに出してもらってますし",
+          "traduccion_es": "Siempre paga de más cuando salimos a tomar.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "いや 行こ？",
+          "traduccion_es": "No, vamos, ¿sí?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "でも",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "行こ⁉",
+          "traduccion_es": "¡Que vamos!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "めっちゃおススメのとこなのっ!!",
+          "traduccion_es": "¡¡Es un lugar que recomiendo un montón!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "奢りたいというか行きたいんですよね？",
+          "traduccion_es": "Más que invitarme, lo que quiere es ir, ¿verdad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "土曜日",
+          "traduccion_es": "Sábado",
+          "rol_fuente": "narrador"
+        }
+      ]
+    }
+  ]
+}

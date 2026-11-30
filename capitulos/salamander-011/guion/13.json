@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "13.jpg",
+      "raw_sha256": "c02075f5099ac6a64c5989ebcad7dd0bfda2e0a843fe883a5d1fd1bf51cd7796",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WE CAN'T LET MANDA GET ANYWHERE NEAR THE ESTRANGEMENT CHERRY TREE! WE JUST CAN'T!",
+          "traduccion_es": "¡No podemos dejar que Manda se acerque ni un poco al Cerezo del Distanciamiento! ¡No podemos!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_a",
+          "texto_original": "THE HOUR HAS COME.",
+          "traduccion_es": "Ha llegado la hora.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_b",
+          "texto_original": "LET US BE OFF.",
+          "traduccion_es": "Pongámonos en marcha.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WH-WHAT?! WHERE?!",
+          "traduccion_es": "¿¡Q-QUÉ?! ¿¡DÓNDE?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "TO THE ESTRANGEMENT CHERRY TREE.",
+          "traduccion_es": "Al Cerezo del Distanciamiento.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "WHY?!",
+          "traduccion_es": "¿¡POR QUÉ?!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "031.jpg",
+      "raw_sha256": "3ddae62c8314365802c16a8de317408fc4f21a92aade0766b6d70d401a15be47",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だったらコイツの爪をォ......",
+          "traduccion_es": "Entonces, las uñas de este tipo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺のコレクションに加えねぇと気が済まねえんだヨォ...!!",
+          "traduccion_es": "¡No me quedaré tranquilo si no las añado a mi colección...!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "こ...このサイコ野郎どこまでイカれて...",
+          "traduccion_es": "Este... este psicópata, ¿qué tan loco está?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "マ...マジでついていけねぇぞコイツ...",
+          "traduccion_es": "En serio, no puedo seguirle el ritmo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "オイ変態野郎...",
+          "traduccion_es": "Oye, pervertido...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ああ!?",
+          "traduccion_es": "¡¿Ah?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "オメェが更生不可能な異常者だって事ァ...",
+          "traduccion_es": "Ya me quedó claro que eres un anormal irremediable...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "もう充分わかったからヨ...",
+          "traduccion_es": "Ya entendí suficiente...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

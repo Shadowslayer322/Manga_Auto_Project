@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "124adb5bcdf73d06f95ab18de2c454731106b99d8cc7e114e761ddbef46bd2fa",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "いいんだか悪いんだか…",
+          "traduccion_es": "No sé si eso sea bueno o malo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いいでしょ!?",
+          "traduccion_es": "¡Está bien, ¿no?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "友達なんだからさ〜!!",
+          "traduccion_es": "¡¡Si somos amigos~!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "す…素の！素の関係ってやつでしょ!?",
+          "traduccion_es": "Es una relación... ¡espontánea! De mostrarse tal cual eres, ¿no?!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "素の……？",
+          "traduccion_es": "¿Tal cual...?",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "…まあいいのか…",
+          "traduccion_es": "...Bueno,\nsupongo que\nestá bien...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

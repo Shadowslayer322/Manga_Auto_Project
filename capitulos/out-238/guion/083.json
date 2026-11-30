@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "083.jpg",
+      "raw_sha256": "bf3f24f74112bd7035597dc4abe70bbc2308a0d44045ed082afa503ee7063279",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "慌てんなわかってんよ......",
+          "traduccion_es": "No te alteres, lo sé...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺が要の立場でもそうする警察に頼るようなことし前をマネはしねぇ...",
+          "traduccion_es": "Si yo estuviera en el lugar de Kaname, no haría algo como pedir ayuda a la policía...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "だが組織に属すってのは...",
+          "traduccion_es": "Pero pertenecer a una organización...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そういう事だ...",
+          "traduccion_es": "Así son las cosas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "俺ァただオメェらとの立ち位置を...",
+          "traduccion_es": "Solo quería dejar claro...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ハッキリ確認したかっただけだ...",
+          "traduccion_es": "Cuál es nuestra posición frente a ustedes...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

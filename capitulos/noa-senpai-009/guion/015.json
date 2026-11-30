@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "84ee0fabfe89f405fc62d992418c1fa3e34f48148fa1e258685b0ddf60307a22",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あーーん やめてーっ そのかわいいのあたしのーっ!!",
+          "traduccion_es": "¡¡Aaaah, noooo!! ¡¡Ese pastelito lindo es míooo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そうやってグズッてるうちに食べちゃいますよ コレ",
+          "traduccion_es": "Si sigue lloriqueando, me voy a terminar comiendo esto.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "はぁ…もう大丈夫ですって さっき写真も一緒に撮ってたし",
+          "traduccion_es": "Suspiro... Ya déjelo estar. Hace un momento hasta nos tomamos una foto juntos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "カップルっぽくは見えるんじゃないです",
+          "traduccion_es": "...Creo que hasta sí parecemos pareja...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "か…",
+          "traduccion_es": "...¿no?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

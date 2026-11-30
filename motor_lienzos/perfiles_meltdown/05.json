@@ -1,0 +1,558 @@
+{
+  "size": [
+    1448,
+    2100
+  ],
+  "balloons": [
+    {
+      "id": "regreso",
+      "method": "seed",
+      "seed": [
+        634,
+        205
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          517,
+          0
+        ],
+        [
+          781,
+          0
+        ],
+        [
+          781,
+          408
+        ],
+        [
+          517,
+          408
+        ]
+      ]
+    },
+    {
+      "id": "callate",
+      "method": "seed",
+      "seed": [
+        160,
+        636
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          46,
+          504
+        ],
+        [
+          301,
+          504
+        ],
+        [
+          301,
+          906
+        ],
+        [
+          46,
+          906
+        ]
+      ]
+    },
+    {
+      "id": "geh",
+      "method": "seed",
+      "seed": [
+        959,
+        698
+      ],
+      "shape": "ondulado",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "type": "normal",
+      "limit": [
+        [
+          854,
+          627
+        ],
+        [
+          1074,
+          627
+        ],
+        [
+          1074,
+          865
+        ],
+        [
+          854,
+          865
+        ]
+      ]
+    },
+    {
+      "id": "descanso",
+      "method": "seed",
+      "seed": [
+        1292,
+        1189
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          1104,
+          950
+        ],
+        [
+          1447,
+          950
+        ],
+        [
+          1447,
+          1321
+        ],
+        [
+          1104,
+          1321
+        ]
+      ]
+    },
+    {
+      "id": "nariz",
+      "method": "seed",
+      "seed": [
+        579,
+        1049
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          437,
+          990
+        ],
+        [
+          736,
+          990
+        ],
+        [
+          736,
+          1396
+        ],
+        [
+          437,
+          1396
+        ]
+      ]
+    },
+    {
+      "id": "irritado_grito",
+      "method": "seed",
+      "seed": [
+        443,
+        1571
+      ],
+      "shape": "explosivo",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          287,
+          1516
+        ],
+        [
+          581,
+          1516
+        ],
+        [
+          581,
+          2022
+        ],
+        [
+          287,
+          2022
+        ]
+      ]
+    },
+    {
+      "id": "says",
+      "method": "seed",
+      "seed": [
+        158,
+        1789
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          43,
+          1741
+        ],
+        [
+          294,
+          1741
+        ],
+        [
+          294,
+          2099
+        ],
+        [
+          43,
+          2099
+        ]
+      ]
+    },
+    {
+      "id": "pregunta",
+      "method": "seed",
+      "seed": [
+        1302,
+        1569
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          1137,
+          1517
+        ],
+        [
+          1447,
+          1517
+        ],
+        [
+          1447,
+          1924
+        ],
+        [
+          1137,
+          1924
+        ]
+      ]
+    }
+  ],
+  "text": [
+    {
+      "id": "regreso",
+      "method": "dark",
+      "polygon": [
+        [
+          560,
+          3
+        ],
+        [
+          753,
+          3
+        ],
+        [
+          753,
+          341
+        ],
+        [
+          560,
+          341
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "regreso"
+    },
+    {
+      "id": "callate",
+      "method": "dark",
+      "polygon": [
+        [
+          77,
+          647
+        ],
+        [
+          264,
+          647
+        ],
+        [
+          264,
+          803
+        ],
+        [
+          77,
+          803
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "callate"
+    },
+    {
+      "id": "geh",
+      "method": "dark",
+      "polygon": [
+        [
+          894,
+          720
+        ],
+        [
+          1017,
+          720
+        ],
+        [
+          1017,
+          776
+        ],
+        [
+          894,
+          776
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "geh"
+    },
+    {
+      "id": "descanso",
+      "method": "dark",
+      "polygon": [
+        [
+          1177,
+          959
+        ],
+        [
+          1398,
+          959
+        ],
+        [
+          1398,
+          1260
+        ],
+        [
+          1177,
+          1260
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "descanso"
+    },
+    {
+      "id": "nariz",
+      "method": "dark",
+      "polygon": [
+        [
+          464,
+          1074
+        ],
+        [
+          699,
+          1074
+        ],
+        [
+          699,
+          1321
+        ],
+        [
+          464,
+          1321
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "nariz"
+    },
+    {
+      "id": "irritado_grito",
+      "method": "dark",
+      "polygon": [
+        [
+          331,
+          1608
+        ],
+        [
+          557,
+          1608
+        ],
+        [
+          557,
+          1812
+        ],
+        [
+          331,
+          1812
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "irritado_grito"
+    },
+    {
+      "id": "says",
+      "method": "dark",
+      "polygon": [
+        [
+          70,
+          1804
+        ],
+        [
+          268,
+          1804
+        ],
+        [
+          268,
+          2028
+        ],
+        [
+          70,
+          2028
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "says"
+    },
+    {
+      "id": "pregunta",
+      "method": "dark",
+      "polygon": [
+        [
+          1176,
+          1573
+        ],
+        [
+          1435,
+          1573
+        ],
+        [
+          1435,
+          1826
+        ],
+        [
+          1176,
+          1826
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "pregunta"
+    },
+    {
+      "id": "no_contagiar",
+      "method": "dark",
+      "polygon": [
+        [
+          409,
+          155
+        ],
+        [
+          481,
+          142
+        ],
+        [
+          501,
+          191
+        ],
+        [
+          513,
+          214
+        ],
+        [
+          513,
+          239
+        ],
+        [
+          418,
+          254
+        ],
+        [
+          410,
+          234
+        ],
+        [
+          417,
+          220
+        ],
+        [
+          413,
+          200
+        ]
+      ],
+      "threshold": 104,
+      "margin": 1,
+      "min_area": 3,
+      "max_area": 435
+    },
+    {
+      "id": "rattle",
+      "method": "dark",
+      "polygon": [
+        [
+          117,
+          2
+        ],
+        [
+          183,
+          2
+        ],
+        [
+          183,
+          84
+        ],
+        [
+          117,
+          84
+        ]
+      ],
+      "threshold": 108,
+      "margin": 1,
+      "min_area": 3,
+      "role": "sfx"
+    },
+    {
+      "id": "sniffle",
+      "method": "dark",
+      "polygon": [
+        [
+          778,
+          1047
+        ],
+        [
+          822,
+          1038
+        ],
+        [
+          834,
+          1075
+        ],
+        [
+          838,
+          1138
+        ],
+        [
+          823,
+          1163
+        ],
+        [
+          781,
+          1144
+        ]
+      ],
+      "threshold": 95,
+      "margin": 1,
+      "min_area": 3,
+      "max_area": 750,
+      "role": "sfx"
+    }
+  ]
+}

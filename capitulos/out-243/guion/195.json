@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "195.jpg",
+      "raw_sha256": "89b6a4594f4dd47a8964e92670f67f92bc59fa7e181b7d82b16db338b3f1d8c5",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "仮に俺に何かさっきの個人的感情がハルケンみてにあったのなら俺だけを狙ってくればいいだけの話だ...",
+          "traduccion_es": "Si tenías algún resentimiento personal contra mí, solo tenías que haberme atacado a mí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "コイツァ良くんのスペオキらしいじゃねェかァ!!",
+          "traduccion_es": "¡¡Parece que este es el reemplazo de Ryo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なのにそうせず店を爆破したのは...何かそうするための理由があったからなはずだ...",
+          "traduccion_es": "Pero si explotaron la tienda sin hacerlo... debió haber una razón para eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "俺はアンタらが個人的理由であんな事をやったとは思ってねェ...",
+          "traduccion_es": "No creo que hayan hecho algo así por razones personales...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "知りてェのは誰が何の為にあんな酷二事をアンタらにやらせたのかって理由だ...",
+          "traduccion_es": "Lo que quiero saber es quién les ordenó hacer algo tan horrible y por qué...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "報いはそいつに受けさせる...誰か何の為に指示したのか話してくれ...",
+          "traduccion_es": "Él pagará por esto... Alguien, díganme quién dio la orden y para qué...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "011.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "c5c10bd99bed3a39cfbfebeb14e477d9656b52e7ee5930cc837ecde9f5b52f4e",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "I'M SHAKING...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            685,
+            600,
+            871,
+            687
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BUT I'VE FOUGHT ORCS MANY TIMES BEFORE!",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            110,
+            605,
+            361,
+            746
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "SO WHY...?",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            700,
+            1125,
+            871,
+            1196
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "WHY AM I AFRAID?",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            580,
+            1125,
+            709,
+            1196
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ],
+          "minimo_px": 10
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "OH... I GET IT.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            48,
+            1192,
+            151,
+            1266
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ],
+          "minimo_px": 10
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "sfx_01",
+          "poligono": [
+            [
+              115,
+              70
+            ],
+            [
+              260,
+              70
+            ],
+            [
+              260,
+              610
+            ],
+            [
+              115,
+              610
+            ]
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "poligono": [
+            [
+              515,
+              65
+            ],
+            [
+              695,
+              65
+            ],
+            [
+              695,
+              430
+            ],
+            [
+              515,
+              430
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

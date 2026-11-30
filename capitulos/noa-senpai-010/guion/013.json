@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "232fb937df3618eeeda7c3a3553146d1866aae0e49e6ba0316189ad78820de04",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "じゃ ご飯持って会議室集合ね…",
+          "traduccion_es": "Entonces nos vemos en la sala de juntas con el almuerzo...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "はい…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なんかもう倒れそうなんだけど…",
+          "traduccion_es": "Parece que se va a desmayar en cualquier momento...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あれ のあ先輩武器変えたんです…",
+          "traduccion_es": "Oiga, Noa-senpai, cambió de arma...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いややるぞ！試合だ試合!!",
+          "traduccion_es": "¡Nada de eso! ¡A jugar! ¡Que empiece la partida!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "のあ先輩ホントに",
+          "traduccion_es": "Noa-senpai, en serio...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "気迫すご…",
+          "traduccion_es": "Qué intensidad...",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

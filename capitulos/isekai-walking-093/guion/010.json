@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.png",
+      "raw_sha256": "b08f5f773508b76ee16f4669980f88de34e99fa51f954ec878211acc1b258253",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "NOW LET'S TAKE OUT EVERY LAST ONE OF THESE ORCS...",
+          "traduccion_es": "¡Ahora acabemos con cada uno de estos orcos...",
+          "rol_fuente": "emocion",
+          "pos": [
+            793,
+            160
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...AND MAKE SURE THE VILLAGERS COME OUT OF THIS WITHOUT A SCRATCH!",
+          "traduccion_es": "...y asegurémonos de que los aldeanos salgan de esto sin un rasguño!",
+          "rol_fuente": "emocion",
+          "pos": [
+            193,
+            196
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "YES...",
+          "traduccion_es": "¡Sí...",
+          "rol_fuente": "emocion",
+          "pos": [
+            801,
+            737
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "MISS YORU!",
+          "traduccion_es": "...señorita Yoru!",
+          "rol_fuente": "emocion",
+          "pos": [
+            664,
+            783
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "WHAA?!",
+          "traduccion_es": "¿QUÉ?!",
+          "rol_fuente": "normal",
+          "pos": [
+            420,
+            733
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "D-",
+          "traduccion_es": "N-",
+          "rol_fuente": "normal",
+          "pos": [
+            355,
+            750
+          ]
+        },
+        {
+          "id": "globo_04_3",
+          "texto_original": "DON'T CALL ME THAT!",
+          "traduccion_es": "¡NO ME LLAMEN ASÍ!",
+          "rol_fuente": "emocion",
+          "pos": [
+            258,
+            811
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "NOW LET'S TAKE OUT EVERY LAST ONE OF THESE ORCS...",
+          "pos": [
+            793,
+            160
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...AND MAKE SURE THE VILLAGERS COME OUT OF THIS WITHOUT A SCRATCH!",
+          "pos": [
+            193,
+            196
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "YES...",
+          "pos": [
+            801,
+            737
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "MISS YORU!",
+          "pos": [
+            664,
+            783
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "WHAA?!",
+          "pos": [
+            420,
+            733
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "D-",
+          "pos": [
+            355,
+            750
+          ]
+        },
+        {
+          "id": "globo_04_3",
+          "texto_original": "DON'T CALL ME THAT!",
+          "pos": [
+            258,
+            811
+          ]
+        }
+      ]
+    }
+  ]
+}

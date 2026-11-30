@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.png",
+      "raw_sha256": "5688688ffdac9dc33c6631a0a8d5d0536a1658448d2de0fed1425ebb5209d27d",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SO...",
+          "traduccion_es": "Así que...",
+          "rol_fuente": "normal",
+          "pos": [
+            135,
+            298
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WOULD YOU MIND...",
+          "traduccion_es": "¿Les molestaría...",
+          "rol_fuente": "normal",
+          "pos": [
+            790,
+            669
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...IF I COOKED FOR EVERYONE?",
+          "traduccion_es": "...si cocinara para todos?",
+          "rol_fuente": "normal",
+          "pos": [
+            177,
+            771
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "...",
+          "pos": [
+            575,
+            185
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SO...",
+          "pos": [
+            135,
+            298
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WOULD YOU MIND...",
+          "pos": [
+            790,
+            669
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...IF I COOKED FOR EVERYONE?",
+          "pos": [
+            177,
+            771
+          ]
+        },
+        {
+          "texto_original": "そろ…… CREEP",
+          "pos": [
+            208,
+            98
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐうう GRRROWL",
+          "pos": [
+            667,
+            258
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

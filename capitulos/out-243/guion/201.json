@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "201.jpg",
+      "raw_sha256": "8d3c601ba16fa1c307ce8aaa7e3965fe4ee227c577d41aa51e22739b74e2d21e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "これがガチのラストチャンスだ...",
+          "traduccion_es": "Esta es la última oportunidad de verdad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "大島さん答えてくれ...",
+          "traduccion_es": "Oshima-san, respóndeme...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "んーーッ!!!",
+          "traduccion_es": "¡Nngh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "んーーッ!!!",
+          "traduccion_es": "¡Nngh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "んーーッ!!!",
+          "traduccion_es": "¡Nngh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "んーーッ!!!",
+          "traduccion_es": "¡Nngh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "~~っ!!",
+          "traduccion_es": "¡¡Ah!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "そうか...",
+          "traduccion_es": "Ya veo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "残念だ...",
+          "traduccion_es": "Qué lástima...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "フゥ...",
+          "traduccion_es": "Fuu...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_12_texto",
+          "texto_original": "な!?バカじゃなかったろ!?",
+          "traduccion_es": "¡¿Qué?! ¡No eras un idiota!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

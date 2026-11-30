@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "2c6997a3b628c74df8a9ad21b68efb490bf5ba721b31e36c58bcac44f3b52190",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "てかあげるよそれー",
+          "traduccion_es": "Es más, ¡te los regalo!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "絵とか3Dとか上手くなりたくて",
+          "traduccion_es": "Hubo una época en que quería mejorar mucho en dibujo y 3D...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "めっちゃ読んでた時期あったんだ〜",
+          "traduccion_es": "y me leí todos estos sin parar~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "えっ！いいんですか？",
+          "traduccion_es": "¡¿Eh?! ¿En serio me los da?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "理人くんの為になる",
+          "traduccion_es": "si es por tu bien, Rihito-kun.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "他にも探してあげる！",
+          "traduccion_es": "¡Te voy a buscar más!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いいのいいの！",
+          "traduccion_es": "¡No pasa nada, en serio!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "えっ！そんな…",
+          "traduccion_es": "¡Eh, no hace falta...!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

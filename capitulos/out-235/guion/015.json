@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "b7de6e650f95cdbd7bcd199ccddedbcbb0f33e59cb15da810f47e5456be63225",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "相手は12人...",
+          "traduccion_es": "Son 12 enemigos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "最悪だ...",
+          "traduccion_es": "Esto es lo peor...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "左右は壁とフェンス...",
+          "traduccion_es": "A los lados hay paredes y cercas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "前後も塞がれ逃げ場はない…",
+          "traduccion_es": "Nos cerraron el paso. No hay salida…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "だが一番の問題は…",
+          "traduccion_es": "Pero lo peor es…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "・コイツ...",
+          "traduccion_es": "...Este tipo...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

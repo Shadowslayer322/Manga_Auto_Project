@@ -1,0 +1,122 @@
+{
+  "serie": "morino",
+  "titulo_es": "MORINO-SAN NO ME DEJA EN PAZ",
+  "scan_referencia": "C:\\Users\\USER\\Desktop\\SCAN\\MORINO",
+  "resolucion_estandar": [1409, 2100],
+  "color_acento_titulo_rgb": [115, 100, 157],
+  "color_acento_titulo_hex": "#73649D",
+  "roles_fuentes": {
+    "normal": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCComicrazy-Roman.ttf",
+      "postscript": "CCComicrazy-Roman",
+      "tamano_px_rango": [24, 32],
+      "interlineado_ratio": 1.12,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pensamiento": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCComicrazy-Italic.ttf",
+      "postscript": "CCComicrazy-Italic",
+      "tamano_px_rango": [26, 34],
+      "interlineado_ratio": 1.12,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "grito": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCComicrazy-Italic.ttf",
+      "postscript": "CCComicrazy-Italic",
+      "alternativa_fuerte_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCComicrazy-BoldItalic.ttf",
+      "alternativa_fuerte_postscript": "CCComicrazy-BoldItalic",
+      "tamano_px_rango": [36, 46],
+      "interlineado_ratio": 1.08,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "emocion": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCComicrazy-BoldItalic.ttf",
+      "postscript": "CCComicrazy-BoldItalic",
+      "tamano_px_rango": [34, 44],
+      "interlineado_ratio": 1.08,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "fuera_globo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCComicrazy-Roman.ttf",
+      "postscript": "CCComicrazy-Roman",
+      "tamano_px_rango": [24, 32],
+      "interlineado_ratio": 1.12,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "murmullo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\NeetsHand-Modificado.otf",
+      "postscript": "NeetsHandRegular",
+      "tamano_px_rango": [22, 30],
+      "interlineado_ratio": 1.12,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "miedo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\KomikaBoo.ttf",
+      "postscript": "KomikaBoo",
+      "tamano_px_rango": [24, 32],
+      "interlineado_ratio": 1.08,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "narrador": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCComicrazy-Italic.ttf",
+      "postscript": "CCComicrazy-Italic",
+      "tamano_px_rango": [26, 34],
+      "interlineado_ratio": 1.12,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "cartel": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Hot Potato.ttf",
+      "postscript": "HotPotatoRegular",
+      "tamano_px_rango": [26, 38],
+      "interlineado_ratio": 1.05,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "impreso": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Agency FB Bold.TTF",
+      "postscript": "AgencyFB-Bold",
+      "tamano_px_rango": [26, 38],
+      "interlineado_ratio": 1.05,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pantalla": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [24, 34],
+      "interlineado_ratio": 1.08,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "titulo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Hot Potato.ttf",
+      "postscript": "HotPotatoRegular",
+      "tamano_px_rango": [56, 118],
+      "interlineado_ratio": 1.04,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 5,
+      "trazo_rgb": [255, 255, 255]
+    }
+  }
+}

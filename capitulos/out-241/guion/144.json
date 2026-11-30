@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "144.jpg",
+      "raw_sha256": "ebb69d54cef0a19543e26ef76f44dc6d04da2979bfac08edec6b0ba5e58b8361",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "フン...やっぱヤクザか...",
+          "traduccion_es": "Hmph... así que son yakuza después de todo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "大して驚かねェんだな...",
+          "traduccion_es": "No parece sorprenderte mucho...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "大しても何も名前のケツに会って付いてりゃ大概そうだろ...",
+          "traduccion_es": "Bueno, si el nombre termina así, es obvio que lo son...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "で...オメェの言うその支援者って連中も当然ヤー公どもなんだろ?",
+          "traduccion_es": "Y... esos \"apoyadores\" de los que hablas, ¿también son esos tipos yakuza?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "ああ...大体はそうだ...",
+          "traduccion_es": "Ah... básicamente es así...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...って事は、斬人を支援その斬伐会してるってのがケツ持ちってトコか",
+          "traduccion_es": "...Entonces, ¿los que apoyan a los Kirihito son los de la organización de exterminio?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "いや...そこはそうじゃねェ...",
+          "traduccion_es": "No... no es exactamente así...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

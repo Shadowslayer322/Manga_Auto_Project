@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "10.jpg",
+      "raw_sha256": "89c7d43f85039fd20e44b4958ff9f554f0873b34449b62564261afea8c2154d2",
+      "bloques": [
+        {
+          "id": "globo_01_a",
+          "texto_original": "ESTRANGEMENT CHERRY TREE.",
+          "traduccion_es": "El Cerezo del Distanciamiento.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_b",
+          "texto_original": "IT'S ONE OF THE SEVEN WONDERS OUR SCHOOL'S HAD FOREVER.",
+          "traduccion_es": "Es una de las siete maravillas que nuestra escuela ha tenido desde siempre.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_c",
+          "texto_original": "A CHERRY TREE STANDING IN THE OLD BUILDING'S COURTYARD.",
+          "traduccion_es": "Un cerezo que se alza en el patio del edificio viejo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_a",
+          "texto_original": "THEY SAY IF YOU DATE THERE, YOU'RE 100% GUARANTEED TO BREAK UP, AND ANY CONFESSION'S DOOMED TO FAIL.",
+          "traduccion_es": "Dicen que si sales con alguien ahí, es 100% seguro que cortan y toda declaración fracasa.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_b",
+          "texto_original": "SO PEOPLE WITH LOVE TROUBLES SNEAK OFF THERE.",
+          "traduccion_es": "Así que la gente con problemas de amor se escabulle hacia allá.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "GO TO THE ESTRANGEMENT CHERRY TREE AND EVERY BOND YOU HAVE GETS SEVERED!",
+          "traduccion_es": "¡Ve al Cerezo del Distanciamiento y todo vínculo que tengas se cortará!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ROMANCE, FRIENDSHIP, CONNECTIONS, MONEY, HEALTH, POPULARITY, FAITH, EVEN YOUR WI-FI!",
+          "traduccion_es": "¡Amor, amistad, contactos, dinero, salud, fama, fe y hasta tu wi-fi!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "rotulo_sign_friend",
+          "texto_original": "*SIGN: CHILDHOOD FRIEND",
+          "traduccion_es": "*LETRERO: AMIGA DE LA INFANCIA",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "IF MANDA WERE TO GO TO SUCH A DANGEROUS PLACE...",
+          "traduccion_es": "Si Manda llegara a ir a un lugar tan peligroso…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

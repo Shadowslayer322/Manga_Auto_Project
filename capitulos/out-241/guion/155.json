@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "155.jpg",
+      "raw_sha256": "a81d7d9403e42cb3a6eba40325b2ffb6924bda5ac7d7b69fbfc38569f0aa215d",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そして今回の抗争はガチの殺し合いになる可能性が高ェ...",
+          "traduccion_es": "Y hay una alta probabilidad de que esta guerra termine en una matanza real...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だからあっちゃんは斬人に恨みを持ってる欲しくねェ...つまりはそういう事かよ..",
+          "traduccion_es": "Entonces no quieres que Acchan le guarde rencor a Zantou... o sea, ¿eso es lo que quieres decir?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "理屈はわからなくもだが...ねェだからと言ってまだ納得できねェ...",
+          "traduccion_es": "No entiendo la lógica... pero aun así, no me convence...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "今の話を聞いても俺が抗争に関わったって最悪殺されるかもってのは大変変変な気がする...",
+          "traduccion_es": "Después de escuchar eso, me parece muy raro que pienses que podría morir si me involucro en la guerra...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "丹沢敦司は自分のルールが絶対の人間だ...",
+          "traduccion_es": "Atsushi Tanzawa es un hombre que cree que sus propias reglas son absolutas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "«世の中のルールに従えない者は自分のルトルに役かなければそう教わってならない...",
+          "traduccion_es": "«Quien no pueda seguir las reglas del mundo, debe aprender a seguir las suyas...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "02.jpg",
+      "raw_sha256": "ea10c7da318e761729bf019812da0c2b30608c7a594e3cc66e77d68af1ff85c2",
+      "bloques": [
+        {
+          "id": "estuche",
+          "texto_original": "KEY CASE",
+          "traduccion_es": "ESTUCHE DE LLAVES",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "salon",
+          "texto_original": "THE CLASSROOM, HUH.",
+          "traduccion_es": "Conque en el salón.",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

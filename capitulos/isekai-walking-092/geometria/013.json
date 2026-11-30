@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "013.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "5a27365346fe1f1468fcaaa4d74872da756a30e8dac6cf08776de988ea6cd0c4",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "CAN I FIGHT...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            660,
+            168,
+            796,
+            259
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...ALL ON MY OWN?",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            100,
+            174,
+            227,
+            295
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "fdb3e907ba0d570fd4133bbc19462bcd253b62bc4dea86c05cc79e95c13a898a",
+      "bloques": [
+        {
+          "id": "p016_b01_texto",
+          "texto_original": "クックッ",
+          "traduccion_es": "Je, je.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p016_b02_texto",
+          "texto_original": "弱ェ弱ェ",
+          "traduccion_es": "Qué débil, qué débil.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p016_b03_texto",
+          "texto_original": "時間の無駄だったな",
+          "traduccion_es": "Fue una pérdida de tiempo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p016_r01",
+          "texto_original": "え？",
+          "traduccion_es": "¿Eh?",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p016_r02",
+          "texto_original": "何をされた？",
+          "traduccion_es": "¿Qué me hizo?",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p016_r03",
+          "texto_original": "ヤバイ 力が入らない",
+          "traduccion_es": "Maldición... No tengo fuerza.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p016_r04",
+          "texto_original": "動けない",
+          "traduccion_es": "No puedo moverme.",
+          "rol_fuente": "fuera_globo"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p016_r01",
+          "texto_original": "え？",
+          "pos": [
+            781,
+            178
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p016_r02",
+          "texto_original": "何をされた？",
+          "pos": [
+            188,
+            209
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p016_r03",
+          "texto_original": "ヤバイ 力が入らない",
+          "pos": [
+            810,
+            494
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p016_r04",
+          "texto_original": "動けない",
+          "pos": [
+            171,
+            503
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "texto_original": "ペタッ",
+          "pos": [
+            923,
+            581
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de caída"
+        },
+        {
+          "texto_original": "16",
+          "pos": [
+            75,
+            770
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p016_b01_texto",
+          "texto_original": "クックッ",
+          "pos": [
+            900,
+            876
+          ],
+          "rol": "normal"
+        },
+        {
+          "id": "p016_b02_texto",
+          "texto_original": "弱ェ弱ェ",
+          "pos": [
+            498,
+            919
+          ],
+          "rol": "normal"
+        },
+        {
+          "texto_original": "ザッ",
+          "pos": [
+            679,
+            950
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de pasos"
+        },
+        {
+          "id": "p016_b03_texto",
+          "texto_original": "時間の無駄だったな",
+          "pos": [
+            159,
+            892
+          ],
+          "rol": "normal"
+        },
+        {
+          "texto_original": "ガッ",
+          "pos": [
+            286,
+            806
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de agarre"
+        }
+      ]
+    }
+  ]
+}

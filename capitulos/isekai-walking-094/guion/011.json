@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.png",
+      "raw_sha256": "eb1a117f6b2f702e02ec81041b1301e28959340e4bcd76438b8a256d334f03c0",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WE SHOULD GET HIM TO THE CITY AS FAST AS WE'RE ABLE.",
+          "traduccion_es": "Deberíamos llevarlo a la ciudad lo antes posible.",
+          "rol_fuente": "normal",
+          "pos": [
+            172,
+            209
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ACTUALLY, IT LOOKS LIKE THERE'S A WAGON TRAIN HEADED TO LENT ON ITS WAY.",
+          "traduccion_es": "De hecho, parece que viene en camino una caravana de carretas rumbo a Lent.",
+          "rol_fuente": "normal",
+          "pos": [
+            340,
+            544
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "LET'S SEE IF WE CAN FIND OUT WHEN THE FASTEST PASSENGER CARRIAGE WILL COME THROUGH AND GET HIM ON.",
+          "traduccion_es": "Veamos si podemos averiguar cuándo pasa el carruaje más rápido para subirlo.",
+          "rol_fuente": "normal",
+          "pos": [
+            797,
+            522
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "IT SHOULD PASS BY HERE TOMORROW MORNING.",
+          "traduccion_es": "Debería pasar por aquí mañana por la mañana.",
+          "rol_fuente": "normal",
+          "pos": [
+            112,
+            552
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH!",
+          "traduccion_es": "¡Ah!",
+          "rol_fuente": "normal",
+          "pos": [
+            481,
+            691
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "YOU CAN EVEN SENSE APPROACHING CARRIAGES?!",
+          "traduccion_es": "¡¿Hasta puedes percibir carruajes acercándose?!",
+          "rol_fuente": "normal",
+          "pos": [
+            860,
+            865
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "YOU'RE AMAZING, SORA!",
+          "traduccion_es": "¡Eres increíble, Sora!",
+          "rol_fuente": "normal",
+          "pos": [
+            740,
+            875
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "LET'S GET OUR PRISONER HERE ON THAT TRAIN!",
+          "traduccion_es": "¡Subamos a nuestro prisionero a esa caravana!",
+          "rol_fuente": "normal",
+          "pos": [
+            291,
+            866
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "THE NEXT MORNING...",
+          "traduccion_es": "A la mañana siguiente...",
+          "rol_fuente": "narrador",
+          "pos": [
+            122,
+            887
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WE SHOULD GET HIM TO THE CITY AS FAST AS WE'RE ABLE.",
+          "pos": [
+            172,
+            209
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "LET'S SEE IF WE CAN FIND OUT WHEN THE FASTEST PASSENGER CARRIAGE WILL COME THROUGH AND GET HIM ON.",
+          "pos": [
+            797,
+            522
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ACTUALLY, IT LOOKS LIKE THERE'S A WAGON TRAIN HEADED TO LENT ON ITS WAY.",
+          "pos": [
+            340,
+            544
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "IT SHOULD PASS BY HERE TOMORROW MORNING.",
+          "pos": [
+            112,
+            552
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH!",
+          "pos": [
+            481,
+            691
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "YOU CAN EVEN SENSE APPROACHING CARRIAGES?!",
+          "pos": [
+            860,
+            865
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "YOU'RE AMAZING, SORA!",
+          "pos": [
+            740,
+            875
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "LET'S GET OUR PRISONER HERE ON THAT TRAIN!",
+          "pos": [
+            291,
+            866
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "THE NEXT MORNING...",
+          "pos": [
+            122,
+            887
+          ]
+        },
+        {
+          "texto_original": "ガシッ YANK",
+          "pos": [
+            835,
+            85
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

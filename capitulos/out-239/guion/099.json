@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "099.jpg",
+      "raw_sha256": "9ff8c65984afd2117de794d0b871d793ab23b38213b5ba81036c3fa134554ddb",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "今回の抗争に関わったら最悪の場合",
+          "traduccion_es": "Si me involucro en este conflicto, en el peor de los casos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺があっちゃんに殺される!?",
+          "traduccion_es": "¡¿Podría acabar matándome Acchan?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ああ...",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そうだ...",
+          "traduccion_es": "Es cierto...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "167.jpg",
+      "raw_sha256": "dbba9bf9aa3f416fa8bb9d7ea386a50dbb4adcbab985b0c852ce21fd0cbf21e9",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あっちゃん曰くたとえ石戸と繋がりがある人間とはいえ...",
+          "traduccion_es": "Según Acchan, aunque fuera alguien con nexos con Ishido...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "当初は達也の事を自分達と同じく裏側の人間だと考えていたらしく...",
+          "traduccion_es": "Al principio, parecía que pensaba que Tatsuya era de los de la \"otra cara\" como ellos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "特に爆羅漢との代表戦での喧嘩っぷりを見て...",
+          "traduccion_es": "Pero tras ver cómo peleaste en la batalla de representantes contra Bakurahan...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "それを確信したと言っていた",
+          "traduccion_es": "Dijo que eso le dio la certeza.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だがアイツは最終的にオメェを表側の人間そう判断した...",
+          "traduccion_es": "Sin embargo, al final, decidió que eres de la \"cara pública\"...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "その理由は......",
+          "traduccion_es": "La razón es...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

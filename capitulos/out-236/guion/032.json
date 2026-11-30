@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "032.jpg",
+      "raw_sha256": "127e93d58e98b691ae008ed69fd2c2cfa5a12685af9e31b5d5f978b162bb186b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "病院送りにしてやっから",
+          "traduccion_es": "Te voy a mandar al hospital...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "かかってこいや...",
+          "traduccion_es": "¡Ven por mí...!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "テンメェ〜ッ…",
+          "traduccion_es": "¡Basura…!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ムチャクチャ失礼な野郎じゃねェか...",
+          "traduccion_es": "Qué tipo tan maleducado...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "その生爪全部剥いだらァアアアーーーッ!!",
+          "traduccion_es": "¡¡¡Si te arranco todas las uñas!!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

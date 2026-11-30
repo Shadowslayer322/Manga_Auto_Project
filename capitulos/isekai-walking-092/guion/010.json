@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.png",
+      "raw_sha256": "a05ea5df71ffbab0bd68153c05c66b6870a51f99754a2da916c439b5a2f04c45",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE ORCS...",
+          "traduccion_es": "Los orcos...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            732,
+            496
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...ARE APPROACHING...",
+          "traduccion_es": "...se acercan...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            277,
+            509
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ARE YOU READY, LITTLE MISSY?",
+          "traduccion_es": "¿Lista, jovencita?",
+          "rol_fuente": "normal",
+          "pos": [
+            819,
+            784
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU BET!",
+          "traduccion_es": "¡Por supuesto!",
+          "rol_fuente": "normal",
+          "pos": [
+            399,
+            757
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE ORCS...",
+          "pos": [
+            732,
+            496
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...ARE APPROACHING...",
+          "pos": [
+            277,
+            509
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ARE YOU READY, LITTLE MISSY?",
+          "pos": [
+            819,
+            784
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU BET!",
+          "pos": [
+            399,
+            757
+          ]
+        },
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            475,
+            65
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "b9ee6113caa52369f29b1d8d6e857e14c34fe124ed62bf04f4760bc9bac18a59",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "ワァアア",
+          "pos": [
+            381,
+            691
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de impacto y ovación"
+        }
+      ]
+    }
+  ]
+}

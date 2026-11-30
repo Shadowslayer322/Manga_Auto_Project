@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "2cd186886e75d4ac8a2ce394efc9f4a98decf75a2a2d092cb7cf61bc55fe9712",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "私が廊下を歩いてると 早乙女さんの方から挨拶してくださるんです…",
+          "traduccion_es": "Cuando camino por el pasillo, ella siempre toma la iniciativa de saludarme...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "他の人たちは挨拶雑なのに",
+          "traduccion_es": "cuando todos los demás saludan sin ganas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "凄まじい優しさ!!",
+          "traduccion_es": "¡¡Qué amabilidad tan inmensa!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "それはゲーム会社あるある…",
+          "traduccion_es": "Eso pasa en toda empresa de videojuegos...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "……しかも…",
+          "traduccion_es": "...Y además...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いい匂いした…",
+          "traduccion_es": "¡Olía riquísimo...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "だいぶのあ先輩に夢見ちゃってるな…",
+          "traduccion_es": "La tiene bastante idealizada...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_1",
+          "texto_original": "早乙女望愛様… 美しくて優しい芸術の女神…",
+          "traduccion_es": "Noa Saotome-sama... la hermosa y amable diosa del arte...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_2",
+          "texto_original": "のあミューズ!!!",
+          "traduccion_es": "¡¡¡Noa Muse!!!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "う〜ん すきすきすき…",
+          "traduccion_es": "Mmm... ¡la adoro, la adoro, la adoro!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

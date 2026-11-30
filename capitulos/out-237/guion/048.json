@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "048.jpg",
+      "raw_sha256": "90c3d3ef08d03f632c5cf13f6b988099592c149b706c78a48f134d5e79cace67",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "チッ...痛ってぇなクソ....",
+          "traduccion_es": "Maldición... me duele, carajo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "う.....",
+          "traduccion_es": "U...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "うう...",
+          "traduccion_es": "Ugh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "クソ…",
+          "traduccion_es": "¡Carajo…!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

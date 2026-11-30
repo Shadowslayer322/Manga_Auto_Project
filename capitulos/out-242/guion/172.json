@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "172.jpg",
+      "raw_sha256": "74d319e9ddb9150c65c9ff1462a6a4fc64a3944a9ae6985a8714cd2408ade010",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "よ...良樹が警察と...!?",
+          "traduccion_es": "¡¿Y... Yoshiki está conectado con la policía...!?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ああ...弦巻良樹をアイツは警察の犬だと思ってる..",
+          "traduccion_es": "Ah... ese tipo cree que Yoshiki Genmaki es un perro de la policía...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "つまりこの事が原因で...",
+          "traduccion_es": "Es decir, por esta razón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "丹沢敦司は表側の人間を絶対に信用しない...",
+          "traduccion_es": "Atsushi Tanzawa jamás confiará en la gente de afuera...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "040.jpg",
+      "raw_sha256": "01fef6811f2c5accb7b2ab49f63c6d3938d89d2c2c8d2ed4b927ff14d17860da",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オラァッ!!!",
+          "traduccion_es": "¡TOMA!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "逃げんじゃねェーーッ!!",
+          "traduccion_es": "¡No te escapes!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

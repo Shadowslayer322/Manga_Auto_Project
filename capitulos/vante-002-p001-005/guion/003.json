@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "raw_sha256": "536362c95ef6f93a999a84d8b6b6f2ce2a80f00a8f46543fc43d7afec2302768",
+      "bloques": [
+        {
+          "id": "exterior_01",
+          "texto_original": "第２話　夜の子供たち",
+          "traduccion_es": "Capítulo 2 · Los hijos de la noche",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

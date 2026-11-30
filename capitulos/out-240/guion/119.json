@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "119.jpg",
+      "raw_sha256": "edd8612f4f31fbe01fd963ffd509c2d95961209973b9bb6e30a019bed0fc6258",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "どうしますか萩原さん",
+          "traduccion_es": "¿Qué vamos a hacer, Hagihara-san?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "こん中で斬人と狂乱鬼が揉めてるってタレコミがあったんすよね...",
+          "traduccion_es": "Recibimos un reporte de que los Kirihito y los Kyoranki se están peleando aquí adentro...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "捜索令状がないなら所有者に許可取って任意で中見せてもらいますか?",
+          "traduccion_es": "Si no tenemos una orden de registro, ¿podemos pedirle permiso al dueño para entrar voluntariamente?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "木村お前は生活安全課にこの場所には配属されて日が有者が複数人人浅いから知らんだろうが...",
+          "traduccion_es": "Kimura, tú no estás asignado a la sección de seguridad pública, así que no sabrías que hay varios sospechosos aquí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "その上大勢の不法就労外国人がいるから入国管理局との兼ね合いもある...",
+          "traduccion_es": "Además, hay muchos extranjeros trabajando ilegalmente, así que también hay que considerar a la oficina de inmigración...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "現時点で入るのは厳しい今はとりあえず様子見だ...",
+          "traduccion_es": "Es difícil entrar por ahora. Por ahora, solo observemos la situación...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ウィッス了解っす!",
+          "traduccion_es": "¡Entendido!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

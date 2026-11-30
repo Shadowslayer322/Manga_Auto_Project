@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.png",
+      "raw_sha256": "129daf5167ab2cfa800e6088f30ebdf34b74608c5b956e68e342c4471e574d19",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "ぎゅっ HUG",
+          "pos": [
+            205,
+            145
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐっ!!! GLARE",
+          "pos": [
+            745,
+            615
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

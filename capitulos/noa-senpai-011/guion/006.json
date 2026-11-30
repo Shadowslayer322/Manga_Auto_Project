@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "7d755b8c0603e93912dad7b258b1153728a27d735987fd52b42cf46678a45794",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "汚な…",
+          "traduccion_es": "Qué asco...",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "です…よね…",
+          "traduccion_es": "¿Verdad que sí...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "引越しってこんな汚くなりますっけ？",
+          "traduccion_es": "¿Una mudanza deja todo tan sucio?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "年季入った汚部屋じゃないですか…",
+          "traduccion_es": "Si esto ya parece un chiquero de años...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ふぇ…そおだけどぉ…",
+          "traduccion_es": "Fueh... es que...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "仕事と俺のせいにしないでください",
+          "traduccion_es": "No nos eche la culpa ni al trabajo ni a mí.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "でも仕事あるし理人くんとも遊びたいし…",
+          "traduccion_es": "¡Pero tengo trabajo y también quiero pasar tiempo contigo, Rihito-kun...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "社会人に引越しってムリ…",
+          "traduccion_es": "Mudarse teniendo trabajo es imposible...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "うぅ…ごめぇん…",
+          "traduccion_es": "Ugh... Perdón...",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

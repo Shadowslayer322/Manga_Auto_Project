@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "01.jpg",
+      "raw_sha256": "93ef2a24f3d72e3fc640e042c7b5fec47cd5309307549a9df258e4d8e55ee233",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SERIOUSLY, THE OSHIDORI CHANNEL'S BEEN SO CRAZY LATELY.",
+          "traduccion_es": "En serio, el Canal Oshidori ha estado muy intenso últimamente.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "RIGHT?! TOTALLY CRAZY.",
+          "traduccion_es": "¿Verdad? ¡Es una locura!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YESTERDAY'S LIVESTREAM WAS UNREAL!",
+          "traduccion_es": "¡El directo de ayer fue irreal!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "TRUE! IT WAS SO CUTE!",
+          "traduccion_es": "¡Cierto! ¡Estuvo tan lindo!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "I WANT THOSE TWO TO STAY LOVEY-DOVEY FOREVER!",
+          "traduccion_es": "¡Quiero que esos dos sigan así de acaramelados para siempre!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "RIGHT? I'D ROOT FOR THEM FOREVER.",
+          "traduccion_es": "¿Verdad? Yo los apoyaría por siempre.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "titulo_num",
+          "texto_original": "CHAPTER 11:",
+          "traduccion_es": "CAPÍTULO 11:",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "titulo_sub",
+          "texto_original": "THE ESTRANGEMENT CHERRY TREE",
+          "traduccion_es": "EL CEREZO DEL DISTANCIAMIENTO",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "globo_07_a",
+          "texto_original": "Y—",
+          "traduccion_es": "E—",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_b",
+          "texto_original": "Y—",
+          "traduccion_es": "E—",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_c",
+          "texto_original": "YOU... UM...",
+          "traduccion_es": "Ustedes… eh…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YOU GIIIRLS...",
+          "traduccion_es": "¡Chiiicas…!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "OH?",
+          "traduccion_es": "¿Eh?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "AH, IT'S RYUGA-KUN!",
+          "traduccion_es": "¡Ah, es Ryuga-kun!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

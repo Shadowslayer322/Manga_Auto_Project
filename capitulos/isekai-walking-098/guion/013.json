@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.png",
+      "raw_sha256": "fdb427fdb88c90aec3577862764d3889c581edd521376dd55c43a32f9b701995",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I THOUGHT I'D MAKE DINNER FOR JUST THE THREE OF US.",
+          "traduccion_es": "Pensé en preparar la cena solo para nosotros tres.",
+          "rol_fuente": "normal",
+          "pos": [
+            848,
+            210
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE HAVEN'T SPENT ALL THAT MUCH TIME TOGETHER LATELY, HAVE WE?",
+          "traduccion_es": "No hemos pasado tanto tiempo juntos últimamente, ¿verdad?",
+          "rol_fuente": "normal",
+          "pos": [
+            421,
+            333
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "LOOK! I MADE THIS WITH THE INGREDIENTS YOU HARVESTED!",
+          "traduccion_es": "¡Mira! ¡Lo preparé con los ingredientes que cosechaste!",
+          "rol_fuente": "normal",
+          "pos": [
+            843,
+            650
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "IT'S MUSHROOM PIDE!",
+          "traduccion_es": "¡Es pide de champiñones!",
+          "rol_fuente": "normal",
+          "pos": [
+            704,
+            669
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AH!",
+          "traduccion_es": "¡Ah!",
+          "rol_fuente": "normal",
+          "pos": [
+            353,
+            595
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH, I GET IT...",
+          "traduccion_es": "Ah, ya entiendo...",
+          "rol_fuente": "narrador",
+          "pos": [
+            498,
+            875
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I THOUGHT I'D MAKE DINNER FOR JUST THE THREE OF US.",
+          "pos": [
+            848,
+            210
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE HAVEN'T SPENT ALL THAT MUCH TIME TOGETHER LATELY, HAVE WE?",
+          "pos": [
+            421,
+            333
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "LOOK! I MADE THIS WITH THE INGREDIENTS YOU HARVESTED!",
+          "pos": [
+            843,
+            650
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "IT'S MUSHROOM PIDE!",
+          "pos": [
+            704,
+            669
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AH!",
+          "pos": [
+            353,
+            595
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH, I GET IT...",
+          "pos": [
+            498,
+            875
+          ]
+        },
+        {
+          "texto_original": "ばっ FWAP",
+          "pos": [
+            122,
+            617
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "あーむ AAAHM",
+          "pos": [
+            115,
+            885
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

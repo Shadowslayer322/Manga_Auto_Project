@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "95589c6eb1878a1694ec01d7c8b6c267140bb05c16f0e0a5e58be34ad8d101db",
+      "bloques": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "いやぁ…マジですごいですのあ先輩…",
+          "traduccion_es": "Caray... Es increíble en serio, Noa-senpai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "3日でこんな…",
+          "traduccion_es": "Lograr esto en tres días...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "…えへ…えへへ…",
+          "traduccion_es": "...Ejeje... Ejejé...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "えぐい技つかってる…",
+          "traduccion_es": "Está usando\ntécnicas brutales...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "ひとりでオールキルしてる…",
+          "traduccion_es": "Se barrió a todo\nel equipo ella sola...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "MVP取ってる……",
+          "traduccion_es": "Y hasta sacó\nel MVP...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

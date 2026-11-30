@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "raw_sha256": "c31a96ee5ba8410cb683bad79f94bb467c9a527fd8fba8cb8ea43902e53ab09f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "TRICIA AND MR. RITT'S COMPANY WILL SEE TO THE VILLAGERS' NEEDS AND CARE FOR THE CHILDREN.",
+          "traduccion_es": "Tricia y la compañía del señor Ritt atenderán las necesidades de los aldeanos y cuidarán a los niños.",
+          "rol_fuente": "normal",
+          "pos": [
+            795,
+            275
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "URK...",
+          "traduccion_es": "Ugh...",
+          "rol_fuente": "normal",
+          "pos": [
+            466,
+            121
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ALL RIGHT!",
+          "traduccion_es": "¡Entendido!",
+          "rol_fuente": "normal",
+          "pos": [
+            250,
+            124
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "LASTLY, KACEY, YORU AND I...",
+          "traduccion_es": "Por último, Kacey, Yoru y yo...",
+          "rol_fuente": "normal",
+          "pos": [
+            856,
+            552
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "...WILL PATROL THE AREAS NEAR THE VILLAGE FOR THREATS.",
+          "traduccion_es": "...patrullaremos los alrededores de la aldea en busca de amenazas.",
+          "rol_fuente": "normal",
+          "pos": [
+            715,
+            622
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ACTUALLY...",
+          "traduccion_es": "En realidad...",
+          "rol_fuente": "normal",
+          "pos": [
+            324,
+            531
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "GOT IT!",
+          "traduccion_es": "¡Entendido!",
+          "rol_fuente": "normal",
+          "pos": [
+            414,
+            497
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "MISS LAYLA?",
+          "traduccion_es": "¿Señorita Layla?",
+          "rol_fuente": "normal",
+          "pos": [
+            148,
+            676
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "WOULD YOU MIND TOO TERRIBLY MUCH...",
+          "traduccion_es": "¿Le importaría mucho...",
+          "rol_fuente": "normal",
+          "pos": [
+            797,
+            855
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "...IF I OBSERVED MR. SORA AT WORK CONSTRUCTING THE WALLS?",
+          "traduccion_es": "...si observo al señor Sora mientras construye las murallas?",
+          "rol_fuente": "normal",
+          "pos": [
+            232,
+            852
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "TRICIA AND MR. RITT'S COMPANY WILL SEE TO THE VILLAGERS' NEEDS AND CARE FOR THE CHILDREN.",
+          "pos": [
+            795,
+            275
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "URK...",
+          "pos": [
+            466,
+            121
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ALL RIGHT!",
+          "pos": [
+            250,
+            124
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "LASTLY, KACEY, YORU AND I...",
+          "pos": [
+            856,
+            552
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "...WILL PATROL THE AREAS NEAR THE VILLAGE FOR THREATS.",
+          "pos": [
+            715,
+            622
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "GOT IT!",
+          "pos": [
+            414,
+            497
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ACTUALLY...",
+          "pos": [
+            324,
+            531
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "MISS LAYLA?",
+          "pos": [
+            148,
+            676
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "WOULD YOU MIND TOO TERRIBLY MUCH...",
+          "pos": [
+            797,
+            855
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "...IF I OBSERVED MR. SORA AT WORK CONSTRUCTING THE WALLS?",
+          "pos": [
+            232,
+            852
+          ]
+        },
+        {
+          "texto_original": "あはははは AH HA HA HA HA",
+          "pos": [
+            555,
+            115
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "カンチョー リットさん気に入られてるようですし！",
+          "pos": [
+            635,
+            310
+          ],
+          "estado": "conservar",
+          "motivo": "SFX / nota dibujada japonesa"
+        }
+      ]
+    }
+  ]
+}

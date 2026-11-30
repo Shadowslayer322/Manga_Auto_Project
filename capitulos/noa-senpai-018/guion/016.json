@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "5f3679ea985823f5a35424300999ee976a20081ba03ee56339d80d4fb241e819",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "うんっ!!",
+          "traduccion_es": "¡Sí!!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

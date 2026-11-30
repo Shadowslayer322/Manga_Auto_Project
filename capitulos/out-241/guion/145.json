@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "145.jpg",
+      "raw_sha256": "b356c5ae93c20727270dafe22ce22ede756622fb8fec6386a267a32beb63b129",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "斬人のケツ持ちは支援者達の中の一人である...",
+          "traduccion_es": "El respaldo de Kirihito es uno de sus patrocinadores...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "力重さんという人が所属している氷極会って組だ",
+          "traduccion_es": "Pertenece a una banda llamada Hyokokukai, liderada por alguien llamado Rikishige.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "氷極会…",
+          "traduccion_es": "Clan Hyogoku…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ちなみにこのこの場所も氷極会の所有物になる...",
+          "traduccion_es": "Por cierto, este lugar también pasará a ser propiedad de Hyokokukai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "フーン...ケツ持ちが氷極会ってってのはトコなら",
+          "traduccion_es": "Hm... Así que el respaldo es de Hyokokukai, entonces...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

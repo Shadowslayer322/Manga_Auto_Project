@@ -1,0 +1,829 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "316520e718bf9505ee63a917439ed92bf3a423081a95c3fde13c046439964056",
+      "zonas": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I JUST NEED TO NOT PANIC.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            98,
+            162,
+            284,
+            225
+          ],
+          "poligono_globo": [
+            [
+              98,
+              162
+            ],
+            [
+              98,
+              170
+            ],
+            [
+              99,
+              171
+            ],
+            [
+              98,
+              172
+            ],
+            [
+              98,
+              183
+            ],
+            [
+              99,
+              184
+            ],
+            [
+              98,
+              185
+            ],
+            [
+              98,
+              191
+            ],
+            [
+              99,
+              192
+            ],
+            [
+              98,
+              193
+            ],
+            [
+              99,
+              195
+            ],
+            [
+              98,
+              196
+            ],
+            [
+              99,
+              200
+            ],
+            [
+              98,
+              201
+            ],
+            [
+              98,
+              207
+            ],
+            [
+              99,
+              208
+            ],
+            [
+              98,
+              209
+            ],
+            [
+              99,
+              210
+            ],
+            [
+              98,
+              212
+            ],
+            [
+              98,
+              217
+            ],
+            [
+              99,
+              218
+            ],
+            [
+              98,
+              222
+            ],
+            [
+              99,
+              223
+            ],
+            [
+              98,
+              224
+            ],
+            [
+              99,
+              223
+            ],
+            [
+              100,
+              224
+            ],
+            [
+              102,
+              223
+            ],
+            [
+              103,
+              224
+            ],
+            [
+              111,
+              224
+            ],
+            [
+              112,
+              223
+            ],
+            [
+              113,
+              224
+            ],
+            [
+              114,
+              223
+            ],
+            [
+              118,
+              224
+            ],
+            [
+              171,
+              224
+            ],
+            [
+              172,
+              223
+            ],
+            [
+              173,
+              224
+            ],
+            [
+              174,
+              223
+            ],
+            [
+              176,
+              224
+            ],
+            [
+              177,
+              223
+            ],
+            [
+              178,
+              224
+            ],
+            [
+              189,
+              224
+            ],
+            [
+              190,
+              223
+            ],
+            [
+              191,
+              224
+            ],
+            [
+              193,
+              223
+            ],
+            [
+              194,
+              224
+            ],
+            [
+              223,
+              224
+            ],
+            [
+              224,
+              223
+            ],
+            [
+              225,
+              224
+            ],
+            [
+              238,
+              224
+            ],
+            [
+              239,
+              223
+            ],
+            [
+              240,
+              224
+            ],
+            [
+              241,
+              223
+            ],
+            [
+              242,
+              224
+            ],
+            [
+              246,
+              223
+            ],
+            [
+              248,
+              224
+            ],
+            [
+              252,
+              223
+            ],
+            [
+              253,
+              224
+            ],
+            [
+              277,
+              224
+            ],
+            [
+              278,
+              223
+            ],
+            [
+              279,
+              224
+            ],
+            [
+              280,
+              222
+            ],
+            [
+              282,
+              224
+            ],
+            [
+              283,
+              223
+            ],
+            [
+              282,
+              224
+            ],
+            [
+              280,
+              222
+            ],
+            [
+              282,
+              219
+            ],
+            [
+              283,
+              220
+            ],
+            [
+              282,
+              219
+            ],
+            [
+              283,
+              218
+            ],
+            [
+              283,
+              212
+            ],
+            [
+              282,
+              211
+            ],
+            [
+              283,
+              210
+            ],
+            [
+              282,
+              206
+            ],
+            [
+              283,
+              205
+            ],
+            [
+              282,
+              201
+            ],
+            [
+              283,
+              200
+            ],
+            [
+              283,
+              189
+            ],
+            [
+              282,
+              188
+            ],
+            [
+              283,
+              187
+            ],
+            [
+              283,
+              179
+            ],
+            [
+              282,
+              178
+            ],
+            [
+              283,
+              177
+            ],
+            [
+              283,
+              162
+            ],
+            [
+              279,
+              162
+            ],
+            [
+              278,
+              163
+            ],
+            [
+              277,
+              162
+            ],
+            [
+              272,
+              162
+            ],
+            [
+              271,
+              163
+            ],
+            [
+              269,
+              162
+            ],
+            [
+              246,
+              162
+            ],
+            [
+              245,
+              163
+            ],
+            [
+              238,
+              162
+            ],
+            [
+              239,
+              163
+            ],
+            [
+              238,
+              164
+            ],
+            [
+              235,
+              164
+            ],
+            [
+              234,
+              163
+            ],
+            [
+              235,
+              162
+            ],
+            [
+              232,
+              163
+            ],
+            [
+              230,
+              162
+            ],
+            [
+              212,
+              162
+            ],
+            [
+              211,
+              163
+            ],
+            [
+              209,
+              162
+            ],
+            [
+              208,
+              163
+            ],
+            [
+              207,
+              162
+            ],
+            [
+              205,
+              163
+            ],
+            [
+              204,
+              162
+            ],
+            [
+              203,
+              163
+            ],
+            [
+              202,
+              162
+            ],
+            [
+              200,
+              163
+            ],
+            [
+              199,
+              162
+            ],
+            [
+              197,
+              163
+            ],
+            [
+              196,
+              162
+            ],
+            [
+              195,
+              163
+            ],
+            [
+              194,
+              162
+            ],
+            [
+              188,
+              162
+            ],
+            [
+              187,
+              163
+            ],
+            [
+              186,
+              162
+            ],
+            [
+              173,
+              162
+            ],
+            [
+              172,
+              163
+            ],
+            [
+              171,
+              162
+            ],
+            [
+              157,
+              162
+            ],
+            [
+              156,
+              163
+            ],
+            [
+              155,
+              162
+            ],
+            [
+              149,
+              162
+            ],
+            [
+              148,
+              163
+            ],
+            [
+              147,
+              162
+            ],
+            [
+              134,
+              162
+            ],
+            [
+              133,
+              163
+            ],
+            [
+              132,
+              162
+            ],
+            [
+              118,
+              162
+            ],
+            [
+              117,
+              163
+            ],
+            [
+              116,
+              162
+            ],
+            [
+              108,
+              162
+            ],
+            [
+              107,
+              163
+            ],
+            [
+              106,
+              162
+            ],
+            [
+              102,
+              163
+            ],
+            [
+              100,
+              162
+            ],
+            [
+              99,
+              163
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "negro",
+          "globo_perfil": "globo_01",
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0,
+          "minimo_px": 10
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "IT'S ALL RIGHT...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            700,
+            160,
+            816,
+            233
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "negro",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I MAY BE FIGHTING ALONGSIDE MR. LOCKE TODAY, BUT THAT DOESN'T CHANGE ANYTHING.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            610,
+            638,
+            861,
+            776
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 4
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'LL USE MY MAGIC TO HELP OUT LIKE I ALWAYS DO.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            92,
+            638,
+            276,
+            773
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 4
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "JUST LIKE I DO WITH MISS LAYLA.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            685,
+            1002,
+            823,
+            1113
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 4
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "I'LL JUST WAIT A BEAT AFTER MR. LOCKE OPENS UP SOME DISTANCE TO LAY DOWN SOME COVER FIRE, AND...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            80,
+            968,
+            306,
+            1146
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 4
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

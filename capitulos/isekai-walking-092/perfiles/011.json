@@ -1,0 +1,281 @@
+{
+  "size": [
+    960,
+    1378
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "rotulo_01",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          685,
+          600
+        ],
+        [
+          870,
+          600
+        ],
+        [
+          870,
+          686
+        ],
+        [
+          685,
+          686
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            70,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 6,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "rotulo_02",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          110,
+          605
+        ],
+        [
+          360,
+          605
+        ],
+        [
+          360,
+          745
+        ],
+        [
+          110,
+          745
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            70,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 6,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "rotulo_03",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          700,
+          1125
+        ],
+        [
+          870,
+          1125
+        ],
+        [
+          870,
+          1195
+        ],
+        [
+          700,
+          1195
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            70,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 6,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "rotulo_04",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          580,
+          1125
+        ],
+        [
+          708,
+          1125
+        ],
+        [
+          708,
+          1195
+        ],
+        [
+          580,
+          1195
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            70,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 6,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "rotulo_05",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          48,
+          1192
+        ],
+        [
+          150,
+          1192
+        ],
+        [
+          150,
+          1265
+        ],
+        [
+          48,
+          1265
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            70,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 6,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "sfx_01",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          115,
+          70
+        ],
+        [
+          260,
+          70
+        ],
+        [
+          260,
+          610
+        ],
+        [
+          115,
+          610
+        ]
+      ]
+    },
+    {
+      "id": "sfx_02",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          515,
+          65
+        ],
+        [
+          695,
+          65
+        ],
+        [
+          695,
+          430
+        ],
+        [
+          515,
+          430
+        ]
+      ]
+    }
+  ],
+  "margenes_blancos": []
+}

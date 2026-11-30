@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "a7298737b037c4e076ed633f8c7d0a2a2ac008119f9e50a407b89085d2ed95be",
+      "bloques": [
+        {
+          "id": "p006_r01",
+          "texto_original": "てめーは死ぬ",
+          "traduccion_es": "Vas a morir.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "p006_r02",
+          "texto_original": "落ち着け 冷静に考えろ",
+          "traduccion_es": "Cálmate. Piensa con la cabeza fría.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p006_r03",
+          "texto_original": "殺せー！",
+          "traduccion_es": "¡Mátalo!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p006_r04",
+          "texto_original": "殺せー！",
+          "traduccion_es": "¡Mátalo!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p006_r05",
+          "texto_original": "殺せ！",
+          "traduccion_es": "¡Mátalo!",
+          "rol_fuente": "grito"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p006_r01",
+          "texto_original": "てめーは死ぬ",
+          "pos": [
+            792,
+            314
+          ],
+          "rol": "emocion"
+        },
+        {
+          "texto_original": "6",
+          "pos": [
+            73,
+            699
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p006_r02",
+          "texto_original": "落ち着け 冷静に考えろ",
+          "pos": [
+            297,
+            839
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "texto_original": "ワァァァ",
+          "pos": [
+            712,
+            791
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de griterío"
+        },
+        {
+          "id": "p006_r03",
+          "texto_original": "殺せー！",
+          "pos": [
+            923,
+            875
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p006_r04",
+          "texto_original": "殺せー！",
+          "pos": [
+            750,
+            892
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p006_r05",
+          "texto_original": "殺せ！",
+          "pos": [
+            431,
+            933
+          ],
+          "rol": "grito"
+        }
+      ]
+    }
+  ]
+}

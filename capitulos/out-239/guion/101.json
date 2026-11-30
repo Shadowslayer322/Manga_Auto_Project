@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "101.jpg",
+      "raw_sha256": "b6dccf97901dceff808ef250bf5844ba754ef09d4c5ad3cfb9d3f66020d5dba9",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "大袈裟に言えば斬人と狂乱鬼にとって...",
+          "traduccion_es": "Para decirlo de forma exagerada, para Kirihito y Kyoranki...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "今回の抗争は自分達のこの先を賭けた生存競争なんだ...",
+          "traduccion_es": "Este conflicto es una lucha por la supervivencia donde está en juego nuestro futuro...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "せ…生存競争？",
+          "traduccion_es": "¿Luchar por vivir?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "達也...オメェが、確実に今回抗争にあっちゃんに関われば",
+          "traduccion_es": "Tatsuya... si te involucras en este conflicto, Acchan...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "それには幾つかの理由がある",
+          "traduccion_es": "Hay varias razones para eso.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "その理由の一つが:",
+          "traduccion_es": "Una de ellas es:",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

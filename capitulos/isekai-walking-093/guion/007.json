@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.png",
+      "raw_sha256": "a42a0605190d795cb8ca2cba02e2c973ffd6e3867f00d5e5f4acc23469110be9",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE ONLY THING SHE LACKS IS CONFIDENCE IN HERSELF.",
+          "traduccion_es": "Lo único que le falta es confianza en sí misma.",
+          "rol_fuente": "normal",
+          "pos": [
+            842,
+            214
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S TIME FOR YOU TO FIGHT ON YOUR OWN.",
+          "traduccion_es": "Es hora de que pelees por tu cuenta.",
+          "rol_fuente": "normal",
+          "pos": [
+            430,
+            200
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YORU IS, QUITE FRANKLY...",
+          "traduccion_es": "Yoru es, francamente...",
+          "rol_fuente": "narrador",
+          "pos": [
+            427,
+            432
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OKAY, YORU...",
+          "traduccion_es": "Bien, Yoru...",
+          "rol_fuente": "normal",
+          "pos": [
+            568,
+            493
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YES, MISS LAYLA!",
+          "traduccion_es": "¡Sí, señorita Layla!",
+          "rol_fuente": "emocion",
+          "pos": [
+            779,
+            776
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "\"FIRE MAGIC!\"",
+          "traduccion_es": "\"¡Magia de fuego!\"",
+          "rol_fuente": "emocion",
+          "pos": [
+            120,
+            884
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE ONLY THING SHE LACKS IS CONFIDENCE IN HERSELF.",
+          "pos": [
+            842,
+            214
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OKAY, YORU...",
+          "pos": [
+            568,
+            493
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S TIME FOR YOU TO FIGHT ON YOUR OWN.",
+          "pos": [
+            430,
+            200
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YORU IS, QUITE FRANKLY...",
+          "pos": [
+            427,
+            432
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YES, MISS LAYLA!",
+          "pos": [
+            779,
+            776
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "\"FIRE MAGIC!\"",
+          "pos": [
+            120,
+            884
+          ]
+        },
+        {
+          "texto_original": "すうっ HFFF",
+          "pos": [
+            175,
+            425
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

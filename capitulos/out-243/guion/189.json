@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "189.jpg",
+      "raw_sha256": "84d2627edd30b33dc5a13d27b4b3b42281de2626b21e1cef022b80fe4dbeb66f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そもそもさっき要が俺に話してた事も...",
+          "traduccion_es": "Para empezar, lo que Kaname me dijo hace un momento...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "全て斬人やあっちゃんの事情で俺には全く関係ねェンだよ...",
+          "traduccion_es": "Todo tiene que ver con las circunstancias de Zanto y Acchan, no tiene nada que ver conmigo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺ァコイツらに店吹き飛ばおばちゃんはされて...今も意識不明なんだ...",
+          "traduccion_es": "Yo solo soy el que se quedó inconsciente porque estos tipos hicieron explotar el bar de la señora...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "テメェらの下らねェ抗争に巻き込まれたせいでな...",
+          "traduccion_es": "Todo por haberme metido en su estúpida guerra de bandas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "正直テメェらの理屈なんて......",
+          "traduccion_es": "Sinceramente, sus excusas no tienen...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "俺にゃどうでもいンだよ...",
+          "traduccion_es": "A mí me da igual...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "b8c98fcda88faad3074bea828c00a29e4e6633cfb07df3872722c49a9a07013b",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "嬉しかったこととか 悲しかったこととか",
+          "traduccion_es": "Lo que pasó de bueno o de malo...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "そーゆーのをじっくり話したいのっ",
+          "traduccion_es": "¡Quiero platicarlo con calma~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "じゃあ 今日",
+          "traduccion_es": "Entonces hoy,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "感想言い合う会でもします…？",
+          "traduccion_es": "¿qué tal si quedamos para comentar qué nos pareció...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

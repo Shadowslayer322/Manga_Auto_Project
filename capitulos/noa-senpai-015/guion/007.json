@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "64ad862ba6590199b5fe5a38be9729cfbaf1f06b316fb1747c8b34fc073a1a34",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だってまだ2時だよ!? 夜はこれからだよ!!",
+          "traduccion_es": "¡Pero si apenas son las dos! ¡¡La noche recién empieza!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "2時はほとんどの人間は寝てます…",
+          "traduccion_es": "A las dos casi toda la humanidad está durmiendo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "えっ ホントに寝ちゃうの ねぇ〜っ!?",
+          "traduccion_es": "¡¿Eh?! ¡¿De verdad se va a dormir?! ¡Oye~!!",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

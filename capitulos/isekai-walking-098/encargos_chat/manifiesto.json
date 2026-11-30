@@ -1,0 +1,2568 @@
+{
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "orig": "SORA...",
+          "es": "Sora...",
+          "pos": [
+            589,
+            149
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "shape": "circular",
+          "orig": "MM... HNNGH...",
+          "es": "Mm... Mgh...",
+          "pos": [
+            722,
+            160
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "GOOD MORNING...",
+          "es": "Buenos días...",
+          "pos": [
+            179,
+            177
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "titulo_01",
+          "box": [
+            575,
+            35,
+            910,
+            88
+          ],
+          "estilo": "blanco",
+          "rol": "titulo",
+          "orig": "98th Step: Hikari's Jealousy",
+          "es": "Paso 98: Los celos de Hikari",
+          "pos": [
+            765,
+            51
+          ],
+          "extra": {
+            "alineacion": "derecha",
+            "trazo_px": 0
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            250,
+            95,
+            325,
+            295
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "98th Step: Hikari's Jealousy",
+          "pos": [
+            765,
+            51
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MM... HNNGH...",
+          "pos": [
+            722,
+            160
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SORA...",
+          "pos": [
+            589,
+            149
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "GOOD MORNING...",
+          "pos": [
+            179,
+            177
+          ]
+        },
+        {
+          "texto_original": "もぞ… RUSTLE",
+          "pos": [
+            297,
+            149
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            168,
+            844
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        }
+      ]
+    },
+    "002": {
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            670,
+            130,
+            855,
+            245
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "pensamiento",
+          "orig": "SORA HASN'T BEEN SLEEPING MUCH LATELY...",
+          "es": "Sora no ha estado durmiendo mucho últimamente...",
+          "pos": [
+            795,
+            136
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            270,
+            135,
+            435,
+            220
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "pensamiento",
+          "orig": "BY THE TIME I WAKE UP...",
+          "es": "Para cuando despierto...",
+          "pos": [
+            360,
+            129
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            80,
+            140,
+            235,
+            215
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "pensamiento",
+          "orig": "...HE'S NOT THERE.",
+          "es": "...ya no está.",
+          "pos": [
+            164,
+            122
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            515,
+            1068,
+            615,
+            1160
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "murmullo",
+          "orig": "Let's go, Ciel!",
+          "es": "¡Vamos, Ciel!",
+          "pos": [
+            586,
+            811
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_05",
+          "box": [
+            280,
+            1070,
+            425,
+            1165
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "murmullo",
+          "orig": "Breakfast time!",
+          "es": "¡Hora de desayunar!",
+          "pos": [
+            371,
+            808
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            75,
+            540,
+            175,
+            765
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "SORA HASN'T BEEN SLEEPING MUCH LATELY...",
+          "pos": [
+            795,
+            136
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BY THE TIME I WAKE UP...",
+          "pos": [
+            360,
+            129
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "...HE'S NOT THERE.",
+          "pos": [
+            164,
+            122
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Let's go, Ciel!",
+          "pos": [
+            586,
+            811
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "Breakfast time!",
+          "pos": [
+            371,
+            808
+          ]
+        },
+        {
+          "texto_original": "ひょこっ PEEK",
+          "pos": [
+            130,
+            474
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_02": {
+          "orig": "MORNING, HIKARI!",
+          "es": "¡Buenos días, Hikari!",
+          "pos": [
+            865,
+            160
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "LET'S HARVEST LOTS OF VEGGIES TODAY!",
+          "es": "¡Cosechemos muchas verduras hoy!",
+          "pos": [
+            712,
+            370
+          ],
+          "rol": "normal"
+        },
+        "globo_01": {
+          "orig": "I MADE ROLLS THAT LOOK LIKE MUSHROOMS! WHAT DO YOU THINK?",
+          "es": "¡Hice bollos con forma de champiñón! ¿Qué te parece?",
+          "pos": [
+            538,
+            146
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "THEY'RE A LITTLE HARD TO EAT...",
+          "es": "Son un poco duros para comer...",
+          "pos": [
+            594,
+            255
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "I'VE DONE LOTS OF THINGS SINCE COMING TO THE VILLAGE.",
+          "es": "He hecho muchas cosas desde que llegué a la aldea.",
+          "pos": [
+            168,
+            159
+          ],
+          "rol": "narrador"
+        },
+        "globo_04": {
+          "orig": "Dining Hall",
+          "es": "Comedor",
+          "pos": [
+            364,
+            133
+          ],
+          "rol": "cartel"
+        },
+        "globo_07": {
+          "orig": "I HELPED FIGHT THE ORCS, AND I'VE TALKED A LOT WITH ALL THE PEOPLE HERE.",
+          "es": "Ayudé a pelear contra los orcos y he hablado mucho con toda la gente de aquí.",
+          "pos": [
+            812,
+            599
+          ],
+          "rol": "narrador"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            210,
+            428,
+            295,
+            525
+          ],
+          "estilo": "blanco",
+          "rol": "murmullo",
+          "orig": "Very good!",
+          "es": "¡Muy ricos!",
+          "pos": [
+            266,
+            347
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            590,
+            670,
+            678,
+            803
+          ],
+          "estilo": "blanco",
+          "rol": "murmullo",
+          "orig": "Whoa! They're suddenly all gone!",
+          "es": "¡Vaya! ¡Desaparecieron de golpe!",
+          "pos": [
+            662,
+            536
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            363,
+            680,
+            460,
+            770
+          ],
+          "estilo": "blanco",
+          "rol": "murmullo",
+          "orig": "Who ate them?!",
+          "es": "¡¿Quién se los comió?!",
+          "pos": [
+            433,
+            528
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            103,
+            660,
+            251,
+            804
+          ],
+          "estilo": "blanco",
+          "rol": "murmullo",
+          "orig": "Rui-Rui! Thalia! Let's go to the eastern forest today!",
+          "es": "¡Rui-Rui! ¡Thalia! ¡Hoy vayamos al bosque del este!",
+          "pos": [
+            182,
+            530
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_05",
+          "box": [
+            685,
+            1130,
+            870,
+            1275
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "pensamiento",
+          "orig": "GATHERING PLANTS HAS BEEN FUN, TOO, BUT...",
+          "es": "Recolectar plantas también ha sido divertido, pero...",
+          "pos": [
+            810,
+            873
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            250,
+            245,
+            440,
+            418
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            600,
+            825,
+            658,
+            895
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            105,
+            845,
+            215,
+            925
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MORNING, HIKARI!",
+          "pos": [
+            865,
+            160
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "LET'S HARVEST LOTS OF VEGGIES TODAY!",
+          "pos": [
+            712,
+            370
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I MADE ROLLS THAT LOOK LIKE MUSHROOMS! WHAT DO YOU THINK?",
+          "pos": [
+            538,
+            146
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THEY'RE A LITTLE HARD TO EAT...",
+          "pos": [
+            594,
+            255
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Very good!",
+          "pos": [
+            266,
+            347
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'VE DONE LOTS OF THINGS SINCE COMING TO THE VILLAGE.",
+          "pos": [
+            168,
+            159
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "Dining Hall",
+          "pos": [
+            364,
+            133
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I HELPED FIGHT THE ORCS, AND I'VE TALKED A LOT WITH ALL THE PEOPLE HERE.",
+          "pos": [
+            812,
+            599
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "Whoa! They're suddenly all gone!",
+          "pos": [
+            662,
+            536
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "Who ate them?!",
+          "pos": [
+            433,
+            528
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Rui-Rui! Thalia! Let's go to the eastern forest today!",
+          "pos": [
+            182,
+            530
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "GATHERING PLANTS HAS BEEN FUN, TOO, BUT...",
+          "pos": [
+            810,
+            873
+          ]
+        },
+        {
+          "texto_original": "もっもっもっ MUNCH MUNCH MUNCH",
+          "pos": [
+            365,
+            250
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ゲフッ URP",
+          "pos": [
+            680,
+            624
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "DASH!!",
+          "pos": [
+            167,
+            642
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "004": {
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            810,
+            550,
+            895,
+            700
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            90,
+            500,
+            455,
+            650
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            280,
+            990,
+            715,
+            1140
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "...",
+          "pos": [
+            857,
+            151
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "チラ… GLANCE",
+          "pos": [
+            888,
+            454
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ RUMBLE",
+          "pos": [
+            284,
+            417
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ RUMBLE",
+          "pos": [
+            518,
+            773
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "005": {
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            688,
+            130,
+            865,
+            265
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "pensamiento",
+          "orig": "I KNOW BUILDING THE WALL IS IMPORTANT.",
+          "es": "Sé que construir la muralla es importante.",
+          "pos": [
+            809,
+            144
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            55,
+            155,
+            200,
+            240
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "pensamiento",
+          "orig": "I REALLY DO.",
+          "es": "De verdad lo sé.",
+          "pos": [
+            133,
+            144
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "globos": {
+        "globo_01": {
+          "orig": "HA!!",
+          "es": "¡Jaa!!",
+          "pos": [
+            661,
+            257
+          ],
+          "rol": "emocion"
+        },
+        "globo_02": {
+          "orig": "WHY DO I FEEL LIKE THIS?",
+          "es": "¿Por qué me siento así?",
+          "pos": [
+            836,
+            571
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_03": {
+          "orig": "I DON'T LIKE IT...",
+          "es": "No me gusta...",
+          "pos": [
+            123,
+            644
+          ],
+          "rol": "pensamiento"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "I KNOW BUILDING THE WALL IS IMPORTANT.",
+          "pos": [
+            809,
+            144
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I REALLY DO.",
+          "pos": [
+            133,
+            144
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HA!!",
+          "pos": [
+            661,
+            257
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WHY DO I FEEL LIKE THIS?",
+          "pos": [
+            836,
+            571
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I DON'T LIKE IT...",
+          "pos": [
+            123,
+            644
+          ]
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "orig": "2/3 COMPLETE",
+          "es": "2/3 COMPLETADO",
+          "pos": [
+            353,
+            151
+          ],
+          "rol": "narrador"
+        },
+        "globo_04": {
+          "orig": "AT DINNER",
+          "es": "Durante la cena",
+          "pos": [
+            826,
+            705
+          ],
+          "rol": "narrador"
+        },
+        "globo_05": {
+          "orig": "THERE'S A METEOR SHOWER TONIGHT THAT ONLY HAPPENS ONCE EVERY TEN YEARS!",
+          "es": "¡Esta noche hay una lluvia de estrellas que solo ocurre cada diez años!",
+          "pos": [
+            617,
+            793
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "LET'S ALL GO WATCH IT!",
+          "es": "¡Vamos todos a verla!",
+          "pos": [
+            385,
+            710
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "I'D LOVE TO!",
+          "es": "¡Me encantaría!",
+          "pos": [
+            164,
+            699
+          ],
+          "rol": "normal",
+          "extra": {
+            "minimo_px": 10
+          }
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "2/3 COMPLETE",
+          "pos": [
+            353,
+            151
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AT DINNER",
+          "pos": [
+            826,
+            705
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THERE'S A METEOR SHOWER TONIGHT THAT ONLY HAPPENS ONCE EVERY TEN YEARS!",
+          "pos": [
+            617,
+            793
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "LET'S ALL GO WATCH IT!",
+          "pos": [
+            385,
+            710
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'D LOVE TO!",
+          "pos": [
+            164,
+            699
+          ]
+        }
+      ]
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "orig": "CAN YOU STAY UP THAT LATE, LITTLE HIKARI?",
+          "es": "¿Podrás aguantar despierta hasta tan tarde, pequeña Hikari?",
+          "pos": [
+            846,
+            179
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "OF COURSE I CAN!",
+          "es": "¡Claro que sí!",
+          "pos": [
+            609,
+            155
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "LET'S WATCH IT TOGETHER, SORA!",
+          "es": "¡Veámosla juntos, Sora!",
+          "pos": [
+            431,
+            177
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "box": [
+                193,
+                108,
+                295,
+                299
+              ],
+              "texto_box": [
+                213,
+                188,
+                273,
+                210
+              ],
+              "orig": "SURE!",
+              "es": "¡Claro!",
+              "pos": [
+                253,
+                144
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "box": [
+                114,
+                144,
+                191,
+                328
+              ],
+              "texto_box": [
+                131,
+                223,
+                189,
+                246
+              ],
+              "orig": "BUT...",
+              "es": "Pero...",
+              "pos": [
+                167,
+                170
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "orig": "...I WANNA DO SOME MORE WORK ON THE WALLS FIRST.",
+          "es": "...quiero avanzar un poco más en las murallas primero.",
+          "pos": [
+            828,
+            566
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "CAN YOU GO WITH LAYLA AND THE OTHERS, AND I'LL CATCH UP?",
+          "es": "¿Puedes ir con Layla y las demás y luego te alcanzo?",
+          "pos": [
+            220,
+            571
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            765,
+            425,
+            875,
+            540
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "CAN YOU STAY UP THAT LATE, LITTLE HIKARI?",
+          "pos": [
+            846,
+            179
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "OF COURSE I CAN!",
+          "pos": [
+            609,
+            155
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "LET'S WATCH IT TOGETHER, SORA!",
+          "pos": [
+            431,
+            177
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "SURE!",
+          "pos": [
+            253,
+            144
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "BUT...",
+          "pos": [
+            167,
+            170
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I WANNA DO SOME MORE WORK ON THE WALLS FIRST.",
+          "pos": [
+            828,
+            566
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "CAN YOU GO WITH LAYLA AND THE OTHERS, AND I'LL CATCH UP?",
+          "pos": [
+            220,
+            571
+          ]
+        },
+        {
+          "texto_original": "ふふ HEE HEE",
+          "pos": [
+            854,
+            350
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                711,
+                1014,
+                822,
+                1253
+              ],
+              "texto_box": [
+                721,
+                1093,
+                812,
+                1159
+              ],
+              "orig": "IT WON'T BE LONG NOW.",
+              "es": "Ya falta poco.",
+              "pos": [
+                798,
+                817
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                547,
+                1032,
+                709,
+                1266
+              ],
+              "texto_box": [
+                605,
+                1120,
+                693,
+                1186
+              ],
+              "orig": "ARE YOU EXCITED, HIKARI?",
+              "es": "¿Estás emocionada, Hikari?",
+              "pos": [
+                676,
+                837
+              ],
+              "rol": "normal"
+            }
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            145,
+            1010,
+            245,
+            1120
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "IT WON'T BE LONG NOW.",
+          "pos": [
+            798,
+            817
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "ARE YOU EXCITED, HIKARI?",
+          "pos": [
+            676,
+            837
+          ]
+        },
+        {
+          "texto_original": "スッ SHF",
+          "pos": [
+            203,
+            773
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "orig": "HIKARI?",
+          "es": "¿Hikari?",
+          "pos": [
+            886,
+            207
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "SORRY. I'M REALLY TIRED.",
+          "es": "Perdón. Estoy muy cansada.",
+          "pos": [
+            469,
+            249
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "I'LL GO UP.",
+          "es": "Ya me voy a acostar.",
+          "pos": [
+            156,
+            308
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "SORRY TO KEEP YOU WAITING, HIKARI!",
+          "es": "¡Perdón por hacerte esperar, Hikari!",
+          "pos": [
+            655,
+            730
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HIKARI?",
+          "pos": [
+            886,
+            207
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SORRY. I'M REALLY TIRED.",
+          "pos": [
+            469,
+            249
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'LL GO UP.",
+          "pos": [
+            156,
+            308
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SORRY TO KEEP YOU WAITING, HIKARI!",
+          "pos": [
+            655,
+            730
+          ]
+        }
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_01": {
+          "orig": "S-SORRY!",
+          "es": "¡P-perdón!",
+          "pos": [
+            150,
+            476
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "SHE'S MAD AT ME?!",
+          "es": "¡¿Está enojada conmigo?!",
+          "pos": [
+            382,
+            478
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_04": {
+          "orig": "COME WITH ME.",
+          "es": "Ven conmigo.",
+          "pos": [
+            832,
+            698
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "JUST FOR A BIT.",
+          "es": "Solo un momento.",
+          "pos": [
+            534,
+            725
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            290,
+            50,
+            385,
+            150
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            55,
+            345,
+            145,
+            455
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            490,
+            75,
+            605,
+            180
+          ]
+        },
+        {
+          "id": "sfx_04",
+          "role": "sfx",
+          "box": [
+            485,
+            460,
+            825,
+            735
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "S-SORRY!",
+          "pos": [
+            150,
+            476
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SHE'S MAD AT ME?!",
+          "pos": [
+            382,
+            478
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "COME WITH ME.",
+          "pos": [
+            832,
+            698
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "JUST FOR A BIT.",
+          "pos": [
+            534,
+            725
+          ]
+        },
+        {
+          "texto_original": "ハッ GASP",
+          "pos": [
+            352,
+            73
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "むっ HMPH",
+          "pos": [
+            104,
+            290
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ばっ BLUSH",
+          "pos": [
+            570,
+            92
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ RUMBLE",
+          "pos": [
+            682,
+            434
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "011": {
+      "globos": {
+        "globo_01": {
+          "orig": "SORA...",
+          "es": "Sora...",
+          "pos": [
+            498,
+            503
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "LATELY, YOU'VE...",
+          "es": "Últimamente, tú...",
+          "pos": [
+            177,
+            549
+          ],
+          "rol": "normal",
+          "extra": {
+            "minimo_px": 10
+          }
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "box": [
+                468,
+                967,
+                568,
+                1185
+              ],
+              "texto_box": [
+                470,
+                1062,
+                552,
+                1135
+              ],
+              "orig": "ARE YOU HUNGRY?",
+              "es": "¿Tienes hambre?",
+              "pos": [
+                533,
+                795
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_03_2",
+              "box": [
+                407,
+                1055,
+                495,
+                1308
+              ],
+              "texto_box": [
+                410,
+                1075,
+                488,
+                1174
+              ],
+              "orig": "THAT'S GOOD.",
+              "es": "Qué bien.",
+              "pos": [
+                466,
+                816
+              ],
+              "rol": "normal"
+            }
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            100,
+            795,
+            465,
+            935
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SORA...",
+          "pos": [
+            498,
+            503
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "LATELY, YOU'VE...",
+          "pos": [
+            177,
+            549
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "ARE YOU HUNGRY?",
+          "pos": [
+            533,
+            795
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "THAT'S GOOD.",
+          "pos": [
+            466,
+            816
+          ]
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            737,
+            891
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "ぐううううう GRRRUMBLE",
+          "pos": [
+            294,
+            628
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "012": {
+      "inventario_raw": []
+    },
+    "013": {
+      "globos": {
+        "globo_01": {
+          "orig": "I THOUGHT I'D MAKE DINNER FOR JUST THE THREE OF US.",
+          "es": "Pensé en preparar la cena solo para nosotros tres.",
+          "pos": [
+            848,
+            210
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "WE HAVEN'T SPENT ALL THAT MUCH TIME TOGETHER LATELY, HAVE WE?",
+          "es": "No hemos pasado tanto tiempo juntos últimamente, ¿verdad?",
+          "pos": [
+            421,
+            333
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "box": [
+                735,
+                778,
+                883,
+                1015
+              ],
+              "texto_box": [
+                735,
+                838,
+                878,
+                948
+              ],
+              "orig": "LOOK! I MADE THIS WITH THE INGREDIENTS YOU HARVESTED!",
+              "es": "¡Mira! ¡Lo preparé con los ingredientes que cosechaste!",
+              "pos": [
+                843,
+                650
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_03_2",
+              "box": [
+                596,
+                805,
+                742,
+                1038
+              ],
+              "texto_box": [
+                612,
+                870,
+                740,
+                973
+              ],
+              "orig": "IT'S MUSHROOM PIDE!",
+              "es": "¡Es pide de champiñones!",
+              "pos": [
+                704,
+                669
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_04": {
+          "orig": "AH!",
+          "es": "¡Ah!",
+          "pos": [
+            353,
+            595
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "OH, I GET IT...",
+          "es": "Ah, ya entiendo...",
+          "pos": [
+            498,
+            875
+          ],
+          "rol": "narrador"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            55,
+            795,
+            180,
+            905
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            65,
+            1095,
+            155,
+            1345
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I THOUGHT I'D MAKE DINNER FOR JUST THE THREE OF US.",
+          "pos": [
+            848,
+            210
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WE HAVEN'T SPENT ALL THAT MUCH TIME TOGETHER LATELY, HAVE WE?",
+          "pos": [
+            421,
+            333
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "LOOK! I MADE THIS WITH THE INGREDIENTS YOU HARVESTED!",
+          "pos": [
+            843,
+            650
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "IT'S MUSHROOM PIDE!",
+          "pos": [
+            704,
+            669
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AH!",
+          "pos": [
+            353,
+            595
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH, I GET IT...",
+          "pos": [
+            498,
+            875
+          ]
+        },
+        {
+          "texto_original": "ばっ FWAP",
+          "pos": [
+            122,
+            617
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "あーむ AAAHM",
+          "pos": [
+            115,
+            885
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "014": {
+      "globos": {
+        "globo_02": {
+          "orig": "I WAS JUST LONELY.",
+          "es": "Solo me sentía sola.",
+          "pos": [
+            843,
+            252
+          ],
+          "rol": "narrador"
+        },
+        "globo_01": {
+          "orig": "SO GOOD!",
+          "es": "¡Qué rico!",
+          "pos": [
+            672,
+            178
+          ],
+          "rol": "emocion"
+        },
+        "globo_03": {
+          "orig": "WAY BETTER THAN RUI-RUI'S MUSHROOM ROLLS!",
+          "es": "¡Mucho mejor que los bollos de champiñón de Rui-Rui!",
+          "pos": [
+            221,
+            218
+          ],
+          "rol": "emocion"
+        },
+        "globo_04": {
+          "orig": "RUI-RUI MADE MUSHROOM BREAD TOO?!",
+          "es": "¡¿Rui-Rui también hizo pan de champiñón?!",
+          "pos": [
+            172,
+            514
+          ],
+          "rol": "normal",
+          "extra": {
+            "globo_unico_confirmado": true
+          }
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "box": [
+                808,
+                969,
+                880,
+                1085
+              ],
+              "texto_box": [
+                812,
+                1030,
+                872,
+                1052
+              ],
+              "orig": "HEH...",
+              "es": "Je...",
+              "pos": [
+                877,
+                755
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_05_2",
+              "box": [
+                749,
+                1087,
+                874,
+                1324
+              ],
+              "texto_box": [
+                768,
+                1175,
+                870,
+                1241
+              ],
+              "orig": "I'M GLAD YOU LIKE IT.",
+              "es": "Me alegra que te guste.",
+              "pos": [
+                853,
+                877
+              ],
+              "rol": "normal"
+            }
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            40,
+            770,
+            90,
+            850
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            450,
+            940,
+            665,
+            1080
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I WAS JUST LONELY.",
+          "pos": [
+            843,
+            252
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SO GOOD!",
+          "pos": [
+            672,
+            178
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WAY BETTER THAN RUI-RUI'S MUSHROOM ROLLS!",
+          "pos": [
+            221,
+            218
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "RUI-RUI MADE MUSHROOM BREAD TOO?!",
+          "pos": [
+            172,
+            514
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HEH...",
+          "pos": [
+            877,
+            755
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I'M GLAD YOU LIKE IT.",
+          "pos": [
+            853,
+            877
+          ]
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            110,
+            865
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "がつ CHOMP がつ CHOMP",
+          "pos": [
+            581,
+            733
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "015": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                758,
+                60,
+                888,
+                275
+              ],
+              "texto_box": [
+                782,
+                158,
+                873,
+                184
+              ],
+              "orig": "SORA...",
+              "es": "Sora...",
+              "pos": [
+                862,
+                124
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                752,
+                277,
+                888,
+                547
+              ],
+              "texto_box": [
+                784,
+                379,
+                873,
+                455
+              ],
+              "orig": "YOU'RE REALLY NICE.",
+              "es": "Eres muy amable.",
+              "pos": [
+                862,
+                303
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "I...",
+          "es": "Yo...",
+          "pos": [
+            330,
+            137
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "box": [
+                120,
+                76,
+                257,
+                425
+              ],
+              "texto_box": [
+                125,
+                181,
+                246,
+                412
+              ],
+              "orig": "I KEPT THINKING ALL THIS STUFF...",
+              "es": "Estuve pensando puras tonterías...",
+              "pos": [
+                194,
+                215
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_03_2",
+              "box": [
+                63,
+                390,
+                180,
+                605
+              ],
+              "texto_box": [
+                69,
+                415,
+                168,
+                492
+              ],
+              "orig": "I'M SORRY.",
+              "es": "Perdón.",
+              "pos": [
+                123,
+                329
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_04": {
+          "orig": "BUT...",
+          "es": "Pero...",
+          "pos": [
+            714,
+            380
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "ANYWAY, YOU SHOULD TRY ONE OF THESE KEBABS!",
+          "es": "¡En fin, deberías probar una de estas brochetas!",
+          "pos": [
+            217,
+            585
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "partes": [
+            {
+              "id": "globo_06_1",
+              "box": [
+                793,
+                654,
+                872,
+                903
+              ],
+              "texto_box": [
+                807,
+                711,
+                857,
+                734
+              ],
+              "orig": "HM?",
+              "es": "¿Mm?",
+              "pos": [
+                867,
+                524
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_06_2",
+              "box": [
+                688,
+                688,
+                791,
+                933
+              ],
+              "texto_box": [
+                716,
+                781,
+                792,
+                847
+              ],
+              "orig": "WHAT DO YOU MEAN?",
+              "es": "¿A qué te refieres?",
+              "pos": [
+                785,
+                591
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_07": {
+          "orig": "MM-HMM!",
+          "es": "¡Mm-hm!",
+          "pos": [
+            860,
+            772
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "OH!",
+          "es": "¡Oh!",
+          "pos": [
+            116,
+            863
+          ],
+          "rol": "normal"
+        },
+        "globo_09": {
+          "orig": "I WILL!",
+          "es": "¡Claro!",
+          "pos": [
+            533,
+            884
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            635,
+            685,
+            685,
+            725
+          ],
+          "estilo": "blanco",
+          "rol": "murmullo",
+          "orig": "Here!",
+          "es": "¡Toma!",
+          "pos": [
+            688,
+            513
+          ],
+          "extra": {
+            "trazo_px": 0,
+            "box_composicion": [
+              618,
+              678,
+              704,
+              732
+            ],
+            "minimo_px": 10
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            46,
+            745,
+            175,
+            880
+          ],
+          "estilo": "halo_oscuro",
+          "fondo": "tramado",
+          "rol": "murmullo",
+          "orig": "They're made with wild herbs, too!",
+          "es": "¡También llevan hierbas silvestres!",
+          "pos": [
+            115,
+            590
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            480,
+            965,
+            635,
+            1115
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            570,
+            1165,
+            675,
+            1325
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            715,
+            1170,
+            865,
+            1315
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "SORA...",
+          "pos": [
+            862,
+            124
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "YOU'RE REALLY NICE.",
+          "pos": [
+            862,
+            303
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I...",
+          "pos": [
+            330,
+            137
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "I KEPT THINKING ALL THIS STUFF...",
+          "pos": [
+            194,
+            215
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "I'M SORRY.",
+          "pos": [
+            123,
+            329
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "BUT...",
+          "pos": [
+            714,
+            380
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ANYWAY, YOU SHOULD TRY ONE OF THESE KEBABS!",
+          "pos": [
+            217,
+            585
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "HM?",
+          "pos": [
+            867,
+            524
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "WHAT DO YOU MEAN?",
+          "pos": [
+            785,
+            591
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Here!",
+          "pos": [
+            688,
+            513
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "They're made with wild herbs, too!",
+          "pos": [
+            115,
+            590
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "MM-HMM!",
+          "pos": [
+            860,
+            772
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "OH!",
+          "pos": [
+            116,
+            863
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "I WILL!",
+          "pos": [
+            533,
+            884
+          ]
+        },
+        {
+          "texto_original": "うま MMM がつ CHOMP",
+          "pos": [
+            604,
+            820
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "016": {
+      "globos": {
+        "globo_01": {
+          "orig": "IT'S THE METEOR SHOWER!",
+          "es": "¡Es la lluvia de estrellas!",
+          "pos": [
+            815,
+            204
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S THE METEOR SHOWER!",
+          "pos": [
+            815,
+            204
+          ]
+        }
+      ]
+    },
+    "017": {
+      "globos": {
+        "globo_01": {
+          "orig": "HEY...",
+          "es": "Oye...",
+          "pos": [
+            127,
+            249
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "box": [
+                625,
+                574,
+                834,
+                923
+              ],
+              "texto_box": [
+                653,
+                705,
+                817,
+                801
+              ],
+              "orig": "GOOD LUCK WITH THE WALL TOMORROW.",
+              "es": "Suerte mañana con la muralla.",
+              "pos": [
+                766,
+                546
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_02_2",
+              "box": [
+                619,
+                925,
+                720,
+                1068
+              ],
+              "texto_box": [
+                629,
+                967,
+                710,
+                991
+              ],
+              "orig": "SORA.",
+              "es": "Sora.",
+              "pos": [
+                698,
+                710
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "box": [
+                79,
+                763,
+                296,
+                980
+              ],
+              "texto_box": [
+                200,
+                863,
+                274,
+                888
+              ],
+              "orig": "YEAH!",
+              "es": "¡Sí!",
+              "pos": [
+                247,
+                635
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_03_2",
+              "box": [
+                73,
+                982,
+                255,
+                1236
+              ],
+              "texto_box": [
+                83,
+                1021,
+                245,
+                1071
+              ],
+              "orig": "THANK YOU, HIKARI!",
+              "es": "¡Gracias, Hikari!",
+              "pos": [
+                171,
+                759
+              ],
+              "rol": "normal"
+            }
+          ]
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HEY...",
+          "pos": [
+            127,
+            249
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "GOOD LUCK WITH THE WALL TOMORROW.",
+          "pos": [
+            766,
+            546
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "SORA.",
+          "pos": [
+            698,
+            710
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "YEAH!",
+          "pos": [
+            247,
+            635
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "THANK YOU, HIKARI!",
+          "pos": [
+            171,
+            759
+          ]
+        }
+      ]
+    }
+  }
+}

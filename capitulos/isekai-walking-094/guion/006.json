@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.png",
+      "raw_sha256": "b4d6dd69ae4cff5725f26ad2f498524bd4d3a37add59679486083ab9102f6975",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "OH, MY! MR. HENRIQUE! DIDN'T SEE YOU THERE.",
+          "traduccion_es": "¡Vaya! ¡Señor Henrique! No lo había visto ahí.",
+          "rol_fuente": "normal",
+          "pos": [
+            523,
+            149
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "AND HERE I THOUGHT YOU'D LEFT THE VILLAGE?",
+          "traduccion_es": "¿Y yo que pensaba que ya se había marchado de la aldea?",
+          "rol_fuente": "normal",
+          "pos": [
+            391,
+            259
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MIND IF I TAKE OUT THE TRASH?",
+          "traduccion_es": "¿Le importa si saco la basura?",
+          "rol_fuente": "normal",
+          "pos": [
+            626,
+            622
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "MISS LAYLA!",
+          "traduccion_es": "¡Señorita Layla!",
+          "rol_fuente": "normal",
+          "pos": [
+            809,
+            627
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU CAN'T DO THAT!",
+          "traduccion_es": "¡No puedes hacer eso!",
+          "rol_fuente": "normal",
+          "pos": [
+            792,
+            822
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "OH, MY! MR. HENRIQUE! DIDN'T SEE YOU THERE.",
+          "pos": [
+            523,
+            149
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "AND HERE I THOUGHT YOU'D LEFT THE VILLAGE?",
+          "pos": [
+            391,
+            259
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "MISS LAYLA!",
+          "pos": [
+            809,
+            627
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MIND IF I TAKE OUT THE TRASH?",
+          "pos": [
+            626,
+            622
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU CAN'T DO THAT!",
+          "pos": [
+            792,
+            822
+          ]
+        },
+        {
+          "texto_original": "!",
+          "pos": [
+            106,
+            800
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "キッ SCOWL",
+          "pos": [
+            240,
+            80
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ギロッ GLARE",
+          "pos": [
+            790,
+            65
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

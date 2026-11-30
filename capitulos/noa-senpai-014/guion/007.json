@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "03182de7f3c7f7577a16db9ae6fa6641bac6a3684285d7f775cf2f065a0364f0",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ピザって会社の納会で出ませんでしたっけ？",
+          "traduccion_es": "¿No daban pizza en los brindis de la empresa?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あたし納会出ないから…",
+          "traduccion_es": "Es que yo no voy a esos brindis...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "なるほど…",
+          "traduccion_es": "Entiendo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だって納会なんかで酒飲んだらヤバいでしょ!?",
+          "traduccion_es": "¡Porque si tomo en un brindis del trabajo sería un desastre, ¿no?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "確かに全社員にあののあ先輩見られるのはヤバいか…",
+          "traduccion_es": "Cierto, que toda la empresa vea esa faceta suya sería peligroso...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "納会か…",
+          "traduccion_es": "Los brindis...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "まぁ… 俺も帰りますけどね",
+          "traduccion_es": "Bueno... yo también me regreso a casa.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "っぽすぎる!!",
+          "traduccion_es": "¡¡Típico de ti!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

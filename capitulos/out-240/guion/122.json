@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "122.jpg",
+      "raw_sha256": "5538166890a1d326055639810f64325cc0ba7a7cb897e00965cdc3f842b59d3c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "それに平均年齢も50〜60歳でジジィばっかで30代が金の卵ってどんだけ高齢化してんだって話だし...",
+          "traduccion_es": "Aparte, la edad promedio es de 50 a 60 años, ¡está lleno de viejos! Los de 30 son los \"huevos de oro\", ¿qué tan envejecida está esta cosa?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "しかも◯B辞めても5年は反社認定のままだから再就職できねェなんて有り得ねェし...",
+          "traduccion_es": "Y aunque dejes la yakuza, te consideran \"antisocial\" por 5 años, así que es imposible conseguir trabajo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そりゃこの30年間で組員が7割減少すんのは当たり前の話じゃないすかねェ...",
+          "traduccion_es": "¿No es obvio que el número de miembros haya bajado un 70% en estos 30 años?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_92_texto",
+          "texto_original": "30年前",
+          "traduccion_es": "Hace 30 años",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_93_texto",
+          "texto_original": "計74,667人",
+          "traduccion_es": "Total: 74 667",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_91_texto",
+          "texto_original": "現在",
+          "traduccion_es": "Actualidad",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_70_texto",
+          "texto_original": "構成員（組員）1万1,400人　準構成員1万1,000人　計2万2,400人",
+          "traduccion_es": "11 400 miembros · 11 000 afiliados · Total: 22 400",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "まさに衰退産業のオワコンだしやる奴の気が知れないっすよ!",
+          "traduccion_es": "Es una industria en decadencia, ¡no entiendo cómo alguien todavía se mete en esto!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...同感だ",
+          "traduccion_es": "...Estoy de acuerdo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "自分が言うのもなんですけどやっぱ警察は怖いっすね",
+          "traduccion_es": "Aunque me dé pena decirlo, la policía da miedo, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "自分達の天下り先を作るために安心安全を謳って取ろうと話なんだって、だから大いっすよ...",
+          "traduccion_es": "Dicen que solo hablan de seguridad para asegurar sus puestos de jubilación, por eso son tan pesados...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

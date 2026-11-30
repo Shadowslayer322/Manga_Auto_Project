@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "6044ea293afb5684dcd435e11ad007894040ed208c744c3a55c2952b98cd12e5",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "やっぱあたしなんて調子乗っておしゃれなお店に来ちゃいけないんだっ！",
+          "traduccion_es": "¡Claro, alguien como yo no debería subirse los humos y venir a lugares elegantes!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "おしゃれなお店はカップルとかキモくない人達が来るとこなんだーっ!!",
+          "traduccion_es": "¡¡Los cafés elegantes son para parejas y gente que no da pena ajena!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なんでのあ先輩ってそんな周り気にするんですか？",
+          "traduccion_es": "¿Por qué se preocupa tanto por lo que piensen los demás, Noa-senpai?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "みんなケーキのことしか見てませんって",
+          "traduccion_es": "Todo el mundo aquí solo tiene ojos para su pastel.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あたしほんとダメダメだぁ…",
+          "traduccion_es": "De verdad que soy un desastre...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "うぅ…ごめん",
+          "traduccion_es": "Ugh... Perdón.",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "色々想像しちゃうのクセで…",
+          "traduccion_es": "Tengo la mala costumbre de imaginarme de todo...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ウザイよね ほんとごめん…",
+          "traduccion_es": "Qué molesta soy, ¿verdad? Perdón en serio...",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "57b839f847ab91eaa7defe3cbddd8795fb50a13681645b5ca539bfeec86e221e",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "エックスじゃなくてツイッターで全部報告してくるから知っとんねん",
+          "traduccion_es": "Es que ella lo sube todo a Equis... digo, Twitter, así que me entero.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "ヌンチャも行っとったな 肉食え肉",
+          "traduccion_es": "Fueron juntos al té de la tarde, ¿no? Ten carne.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "お礼という名目で ほぼ強引に…",
+          "traduccion_es": "En verdad fue por pura presión...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あれは…奢ってくれたというか",
+          "traduccion_es": "No fue que me invitara por cortesía...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "いただきまーす…",
+          "traduccion_es": "Provecho...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "よくやったな…",
+          "traduccion_es": "Qué aguante el tuyo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "3万円貰いました",
+          "traduccion_es": "Me invitó treinta mil yenes.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "アハハ! そらしゃーないな!",
+          "traduccion_es": "¡Jajaja! ¡Con razón!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "偉いやん",
+          "traduccion_es": "¡Qué buen tipo!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "のあ子に付きおおてあげてさー",
+          "traduccion_es": "Por seguirle tanto el rollo a Noako~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "偉い…？",
+          "traduccion_es": "¿Buen tipo...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_12_texto",
+          "texto_original": "うん だってー",
+          "traduccion_es": "Sí, porque...",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

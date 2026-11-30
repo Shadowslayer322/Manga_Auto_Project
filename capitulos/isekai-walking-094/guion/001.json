@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "957a3161465ab725fc88fa8a4d7a69e6b6944cb9c66803042b141c6ee71fab39",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WELCOME BACK...",
+          "traduccion_es": "Bienvenida...",
+          "rol_fuente": "normal",
+          "pos": [
+            880,
+            492
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...MISS LAYLA!",
+          "traduccion_es": "...¡señorita Layla!",
+          "rol_fuente": "normal",
+          "pos": [
+            560,
+            512
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "IT'S GOOD TO BE BACK...",
+          "traduccion_es": "Qué bueno estar de vuelta...",
+          "rol_fuente": "normal",
+          "pos": [
+            828,
+            750
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...YORU.",
+          "traduccion_es": "...Yoru.",
+          "rol_fuente": "normal",
+          "pos": [
+            142,
+            762
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "94th Step: Henrique's Punishment",
+          "traduccion_es": "Paso 94: El castigo de Henrique",
+          "rol_fuente": "titulo",
+          "pos": [
+            740,
+            44
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "94th Step: Henrique's Punishment",
+          "pos": [
+            740,
+            44
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WELCOME BACK...",
+          "pos": [
+            880,
+            492
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...MISS LAYLA!",
+          "pos": [
+            560,
+            512
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "IT'S GOOD TO BE BACK...",
+          "pos": [
+            828,
+            750
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...YORU.",
+          "pos": [
+            142,
+            762
+          ]
+        },
+        {
+          "texto_original": "ぽん PAT",
+          "pos": [
+            460,
+            465
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

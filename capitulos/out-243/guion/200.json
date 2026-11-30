@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "200.jpg",
+      "raw_sha256": "6695fda77fdc9bf7d4a7ffe08fe04271f6bd7781ee5e39c61546bf80a5afbf8d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "おっちゃんとおばちゃーん...",
+          "traduccion_es": "Abuelito y abuelita...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そして三塁は俺のこれからの人生の希望だった...",
+          "traduccion_es": "Y el Sanrui era la esperanza de mi vida...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "それをオメェらは全てぶち壊した...",
+          "traduccion_es": "Ustedes lo destruyeron todo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "俺に躊躇する理由はねェ...",
+          "traduccion_es": "No tengo razones para dudar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "っ!!!",
+          "traduccion_es": "¡¡¡...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "っ!!!",
+          "traduccion_es": "¡¡¡...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "んーーーッ!!",
+          "traduccion_es": "¡Nnggh!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "か...要くん!?",
+          "traduccion_es": "¿Ka... Kaname!?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "んーーーッ!!",
+          "traduccion_es": "¡Nnggh!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "だ...大丈夫だ達也を信じろ!!",
+          "traduccion_es": "¡E... está bien! ¡Confía en Tatsuya!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

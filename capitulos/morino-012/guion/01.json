@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "01.jpg",
+      "raw_sha256": "e0e04021ede0568bf190c991d3ab7f46a4669595fa3c0f00d36887f8b8f03445",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "CHAPTER 12: LANGUID DOWSING",
+          "traduccion_es": "Capítulo 12: Radiestesia lánguida",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "logo_serie",
+          "texto_original": "MORINO-SAN JUST WON'T LEAVE ME BE",
+          "traduccion_es": "MORINO-SAN NO\nME DEJA EN PAZ",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

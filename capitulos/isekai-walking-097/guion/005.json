@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "cfaf9969d8c6d2fbb3f085b78a9c4379c67fe41a6eb6607326b6c6767ef3dc91",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "IN MY MIND'S EYE, I CAN SEE HOW TO CONSTRUCT THE WALLS EFFICIENTLY AND HOW TO MAKE THEM STRONG.",
+          "traduccion_es": "En mi mente veo cómo construir las murallas con eficiencia y hacerlas resistentes.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            742,
+            255
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I CAN'T REALLY EXPLAIN IT OUT LOUD... BUT SOMEHOW, I JUST KNOW IT.",
+          "traduccion_es": "No sabría explicarlo con palabras... pero de algún modo, simplemente lo sé.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            182,
+            255
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'LL USE MY EARTH MAGIC TO ROUGH OUT THE SHAPE I NEED, THEN WEAVE EARTH AND FIRE TOGETHER TO BAKE THE CLAY AND STRENGTHEN THE WALL.",
+          "traduccion_es": "Usaré magia de tierra para darles forma y luego combinaré tierra y fuego para cocer el barro y reforzar la muralla.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            782,
+            613
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "THANKS TO MY NEW ENGINEERING SKILL, MY USE OF MANA IS MUCH MORE EFFICIENT AS WELL.",
+          "traduccion_es": "Gracias a mi nueva habilidad de Ingeniería, mi consumo de maná también es mucho más eficiente.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            357,
+            602
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "I BET I CAN GET A TON DONE BEFORE SUNDOWN!",
+          "traduccion_es": "¡Seguro podré avanzar muchísimo antes del anochecer!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            118,
+            728
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "IN MY MIND'S EYE, I CAN SEE HOW TO CONSTRUCT THE WALLS EFFICIENTLY AND HOW TO MAKE THEM STRONG.",
+          "pos": [
+            742,
+            255
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I CAN'T REALLY EXPLAIN IT OUT LOUD... BUT SOMEHOW, I JUST KNOW IT.",
+          "pos": [
+            182,
+            255
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'LL USE MY EARTH MAGIC TO ROUGH OUT THE SHAPE I NEED, THEN WEAVE EARTH AND FIRE TOGETHER TO BAKE THE CLAY AND STRENGTHEN THE WALL.",
+          "pos": [
+            782,
+            613
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "THANKS TO MY NEW ENGINEERING SKILL, MY USE OF MANA IS MUCH MORE EFFICIENT AS WELL.",
+          "pos": [
+            357,
+            602
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "I BET I CAN GET A TON DONE BEFORE SUNDOWN!",
+          "pos": [
+            118,
+            728
+          ]
+        }
+      ]
+    }
+  ]
+}

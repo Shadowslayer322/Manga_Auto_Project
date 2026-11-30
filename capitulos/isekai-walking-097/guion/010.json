@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.png",
+      "raw_sha256": "a763d82c4afaaa3bc6cdb38fbeebce0540c2cb9e92e348dfd1b86a9c7d8e0772",
+      "bloques": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "HMM...?",
+          "traduccion_es": "¿Mm...?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            576,
+            750
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "WHY DO I FEEL SO UNEASY?",
+          "traduccion_es": "¿Por qué me siento tan inquieta?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            445,
+            765
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "HMM...?",
+          "pos": [
+            576,
+            750
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "WHY DO I FEEL SO UNEASY?",
+          "pos": [
+            445,
+            765
+          ]
+        },
+        {
+          "texto_original": "コッ TOK コッ TOK",
+          "pos": [
+            815,
+            155
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

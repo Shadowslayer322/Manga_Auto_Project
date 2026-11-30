@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "5c8a7ed558c9ed330d0a9225c75a458b9e6877feba08a38a4c73d7c463061e86",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんのスマホも見せてっ!!",
+          "traduccion_es": "¡¡Ahora enséñame tu celular también, Rihito-kun!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "絶対嫌です",
+          "traduccion_es": "Ni hablar, jamás.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なんでぇ ずるいい!!",
+          "traduccion_es": "¡¿Por qué?! ¡Eso es injusto!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "もー いじわる!! ププラでボコボコにしてやる!!",
+          "traduccion_es": "¡Ay, qué malo!! ¡¡Te voy a destrozar en Pplatún!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "結局朝までププラをやることになった……",
+          "traduccion_es": "Al final terminamos jugando Pplatún hasta el amanecer...",
+          "rol_fuente": "narrador"
+        }
+      ]
+    }
+  ]
+}

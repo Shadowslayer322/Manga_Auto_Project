@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "cd779cc34b8fa55e0f291525ce375eabb07e72b4d592d8d2786d6e997cc38ac0",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "3日後",
+          "traduccion_es": "Tres días después",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "理人くん…",
+          "traduccion_es": "Rihito-kun...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ん？",
+          "traduccion_es": "¿Mmm?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "のあ先輩…クマが…",
+          "traduccion_es": "Noa-senpai... esas ojeras...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "やっほぉ…",
+          "traduccion_es": "Buenas...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ねえ…今からププラしようよ",
+          "traduccion_es": "Oye... juguemos Pplatoon ahora mismo.",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "うわ",
+          "traduccion_es": "Agh.",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "え…いいですけど…",
+          "traduccion_es": "Eh... por mí está bien, pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "やったぁ…",
+          "traduccion_es": "Qué bien...",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,914 @@
+{
+  "capitulo": "noa-senpai-extra-002",
+  "serie": "noa-senpai",
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "rol": "titulo",
+          "orig": "EXTRA.002 スパイ",
+          "es": "Espía"
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "orig": "あたし 早乙女望愛！ 昼間はゲーム会社のデザイナー",
+          "es": "¡Soy Noa Saotome! De día soy diseñadora en una empresa de videojuegos..."
+        },
+        "globo_04": {
+          "rol": "narrador",
+          "orig": "でも夜は",
+          "es": "Pero de noche..."
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_03",
+          "rol": "emocion",
+          "estilo": "blanco",
+          "box": [435, 845, 695, 1150],
+          "orig": "極秘企業スパイなのです!!",
+          "es": "¡una espía ultrasecreta!",
+          "extra": {
+            "box_contenedor": [435, 845, 695, 1150],
+            "relleno_rgb": [0, 0, 0],
+            "trazo_px": 0,
+            "alineacion": "centro"
+          }
+        }
+      ],
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            30,
+            21,
+            237,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "002": {
+      "globos": {
+        "globo_02": {
+          "rol": "normal",
+          "orig": "絶対弱点を探って",
+          "es": "Encontraré su punto débil como sea"
+        },
+        "globo_03": {
+          "rol": "normal",
+          "orig": "あたしが世界を救…",
+          "es": "y salvaré al mun..."
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "orig": "り… 理人くん!?",
+          "es": "¿R-Rihito-kun?!"
+        },
+        "globo_05": {
+          "rol": "normal",
+          "orig": "のあ先輩",
+          "es": "Noa-senpai."
+        },
+        "globo_06": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "何ですか そのコスプレ",
+          "es": "¿Y ese cosplay?"
+        },
+        "globo_07": {
+          "rol": "miedo",
+          "orig": "あ… ち… ちが… …っ！",
+          "es": "Ah... n-no... ¡no es...!",
+          "extra": {
+            "globo_unico_confirmado": true
+          }
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_02",
+          "rol": "normal",
+          "estilo": "blanco",
+          "box": [818, 133, 947, 331],
+          "orig": "この弊社 ゲーム会社と見せかけて",
+          "es": "Esta empresa finge ser de juegos...",
+          "extra": {
+            "box_contenedor": [818, 133, 947, 331],
+            "relleno_rgb": [0, 0, 0],
+            "trazo_px": 0,
+            "alineacion": "centro"
+          }
+        },
+        {
+          "id": "rotulo_01",
+          "rol": "fuera_globo",
+          "estilo": "generativa",
+          "box": [
+            555,
+            130,
+            725,
+            430
+          ],
+          "orig": "この国を牛耳る悪の組織！",
+          "es": "¡es en realidad\nuna organización malvada\nque controla el país!",
+          "extra": {
+            "box_contenedor": [
+              555,
+              130,
+              725,
+              430
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 4,
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "alineacion": "centro"
+          }
+        }
+      ],
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_01": {
+          "rol": "grito",
+          "orig": "…逃げるしかっ",
+          "es": "¡...No queda más que huir!"
+        },
+        "globo_03": {
+          "rol": "normal",
+          "orig": "捕まえた",
+          "es": "Te atrapé."
+        },
+        "globo_04": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "にゃ〜っ",
+          "es": "¡Nya~!"
+        },
+        "globo_06": {
+          "rol": "normal",
+          "orig": "やっぱりスパイだったんですね",
+          "es": "Con que sí era una espía, después de todo."
+        },
+        "globo_05": {
+          "rol": "normal",
+          "orig": "詰めが甘いんですよ のあ先輩は",
+          "es": "Siempre baja la guardia al final, Noa-senpai."
+        },
+        "globo_07": {
+          "rol": "miedo",
+          "orig": "理人くんが黒幕…!?",
+          "es": "¡¿Tú eres la mente maestra, Rihito-kun?!"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "prot_02",
+          "role": "signo_aislado",
+          "box": [
+            44,
+            487,
+            283,
+            714
+          ]
+        }
+      ],
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            237,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            965,
+            1538,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "004": {
+      "globos": {
+        "globo_02": {
+          "rol": "normal",
+          "shape": "circular",
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "orig": "そんなことはどうでもいいですよ",
+              "es": "Eso es lo de menos."
+            },
+            {
+              "id": "globo_02_2",
+              "orig": "さて どうしよっかな",
+              "es": "Ahora bien, ¿qué hago con usted?"
+            }
+          ]
+        },
+        "globo_01": {
+          "rol": "normal",
+          "orig": "殺すのは後処理が面倒ですし…",
+          "es": "Matarla daría mucho trabajo para deshacerse del cuerpo..."
+        },
+        "globo_03": {
+          "rol": "normal",
+          "orig": "うぅ…",
+          "es": "Ugh..."
+        },
+        "globo_04": {
+          "rol": "normal",
+          "orig": "あっ そうだ",
+          "es": "Ah, ya sé."
+        },
+        "globo_07": {
+          "rol": "normal",
+          "orig": "えっ えっ？",
+          "es": "¿Eh? ¿Eh?"
+        },
+        "globo_06": {
+          "rol": "miedo",
+          "orig": "んえ!?",
+          "es": "¡¿Neh?!"
+        }
+      },
+      "margenes_blancos": [
+        [
+          114,
+          1483,
+          162,
+          1524
+        ],
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "005": {
+      "globos": {
+        "globo_02": {
+          "rol": "normal",
+          "orig": "何これぇ",
+          "es": "¿Qué es esto?"
+        },
+        "globo_01": {
+          "rol": "normal",
+          "orig": "ほどいてよぉ！",
+          "es": "¡Desátame ya!"
+        },
+        "globo_03": {
+          "rol": "normal",
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "orig": "ここで朝の出社まで縛られておいて",
+              "es": "Quédese amarrada aquí hasta la hora de entrada,"
+            },
+            {
+              "id": "globo_03_2",
+              "orig": "皆に見られて社会的に死んでください",
+              "es": "para que todos la vean y muera socialmente."
+            }
+          ]
+        },
+        "globo_04": {
+          "rol": "normal",
+          "orig": "これも貼っておきますね",
+          "es": "También le pondré esto."
+        },
+        "globo_06": {
+          "rol": "impreso",
+          "orig": "私は自らを縛って興奮してる変態です♡",
+          "es": "Soy una pervertida que se excita atándose sola ♡"
+        },
+        "globo_05": {
+          "rol": "emocion",
+          "orig": "やめて〜っ",
+          "es": "¡Para~!"
+        },
+        "globo_07": {
+          "rol": "normal",
+          "orig": "俺も遠隔で監視してますね 逃げても無駄ですよ",
+          "es": "La estaré vigilando a distancia; es inútil escapar."
+        },
+        "globo_09": {
+          "rol": "grito",
+          "orig": "鬼!!!",
+          "es": "¡¡¡Demonio!!!"
+        }
+      },
+      "margenes_blancos": [
+        [
+          103,
+          76,
+          496,
+          126
+        ],
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1177,
+            1575
+          ]
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_02": {
+          "rol": "miedo",
+          "orig": "皆にこんなカッコしてるのがバレちゃうっ!!!",
+          "es": "¡Todos me van a ver con esta pinta!!!"
+        },
+        "globo_03": {
+          "rol": "miedo",
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "orig": "あんな夢見るとか…",
+              "es": "Soñar algo así..."
+            },
+            {
+              "id": "globo_03_2",
+              "orig": "あたしって変態なのかな……",
+              "es": "¿Será que soy una pervertida...?"
+            }
+          ]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_02",
+          "rol": "miedo",
+          "estilo": "blanco",
+          "box": [924, 53, 1114, 280],
+          "orig": "どうしよう…",
+          "es": "¿Qué hago...?",
+          "extra": {
+            "box_contenedor": [924, 53, 1114, 280],
+            "relleno_rgb": [0, 0, 0],
+            "trazo_px": 0,
+            "alineacion": "centro"
+          }
+        },
+        {
+          "id": "rotulo_01",
+          "rol": "fuera_globo",
+          "estilo": "generativa",
+          "box": [
+            510,
+            225,
+            685,
+            480
+          ],
+          "orig": "朝がくる バレちゃうよおっ",
+          "es": "Ya va a amanecer...\n¡Me van a descubrir!",
+          "extra": {
+            "box_contenedor": [
+              510,
+              225,
+              685,
+              480
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 4,
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "alineacion": "centro"
+          }
+        }
+      ],
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            30,
+            21,
+            236,
+            67
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1177,
+            1575
+          ]
+        }
+      ]
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "orig": "あたし漫画はジャンプ系と少女マンガしか読まないんだけど〜",
+          "es": "Yo normalmente solo leía manga tipo Jump y shojo~,"
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "orig": "理人くんの好きなレトロ系とかおしゃれ系も好きになってきた〜！",
+          "es": "¡pero ya me empezó a gustar lo retro y estiloso que te gusta a ti!"
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "orig": "理人くんのおかげで知らない世界知れたし〜",
+          "es": "Gracias a ti conocí mundos nuevos y~"
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "orig": "インプットの幅も増えて嬉し〜！ えへへ",
+          "es": "¡qué feliz me hace ampliar mis referencias! Ehehe~"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "prot_05",
+          "role": "signo_aislado",
+          "box": [
+            142,
+            953,
+            315,
+            1163
+          ]
+        }
+      ],
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [
+            820,
+            1215,
+            985,
+            1465
+          ],
+          "orig": "……のあ先輩って",
+          "es": "...Noa-senpai,",
+          "extra": {
+            "box_contenedor": [
+              820,
+              1215,
+              985,
+              1465
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "centro"
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [
+            155,
+            1215,
+            360,
+            1465
+          ],
+          "orig": "こういうところは尊敬できるんだよな…",
+          "es": "es admirable\nen cosas así...",
+          "extra": {
+            "box_contenedor": [
+              155,
+              1215,
+              360,
+              1465
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "centro"
+          }
+        }
+      ],
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ],
+        [
+          965,
+          1538,
+          1176,
+          1574
+        ]
+      ],
+      "solo_limpieza": []
+    },
+    "008": {
+      "globos": {},
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "impreso",
+          "estilo": "blanco",
+          "box": [
+            835,
+            895,
+            1100,
+            1525
+          ],
+          "orig": "年齢 27歳 / 誕生日 11月9日 さそり座 / 血液型 B型 / MBTI ENFP / 身長 155cm(厚底5cm込み) / 体重 ひみつ / 骨格 骨格ストレート / パーソナルカラー ブルベ夏 / 家族構成 パパ、ママ / 出身地 埼玉 / 好きなゲーム FF8・ディシディアFF・キングダムハーツ チェインオブメモリーズ / 好きな食べ物 パフェ・ストゼロ・サーロイン / 職業 アートディレクター",
+          "es": "27 años\n9 de nov. (Escorpio)\nGrupo B · ENFP\n155 cm (incluye 5 cm de suela)\nSecreto\nComplexión: Recta\nVerano frío · Papá y mamá\nOrigen: Saitama\nJuegos: FF8, Dissidia FF,\nKH Chain of Memories\nComida: Parfait, StZero, Solomillo\nDirectora de arte",
+          "extra": {
+            "box_contenedor": [
+              835,
+              895,
+              1100,
+              1525
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "izquierda"
+          }
+        }
+      ],
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            30,
+            21,
+            237,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1177,
+            1575
+          ]
+        }
+      ]
+    },
+    "009": {
+      "globos": {},
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "impreso",
+          "estilo": "blanco",
+          "box": [
+            755,
+            895,
+            1020,
+            1525
+          ],
+          "orig": "年齢 23歳 / 誕生日 10月7日 てんびん座 / 血液型 A型 / MBTI INTJ / 身長 171cm / 体重 57kg / 骨格 骨格ナチュラル / パーソナルカラー ブルベ冬 / 家族構成 父、母、妹 / 出身地 東京 / 好きなゲーム エルデンリング・ブラッドボーン・ダークソウル / 好きな食べ物 唐揚げ・コーヒー・ランプ / 職業 キャラモデラー",
+          "es": "23 años\n7 de oct. (Libra)\nGrupo A · INTJ\n171 cm · 57 kg\nComplexión: Natural\nInvierno frío · Padre, madre y hermana\nOrigen: Tokio\nJuegos: Elden Ring,\nBloodborne, Dark Souls\nComida: Karaage, café, lomo\nModelador de personajes",
+          "extra": {
+            "box_contenedor": [
+              755,
+              895,
+              1020,
+              1525
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "izquierda"
+          }
+        }
+      ],
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            30,
+            21,
+            237,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1177,
+            1575
+          ]
+        }
+      ]
+    },
+    "010": {
+      "globos": {},
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "impreso",
+          "estilo": "blanco",
+          "box": [
+            905,
+            195,
+            1140,
+            365
+          ],
+          "orig": "のあ先輩が『ノコギリマン』の世界にいたら…という妄想から生まれた姿",
+          "es": "Forma nacida de imaginar\na Noa-senpai dentro\ndel mundo de «Nokogiriman».",
+          "extra": {
+            "box_contenedor": [
+              905,
+              195,
+              1140,
+              365
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "centro"
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "rol": "impreso",
+          "estilo": "blanco",
+          "box": [
+            600,
+            385,
+            1065,
+            1465
+          ],
+          "orig": "お相手様 早海ハル / 性格 ハルくんが大好き。幼い頃、悪魔に襲われている所をハルくんに助けられた。そんな姿に感銘を受け、自分もデビルハンターとなる。寂しがり屋、泣き虫でメンタル弱い、好きな人には甘えがち、性格を変えたいと頑張ってる / 容姿 155cm(身長差27cm)、ピンク髪 ウルフカット、瞳の色 紫、ピアスあり、骨格ウェーブ 細身、ブルベ夏 / 服装 地雷系、コケットスタイル / 好きな物 ハルくん、甘いもの、かわいいもの / 契約している悪魔 うさぎの悪魔",
+          "es": "Pareja: Haru Hayami\nPersonalidad: Ama a Haru-kun. De pequeña la salvó de un demonio y se volvió cazadora.\nSolitaria, llorona y sensible; empalagosa con quien quiere.\nApariencia: 155 cm (-27 cm),\npelo rosa corte wolf, ojos violeta,\npiercings, delgada, verano frío.\nRopa: Jirai-kei / coquette.\nGustos: Haru-kun, dulces, cosas lindas.\nContrato: Demonio Conejo",
+          "extra": {
+            "box_contenedor": [
+              600,
+              385,
+              1065,
+              1465
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "centro"
+          }
+        }
+      ],
+      "margenes_blancos": [
+        [
+          227,
+          1502,
+          242,
+          1517
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            67
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1538,
+            1177,
+            1574
+          ]
+        }
+      ]
+    },
+    "011": {
+      "globos": {},
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "impreso",
+          "estilo": "blanco",
+          "box": [
+            550,
+            215,
+            1065,
+            1345
+          ],
+          "orig": "ここまで読んでいただきありがとうございました！ アイドルの、ファンに名前がついてる文化が良いなと思いますので、のあ先輩の読者にも名前を付けたいと思います。のあパイペンです。以上、のあパイペンの皆様、今後ともよろしくお願い致します。作画スタッフ：増田さん、伊原園さん / 色々と手助けいただいた友人たち / 担当編集：李さん / デザイン：キスケさん(BALCOLONY.) / 取材協力：株式会社ディースリー・パブリッシャー様、株式会社サイバーコネクトツー様",
+          "es": "¡Muchas gracias por leer hasta aquí! Me encanta esa costumbre de ponerles nombre a los fans de idols, así que también quiero bautizar a los lectores de Noa-senpai:\nson «Noa-paipens». ¡Gracias por su apoyo continuo! Staff: Masuda-san, Ihara Sono-san / Amigos que ayudaron / Edición: Li-san / Diseño: Kisuke-san (BALCOLONY.) / Agradecimientos: D3PUBLISHER Inc., CyberConnect2 Co., Ltd.",
+          "extra": {
+            "box_contenedor": [
+              550,
+              215,
+              1065,
+              1345
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "derecha"
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "rol": "impreso",
+          "estilo": "blanco",
+          "box": [
+            125,
+            1425,
+            420,
+            1510
+          ],
+          "orig": "1月なのでセーターをきてもらいました",
+          "es": "Como sale en enero, la vestí con suéter.",
+          "extra": {
+            "box_contenedor": [
+              125,
+              1425,
+              420,
+              1510
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "izquierda"
+          }
+        }
+      ],
+      "margenes_blancos": [
+        [
+          193,
+          1526,
+          231,
+          1546
+        ],
+        [
+          979,
+          1526,
+          1017,
+          1546
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            965,
+            1538,
+            1176,
+            1574
+          ]
+        }
+      ]
+    }
+  }
+}

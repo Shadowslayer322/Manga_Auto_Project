@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.png",
+      "raw_sha256": "3518b8fcf1b0a00a56421b722526be3c70864a2c12745c8f18227524e42eed4c",
+      "bloques": [],
+      "inventario_raw": []
+    }
+  ]
+}

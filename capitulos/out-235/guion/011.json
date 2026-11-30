@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "3db1dcc2faff69fc26f1899ad334f004e2a2425aa22e234672e5ec95bf40d221",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "で...達也お前に質問だけど...",
+          "traduccion_es": "Entonces... Tatsuya, tengo una pregunta...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そもそも何でお前が:",
+          "traduccion_es": "Para empezar, ¿por qué...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "この場所にいるわけ?",
+          "traduccion_es": "Estás en este lugar?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "お前は俺と以前約束したはずだろ!?",
+          "traduccion_es": "¡Se supone que prometiste que no te involucrarías conmigo!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "今回の抗争には一切関わんねぇってよ...",
+          "traduccion_es": "Dijiste que no participarías en este conflicto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ふざけんな......",
+          "traduccion_es": "No me jodas...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "cf9a78d668f72984f53bc379de407bded893a3c1b35e171dc9c7b4077fe715c4",
+      "bloques": [
+        {
+          "id": "ficha_nombre",
+          "texto_original": "大塚理人",
+          "traduccion_es": "Rihito Otsuka",
+          "rol_fuente": "impreso",
+          "pos": [
+            760.0,
+            464.06
+          ]
+        },
+        {
+          "id": "ficha_01",
+          "texto_original": "年齢 23歳",
+          "traduccion_es": "Edad: 23 años",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            577.19
+          ]
+        },
+        {
+          "id": "ficha_02",
+          "texto_original": "誕生日 10月7日 てんびん座",
+          "traduccion_es": "Cumpleaños: 7 de octubre (Libra)",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            599.06
+          ]
+        },
+        {
+          "id": "ficha_03",
+          "texto_original": "血液型 A型",
+          "traduccion_es": "Grupo sanguíneo: A",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            621.88
+          ]
+        },
+        {
+          "id": "ficha_04",
+          "texto_original": "MBTI INTJ",
+          "traduccion_es": "MBTI: INTJ",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            643.75
+          ]
+        },
+        {
+          "id": "ficha_05",
+          "texto_original": "身長 171cm",
+          "traduccion_es": "Altura: 171 cm",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            666.25
+          ]
+        },
+        {
+          "id": "ficha_06",
+          "texto_original": "体重 57kg",
+          "traduccion_es": "Peso: 57 kg",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            688.12
+          ]
+        },
+        {
+          "id": "ficha_07",
+          "texto_original": "骨格 骨格ナチュラル",
+          "traduccion_es": "Complexión: natural",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            710.0
+          ]
+        },
+        {
+          "id": "ficha_08",
+          "texto_original": "パーソナルカラー ブルベ冬",
+          "traduccion_es": "Paleta personal: invierno frío",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            731.88
+          ]
+        },
+        {
+          "id": "ficha_09",
+          "texto_original": "家族構成 父、母、妹",
+          "traduccion_es": "Familia: papá, mamá y hermana menor",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            754.06
+          ]
+        },
+        {
+          "id": "ficha_10",
+          "texto_original": "出身地 東京",
+          "traduccion_es": "Origen: Tokio",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            776.25
+          ]
+        },
+        {
+          "id": "ficha_11",
+          "texto_original": "好きなゲーム エルデンリング、ブラッドボーン、ダークソウル",
+          "traduccion_es": "Juegos favoritos: Elden Ring, Bloodborne y Dark Souls",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            819.38
+          ]
+        },
+        {
+          "id": "ficha_12",
+          "texto_original": "好きな食べ物 唐揚げ、コーヒー、ランプ",
+          "traduccion_es": "Favoritos: karaage, café y carne de cadera de res",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            885.62
+          ]
+        },
+        {
+          "id": "ficha_13",
+          "texto_original": "職業 キャラモデラー",
+          "traduccion_es": "Profesión: modelador de personajes",
+          "rol_fuente": "impreso",
+          "pos": [
+            694.17,
+            930.0
+          ]
+        }
+      ]
+    }
+  ]
+}

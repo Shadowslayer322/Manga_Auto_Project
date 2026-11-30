@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "171.jpg",
+      "raw_sha256": "b926297cb0073d13994ac124a6763a25d24038d35b7b1412728bf154c795b004",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "弦巻良樹は警察と繋がっている表側の人間で...",
+          "traduccion_es": "Que Yoshiki Tsurumaki es alguien del mundo exterior con nexos con la policía...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "斬人の裏切り者だと...",
+          "traduccion_es": "Y que es un traidor de los Kirihito...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "4e470b4dde4f4ce834b9f38b48783a90124916575a942ef2e6f7a0d79ecdf938",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ふぇ…",
+          "traduccion_es": "¿Fueh...?",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

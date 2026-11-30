@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "e1fb820ddb214ca090f5ff868cae4767828035a5315961c7e9b0cc492f9101a8",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "すいませんでした",
+          "traduccion_es": "Le pido disculpas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "えっ…？",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なんか不快にさせたのかと思って…",
+          "traduccion_es": "Pensé que quizá le hice pasar un mal rato...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "え…",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "絶交って言ったこととか",
+          "traduccion_es": "Por decir que podíamos romper nuestra amistad,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "ププラでSSSになれなかったとか…",
+          "traduccion_es": "o por no haber llegado a rango SSS en Pplatún...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "自撮り見たりとか…",
+          "traduccion_es": "o por haber visto sus selfies...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "スマホ無理矢理奪って転んだこととか…",
+          "traduccion_es": "o por quitarle el celular a la fuerza y que nos cayéramos...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

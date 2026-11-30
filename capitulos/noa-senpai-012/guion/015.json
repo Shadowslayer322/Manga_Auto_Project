@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "a9295487887e769d7f16d8c003d1db6c79a26fd49d6eb5056ac409741df64c07",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "彼氏作るなら俺と会わないほうがいいですよね？",
+          "traduccion_es": "Si va a conseguir novio, mejor dejamos de vernos, ¿verdad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "えっ!?",
+          "traduccion_es": "¡¿Eh?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "一般的に考えると気まずいのかなと…",
+          "traduccion_es": "Por lo general, suele resultar incómodo, ¿no...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "よく分かんないですけど",
+          "traduccion_es": "Aunque la verdad no sé mucho del tema.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "いや…異性の友人って邪魔かなって…",
+          "traduccion_es": "No... solo pensé que un amigo del sexo opuesto estorbaría...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "えっ…？なんで なんで!?",
+          "traduccion_es": "¿Eh...? ¡¿Por qué, por qué?!",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

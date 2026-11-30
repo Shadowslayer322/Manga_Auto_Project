@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "width": 1127,
+      "height": 1600,
+      "raw_sha256": "8f93f6055eaa6a9c905199cf95cf67e7fed8dc9874919d93ff1ffc235f274c82",
+      "zonas": [
+        {
+          "id": "p010_n01_texto",
+          "texto_original": "鬼堂流相手に無防備に手を差し出すのは自殺行為である",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            775,
+            77,
+            1059,
+            426
+          ],
+          "poligono_globo": [
+            [
+              775,
+              77
+            ],
+            [
+              775,
+              425
+            ],
+            [
+              1057,
+              425
+            ],
+            [
+              1058,
+              77
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1126,
+              0
+            ],
+            [
+              1126,
+              434
+            ],
+            [
+              0,
+              434
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p010_n01"
+        },
+        {
+          "id": "p010_n02_texto",
+          "texto_original": "初撃は一虎だった",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            746,
+            1317,
+            904,
+            1541
+          ],
+          "poligono_globo": [
+            [
+              746,
+              1317
+            ],
+            [
+              746,
+              1540
+            ],
+            [
+              903,
+              1540
+            ],
+            [
+              903,
+              1317
+            ]
+          ],
+          "poligono_panel": [
+            [
+              75,
+              1280
+            ],
+            [
+              1126,
+              1280
+            ],
+            [
+              1126,
+              1565
+            ],
+            [
+              75,
+              1565
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p010_n02"
+        },
+        {
+          "id": "p010_r01",
+          "texto_original": "小手投げ",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            165,
+            675,
+            296,
+            1086
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              464
+            ],
+            [
+              1126,
+              464
+            ],
+            [
+              1126,
+              1246
+            ],
+            [
+              0,
+              1246
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 5
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "p010_sfx01",
+          "poligono": [
+            [
+              250,
+              100
+            ],
+            [
+              500,
+              100
+            ],
+            [
+              500,
+              320
+            ],
+            [
+              250,
+              320
+            ]
+          ]
+        },
+        {
+          "id": "p010_sfx02",
+          "poligono": [
+            [
+              60,
+              440
+            ],
+            [
+              980,
+              440
+            ],
+            [
+              980,
+              960
+            ],
+            [
+              60,
+              960
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

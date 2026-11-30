@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "83069e6f426cce401279ebb6de25aaf2fa252cb3300508e015b4e121b02709a3",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ワンパンのハルケン..",
+          "traduccion_es": "Un golpe de Haruken...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ハッハァーーーッ!!とりあえず抵抗しまくってもかまわんぜぇ――ッ!?",
+          "traduccion_es": "¡Jajajajaja! ¡No importa si resisten con todas sus fuerzas!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

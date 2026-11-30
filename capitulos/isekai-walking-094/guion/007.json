@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.png",
+      "raw_sha256": "b39b6a358879aa51b29c5d467964027a2b5fb7ad82b82fa4be707c34deeeba8b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WOULDN'T WANT THE ORCS TO GO HUNGRY, WOULD WE?",
+          "traduccion_es": "No querríamos que los orcos pasen hambre, ¿verdad?",
+          "rol_fuente": "normal",
+          "pos": [
+            176,
+            209
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S A WASTE OF GOOD ORC BAIT!",
+          "traduccion_es": "¡Es un desperdicio de buena carnada para orcos!",
+          "rol_fuente": "normal",
+          "pos": [
+            804,
+            206
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "HEY, YOU TWO! STOP IT WITH THE VEILED THREATS!",
+          "traduccion_es": "¡Oigan, ustedes dos! ¡Basta de amenazas veladas!",
+          "rol_fuente": "emocion",
+          "pos": [
+            334,
+            706
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AWW YEAH!!",
+          "traduccion_es": "¡SÍ, CLARO QUE SÍ!",
+          "rol_fuente": "normal",
+          "pos": [
+            603,
+            631
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S A WASTE OF GOOD ORC BAIT!",
+          "pos": [
+            804,
+            206
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WOULDN'T WANT THE ORCS TO GO HUNGRY, WOULD WE?",
+          "pos": [
+            176,
+            209
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AWW YEAH!!",
+          "pos": [
+            603,
+            631
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "HEY, YOU TWO! STOP IT WITH THE VEILED THREATS!",
+          "pos": [
+            334,
+            706
+          ]
+        },
+        {
+          "texto_original": "ニヤッ SMIRK",
+          "pos": [
+            655,
+            110
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ニヤリ GRIN",
+          "pos": [
+            845,
+            470
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "パチン SLAP",
+          "pos": [
+            525,
+            825
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

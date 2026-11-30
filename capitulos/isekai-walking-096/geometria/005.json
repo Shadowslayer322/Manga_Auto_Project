@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "e789b951b34825084e12c3b292e912b3bd12966f670a67d8e8688043c3e373a5",
+      "zonas": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THERE'S NO MISTAKING IT! MR. SORA...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            633,
+            176,
+            843,
+            581
+          ],
+          "poligono_globo": [
+            [
+              841,
+              190
+            ],
+            [
+              802,
+              196
+            ],
+            [
+              786,
+              176
+            ],
+            [
+              679,
+              240
+            ],
+            [
+              659,
+              245
+            ],
+            [
+              671,
+              287
+            ],
+            [
+              673,
+              348
+            ],
+            [
+              658,
+              433
+            ],
+            [
+              633,
+              493
+            ],
+            [
+              633,
+              519
+            ],
+            [
+              681,
+              580
+            ],
+            [
+              786,
+              580
+            ],
+            [
+              798,
+              557
+            ],
+            [
+              838,
+              528
+            ],
+            [
+              832,
+              471
+            ],
+            [
+              842,
+              350
+            ],
+            [
+              827,
+              319
+            ],
+            [
+              824,
+              268
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...MUST BE A MASTER OF THE \"MANA CONTROL\" SKILL!",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            633,
+            583,
+            843,
+            837
+          ],
+          "poligono_globo": [
+            [
+              633,
+              617
+            ],
+            [
+              633,
+              836
+            ],
+            [
+              837,
+              836
+            ],
+            [
+              842,
+              802
+            ],
+            [
+              825,
+              775
+            ],
+            [
+              820,
+              718
+            ],
+            [
+              840,
+              623
+            ],
+            [
+              803,
+              604
+            ],
+            [
+              786,
+              583
+            ],
+            [
+              682,
+              583
+            ],
+            [
+              689,
+              601
+            ],
+            [
+              685,
+              610
+            ],
+            [
+              669,
+              617
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01"
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "sfx_01",
+          "poligono": [
+            [
+              245,
+              75
+            ],
+            [
+              550,
+              75
+            ],
+            [
+              550,
+              445
+            ],
+            [
+              245,
+              445
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

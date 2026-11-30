@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "23186e1cb5e7e30459b1a526a7a096cebe09150733def861828a16a567c4727d",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "すみません…",
+          "traduccion_es": "Disculpe...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "これで…",
+          "traduccion_es": "Tome...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あァ!?足りねェよ!!時間分の3千円追加でよこせ!!",
+          "traduccion_es": "¡¿Ah?! ¡Esto no alcanza! ¡¡Dame otros 3 000 yenes por el tiempo perdido!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "こわっ…",
+          "traduccion_es": "Qué miedo...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そこのお前やめんかい!!",
+          "traduccion_es": "¡¡Suéltalos ya, oye!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "あ！よろしいで〜",
+          "traduccion_es": "¡Ah! Muy bien~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "次から態度気をつけや〜",
+          "traduccion_es": "Cuida tu actitud la próxima vez.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "はい…これで…",
+          "traduccion_es": "Sí, aquí tiene...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "はい…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "葱衛門さん…？",
+          "traduccion_es": "¿Negiemon-san...?",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "近づかんとこ…",
+          "traduccion_es": "Mejor ni\nme acerco...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

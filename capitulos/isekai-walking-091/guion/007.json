@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.png",
+      "raw_sha256": "424141e48a3cd51e4a9c445090e680c855b6309fcf894e1755d3a8d0873ec43b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "BAGUETTES WITH TOMATO-BASED MEAT SAUCE, TOPPED WITH CHEESE...",
+          "traduccion_es": "Baguettes con salsa de carne y tomate, cubiertos de queso...",
+          "rol_fuente": "normal",
+          "pos": [
+            724,
+            431
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AND SAVORY BACON AND POTATO STEW!",
+          "traduccion_es": "¡y un sabroso estofado de tocino con papas!",
+          "rol_fuente": "normal",
+          "pos": [
+            223,
+            657
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "BAGUETTES WITH TOMATO-BASED MEAT SAUCE, TOPPED WITH CHEESE...",
+          "pos": [
+            724,
+            431
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AND SAVORY BACON AND POTATO STEW!",
+          "pos": [
+            223,
+            657
+          ]
+        },
+        {
+          "texto_original": "ホカ STEAM",
+          "pos": [
+            453,
+            142
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ホカ STEAM",
+          "pos": [
+            682,
+            203
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

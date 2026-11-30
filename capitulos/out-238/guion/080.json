@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "080.jpg",
+      "raw_sha256": "15e68aa94cfbf389abd9526486a9e7b4018ef07a6438d1ed0e8587873c1c426d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "要...オメェはさっき言ったよな?",
+          "traduccion_es": "Kaname... ¿no dijiste hace un momento?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺に何かあったらおばちゃん達に顔向けできねェ...ってよ",
+          "traduccion_es": "Que si me pasaba algo, no podrías mirar a las señoras a la cara...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "だが本当にその気持ちがあったんなら......",
+          "traduccion_es": "Pero si realmente sentías eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "大島達の事を警察に話すべきだったハズだ...",
+          "traduccion_es": "Debiste haberle contado a la policía sobre Oshima...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だがオメェはそうせずに俺やおばちゃん達と斬人の抗争を天秤に掛け...",
+          "traduccion_es": "Pero en lugar de eso, pusiste en la balanza a la tía y a mí contra la banda de Kirihito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "結果斬人を取った......",
+          "traduccion_es": "Y al final, elegiste a Kirihito...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

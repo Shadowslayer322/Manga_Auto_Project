@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "cc536682e974cf75450bc1eaf9515cf4a744d0fde3759acef66b78a5bdf28a60",
+      "bloques": [
+        {
+          "id": "p012_r01",
+          "texto_original": "電光",
+          "traduccion_es": "¡Relámpago!",
+          "rol_fuente": "fuera_globo"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p012_r01",
+          "texto_original": "電光",
+          "pos": [
+            213,
+            312
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "texto_original": "ボッ",
+          "pos": [
+            736,
+            128
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de golpe veloz"
+        },
+        {
+          "texto_original": "12",
+          "pos": [
+            75,
+            632
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "texto_original": "キッ",
+          "pos": [
+            708,
+            736
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de mirada aguda"
+        },
+        {
+          "texto_original": "！",
+          "pos": [
+            177,
+            871
+          ],
+          "estado": "conservar",
+          "motivo": "Signo aislado en globo"
+        }
+      ]
+    }
+  ]
+}

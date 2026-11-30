@@ -1,0 +1,240 @@
+{
+  "size": [
+    960,
+    1378
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "rotulo_01",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          545,
+          240
+        ],
+        [
+          880,
+          240
+        ],
+        [
+          880,
+          465
+        ],
+        [
+          545,
+          465
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "rotulo_02",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          15,
+          255
+        ],
+        [
+          335,
+          255
+        ],
+        [
+          335,
+          448
+        ],
+        [
+          15,
+          448
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "rotulo_03",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          625,
+          763
+        ],
+        [
+          876,
+          763
+        ],
+        [
+          876,
+          926
+        ],
+        [
+          625,
+          926
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "rotulo_04",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          235,
+          755
+        ],
+        [
+          450,
+          755
+        ],
+        [
+          450,
+          905
+        ],
+        [
+          235,
+          905
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "rotulo_05",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          22,
+          950
+        ],
+        [
+          204,
+          950
+        ],
+        [
+          204,
+          1060
+        ],
+        [
+          22,
+          1060
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    }
+  ],
+  "margenes_blancos": []
+}

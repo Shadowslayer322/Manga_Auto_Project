@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "059.jpg",
+      "raw_sha256": "908ed6e0540042dbfb32e00c340f285c0040567547c8dd43162ac6de53467c5f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "か......要!?",
+          "traduccion_es": "¡¿Ka... Kaname?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "達也...詳しい説明は後だ..",
+          "traduccion_es": "Tatsuya... la explicación viene después...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "オラオメェら全員ブッ潰せェーーーッ!!!",
+          "traduccion_es": "¡¡¡V voy a aplastarlos a todos!!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "死ねオラァーーーッ!!!",
+          "traduccion_es": "¡¡¡Mueran!!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

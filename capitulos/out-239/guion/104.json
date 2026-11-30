@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "104.jpg",
+      "raw_sha256": "e3343902fe8fd03a92618dd8deca2c6ddd94c82c749d8aa0af6ce1496fb1a968",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "へ...確かにな:故意にやりゃ事件:そう見えなきゃ自殺に見えてりゃ全て事故...",
+          "traduccion_es": "Es... cierto. Si es a propósito, es un crimen; si no parece, es suicidio; y si parece algo más, es un accidente...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "最近見なくなった奴がいても地元をバックレてもバッグレて...とっか知らないのがほとんど",
+          "traduccion_es": "Aunque algunos hayan desaparecido o se hayan largado del barrio... la mayoría no las conocemos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ここ西千葉でもだから同じようなもんだ...当時警察がした狂命戦争によって生じた死者数の公式発表は",
+          "traduccion_es": "Aquí en Nishi-Chiba es igual... El anuncio oficial de muertos por la Guerra de las Locuras de la policía en ese entonces fue...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "たったの三人だった..",
+          "traduccion_es": "Solo eran tres...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "一人はヤングボウルで亡くなった皆川状介...",
+          "traduccion_es": "Uno fue Shosuke Minagawa, quien murió en el Young Bowl...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "そして残りの二人の被害者の内一人が...",
+          "traduccion_es": "Y de las dos víctimas restantes, una era...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "当時17歳の石戸の孫娘だったんだ...",
+          "traduccion_es": "La nieta de Ishido, que tenía 17 años en ese entonces...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

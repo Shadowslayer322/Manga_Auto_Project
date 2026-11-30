@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "025.jpg",
+      "raw_sha256": "66c43a3f6ee53fe2d7c81c1dd1e13a7324a908d5943e63b23e994b49892eeac3",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "コッ...コイツ...",
+          "traduccion_es": "Este... este tipo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ガチで娘ェぞ!!",
+          "traduccion_es": "¡Es una verdadera perra!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "はっはァーッ上等上等ォーーーッ!!!",
+          "traduccion_es": "¡Jajajaja! ¡Esto es perfecto!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

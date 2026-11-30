@@ -1,0 +1,33 @@
+{
+  "size": [
+    960,
+    1378
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "sfx_01",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          315,
+          65
+        ],
+        [
+          765,
+          65
+        ],
+        [
+          765,
+          205
+        ],
+        [
+          315,
+          205
+        ]
+      ]
+    }
+  ],
+  "margenes_blancos": []
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "04.jpg",
+      "raw_sha256": "6566d3463904ac8b45d1d360b1c683971fa5cc9c39b4e82f22e79f6d315b69a9",
+      "bloques": [
+        {
+          "id": "dialogo_01",
+          "texto_original": "Fueling up for the long haul.",
+          "traduccion_es": "Estoy recargando energías para lo que viene.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_02",
+          "texto_original": "For what?",
+          "traduccion_es": "¿Para qué?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_03",
+          "texto_original": "Hm?",
+          "traduccion_es": "¿Eh?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_04",
+          "texto_original": "It’s not here...",
+          "traduccion_es": "No está aquí…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_05",
+          "texto_original": "What you’re looking for isn’t there.",
+          "traduccion_es": "Lo que buscas no está ahí.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_06",
+          "texto_original": "Mejiro-kun.",
+          "traduccion_es": "Mejiro-kun.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_07",
+          "texto_original": "It’s treasure hunting time.",
+          "traduccion_es": "Es hora de buscar el tesoro.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_08",
+          "texto_original": "I hid your key case in the classroom.",
+          "traduccion_es": "Escondí tu estuche de llaves en el salón.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_09",
+          "texto_original": "Try to find it.",
+          "traduccion_es": "A ver si lo encuentras.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

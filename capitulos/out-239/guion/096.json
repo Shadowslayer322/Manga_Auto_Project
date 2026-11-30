@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "096.jpg",
+      "raw_sha256": "e75811d465113827a2edadae72a50721a10e0824a6c259af08a00db8536a6611",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "テメェのやった事ァなァ...",
+          "traduccion_es": "Lo que hiciste...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "もう全部バレてんだよ!!",
+          "traduccion_es": "¡Ya se enteraron de todo!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ちょ?ちょっと待てバレてるって言われても...",
+          "traduccion_es": "¿Eh? Espera... aunque me digas que me descubriste...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "マジで俺はお前が言ってる意味がわからつ...つまりない...っまり..",
+          "traduccion_es": "En serio, no entiendo lo que estás diciendo... o sea... no entiendo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "テンメェ...この期に及んでまだそんな事を...",
+          "traduccion_es": "Maldición... ¿Aún estás diciendo esas cosas?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.png",
+      "raw_sha256": "30d649feb858ebd844592ff85b0464b006c7d87ef59936d824f6e4d88b727d09",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SORA...",
+          "traduccion_es": "Sora...",
+          "rol_fuente": "normal",
+          "pos": [
+            498,
+            503
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "LATELY, YOU'VE...",
+          "traduccion_es": "Últimamente, tú...",
+          "rol_fuente": "normal",
+          "pos": [
+            177,
+            549
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "ARE YOU HUNGRY?",
+          "traduccion_es": "¿Tienes hambre?",
+          "rol_fuente": "normal",
+          "pos": [
+            533,
+            795
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "THAT'S GOOD.",
+          "traduccion_es": "Qué bien.",
+          "rol_fuente": "normal",
+          "pos": [
+            466,
+            816
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SORA...",
+          "pos": [
+            498,
+            503
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "LATELY, YOU'VE...",
+          "pos": [
+            177,
+            549
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "ARE YOU HUNGRY?",
+          "pos": [
+            533,
+            795
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "THAT'S GOOD.",
+          "pos": [
+            466,
+            816
+          ]
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            737,
+            891
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "ぐううううう GRRRUMBLE",
+          "pos": [
+            294,
+            628
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "70870d2f9325427efa48bd6dd46b38a9ac4a884a7f846d51ca6ed3c9cb6ddcc6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あ… 理人くん…",
+          "traduccion_es": "Ah... Rihito-kun...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "オハヨ…",
+          "traduccion_es": "Buenos días...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "豊武さんもオハヨゴザイマス",
+          "traduccion_es": "Toyotake-san, buenos días también.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "どうしたんだろ 早乙女",
+          "traduccion_es": "¿Qué le habrá pasado a Saotome?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

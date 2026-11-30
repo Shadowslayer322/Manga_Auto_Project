@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "cb33663a07cb8c53c1cf3809331ba4051c28eb08f0059e99dc809ce8b0fa513b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "何かあったらあたしにも聞いてね",
+          "traduccion_es": "Si necesitas algo, pregúntame a mí también.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "相談乗るよ",
+          "traduccion_es": "Con gusto te escucho.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "えっえっ えっえっ あっあっ あっあっ",
+          "traduccion_es": "¿Eh, eh, eh? Ah, ah, ah...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あ… ありがとうございま………",
+          "traduccion_es": "M-muchas gracias...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

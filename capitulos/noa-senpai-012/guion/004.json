@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "f17cc197ad1fe2abbb598a32ecae8bf8f369f9a2557b30749add4db5fe4baf61",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "そう 早乙女の同期で〜 コンシューマー部署の子！",
+          "traduccion_es": "¡Sí, de tu misma generación! ¡La chica del área de consolas!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "オレの奥さんが一緒のチームでさ〜",
+          "traduccion_es": "Mi esposa está en el mismo equipo que ella~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_3",
+          "texto_original": "それで聞いたんだよね〜",
+          "traduccion_es": "y por eso me enteré~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "諸星さん？",
+          "traduccion_es": "¿Moroboshi-san?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "うん そうなのよ〜",
+          "traduccion_es": "Sí, así es~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "30くらいのときに〜",
+          "traduccion_es": "Como a los treinta~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "えっ 豊武さんって社内結婚だったんですか",
+          "traduccion_es": "¿Eh? ¿Toyotake-san se casó con alguien de la empresa?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "さんじゅっ……",
+          "traduccion_es": "¿Treinta...?",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "出会いってどこであるか分かんないもんだよね〜",
+          "traduccion_es": "Uno nunca sabe dónde va a conocer al amor, ¿verdad~?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "へぇ…",
+          "traduccion_es": "Vaya...",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

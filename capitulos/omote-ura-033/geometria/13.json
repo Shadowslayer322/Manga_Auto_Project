@@ -1,0 +1,519 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "13.jpg",
+      "width": 1303,
+      "height": 2048,
+      "raw_sha256": "e8cf9545c6ca6ccb31308e8c281265e28f0ca3c83734c619b11d8177a99b0c68",
+      "zonas": [
+        {
+          "id": "p13_01",
+          "texto_original": "ち、見抜かれたか…",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            930,
+            200,
+            1213,
+            683
+          ],
+          "poligono_globo": [
+            [
+              1107,
+              200
+            ],
+            [
+              1190,
+              231
+            ],
+            [
+              1194,
+              233
+            ],
+            [
+              1212,
+              322
+            ],
+            [
+              1212,
+              578
+            ],
+            [
+              1197,
+              625
+            ],
+            [
+              1119,
+              681
+            ],
+            [
+              1114,
+              682
+            ],
+            [
+              1021,
+              642
+            ],
+            [
+              979,
+              575
+            ],
+            [
+              976,
+              570
+            ],
+            [
+              940,
+              505
+            ],
+            [
+              939,
+              498
+            ],
+            [
+              930,
+              434
+            ],
+            [
+              944,
+              376
+            ],
+            [
+              967,
+              281
+            ],
+            [
+              1024,
+              227
+            ],
+            [
+              1100,
+              200
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1216,
+              0
+            ],
+            [
+              1216,
+              762
+            ],
+            [
+              0,
+              762
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p13_01_area",
+          "box_composicion": [
+            1012,
+            295,
+            1199,
+            614
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0,
+          "minimo_px": 15
+        },
+        {
+          "id": "p13_02",
+          "texto_original": "そうともよ、俺の分身とも思えるこいつとの再戦を こんな形で終わらせられてたまるかよ！",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            133,
+            300,
+            407,
+            650
+          ],
+          "poligono_globo": [
+            [
+              149,
+              300
+            ],
+            [
+              390,
+              300
+            ],
+            [
+              406,
+              316
+            ],
+            [
+              406,
+              633
+            ],
+            [
+              390,
+              649
+            ],
+            [
+              149,
+              649
+            ],
+            [
+              133,
+              633
+            ],
+            [
+              133,
+              316
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1216,
+              0
+            ],
+            [
+              1216,
+              762
+            ],
+            [
+              0,
+              762
+            ]
+          ],
+          "forma_globo": "flash",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p13_02_area",
+          "box_composicion": [
+            137,
+            304,
+            402,
+            645
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p13_03",
+          "texto_original": "少しでも時間をかければ きっと梁山泊の師匠達が来る！",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            868,
+            807,
+            1213,
+            1270
+          ],
+          "poligono_globo": [
+            [
+              1191,
+              830
+            ],
+            [
+              1192,
+              831
+            ],
+            [
+              1212,
+              928
+            ],
+            [
+              1212,
+              1100
+            ],
+            [
+              1208,
+              1149
+            ],
+            [
+              1205,
+              1155
+            ],
+            [
+              1147,
+              1225
+            ],
+            [
+              1053,
+              1268
+            ],
+            [
+              1047,
+              1269
+            ],
+            [
+              943,
+              1221
+            ],
+            [
+              906,
+              1145
+            ],
+            [
+              868,
+              1063
+            ],
+            [
+              868,
+              1062
+            ],
+            [
+              871,
+              1002
+            ],
+            [
+              891,
+              943
+            ],
+            [
+              927,
+              851
+            ],
+            [
+              998,
+              807
+            ],
+            [
+              1099,
+              807
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              803
+            ],
+            [
+              1216,
+              803
+            ],
+            [
+              1216,
+              1286
+            ],
+            [
+              0,
+              1286
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p13_03_area",
+          "box_composicion": [
+            951,
+            905,
+            1180,
+            1172
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p13_04",
+          "texto_original": "俺の方が少々先へ来ちまっているようだが、兼一よ どうせなら決着は…",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            126,
+            862,
+            376,
+            1215
+          ],
+          "poligono_globo": [
+            [
+              159,
+              862
+            ],
+            [
+              292,
+              862
+            ],
+            [
+              318,
+              868
+            ],
+            [
+              365,
+              882
+            ],
+            [
+              371,
+              918
+            ],
+            [
+              375,
+              944
+            ],
+            [
+              375,
+              1175
+            ],
+            [
+              359,
+              1212
+            ],
+            [
+              357,
+              1213
+            ],
+            [
+              353,
+              1214
+            ],
+            [
+              179,
+              1214
+            ],
+            [
+              147,
+              1202
+            ],
+            [
+              145,
+              1197
+            ],
+            [
+              126,
+              1125
+            ],
+            [
+              126,
+              869
+            ],
+            [
+              129,
+              865
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              803
+            ],
+            [
+              1216,
+              803
+            ],
+            [
+              1216,
+              1286
+            ],
+            [
+              0,
+              1286
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p13_04_area",
+          "box_composicion": [
+            130,
+            884,
+            358,
+            1180
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p13_05",
+          "texto_original": "互いに武のすべてをぶつけ合える その時――",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            581,
+            1468,
+            809,
+            1709
+          ],
+          "poligono_globo": [
+            [
+              581,
+              1468
+            ],
+            [
+              808,
+              1468
+            ],
+            [
+              808,
+              1708
+            ],
+            [
+              581,
+              1708
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              1324
+            ],
+            [
+              1216,
+              1324
+            ],
+            [
+              1216,
+              2047
+            ],
+            [
+              0,
+              2047
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "negro",
+          "globo_perfil": "p13_05_area",
+          "box_composicion": [
+            523,
+            1445,
+            851,
+            1744
+          ],
+          "tamano_px": 53,
+          "margen_revision_px": 5,
+          "trazo_px": 0,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ]
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              1197,
+              1290
+            ],
+            [
+              1220,
+              1290
+            ],
+            [
+              1220,
+              1316
+            ],
+            [
+              1197,
+              1316
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "3d70c6ec198e5bcb46c5e05d0b62f2d4bcbdf18038ef639c5f8b4243543440d6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "なら…",
+          "traduccion_es": "Entonces...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あっ!?",
+          "traduccion_es": "¡¿Ay?!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

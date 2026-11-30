@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "39ce0ef8ad9d0fe0959d89bd85bd70c92305daa515cfdb3a45582edf87bc7503",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "…逃げるしかっ",
+          "traduccion_es": "¡...No queda más que huir!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "捕まえた",
+          "traduccion_es": "Te atrapé.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "にゃ〜っ",
+          "traduccion_es": "¡Nya~!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "やっぱりスパイだったんですね",
+          "traduccion_es": "Con que sí era una espía, después de todo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "詰めが甘いんですよ のあ先輩は",
+          "traduccion_es": "Siempre baja la guardia al final, Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "理人くんが黒幕…!?",
+          "traduccion_es": "¡¿Tú eres la mente maestra, Rihito-kun?!",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

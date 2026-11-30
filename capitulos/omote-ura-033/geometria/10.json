@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "10.jpg",
+      "width": 1303,
+      "height": 2048,
+      "raw_sha256": "718cd3f997feea60d16dadbc1d3bc2f2a54004ef390aaa61b37eb2267ef4c2b1",
+      "zonas": [
+        {
+          "id": "p10_01",
+          "texto_original": "鎬断!!!",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            762,
+            134,
+            1260,
+            712
+          ],
+          "poligono_globo": [
+            [
+              762,
+              134
+            ],
+            [
+              1259,
+              134
+            ],
+            [
+              1259,
+              711
+            ],
+            [
+              762,
+              711
+            ]
+          ],
+          "poligono_panel": [
+            [
+              86,
+              0
+            ],
+            [
+              1302,
+              0
+            ],
+            [
+              1302,
+              2047
+            ],
+            [
+              86,
+              2047
+            ]
+          ],
+          "forma_globo": "pensamiento",
+          "metodo_limpieza": "negro",
+          "globo_perfil": "p10_01_area",
+          "box_composicion": [
+            881,
+            281,
+            1162,
+            625
+          ],
+          "tamano_px": 53,
+          "margen_revision_px": 5,
+          "trazo_px": 0,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ]
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              58,
+              1856
+            ],
+            [
+              83,
+              1856
+            ],
+            [
+              83,
+              1887
+            ],
+            [
+              58,
+              1887
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

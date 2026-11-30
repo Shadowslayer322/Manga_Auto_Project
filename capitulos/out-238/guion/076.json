@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "076.jpg",
+      "raw_sha256": "74835baae01d27b4a2cde0883719564155b10ddd30a128e549cd7cc6d2f446ef",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そしてその時思い出したんだ...",
+          "traduccion_es": "Y fue entonces cuando recordé...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "繁華街で武藤と沢村が揉めてた相手...",
+          "traduccion_es": "Los tipos con los que Muto y Sawamura se pelearon en el distrito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "それがハルケンと大島だったって事に...",
+          "traduccion_es": "Que eran Haruken y Oshima.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

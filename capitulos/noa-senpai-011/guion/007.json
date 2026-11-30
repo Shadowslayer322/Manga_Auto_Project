@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "673d0dc78d89863be08eaf5ab7f5be422bdbf71bbbae6b0c57f1b1186fb751b2",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "とりあえず袋にでもまとめていきましょう",
+          "traduccion_es": "Por lo pronto, vayamos juntando todo en bolsas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "理人くんピリピリしてる…？",
+          "traduccion_es": "¿Rihito-kun está de mal humor...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なんか…",
+          "traduccion_es": "Oye...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "俺 散らかってるの落ち着かないんです",
+          "traduccion_es": "El desorden me pone intranquilo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そうだ〜良かったら今度遊びに…",
+          "traduccion_es": "Ah, cierto~ Si quieres, algún día puedes venir a...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "理人くんちめっちゃキレイそ〜！",
+          "traduccion_es": "¡Seguro la casa de Rihito-kun está súper limpia~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "あっ ぽいぽい〜！",
+          "traduccion_es": "¡Ah, al instante~!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

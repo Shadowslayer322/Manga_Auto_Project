@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "115.jpg",
+      "raw_sha256": "84900dfd86ef6a00b6c36ce7bb9e877efb04bf9e605937e8516c7cf2e19435e5",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第240話",
+          "traduccion_es": "Capítulo 240",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "はい:もしもし",
+          "traduccion_es": "Sí, ¿hola?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "フン...",
+          "traduccion_es": "Hmph...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "やっと出たか遅いぞ...",
+          "traduccion_es": "Por fin contestas, vas tarde...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

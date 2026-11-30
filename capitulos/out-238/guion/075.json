@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "075.jpg",
+      "raw_sha256": "1c46f7e79ef434a2175ffedc1b6d1b7ab7685c41a3478b39277c08ec5ebfb56f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ああ...だから俺はその後病院の外に出て警察が引き上げるのを待つ事にした...",
+          "traduccion_es": "Sí... por eso decidí salir del hospital y esperar a que la policía se retirara...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "その時武藤と沢村から連絡がきたんだ",
+          "traduccion_es": "En ese momento, Muto y Sawamura se pusieron en contacto conmigo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "オメェに話したかどうかは忘れたが この二人は以前繁華街で狂乱鬼と揉めてバクられてよ…",
+          "traduccion_es": "No sé si te conté que a esos dos los arrestaron por pelearse con los Kyoranki en el centro…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "それが元因で鑑別所に入ってたんだ...",
+          "traduccion_es": "Resulta que estaban en un centro de detención...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "その時来た二人からの連絡は...",
+          "traduccion_es": "El mensaje que recibí de ellos en ese momento fue...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_95_texto",
+          "texto_original": "西千葉少年鑑別所",
+          "traduccion_es": "Centro de evaluación juvenil de Nishi-Chiba",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "今日の昼に鑑別から出た報告だった..",
+          "traduccion_es": "Que habían salido del centro hoy al mediodía.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

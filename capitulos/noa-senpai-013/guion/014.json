@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "a7b01335dec88a9cdcf4ae6d8aaa6c45a1e316588590b7d12dfd729a0d09dcca",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ふーん…",
+          "traduccion_es": "Mmm...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あんしんした〜！",
+          "traduccion_es": "¡Qué alivio~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "もし「いや好みで…」とか言い出したら殺したろ思っとったわ〜",
+          "traduccion_es": "Si hubieras dicho algo como «es que es mi tipo...» te habría matado~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "え…",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "こわ…",
+          "traduccion_es": "Qué miedo...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "まああいつ",
+          "traduccion_es": "Bueno, pues ella...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "距離感おかしいからなー",
+          "traduccion_es": "mide muy raro la distancia con la gente, ¿no?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

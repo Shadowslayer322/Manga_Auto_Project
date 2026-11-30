@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "f2d50d05f3b1211fc1c7b20b7f5e3a3b12eff13ba6cffac2c8d2f071075e6134",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "大塚さん お昼はすみませんでした…",
+          "traduccion_es": "Otsuka-san, lamento lo del almuerzo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "私 緊張して取り乱してしまって…",
+          "traduccion_es": "Me puse tan nerviosa que perdí la compostura...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "全然大丈夫ですよ",
+          "traduccion_es": "No pasa nada, en serio.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ちょっと怖かったけど…",
+          "traduccion_es": "Aunque sí me dio un poco de miedo...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あの… 今度よければ…",
+          "traduccion_es": "Esto... la próxima vez, si no le molesta...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "早乙女さんのこと色々教えて下さい…",
+          "traduccion_es": "cuénteme más sobre Saotome-san...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "…知らないほうがいいかも……",
+          "traduccion_es": "...Quizá sea mejor no saberlo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ガチめに死にたい",
+          "traduccion_es": "Me quiero morir en serio.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "えええっ!?",
+          "traduccion_es": "¡¿Queeeé?!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

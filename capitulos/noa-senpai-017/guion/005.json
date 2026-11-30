@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "060d293472ff6f6fb07457e69f304b4b9be07efcdf7200322218ab6883c37421",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "先輩方のように… 早いのにこだわりのあるデザインを作れるようになりたいんです",
+          "traduccion_es": "Igual que ustedes... quiero lograr diseños rápidos pero llenos de detalle.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いや まあ 新人ですし",
+          "traduccion_es": "Bueno, aún eres nueva.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そうですけど…",
+          "traduccion_es": "Ya lo sé, pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "もっと頑張らないとって思います",
+          "traduccion_es": "siento que debo esforzarme más.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "謙虚ですね…",
+          "traduccion_es": "Qué humilde...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "肩の力入れ過ぎずで頑張ってください",
+          "traduccion_es": "No te presiones de más y sigue echándole ganas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "大塚さん… お優しい…",
+          "traduccion_es": "Otsuka-san... qué amable es...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "………あの…",
+          "traduccion_es": "...Esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "何でもいいですよ",
+          "traduccion_es": "Adelante, lo que sea.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "で… 今日は相談って聞きましたけど…",
+          "traduccion_es": "Y bien... me dijiste que querías consultarme algo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "あ… いいですか…？ お伺いしたいことが…",
+          "traduccion_es": "Ah... ¿puedo...? Es que quería preguntarle algo...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

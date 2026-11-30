@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "d52d932c95c29360f2c398940765e15b8b069cad20fdbf323355358a04967b07",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "えへへ〜 来ちゃった〜",
+          "traduccion_es": "Ehehe~ ¡Ya llegué~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なんで？",
+          "traduccion_es": "¿Por qué?",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

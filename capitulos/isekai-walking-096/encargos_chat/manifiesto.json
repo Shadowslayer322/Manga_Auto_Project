@@ -1,0 +1,2524 @@
+{
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                680,
+                177,
+                844,
+                520
+              ],
+              "texto_box": [
+                705,
+                290,
+                835,
+                420
+              ],
+              "orig": "I'LL COME THROUGH ON THIS ROUTE...",
+              "es": "Pasaré por esta ruta...",
+              "pos": [
+                805,
+                255
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                506,
+                225,
+                700,
+                624
+              ],
+              "texto_box": [
+                515,
+                320,
+                695,
+                495
+              ],
+              "orig": "...AND COMPLETELY SURROUND THE VILLAGE WITH FORTIFICATIONS!",
+              "es": "...¡y rodearé por completo la aldea con fortificaciones!",
+              "pos": [
+                635,
+                295
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "THANK YOU! PLEASE DO!",
+          "es": "¡Muchas gracias! ¡Por favor!",
+          "pos": [
+            215,
+            748
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "titulo_01",
+          "box": [
+            585,
+            1235,
+            895,
+            1288
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "titulo",
+          "orig": "96th Step: Mana Control",
+          "es": "Paso 96: Control de maná",
+          "pos": [
+            770,
+            915
+          ],
+          "extra": {
+            "alineacion": "derecha",
+            "trazo_px": 4,
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ]
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "I'LL COME THROUGH ON THIS ROUTE...",
+          "pos": [
+            805,
+            255
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...AND COMPLETELY SURROUND THE VILLAGE WITH FORTIFICATIONS!",
+          "pos": [
+            635,
+            295
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THANK YOU! PLEASE DO!",
+          "pos": [
+            215,
+            748
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "96th Step: Mana Control",
+          "pos": [
+            770,
+            915
+          ]
+        }
+      ]
+    },
+    "002": {
+      "globos": {
+        "globo_01": {
+          "orig": "HERE I GO!",
+          "es": "¡Allá voy!",
+          "pos": [
+            208,
+            180
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            475,
+            435,
+            920,
+            915
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            770,
+            1020,
+            925,
+            1345
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HERE I GO!",
+          "pos": [
+            208,
+            180
+          ]
+        },
+        {
+          "texto_original": "...!!!",
+          "pos": [
+            456,
+            864
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ!!! RRRUUMMBBLLEE",
+          "pos": [
+            725,
+            490
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "キャー!!!!!! SQUEE",
+          "pos": [
+            885,
+            855
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_01": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "I'M PUTTING MORE MANA INTO THESE ONES THAN I DID THE WALL AROUND THE INN.",
+          "es": "Estoy poniendo más maná en estas que en el muro alrededor de la posada.",
+          "pos": [
+            836,
+            202
+          ]
+        },
+        "globo_02": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "I'LL MAKE THEM TALLER, THICKER, AND BUILT TO LAST.",
+          "es": "Las haré más altas, más gruesas y resistentes.",
+          "pos": [
+            595,
+            325
+          ],
+          "extra": {
+            "minimo_px": 10
+          }
+        },
+        "globo_03": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "AND...",
+          "es": "Y...",
+          "pos": [
+            173,
+            350
+          ]
+        },
+        "globo_04": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "TO MAKE IT EASIER TO KEEP WATCH AND TO FIGHT DEFENSIVELY IN CASE OF A MONSTER ATTACK...",
+          "es": "Para facilitar la vigilancia y la defensa en caso de un ataque de monstruos...",
+          "pos": [
+            822,
+            610
+          ]
+        },
+        "globo_05": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "...I'LL ADD COVER POINTS ON THE TOP AND A WALKING PATH BEHIND THEM.",
+          "es": "...añadiré almenas arriba y un camino para caminar detrás.",
+          "pos": [
+            214,
+            655
+          ]
+        },
+        "globo_06": {
+          "orig": "OOOH...",
+          "es": "Oooh...",
+          "pos": [
+            204,
+            880
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            110,
+            125,
+            255,
+            345
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            290,
+            560,
+            575,
+            710
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I'M PUTTING MORE MANA INTO THESE ONES THAN I DID THE WALL AROUND THE INN.",
+          "pos": [
+            836,
+            202
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'LL MAKE THEM TALLER, THICKER, AND BUILT TO LAST.",
+          "pos": [
+            595,
+            325
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND...",
+          "pos": [
+            173,
+            350
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "TO MAKE IT EASIER TO KEEP WATCH AND TO FIGHT DEFENSIVELY IN CASE OF A MONSTER ATTACK...",
+          "pos": [
+            822,
+            610
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I'LL ADD COVER POINTS ON THE TOP AND A WALKING PATH BEHIND THEM.",
+          "pos": [
+            214,
+            655
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OOOH...",
+          "pos": [
+            204,
+            880
+          ]
+        },
+        {
+          "texto_original": "ヒョイ FLEX ヒョイ FLEX",
+          "pos": [
+            190,
+            170
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ずずずず SHOOOM",
+          "pos": [
+            450,
+            460
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "004": {
+      "globos": {
+        "globo_01": {
+          "orig": "HE ADDED SMALL DETAILS TO THE HUGE WALLS?!",
+          "es": "¡¿Añadió pequeños detalles a unas murallas enormes?!",
+          "pos": [
+            758,
+            213
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_02": {
+          "orig": "IT MUST HAVE TAKEN TONS OF MANA TO MAKE WALLS THIS BIG!",
+          "es": "¡Debe haber necesitado muchísimo maná para levantar unas murallas tan grandes!",
+          "pos": [
+            735,
+            488
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_03": {
+          "orig": "AND YET, HE CAN ADJUST HIS POWER FOR THE DETAIL WORK, TOO!",
+          "es": "¡Y aun así también puede ajustar su poder para los detalles finos!",
+          "pos": [
+            196,
+            496
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_04": {
+          "orig": "WOW!!",
+          "es": "¡¡GUAU!!",
+          "pos": [
+            792,
+            778
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "box": [
+                530,
+                965,
+                672,
+                1255
+              ],
+              "texto_box": [
+                535,
+                1025,
+                661,
+                1185
+              ],
+              "orig": "HE'S EVEN MAKING STOOLS FOR THE GUARDS TO USE FOR REST!",
+              "es": "¡Hasta está haciendo bancos para que descansen los guardias!",
+              "pos": [
+                622,
+                795
+              ],
+              "rol": "pensamiento"
+            },
+            {
+              "id": "globo_05_2",
+              "box": [
+                393,
+                1020,
+                540,
+                1265
+              ],
+              "texto_box": [
+                405,
+                1105,
+                515,
+                1214
+              ],
+              "orig": "SO MUCH DETAIL!",
+              "es": "¡Tanto detalle!",
+              "pos": [
+                480,
+                842
+              ],
+              "rol": "pensamiento"
+            }
+          ]
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HE ADDED SMALL DETAILS TO THE HUGE WALLS?!",
+          "pos": [
+            758,
+            213
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT MUST HAVE TAKEN TONS OF MANA TO MAKE WALLS THIS BIG!",
+          "pos": [
+            735,
+            488
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND YET, HE CAN ADJUST HIS POWER FOR THE DETAIL WORK, TOO!",
+          "pos": [
+            196,
+            496
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WOW!!",
+          "pos": [
+            792,
+            778
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HE'S EVEN MAKING STOOLS FOR THE GUARDS TO USE FOR REST!",
+          "pos": [
+            622,
+            795
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "SO MUCH DETAIL!",
+          "pos": [
+            480,
+            842
+          ]
+        }
+      ]
+    },
+    "005": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "orig": "THERE'S NO MISTAKING IT! MR. SORA...",
+              "es": "¡No cabe duda! El señor Sora...",
+              "pos": [
+                785,
+                295
+              ],
+              "rol": "pensamiento"
+            },
+            {
+              "id": "globo_01_2",
+              "orig": "...MUST BE A MASTER OF THE \"MANA CONTROL\" SKILL!",
+              "es": "...¡debe dominar la habilidad \"Control de maná\"!",
+              "pos": [
+                785,
+                520
+              ],
+              "rol": "pensamiento"
+            }
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            245,
+            75,
+            550,
+            445
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THERE'S NO MISTAKING IT! MR. SORA...",
+          "pos": [
+            785,
+            295
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...MUST BE A MASTER OF THE \"MANA CONTROL\" SKILL!",
+          "pos": [
+            785,
+            520
+          ]
+        },
+        {
+          "texto_original": "ザワ SHIKK ザワ… SHAKK",
+          "pos": [
+            410,
+            225
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "orig": "WHEW...",
+              "es": "Uf...",
+              "pos": [
+                868,
+                146
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "orig": "TIME FOR A BREAK...",
+              "es": "Hora de un descanso...",
+              "pos": [
+                758,
+                134
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "box": [
+                340,
+                131,
+                471,
+                435
+              ],
+              "texto_box": [
+                365,
+                260,
+                467,
+                402
+              ],
+              "orig": "I'M BARELY A TENTH OF THE WAY THROUGH...",
+              "es": "Apenas llevo una décima parte...",
+              "pos": [
+                435,
+                240
+              ],
+              "rol": "pensamiento"
+            },
+            {
+              "id": "globo_02_2",
+              "box": [
+                297,
+                365,
+                435,
+                648
+              ],
+              "texto_box": [
+                320,
+                425,
+                425,
+                559
+              ],
+              "orig": "...AND ALREADY OUT OF MP.",
+              "es": "...y ya me quedé sin PM.",
+              "pos": [
+                390,
+                355
+              ],
+              "rol": "pensamiento"
+            }
+          ]
+        },
+        "globo_03": {
+          "orig": "COSTS SCALE WAY UP WITH SIZE, HUH...?",
+          "es": "El costo sube muchísimo con el tamaño, ¿eh...?",
+          "pos": [
+            126,
+            266
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "VERY NICE WORK...",
+              "es": "Muy buen trabajo...",
+              "pos": [
+                755,
+                578
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "...MR. SORA.",
+              "es": "...señor Sora.",
+              "pos": [
+                625,
+                595
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "orig": "THANKS, YORU!",
+          "es": "¡Gracias, Yoru!",
+          "pos": [
+            188,
+            584
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "YOU'RE INCREDIBLE, MR. SORA.",
+          "es": "Es increíble, señor Sora.",
+          "pos": [
+            616,
+            794
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "YOU'RE GOOD ENOUGH THAT I ALMOST WANT TO INVITE YOU INTO OUR PARTY.",
+          "es": "Es tan bueno que casi dan ganas de invitarlo a nuestro grupo.",
+          "pos": [
+            135,
+            833
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            505,
+            55,
+            645,
+            165
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            165,
+            125,
+            315,
+            240
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            275,
+            1020,
+            355,
+            1265
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WHEW...",
+          "pos": [
+            868,
+            146
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "TIME FOR A BREAK...",
+          "pos": [
+            758,
+            134
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "I'M BARELY A TENTH OF THE WAY THROUGH...",
+          "pos": [
+            435,
+            240
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "...AND ALREADY OUT OF MP.",
+          "pos": [
+            390,
+            355
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "COSTS SCALE WAY UP WITH SIZE, HUH...?",
+          "pos": [
+            126,
+            266
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "VERY NICE WORK...",
+          "pos": [
+            755,
+            578
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "...MR. SORA.",
+          "pos": [
+            625,
+            595
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THANKS, YORU!",
+          "pos": [
+            188,
+            584
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU'RE INCREDIBLE, MR. SORA.",
+          "pos": [
+            616,
+            794
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "YOU'RE GOOD ENOUGH THAT I ALMOST WANT TO INVITE YOU INTO OUR PARTY.",
+          "pos": [
+            135,
+            833
+          ]
+        },
+        {
+          "texto_original": "はあ HUFF はあ HUFF",
+          "pos": [
+            600,
+            80
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はあ HUFF はあ HUFF",
+          "pos": [
+            250,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "よいしょ HUP",
+          "pos": [
+            330,
+            830
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "orig": "EVERYONE TOLD ME HOW GREAT YOU WERE, FIGHTING OFF THOSE ORCS!",
+          "es": "¡Todos me contaron lo genial que estuviste repeliendo a esos orcos!",
+          "pos": [
+            210,
+            212
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "box": [
+                735,
+                114,
+                878,
+                445
+              ],
+              "texto_box": [
+                745,
+                225,
+                873,
+                360
+              ],
+              "orig": "I SHOULD SAY THE SAME ABOUT YOU, YORU!",
+              "es": "¡Yo debería decir lo mismo de ti, Yoru!",
+              "pos": [
+                842,
+                212
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_02_2",
+              "box": [
+                613,
+                180,
+                745,
+                472
+              ],
+              "texto_box": [
+                627,
+                260,
+                735,
+                405
+              ],
+              "orig": "I MEAN, THAT BATTLE?",
+              "es": "Digo, ¿esa batalla?",
+              "pos": [
+                712,
+                240
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_03": {
+          "orig": "...BUT THAT JUST MEANS I KNOW HOW TO RECITE SPELLS.",
+          "es": "...pero eso solo significa que sé recitar hechizos.",
+          "pos": [
+            212,
+            495
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "box": [
+                790,
+                521,
+                885,
+                760
+              ],
+              "texto_box": [
+                805,
+                595,
+                879,
+                665
+              ],
+              "orig": "OH, NO...",
+              "es": "Ah, no...",
+              "pos": [
+                876,
+                458
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "box": [
+                520,
+                521,
+                800,
+                840
+              ],
+              "texto_box": [
+                636,
+                595,
+                790,
+                753
+              ],
+              "orig": "I'M NOT IMPRESSIVE. I MAY HAVE THE TITLE OF \"MAGICIAN\"...",
+              "es": "No soy nada impresionante. Puede que tenga el título de \"Maga\"...",
+              "pos": [
+                745,
+                490
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "box": [
+                725,
+                921,
+                877,
+                1300
+              ],
+              "texto_box": [
+                735,
+                1005,
+                863,
+                1205
+              ],
+              "orig": "YOU DON'T REALIZE HOW AMAZING YOU REALLY ARE!",
+              "es": "¡No se da cuenta de lo increíble que es!",
+              "pos": [
+                835,
+                805
+              ],
+              "rol": "emocion"
+            },
+            {
+              "id": "globo_05_2",
+              "box": [
+                521,
+                955,
+                735,
+                1336
+              ],
+              "texto_box": [
+                560,
+                990,
+                725,
+                1255
+              ],
+              "orig": "DON'T YOU KNOW HOW VALUABLE A SKILL LIKE \"MANA CONTROL\" REALLY IS?!",
+              "es": "¡¿Acaso no sabe lo valiosa que es una habilidad como \"Control de maná\"?!",
+              "pos": [
+                670,
+                815
+              ],
+              "rol": "emocion"
+            }
+          ]
+        },
+        "globo_06": {
+          "orig": "I'D LOVE TO KNOW IT MYSELF!",
+          "es": "¡Me encantaría saber usarla!",
+          "pos": [
+            142,
+            820
+          ],
+          "rol": "emocion"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "I SHOULD SAY THE SAME ABOUT YOU, YORU!",
+          "pos": [
+            842,
+            212
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "I MEAN, THAT BATTLE?",
+          "pos": [
+            712,
+            240
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "EVERYONE TOLD ME HOW GREAT YOU WERE, FIGHTING OFF THOSE ORCS!",
+          "pos": [
+            210,
+            212
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH, NO...",
+          "pos": [
+            876,
+            458
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M NOT IMPRESSIVE. I MAY HAVE THE TITLE OF \"MAGICIAN\"...",
+          "pos": [
+            745,
+            490
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "...BUT THAT JUST MEANS I KNOW HOW TO RECITE SPELLS.",
+          "pos": [
+            212,
+            495
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "YOU DON'T REALIZE HOW AMAZING YOU REALLY ARE!",
+          "pos": [
+            835,
+            805
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "DON'T YOU KNOW HOW VALUABLE A SKILL LIKE \"MANA CONTROL\" REALLY IS?!",
+          "pos": [
+            670,
+            815
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I'D LOVE TO KNOW IT MYSELF!",
+          "pos": [
+            142,
+            820
+          ]
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "orig": "THERE ARE SO MANY THINGS I WANT TO ASK YOU!",
+          "es": "¡Hay tantas cosas que quiero preguntarle!",
+          "pos": [
+            824,
+            182
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "box": [
+                235,
+                55,
+                431,
+                517
+              ],
+              "texto_box": [
+                245,
+                200,
+                410,
+                385
+              ],
+              "orig": "WHAT DOES IT FEEL LIKE WHEN YOU STRENGTHEN OR WEAKEN YOUR SPELL?",
+              "es": "¿Qué se siente al fortalecer o debilitar un hechizo?",
+              "pos": [
+                342,
+                212
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_02_2",
+              "box": [
+                71,
+                60,
+                245,
+                517
+              ],
+              "texto_box": [
+                77,
+                202,
+                235,
+                441
+              ],
+              "orig": "DOES CHANGING THE POWER OF A SPELL ALSO CHANGE ITS MANA CONSUMPTION? BY HOW MUCH?!",
+              "es": "¿Cambiar la potencia de un hechizo también cambia su consumo de maná? ¡¿Cuánto?!",
+              "pos": [
+                160,
+                235
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "box": [
+                375,
+                565,
+                461,
+                710
+              ],
+              "texto_box": [
+                385,
+                610,
+                455,
+                665
+              ],
+              "orig": "AH!",
+              "es": "¡Ah!",
+              "pos": [
+                435,
+                462
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_03_2",
+              "box": [
+                280,
+                625,
+                455,
+                879
+              ],
+              "texto_box": [
+                306,
+                670,
+                425,
+                794
+              ],
+              "orig": "SORRY! I'M NOT GIVING YOU SPACE TO REPLY!",
+              "es": "¡Perdón! ¡Ni siquiera lo dejo responder!",
+              "pos": [
+                380,
+                530
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "OH!",
+              "es": "¡Ah!",
+              "pos": [
+                120,
+                439
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "IT'S NOT THAT.",
+              "es": "No es eso.",
+              "pos": [
+                126,
+                497
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "orig": "HEE HEE...",
+          "es": "Je, je...",
+          "pos": [
+            569,
+            472
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "IT REMINDS ME OF A DEAR FRIEND OF MINE.",
+          "es": "Me recuerda a una gran amiga mía.",
+          "pos": [
+            190,
+            816
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "I WAS JUST THINKING ABOUT HOW INTENSE YOU ARE WHEN IT COMES TO MAGIC.",
+          "es": "Solo pensaba en lo apasionada que te vuelves cuando se trata de magia.",
+          "pos": [
+            775,
+            818
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            435,
+            415,
+            685,
+            515
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            625,
+            525,
+            900,
+            775
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            195,
+            570,
+            295,
+            645
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THERE ARE SO MANY THINGS I WANT TO ASK YOU!",
+          "pos": [
+            824,
+            182
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "WHAT DOES IT FEEL LIKE WHEN YOU STRENGTHEN OR WEAKEN YOUR SPELL?",
+          "pos": [
+            342,
+            212
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "DOES CHANGING THE POWER OF A SPELL ALSO CHANGE ITS MANA CONSUMPTION? BY HOW MUCH?!",
+          "pos": [
+            160,
+            235
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HEE HEE...",
+          "pos": [
+            569,
+            472
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AH!",
+          "pos": [
+            435,
+            462
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "SORRY! I'M NOT GIVING YOU SPACE TO REPLY!",
+          "pos": [
+            380,
+            530
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH!",
+          "pos": [
+            120,
+            439
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "IT'S NOT THAT.",
+          "pos": [
+            126,
+            497
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I WAS JUST THINKING ABOUT HOW INTENSE YOU ARE WHEN IT COMES TO MAGIC.",
+          "pos": [
+            775,
+            818
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "IT REMINDS ME OF A DEAR FRIEND OF MINE.",
+          "pos": [
+            190,
+            816
+          ]
+        },
+        {
+          "texto_original": "ずんっ ZWIP",
+          "pos": [
+            585,
+            335
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ペラペラ BLAB BLAB",
+          "pos": [
+            790,
+            470
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はっ GASP",
+          "pos": [
+            255,
+            440
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "THE BASIC IDEA OF MANA CONTROL...",
+          "es": "La idea básica del control de maná...",
+          "pos": [
+            856,
+            197
+          ],
+          "extra": {
+            "minimo_px": 10
+          }
+        },
+        "globo_02": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "...IS TO ADJUST THE FLOW OF THE MANA YOU CHANNEL TO INCREASE OR DECREASE THE POWER OF YOUR SPELL.",
+          "es": "...consiste en ajustar el flujo del maná que canalizas para aumentar o reducir el poder de tu hechizo.",
+          "pos": [
+            190,
+            308
+          ]
+        },
+        "globo_03": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "WHEN I FIRST LEARNED MAGIC...",
+          "es": "Cuando recién aprendí magia...",
+          "pos": [
+            871,
+            615
+          ]
+        },
+        "globo_04": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "BUT ONCE I LEARNED THE \"MANA CONTROL\" SKILL...",
+          "es": "Pero una vez que aprendí la habilidad \"Control de maná\"...",
+          "pos": [
+            433,
+            666
+          ]
+        },
+        "globo_05": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "...I THOUGHT INTONING THE NAME OF THE SPELL WAS ALL THERE WAS TO IT.",
+          "es": "...pensaba que bastaba con recitar el nombre del hechizo.",
+          "pos": [
+            583,
+            682
+          ]
+        },
+        "globo_06": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "...I QUICKLY BECAME AWARE OF THE FLOW OF MANA AND HOW TO DIRECT MY MAGIC TO MY WILL.",
+          "es": "...rápidamente percibí el flujo del maná y cómo dirigir mi magia a voluntad.",
+          "pos": [
+            191,
+            680
+          ]
+        },
+        "globo_08": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "YES...",
+          "es": "Sí...",
+          "pos": [
+            848,
+            909
+          ]
+        },
+        "globo_09": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "IF I HAD TO SUM IT UP...",
+          "es": "Si tuviera que resumirlo...",
+          "pos": [
+            161,
+            919
+          ]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            620,
+            760,
+            782,
+            830
+          ],
+          "estilo": "luz_trama",
+          "rol": "emocion",
+          "orig": "\"SPELL OF CLEANSING!\"",
+          "es": "\"¡Hechizo de limpieza!\"",
+          "pos": [
+            731,
+            577
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE BASIC IDEA OF MANA CONTROL...",
+          "pos": [
+            856,
+            197
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...IS TO ADJUST THE FLOW OF THE MANA YOU CHANNEL TO INCREASE OR DECREASE THE POWER OF YOUR SPELL.",
+          "pos": [
+            190,
+            308
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHEN I FIRST LEARNED MAGIC...",
+          "pos": [
+            871,
+            615
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"SPELL OF CLEANSING!\"",
+          "pos": [
+            731,
+            577
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I THOUGHT INTONING THE NAME OF THE SPELL WAS ALL THERE WAS TO IT.",
+          "pos": [
+            583,
+            682
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "BUT ONCE I LEARNED THE \"MANA CONTROL\" SKILL...",
+          "pos": [
+            433,
+            666
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...I QUICKLY BECAME AWARE OF THE FLOW OF MANA AND HOW TO DIRECT MY MAGIC TO MY WILL.",
+          "pos": [
+            191,
+            680
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YES...",
+          "pos": [
+            848,
+            909
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "IF I HAD TO SUM IT UP...",
+          "pos": [
+            161,
+            919
+          ]
+        }
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                725,
+                118,
+                844,
+                420
+              ],
+              "texto_box": [
+                735,
+                220,
+                838,
+                370
+              ],
+              "orig": "INSTEAD OF LEARNING TO CONTROL MANA THE HARD WAY...",
+              "es": "En lugar de aprender a controlar el maná por las malas...",
+              "pos": [
+                815,
+                215
+              ],
+              "rol": "narrador"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                550,
+                150,
+                730,
+                503
+              ],
+              "texto_box": [
+                565,
+                200,
+                718,
+                440
+              ],
+              "orig": "...BY HONING THAT ABILITY HUNDREDS OF TIMES OVER, UNTIL IT WAS SECOND NATURE...",
+              "es": "...puliendo esa capacidad cientos de veces hasta volverla algo natural...",
+              "pos": [
+                665,
+                232
+              ],
+              "rol": "narrador"
+            }
+          ]
+        },
+        "globo_02": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "...I GET ALL THE SAME BENEFITS THROUGH THE USE OF MY SKILL.",
+          "es": "...obtengo todos esos mismos beneficios mediante el uso de mi habilidad.",
+          "pos": [
+            166,
+            226
+          ]
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "box": [
+                180,
+                568,
+                329,
+                813
+              ],
+              "texto_box": [
+                188,
+                618,
+                324,
+                764
+              ],
+              "orig": "...THROUGH REPEATED, FOCUSED, DILIGENT TRAINING...",
+              "es": "...mediante entrenamiento constante, concentrado y diligente...",
+              "pos": [
+                265,
+                502
+              ],
+              "rol": "narrador"
+            },
+            {
+              "id": "globo_03_2",
+              "box": [
+                78,
+                595,
+                188,
+                813
+              ],
+              "texto_box": [
+                83,
+                645,
+                178,
+                760
+              ],
+              "orig": "...LEARN THESE SAME SKILLS.",
+              "es": "...adquirir esas mismas habilidades.",
+              "pos": [
+                135,
+                512
+              ],
+              "rol": "narrador",
+              "extra": {
+                "minimo_px": 10
+              }
+            }
+          ]
+        },
+        "globo_04": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "I'M SURE THAT AT A HIGH ENOUGH LEVEL OF MAGIC, SOME PEOPLE CAN, TO A CERTAIN EXTENT...",
+          "es": "Estoy seguro de que con un nivel mágico lo bastante alto, algunas personas pueden, hasta cierto punto...",
+          "pos": [
+            757,
+            506
+          ]
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "box": [
+                735,
+                886,
+                839,
+                1110
+              ],
+              "texto_box": [
+                745,
+                965,
+                832,
+                1045
+              ],
+              "orig": "AND I THINK...",
+              "es": "Y creo...",
+              "pos": [
+                822,
+                730
+              ],
+              "rol": "narrador"
+            },
+            {
+              "id": "globo_05_2",
+              "box": [
+                518,
+                920,
+                765,
+                1270
+              ],
+              "texto_box": [
+                524,
+                1020,
+                745,
+                1172
+              ],
+              "orig": "...SOMEONE WITH YORU'S DEDICATION AND APTITUDE IS JUST THE PERSON TO DO IT.",
+              "es": "...que alguien con la dedicación y aptitud de Yoru es justo la persona indicada para lograrlo.",
+              "pos": [
+                660,
+                795
+              ],
+              "rol": "narrador"
+            }
+          ]
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "INSTEAD OF LEARNING TO CONTROL MANA THE HARD WAY...",
+          "pos": [
+            815,
+            215
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...BY HONING THAT ABILITY HUNDREDS OF TIMES OVER, UNTIL IT WAS SECOND NATURE...",
+          "pos": [
+            665,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...I GET ALL THE SAME BENEFITS THROUGH THE USE OF MY SKILL.",
+          "pos": [
+            166,
+            226
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SURE THAT AT A HIGH ENOUGH LEVEL OF MAGIC, SOME PEOPLE CAN, TO A CERTAIN EXTENT...",
+          "pos": [
+            757,
+            506
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "...THROUGH REPEATED, FOCUSED, DILIGENT TRAINING...",
+          "pos": [
+            265,
+            502
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...LEARN THESE SAME SKILLS.",
+          "pos": [
+            135,
+            512
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "AND I THINK...",
+          "pos": [
+            822,
+            730
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "...SOMEONE WITH YORU'S DEDICATION AND APTITUDE IS JUST THE PERSON TO DO IT.",
+          "pos": [
+            660,
+            795
+          ]
+        }
+      ]
+    },
+    "011": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                775,
+                56,
+                886,
+                375
+              ],
+              "texto_box": [
+                785,
+                175,
+                880,
+                260
+              ],
+              "orig": "DON'T WORRY.",
+              "es": "No te preocupes.",
+              "pos": [
+                865,
+                158
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                612,
+                85,
+                785,
+                429
+              ],
+              "texto_box": [
+                647,
+                185,
+                770,
+                366
+              ],
+              "orig": "I'M SURE YOU'LL BE ABLE TO MASTER MANA CONTROL!",
+              "es": "¡Estoy seguro de que podrás dominar el Control de maná!",
+              "pos": [
+                735,
+                200
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "HUH?!",
+          "es": "¡¿Eh?!",
+          "pos": [
+            142,
+            208
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "YOU KNOW HOW TO USE DOMESTIC MAGIC, RIGHT?",
+          "es": "Sabes usar magia doméstica, ¿verdad?",
+          "pos": [
+            831,
+            470
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "SHOW ME THE \"SPELL OF FIRE-MAKING.\"",
+          "es": "Muéstrame el \"Hechizo para hacer fuego\".",
+          "pos": [
+            340,
+            452
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "WELL, YEAH...",
+          "es": "Pues sí...",
+          "pos": [
+            508,
+            428
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "HERE I GO...",
+          "es": "Allá voy...",
+          "pos": [
+            244,
+            769
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "partes": [
+            {
+              "id": "globo_07_1",
+              "box": [
+                795,
+                963,
+                876,
+                1105
+              ],
+              "texto_box": [
+                810,
+                1021,
+                866,
+                1065
+              ],
+              "orig": "OKAY...",
+              "es": "Bien...",
+              "pos": [
+                872,
+                756
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_07_2",
+              "box": [
+                701,
+                1106,
+                831,
+                1232
+              ],
+              "texto_box": [
+                743,
+                1139,
+                806,
+                1163
+              ],
+              "orig": "BUT...",
+              "es": "pero...",
+              "pos": [
+                805,
+                835
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_08": {
+          "orig": "I'M NOT TOO GOOD AT DOMESTIC MAGIC...",
+          "es": "No se me da muy bien la magia doméstica...",
+          "pos": [
+            406,
+            828
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "DON'T WORRY.",
+          "pos": [
+            865,
+            158
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "I'M SURE YOU'LL BE ABLE TO MASTER MANA CONTROL!",
+          "pos": [
+            735,
+            200
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HUH?!",
+          "pos": [
+            142,
+            208
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU KNOW HOW TO USE DOMESTIC MAGIC, RIGHT?",
+          "pos": [
+            831,
+            470
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "WELL, YEAH...",
+          "pos": [
+            508,
+            428
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SHOW ME THE \"SPELL OF FIRE-MAKING.\"",
+          "pos": [
+            340,
+            452
+          ]
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "OKAY...",
+          "pos": [
+            872,
+            756
+          ]
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "BUT...",
+          "pos": [
+            805,
+            835
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "I'M NOT TOO GOOD AT DOMESTIC MAGIC...",
+          "pos": [
+            406,
+            828
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "HERE I GO...",
+          "pos": [
+            244,
+            769
+          ]
+        }
+      ]
+    },
+    "012": {
+      "globos": {
+        "globo_01": {
+          "orig": "HA!",
+          "es": "¡Ja!",
+          "pos": [
+            486,
+            173
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "IT'S TINY!",
+          "es": "¡Es diminuta!",
+          "pos": [
+            670,
+            637
+          ],
+          "rol": "emocion"
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "box": [
+                745,
+                1048,
+                830,
+                1185
+              ],
+              "texto_box": [
+                755,
+                1095,
+                818,
+                1150
+              ],
+              "orig": "AH!",
+              "es": "¡Ah!",
+              "pos": [
+                818,
+                815
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_03_2",
+              "box": [
+                677,
+                1135,
+                765,
+                1277
+              ],
+              "texto_box": [
+                695,
+                1175,
+                758,
+                1231
+              ],
+              "orig": "AH...",
+              "es": "Ah...",
+              "pos": [
+                756,
+                875
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_04": {
+          "orig": "AH...!",
+          "es": "¡Ah...!",
+          "pos": [
+            148,
+            840
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            100,
+            100,
+            395,
+            360
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            190,
+            1185,
+            360,
+            1340
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HA!",
+          "pos": [
+            486,
+            173
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S TINY!",
+          "pos": [
+            670,
+            637
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AH!",
+          "pos": [
+            818,
+            815
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "AH...",
+          "pos": [
+            756,
+            875
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AH...!",
+          "pos": [
+            148,
+            840
+          ]
+        },
+        {
+          "texto_original": "ぽ FOOF",
+          "pos": [
+            260,
+            165
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ユラ… WOBBLE",
+          "pos": [
+            285,
+            915
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "013": {
+      "globos": {
+        "globo_01": {
+          "orig": "AAAH!!",
+          "es": "¡¡AAAH!!",
+          "pos": [
+            207,
+            524
+          ],
+          "rol": "emocion"
+        },
+        "globo_02": {
+          "orig": "IT'S HUGE!!",
+          "es": "¡¡ES ENORME!!",
+          "pos": [
+            728,
+            834
+          ],
+          "rol": "emocion"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            60,
+            15,
+            895,
+            625
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "AAAH!!",
+          "pos": [
+            207,
+            524
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S HUGE!!",
+          "pos": [
+            728,
+            834
+          ]
+        },
+        {
+          "texto_original": "ボゥッ FOOOOM",
+          "pos": [
+            490,
+            230
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "014": {
+      "globos": {
+        "globo_01": {
+          "orig": "IT'S OKAY.",
+          "es": "No pasa nada.",
+          "pos": [
+            137,
+            144
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "orig": "S-SORRY...",
+              "es": "P-perdón...",
+              "pos": [
+                826,
+                182
+              ],
+              "rol": "normal",
+              "extra": {
+                "minimo_px": 10
+              }
+            },
+            {
+              "id": "globo_02_2",
+              "orig": "I CAN'T SEEM TO HOLD MY FLAME STEADY...",
+              "es": "No logro mantener estable la llama...",
+              "pos": [
+                713,
+                187
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "box": [
+                400,
+                432,
+                469,
+                645
+              ],
+              "texto_box": [
+                405,
+                508,
+                464,
+                575
+              ],
+              "orig": "AND THAT ITSELF...",
+              "es": "¡Y eso mismo...",
+              "pos": [
+                453,
+                393
+              ],
+              "rol": "emocion"
+            },
+            {
+              "id": "globo_03_2",
+              "box": [
+                335,
+                575,
+                420,
+                839
+              ],
+              "texto_box": [
+                339,
+                635,
+                412,
+                748
+              ],
+              "orig": "...IS MANA CONTROL!",
+              "es": "...es Control de maná!",
+              "pos": [
+                391,
+                502
+              ],
+              "rol": "emocion"
+            }
+          ]
+        },
+        "globo_04": {
+          "orig": "IF YOU PRACTICE, I KNOW YOU'LL FIGURE OUT HOW TO KEEP IT STEADY.",
+          "es": "Si practicas, seguro descubrirás cómo mantenerla estable.",
+          "pos": [
+            809,
+            456
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "YOU REALLY ARE INCREDIBLE...",
+          "es": "De verdad es increíble...",
+          "pos": [
+            122,
+            537
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "OKAY!",
+          "es": "¡Sí!",
+          "pos": [
+            831,
+            771
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "I'LL TRY MY BEST!",
+          "es": "¡Daré mi mejor esfuerzo!",
+          "pos": [
+            176,
+            790
+          ],
+          "rol": "emocion"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            80,
+            508,
+            158,
+            560
+          ],
+          "estilo": "blanco",
+          "rol": "murmullo",
+          "orig": "Whoa...",
+          "es": "Vaya...",
+          "pos": [
+            122,
+            387
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            455,
+            650,
+            640,
+            815
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "S-SORRY...",
+          "pos": [
+            826,
+            182
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "I CAN'T SEEM TO HOLD MY FLAME STEADY...",
+          "pos": [
+            713,
+            187
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S OKAY.",
+          "pos": [
+            137,
+            144
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "IF YOU PRACTICE, I KNOW YOU'LL FIGURE OUT HOW TO KEEP IT STEADY.",
+          "pos": [
+            809,
+            456
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AND THAT ITSELF...",
+          "pos": [
+            453,
+            393
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...IS MANA CONTROL!",
+          "pos": [
+            391,
+            502
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Whoa...",
+          "pos": [
+            122,
+            387
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU REALLY ARE INCREDIBLE...",
+          "pos": [
+            122,
+            537
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OKAY!",
+          "pos": [
+            831,
+            771
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I'LL TRY MY BEST!",
+          "pos": [
+            176,
+            790
+          ]
+        },
+        {
+          "texto_original": "ボゥッ FOOM",
+          "pos": [
+            570,
+            535
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  }
+}

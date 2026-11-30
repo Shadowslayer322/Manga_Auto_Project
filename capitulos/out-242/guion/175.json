@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "175.jpg",
+      "raw_sha256": "da6aba065aa90a99004fffe814992a5861dfa02056b63017c3e0f44aeb736d49",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ヘッ!!",
+          "traduccion_es": "¡Heh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ぐうううぅう~~~〜ッ!!",
+          "traduccion_es": "¡Guuuuuuuuuh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ぎっ!!!",
+          "traduccion_es": "¡Gih!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

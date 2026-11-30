@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "06.jpg",
+      "raw_sha256": "db2e8a7817a5a5e929d5b1298603f86c762047adfa095aa9e3ad6af3fc4adaad",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "WHAAAT?! YOU BINGED SEASON 1 ALREADY?!",
+          "traduccion_es": "¿¡QUÉEE?! ¿¡YA TE MARATONEASTE LA TEMPORADA 1?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "MAN, ROMANCE REALLY IS GREAT!",
+          "traduccion_es": "¡Vaya, el romance en verdad es genial!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "IT'S PEAK ROMANCE!",
+          "traduccion_es": "¡Es puro romance!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ERU-KUN BEING LATE FOR HIS SHIFT IN EPISODE 4 WAS SUCH A MASTERPIECE, I CRIED! NNNGH!",
+          "traduccion_es": "¡Cuando Eru-kun llegó tarde a su turno en el episodio 4 fue toda una obra maestra, hasta lloré! ¡Nnghh!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "THAT'S SO HERMIT-LIKE, HAHA!",
+          "traduccion_es": "¡Eso suena tan de ermitaño, jaja!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "REALLY!",
+          "traduccion_es": "¡En serio!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "JUST THINKING OSHIMII AND DORIEL GO TO OUR SCHOOL GIVES ME THE STRANGEST FEELING!",
+          "traduccion_es": "¡De solo pensar que Oshimii y Doriel van a nuestra escuela me da una sensación de lo más rara!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "HE GOT HOOKED SO FAST, LIKE A SPONGE SOAKING WATER.",
+          "traduccion_es": "Se enganchó rapidísimo, como una esponja absorbiendo agua.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

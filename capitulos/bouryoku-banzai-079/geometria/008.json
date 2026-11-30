@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "width": 1127,
+      "height": 1600,
+      "raw_sha256": "df1c5325341bc43fa9057b1db8a0b25531da5e2bac6ec0562526302d29210f8d",
+      "zonas": [
+        {
+          "id": "p008_b01_texto",
+          "texto_original": "それでは始めェエ！！",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            499,
+            1106,
+            791,
+            1589
+          ],
+          "poligono_globo": [
+            [
+              572,
+              1106
+            ],
+            [
+              567,
+              1131
+            ],
+            [
+              557,
+              1147
+            ],
+            [
+              532,
+              1166
+            ],
+            [
+              504,
+              1174
+            ],
+            [
+              514,
+              1200
+            ],
+            [
+              514,
+              1211
+            ],
+            [
+              508,
+              1217
+            ],
+            [
+              499,
+              1217
+            ],
+            [
+              515,
+              1252
+            ],
+            [
+              539,
+              1326
+            ],
+            [
+              558,
+              1402
+            ],
+            [
+              569,
+              1472
+            ],
+            [
+              594,
+              1501
+            ],
+            [
+              607,
+              1533
+            ],
+            [
+              625,
+              1553
+            ],
+            [
+              645,
+              1588
+            ],
+            [
+              714,
+              1529
+            ],
+            [
+              755,
+              1503
+            ],
+            [
+              761,
+              1483
+            ],
+            [
+              790,
+              1482
+            ],
+            [
+              768,
+              1470
+            ],
+            [
+              780,
+              1442
+            ],
+            [
+              766,
+              1382
+            ],
+            [
+              766,
+              1319
+            ],
+            [
+              749,
+              1294
+            ],
+            [
+              741,
+              1267
+            ],
+            [
+              733,
+              1170
+            ],
+            [
+              708,
+              1178
+            ],
+            [
+              687,
+              1176
+            ],
+            [
+              668,
+              1161
+            ],
+            [
+              641,
+              1154
+            ],
+            [
+              616,
+              1141
+            ]
+          ],
+          "poligono_panel": [
+            [
+              430,
+              1100
+            ],
+            [
+              1126,
+              1100
+            ],
+            [
+              1126,
+              1599
+            ],
+            [
+              430,
+              1599
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p008_b01"
+        },
+        {
+          "id": "p008_r01",
+          "texto_original": "初撃だ",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            925,
+            60,
+            1046,
+            326
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              75,
+              0
+            ],
+            [
+              1126,
+              0
+            ],
+            [
+              1126,
+              738
+            ],
+            [
+              75,
+              738
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "p008_r02",
+          "texto_original": "初撃で終わらせる",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            120,
+            120,
+            356,
+            646
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              75,
+              0
+            ],
+            [
+              1126,
+              0
+            ],
+            [
+              1126,
+              738
+            ],
+            [
+              75,
+              738
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 5
+        },
+        {
+          "id": "p008_r03",
+          "texto_original": "僕が勝つにはそれしかない！",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            880,
+            815,
+            1026,
+            1096
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              430,
+              773
+            ],
+            [
+              1126,
+              773
+            ],
+            [
+              1126,
+              1140
+            ],
+            [
+              430,
+              1140
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 4
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "p008_sfx01",
+          "poligono": [
+            [
+              740,
+              1180
+            ],
+            [
+              1125,
+              1180
+            ],
+            [
+              1125,
+              1345
+            ],
+            [
+              740,
+              1345
+            ]
+          ]
+        },
+        {
+          "id": "p008_sfx02",
+          "poligono": [
+            [
+              435,
+              1345
+            ],
+            [
+              520,
+              1345
+            ],
+            [
+              520,
+              1525
+            ],
+            [
+              435,
+              1525
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

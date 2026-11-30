@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "12.jpg",
+      "raw_sha256": "f69c890fbc95103f20d799e8b8c07d1055e6ac79dd716af415f3bf22124012be",
+      "bloques": [
+        {
+          "id": "p12_01",
+          "texto_original": "か、かわせた…",
+          "traduccion_es": "L-logré esquivarlo…",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p12_02",
+          "texto_original": "まるで達人級の突きだったけど…なんとか…",
+          "traduccion_es": "Ese golpe era digno de un maestro, pero de algún modo…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p12_03",
+          "texto_original": "…いや、",
+          "traduccion_es": "…No…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p12_04",
+          "texto_original": "…今、一瞬 それこそ蜘蛛の糸が抜けられないほどの刹那…",
+          "traduccion_es": "Hace un instante… En una fracción de segundo tan breve que ni un hilo de araña habría pasado…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p12_05",
+          "texto_original": "鍛治摩は力を抜いた!?",
+          "traduccion_es": "¿¡Kajima aflojó el golpe!?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p12_06",
+          "texto_original": "もしかして 周りの奴らにバレないよう…",
+          "traduccion_es": "Tal vez, sin que los demás se den cuenta…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p12_07",
+          "texto_original": "逃がそうとしてくれている!?",
+          "traduccion_es": "…¿está intentando dejarme escapar?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p12_08",
+          "texto_original": "今、手を抜いてなかったかのう…",
+          "traduccion_es": "¿No te contuviste un poco hace un momento…?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "329971380f124f4c8ab6cdfddf0b0fc6d060afa03213f20b4a6298b13ce0481a",
+      "bloques": [
+        {
+          "id": "p002_b01_texto",
+          "texto_original": "こーれは驚いた！",
+          "traduccion_es": "¡Esto sí que es una sorpresa!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p002_b02_texto",
+          "texto_original": "よくわかんない武術家高校生が…！",
+          "traduccion_es": "¡Un estudiante artista marcial desconocido...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p002_b03_texto",
+          "texto_original": "「罵痴罰魑」チャンピオン鉄造を一蹴！！",
+          "traduccion_es": "¡¡Aplastó por completo al campeón de \"Bachibachi\", Tetsuzo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p002_b04_texto",
+          "texto_original": "コイツには資格があるかもしれない すなわち——",
+          "traduccion_es": "Puede que este tipo tenga lo necesario. Es decir...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "p002_b05_texto",
+          "texto_original": "オレたちの一虎と闘う資格ッ",
+          "traduccion_es": "¡Lo necesario para pelear contra nuestro Kazutora!",
+          "rol_fuente": "emocion"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p002_b01_texto",
+          "texto_original": "こーれは驚いた！",
+          "pos": [
+            843,
+            122
+          ],
+          "rol": "grito"
+        },
+        {
+          "texto_original": "ワァァァ",
+          "pos": [
+            355,
+            144
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de ovación"
+        },
+        {
+          "id": "p002_b02_texto",
+          "texto_original": "よくわかんない武術家高校生が…！",
+          "pos": [
+            822,
+            447
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p002_b03_texto",
+          "texto_original": "「罵痴罰魑」チャンピオン鉄造を一蹴！！",
+          "pos": [
+            188,
+            488
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p002_b04_texto",
+          "texto_original": "コイツには資格があるかもしれない すなわち——",
+          "pos": [
+            822,
+            780
+          ],
+          "rol": "emocion"
+        },
+        {
+          "id": "p002_b05_texto",
+          "texto_original": "オレたちの一虎と闘う資格ッ",
+          "pos": [
+            320,
+            821
+          ],
+          "rol": "emocion"
+        }
+      ]
+    }
+  ]
+}

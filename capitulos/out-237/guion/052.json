@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "052.jpg",
+      "raw_sha256": "c9ce79d37d663d64e9e7d7a91c1b7ae1ded373f3d93d002c8e7bad7a49a014a2",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "プッ!!!",
+          "traduccion_es": "¡Pff!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "散々無茶苦茶やりやがって......",
+          "traduccion_es": "Hicieron un desastre total...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "テメェとの腐れ縁はもうこれで終わりだ!!",
+          "traduccion_es": "¡Nuestra miserable relación termina aquí!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ギャッ!!!",
+          "traduccion_es": "¡Agh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "よーしいいぞォ足折っとけ足ィ...!!",
+          "traduccion_es": "¡Siiií! ¡Rómpele la pierna, rómpela...!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

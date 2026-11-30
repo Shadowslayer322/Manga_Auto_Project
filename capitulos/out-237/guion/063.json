@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "063.jpg",
+      "raw_sha256": "187553d2589874197e9c2c96160d4fa1721bfb008df7f38f5ea539bfc485af7e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "大丈夫か達也...",
+          "traduccion_es": "¿Estás bien, Tatsuya...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ああ...ちっとカスっただけだ...頭は血が出やすいからな..",
+          "traduccion_es": "Sí... solo fue un rasguño... La cabeza sangra fácil...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "けど何でオメェらがここに?",
+          "traduccion_es": "Pero, ¿qué hacen ustedes aquí?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "実は今日の武藤と沢村に夕方ぐれェオメェを護衛するよう頼んでたんだ...",
+          "traduccion_es": "La verdad es que le pedí a Muto y Sawamura que te escoltaran esta tarde...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ご…護衛!?",
+          "traduccion_es": "¿¡Escolta!?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ああ...あの二人を達也のいた病院に貼り付けてたんだが...",
+          "traduccion_es": "Sí... los puse a vigilar el hospital donde estabas, Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "だから俺らは病院から達也の家の帰り道やっとここで、見つけたわけよ...",
+          "traduccion_es": "Por eso, de camino a tu casa desde el hospital, por fin los encontramos aquí...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

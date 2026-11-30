@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.png",
+      "raw_sha256": "a19a24eb0f981a36e32bb6ff4ec4c8c8a2a72790be6b9784d1f7295560ff92b1",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SHE SAID, \"I HAVE FULL CONFIDENCE IN YORU!\"",
+          "traduccion_es": "Dijo: \"¡Confío plenamente en Yoru!\"",
+          "rol_fuente": "normal",
+          "pos": [
+            182,
+            235
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YOU KNOW WHAT LAYLA TOLD ME?",
+          "traduccion_es": "¿Sabes qué me dijo Layla?",
+          "rol_fuente": "normal",
+          "pos": [
+            835,
+            229
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THAT'S HOW SHE CONVINCED US TO LET YOU JOIN THE DEFENDERS.",
+          "traduccion_es": "Así nos convenció de dejarte unirte a la defensa.",
+          "rol_fuente": "normal",
+          "pos": [
+            786,
+            841
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "DON'T YOU GET IT?",
+          "traduccion_es": "¿No lo entiendes?",
+          "rol_fuente": "normal",
+          "pos": [
+            284,
+            826
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "YORU...",
+          "traduccion_es": "Yoru...",
+          "rol_fuente": "normal",
+          "pos": [
+            182,
+            861
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"IF YOU INCLUDE HER IN THE SIEGE DEFENSE SQUAD...\"",
+          "traduccion_es": "\"Si la incluyes en el escuadrón de defensa...\"",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            783,
+            562
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "\"...I KNOW SHE'LL BECOME AN UNBREAKABLE BULWARK DEFENDING THE VILLAGERS!\"",
+          "traduccion_es": "\"...sé que se convertirá en un baluarte inquebrantable para defender a los aldeanos.\"",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            248,
+            605
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YOU KNOW WHAT LAYLA TOLD ME?",
+          "pos": [
+            835,
+            229
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SHE SAID, \"I HAVE FULL CONFIDENCE IN YORU!\"",
+          "pos": [
+            182,
+            235
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"IF YOU INCLUDE HER IN THE SIEGE DEFENSE SQUAD...\"",
+          "pos": [
+            783,
+            562
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "\"...I KNOW SHE'LL BECOME AN UNBREAKABLE BULWARK DEFENDING THE VILLAGERS!\"",
+          "pos": [
+            248,
+            605
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THAT'S HOW SHE CONVINCED US TO LET YOU JOIN THE DEFENDERS.",
+          "pos": [
+            786,
+            841
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "DON'T YOU GET IT?",
+          "pos": [
+            284,
+            826
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "YORU...",
+          "pos": [
+            182,
+            861
+          ]
+        }
+      ]
+    }
+  ]
+}

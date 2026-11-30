@@ -1,0 +1,356 @@
+{
+  "size": [
+    1127,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "p006_r01",
+      "role": "rotulo",
+      "rol_fuente": "emocion",
+      "polygon": [
+        [
+          740,
+          100
+        ],
+        [
+          1045,
+          100
+        ],
+        [
+          1045,
+          905
+        ],
+        [
+          740,
+          905
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "p006_r02",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          265,
+          1175
+        ],
+        [
+          405,
+          1175
+        ],
+        [
+          405,
+          1510
+        ],
+        [
+          265,
+          1510
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "p006_r03",
+      "role": "rotulo",
+      "rol_fuente": "grito",
+      "polygon": [
+        [
+          990,
+          1315
+        ],
+        [
+          1090,
+          1315
+        ],
+        [
+          1090,
+          1485
+        ],
+        [
+          990,
+          1485
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "p006_r04",
+      "role": "rotulo",
+      "rol_fuente": "grito",
+      "polygon": [
+        [
+          795,
+          1350
+        ],
+        [
+          895,
+          1350
+        ],
+        [
+          895,
+          1505
+        ],
+        [
+          795,
+          1505
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "p006_r05",
+      "role": "rotulo",
+      "rol_fuente": "grito",
+      "polygon": [
+        [
+          442,
+          1425
+        ],
+        [
+          530,
+          1425
+        ],
+        [
+          530,
+          1560
+        ],
+        [
+          442,
+          1560
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "p006_c01",
+      "role": "folio",
+      "polygon": [
+        [
+          72,
+          1104
+        ],
+        [
+          92,
+          1104
+        ],
+        [
+          92,
+          1134
+        ],
+        [
+          72,
+          1134
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "p006_sfx01",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          520,
+          1140
+        ],
+        [
+          1085,
+          1140
+        ],
+        [
+          1085,
+          1390
+        ],
+        [
+          520,
+          1390
+        ]
+      ]
+    }
+  ],
+  "margenes_blancos": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        72,
+        0
+      ],
+      [
+        72,
+        1599
+      ],
+      [
+        0,
+        1599
+      ]
+    ],
+    [
+      [
+        72,
+        1102
+      ],
+      [
+        1126,
+        1102
+      ],
+      [
+        1126,
+        1132
+      ],
+      [
+        72,
+        1132
+      ]
+    ],
+    [
+      [
+        428,
+        1132
+      ],
+      [
+        437,
+        1132
+      ],
+      [
+        437,
+        1599
+      ],
+      [
+        428,
+        1599
+      ]
+    ]
+  ]
+}

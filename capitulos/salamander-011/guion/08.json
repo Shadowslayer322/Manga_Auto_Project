@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "08.jpg",
+      "raw_sha256": "aeb3f373649a79a50d1de59d1d21141b7fb3bdc3841c1bd498e06ffdaf1c52c7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE TWO OF US HAVE DECIDED TO BREAK UP.",
+          "traduccion_es": "Los dos hemos decidido terminar.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_live_titulo",
+          "texto_original": "EMERGENCY LIVESTREAM",
+          "traduccion_es": "DIRECTO DE EMERGENCIA",
+          "rol_fuente": "pantalla"
+        },
+        {
+          "id": "rotulo_live_stats",
+          "texto_original": "1.3K LIKES 52K WATCHING",
+          "traduccion_es": "1.3K ME GUSTA · 52K VIENDO",
+          "rol_fuente": "pantalla"
+        },
+        {
+          "id": "rotulo_live_tags",
+          "texto_original": "#OSHIDORICHANNEL #EMERGENCY",
+          "traduccion_es": "#CANALOSHIDORI #EMERGENCIA",
+          "rol_fuente": "pantalla"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "FROM HERE ON, WE'LL EACH WALK OUR OWN PATH.",
+          "traduccion_es": "De ahora en adelante, cada uno seguirá su propio camino.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "TO EVERYONE WHO CHEERED US ON, THANK YOU SO MUCH!",
+          "traduccion_es": "¡A todos los que nos apoyaron, muchas gracias!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "WHAA-AAAT?!",
+          "traduccion_es": "¿¡QUÉEE?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "NO WAY?!",
+          "traduccion_es": "¿¡CÓMO?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "WHY?!",
+          "traduccion_es": "¿¡POR QUÉ?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "HAAH... I KNEW IT.",
+          "traduccion_es": "Aaah… Lo sabía.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "FIGURED AS MUCH...",
+          "traduccion_es": "Era de esperarse…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "KNEW IT?! WHAT EXACTLY?!",
+          "traduccion_es": "¿¡LO SABÍAS?! ¿QUÉ EXACTAMENTE?!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

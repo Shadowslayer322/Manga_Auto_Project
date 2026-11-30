@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "022.jpg",
+      "raw_sha256": "69c4bd8bad5dc663c138f0a6ed979456a89c39ebce2b6050eb340bedfe6bb718",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "なっ!?",
+          "traduccion_es": "¡¿Qué?!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

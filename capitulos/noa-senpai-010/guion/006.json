@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "39c1a8c945f710fa248d868c6cfbfba76815870433e7aea91ef38de3a70eed12",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "その夜",
+          "traduccion_es": "Esa noche",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ちなみにのあ先輩てププラの経験は…",
+          "traduccion_es": "Por cierto, Noa-senpai, ¿qué tanta experiencia tiene en Pplatoon?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "買ってたけどあんまやってなくて…",
+          "traduccion_es": "Lo compré hace tiempo, pero casi no lo he jugado...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "でもゲーム得意だし大丈夫!!",
+          "traduccion_es": "¡Pero soy buena en los videojuegos, así que todo bien!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あぁ よかったです",
+          "traduccion_es": "Ah, qué alivio.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "武器どうしよ〜",
+          "traduccion_es": "¿Qué arma elijo~?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "攻撃!!って感じのがいいな〜",
+          "traduccion_es": "Quiero una que diga: «¡al ataque!!»",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "じゃあ近距離系ですね",
+          "traduccion_es": "Entonces una de corto alcance.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "とりあえず初期装備が良いと思います",
+          "traduccion_es": "Creo que por ahora le conviene el equipo inicial.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "わ！理人くんのかっこいい〜！",
+          "traduccion_es": "¡Guau! ¡El de Rihito-kun se ve genial~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "めっちゃぽい〜！",
+          "traduccion_es": "¡Va súper bien contigo~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "遠距離のスナイパーです",
+          "traduccion_es": "Es un francotirador de largo alcance.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_12_texto",
+          "texto_original": "あ 始まった",
+          "traduccion_es": "Ah, ya empezó.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "163.jpg",
+      "raw_sha256": "4b709d29cf5814c319ed699e8cfedccdb64bed507b71cfd55bebbc11eb3cb84f",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第242話",
+          "traduccion_es": "Capítulo 242",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "達也くんが気に入らなかったから…",
+          "traduccion_es": "Solo porque les caía mal Tatsuya…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "三塁を吹き飛ばしただと…!?",
+          "traduccion_es": "¿¡Volaron el Sanrui!?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "テキトーこいてんじゃねェ!!",
+          "traduccion_es": "¡No me vengas con estupideces!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "何のためにあんな事やった!?誰の指示だ!!",
+          "traduccion_es": "¡¿Para qué hiciste eso?! ¡¿Quién te dio la orden?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "テメェ...",
+          "traduccion_es": "Tú...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "待てよ武藤...",
+          "traduccion_es": "Espera, Muto...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

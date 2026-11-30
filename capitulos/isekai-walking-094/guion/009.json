@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "raw_sha256": "28a6d456d78d6f0c8c10b3486f9b74368581bb358227ed2fd25b5615d74ead23",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "...PRIORITIZING YOUR CARGO AND LEAVING THE VILLAGE WITH IT IS ALL WELL AND GOOD.",
+          "traduccion_es": "...priorizar su mercancía e irse de la aldea con ella es comprensible.",
+          "rol_fuente": "normal",
+          "pos": [
+            819,
+            191
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "I KNOW HOW IMPORTANT YOUR BUSINESS IS TO YOU MERCHANTS.",
+          "traduccion_es": "Sé lo importante que es el negocio para ustedes los mercaderes.",
+          "rol_fuente": "normal",
+          "pos": [
+            608,
+            240
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "BUT...",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal",
+          "pos": [
+            142,
+            294
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND, FROM WHAT WE HEARD...",
+          "traduccion_es": "y, por lo que escuchamos...",
+          "rol_fuente": "normal",
+          "pos": [
+            345,
+            466
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...IT'S ANOTHER THING ENTIRELY TO DESTROY A CARRIAGE AND RUIN THE VILLAGE'S STOCK OF FOOD OUT OF PETTY SPITE.",
+          "traduccion_es": "...otra cosa muy distinta es destruir una carreta y arruinar las provisiones de la aldea por puro rencor.",
+          "rol_fuente": "normal",
+          "pos": [
+            782,
+            533
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU EVEN USED THE PASSENGERS YOU DID TAKE WITH YOU AS BAIT FOR THE ORCS WHEN THEY ATTACKED.",
+          "traduccion_es": "incluso usó como carnada a los pasajeros que llevaba consigo cuando atacaron los orcos.",
+          "rol_fuente": "normal",
+          "pos": [
+            117,
+            575
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU MAY BE MY EMPLOYER...",
+          "traduccion_es": "Puede que sea mi empleador...",
+          "rol_fuente": "normal",
+          "pos": [
+            531,
+            801
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THAT WAS ONLY BECAUSE THEY WERE GETTING ON MY NERVES!",
+          "traduccion_es": "¡Eso fue solo porque me estaban colmando la paciencia!",
+          "rol_fuente": "emocion",
+          "pos": [
+            877,
+            818
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "LET ME APOLOGIZE IN ADVANCE.",
+          "traduccion_es": "Permítame disculparme de antemano.",
+          "rol_fuente": "normal",
+          "pos": [
+            130,
+            832
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "...BUT I HAVE TO DO THIS.",
+          "traduccion_es": "...pero tengo que hacer esto.",
+          "rol_fuente": "normal",
+          "pos": [
+            667,
+            860
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Ha!",
+          "traduccion_es": "¡Bah!",
+          "rol_fuente": "emocion",
+          "pos": [
+            920,
+            689
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "...PRIORITIZING YOUR CARGO AND LEAVING THE VILLAGE WITH IT IS ALL WELL AND GOOD.",
+          "pos": [
+            819,
+            191
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "I KNOW HOW IMPORTANT YOUR BUSINESS IS TO YOU MERCHANTS.",
+          "pos": [
+            608,
+            240
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "BUT...",
+          "pos": [
+            142,
+            294
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...IT'S ANOTHER THING ENTIRELY TO DESTROY A CARRIAGE AND RUIN THE VILLAGE'S STOCK OF FOOD OUT OF PETTY SPITE.",
+          "pos": [
+            782,
+            533
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND, FROM WHAT WE HEARD...",
+          "pos": [
+            345,
+            466
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU EVEN USED THE PASSENGERS YOU DID TAKE WITH YOU AS BAIT FOR THE ORCS WHEN THEY ATTACKED.",
+          "pos": [
+            117,
+            575
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Ha!",
+          "pos": [
+            920,
+            689
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THAT WAS ONLY BECAUSE THEY WERE GETTING ON MY NERVES!",
+          "pos": [
+            877,
+            818
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "LET ME APOLOGIZE IN ADVANCE.",
+          "pos": [
+            130,
+            832
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU MAY BE MY EMPLOYER...",
+          "pos": [
+            531,
+            801
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "...BUT I HAVE TO DO THIS.",
+          "pos": [
+            667,
+            860
+          ]
+        }
+      ]
+    }
+  ]
+}

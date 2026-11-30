@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "7adf35078b120c7f12fad46d3b2b1cb83ca51b0280737bfea22a4580dffca27e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あたしね！ 宅配ピザって食べたことないの！",
+          "traduccion_es": "¿Sabes qué? ¡Nunca había comido pizza a domicilio!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あのCMみたいなのに憧れてたの〜！",
+          "traduccion_es": "¡Siempre quise algo como en esos comerciales~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "へぇ… めずらしい",
+          "traduccion_es": "Vaya... qué raro.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "うち一人っ子だし ママがあんま外…",
+          "traduccion_es": "Es que soy hija única y mamá casi nunca...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あっ…",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ママ？",
+          "traduccion_es": "¿Mamá?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "え〜っとぉ お母さんが… あんまり外食とかデリバリーしなくて…",
+          "traduccion_es": "Ehh... mi madre casi nunca salía a comer ni pedía a domicilio...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "へー",
+          "traduccion_es": "Ya veo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "のあ先輩が一人っ子… なるほどな…",
+          "traduccion_es": "Noa-senpai es hija única... Con razón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "どーゆー意味のなるほど…？",
+          "traduccion_es": "¿«Con razón» en qué sentido...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

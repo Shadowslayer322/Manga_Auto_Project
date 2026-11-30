@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.png",
+      "raw_sha256": "c794098e73a3e0174d9a40577e7cc9fc07303b519ee572a351d58e03d811ce69",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "2/3 COMPLETE",
+          "traduccion_es": "2/3 COMPLETADO",
+          "rol_fuente": "narrador",
+          "pos": [
+            353,
+            151
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AT DINNER",
+          "traduccion_es": "Durante la cena",
+          "rol_fuente": "narrador",
+          "pos": [
+            826,
+            705
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THERE'S A METEOR SHOWER TONIGHT THAT ONLY HAPPENS ONCE EVERY TEN YEARS!",
+          "traduccion_es": "¡Esta noche hay una lluvia de estrellas que solo ocurre cada diez años!",
+          "rol_fuente": "normal",
+          "pos": [
+            617,
+            793
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "LET'S ALL GO WATCH IT!",
+          "traduccion_es": "¡Vamos todos a verla!",
+          "rol_fuente": "normal",
+          "pos": [
+            385,
+            710
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'D LOVE TO!",
+          "traduccion_es": "¡Me encantaría!",
+          "rol_fuente": "normal",
+          "pos": [
+            164,
+            699
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "2/3 COMPLETE",
+          "pos": [
+            353,
+            151
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AT DINNER",
+          "pos": [
+            826,
+            705
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THERE'S A METEOR SHOWER TONIGHT THAT ONLY HAPPENS ONCE EVERY TEN YEARS!",
+          "pos": [
+            617,
+            793
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "LET'S ALL GO WATCH IT!",
+          "pos": [
+            385,
+            710
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'D LOVE TO!",
+          "pos": [
+            164,
+            699
+          ]
+        }
+      ]
+    }
+  ]
+}

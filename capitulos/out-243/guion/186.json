@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "186.jpg",
+      "raw_sha256": "79b105c4a0d8ec0123f5341db9dda0351c18c5c5bc72074d716c3deea4efb228",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "三塁を爆破した犯人がコイツらなのは間違いねェ...",
+          "traduccion_es": "No hay duda de que estos tipos fueron los que volaron el Sanrui...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "仲間は俺の襲撃以外何も知らされてねェ...",
+          "traduccion_es": "A los demás no se les dijo nada más que sobre mi ataque...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そんでハルケンと大島は口を割らねェし...",
+          "traduccion_es": "Y Harken y Oshima no van a abrir la boca...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "それでいいんだよな?",
+          "traduccion_es": "¿Con eso es suficiente, verdad?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

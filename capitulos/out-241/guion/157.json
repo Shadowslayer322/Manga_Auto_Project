@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "157.jpg",
+      "raw_sha256": "949b195a40f326ce2f64de232d4603d0180168c15c237cadc4efff785a3cf62c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そしてこの事がオメェが殺されるかもしれねェ...",
+          "traduccion_es": "Y el hecho de que podrías terminar muerto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "一番の理由だ...",
+          "traduccion_es": "...es la razón principal.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

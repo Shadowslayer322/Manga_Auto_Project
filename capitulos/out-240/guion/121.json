@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "121.jpg",
+      "raw_sha256": "db0d9681b8fe0a91a26378bde83b8ffe8f54fbc771ce5ff3a64f7e28c9a2e54b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だって暴対法と暴排条例で全く身動き取れないですし...",
+          "traduccion_es": "Es que con la Ley de Control de Violencia y las ordenanzas de expulsión, no podemos movernos para nada...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "数年間キツい部屋住みや修業をしてやっと盃もらって正式な組員になれる...",
+          "traduccion_es": "Tienes que vivir en un cuarto miserable y entrenar por años para que por fin te den la copa y seas miembro oficial...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "だけどそうなつたらなったで銀行口座もクレカも作れない部屋も借りれなぃしローンも組めねェし...",
+          "traduccion_es": "Pero una vez que lo eres, no puedes abrir cuentas bancarias ni tarjetas, no puedes rentar un cuarto ni pedir préstamos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_93_texto",
+          "texto_original": "銀行口座",
+          "traduccion_es": "Cuenta bancaria",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_92_texto",
+          "texto_original": "クレジットカード",
+          "traduccion_es": "Tarjeta de crédito",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_70_texto",
+          "texto_original": "上納金",
+          "traduccion_es": "Cuota a la organización",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "その上で組に上納金も納めるなんて完全に設定ブッ壊れてるじゃないっすか...",
+          "traduccion_es": "Y encima tienes que pagar cuotas a la organización... ¡El sistema está totalmente roto!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "しかも自分の組が特定指定されりゃ○B同士で五人以上唯れない集まってりゃ逮捕なんだがチでって...",
+          "traduccion_es": "Además, si tu grupo es designado, si más de cinco tipos de la yakuza se juntan, ¡los arrestan! Es una mierda...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "損する事ばっかで得ずる事なんて一切ないんすよ!?",
+          "traduccion_es": "¡Solo hay pérdidas, no hay ni una sola ventaja!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "1f680a1a770b3cd22b5ee08d5377fbbb3f82e6c11a38e99e5c52bc6af49fa3f9",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "今更すっとぼけんじゃねェ!!",
+          "traduccion_es": "¡Ahora no te hagas el idiota!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "オメェが俺を狙って三塁をガス爆発させたのはもうわかってんだよ!!",
+          "traduccion_es": "¡Ya sé que hiciste volar el Sanrui con gas para matarme!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "は.....",
+          "traduccion_es": "Ja...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "はあ?",
+          "traduccion_es": "¿Eh?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "さ…三塁って…",
+          "traduccion_es": "¿El Sanrui…?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "達也くんが仕事してる焼肉屋だよな",
+          "traduccion_es": "Es la parrilla donde trabaja Tatsuya, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "ね…狙う為に…",
+          "traduccion_es": "Para… acabar con él…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "ガス爆発って…",
+          "traduccion_es": "¿Explotó el gas…?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

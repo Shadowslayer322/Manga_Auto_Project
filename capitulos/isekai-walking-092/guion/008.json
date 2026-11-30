@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.png",
+      "raw_sha256": "ec2a7bc4c0efe86576cc78067fa833de07f6b548c4e78fb051c0bede471b554c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IN HERE, EVERYONE! I'LL SEE TO YOUR INJURIES!",
+          "traduccion_es": "¡Por aquí, todos! ¡Atenderé sus heridas!",
+          "rol_fuente": "normal",
+          "pos": [
+            839,
+            630
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ALL RIGHT!",
+          "traduccion_es": "¡Muy bien!",
+          "rol_fuente": "normal",
+          "pos": [
+            538,
+            840
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU'RE THE LAST ONES!",
+          "traduccion_es": "¡Son los últimos!",
+          "rol_fuente": "normal",
+          "pos": [
+            188,
+            864
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IN HERE, EVERYONE! I'LL SEE TO YOUR INJURIES!",
+          "pos": [
+            839,
+            630
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ALL RIGHT!",
+          "pos": [
+            538,
+            840
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU'RE THE LAST ONES!",
+          "pos": [
+            188,
+            864
+          ]
+        },
+        {
+          "texto_original": "ドン!! VOOM",
+          "pos": [
+            745,
+            160
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "フワ… FLOAT",
+          "pos": [
+            485,
+            85
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "トスッ THUP",
+          "pos": [
+            130,
+            120
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "うわあああ!! WAAAH",
+          "pos": [
+            665,
+            370
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぞろぞろ〜 HERD HERD",
+          "pos": [
+            435,
+            720
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

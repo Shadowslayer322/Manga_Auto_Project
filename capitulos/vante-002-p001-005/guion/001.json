@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "8827c56a3fd86f3acac89f9d068f0ede94b1d8f07d250215966f5a5871933430",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "檸檬を使った紅茶です",
+          "traduccion_es": "Es té negro con limón.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "クシナダでは疲労回復によく飲まれるんです",
+          "traduccion_es": "En Kushinada solemos tomarlo para recuperar fuerzas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ズンっ",
+          "traduccion_es": "¡Pum!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "少しでも旅の疲れが取れると良いのですが…",
+          "traduccion_es": "Espero que le alivie un poco el cansancio del viaje…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

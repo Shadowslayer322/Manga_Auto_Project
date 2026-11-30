@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.png",
+      "raw_sha256": "e1f98e70c9b31fb6ed8d2ae295e7e5b5d741aae0de6c13a396d97f7a2187f84a",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WELCOME BACK...",
+          "traduccion_es": "Bienvenida de vuelta...",
+          "rol_fuente": "normal",
+          "pos": [
+            853,
+            424
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...MISS LAYLA!",
+          "traduccion_es": "...¡señorita Layla!",
+          "rol_fuente": "emocion",
+          "pos": [
+            818,
+            734
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WELCOME BACK...",
+          "pos": [
+            853,
+            424
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...MISS LAYLA!",
+          "pos": [
+            818,
+            734
+          ]
+        }
+      ]
+    }
+  ]
+}

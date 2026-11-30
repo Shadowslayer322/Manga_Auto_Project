@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "124.jpg",
+      "raw_sha256": "59f1fbbcfe1e3d9e1287e60b4ca11d393d3ec70fcbde321ac6666f8a2c13d358",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "フン...若いのに中々言うじゃないか...",
+          "traduccion_es": "Hmph... Para ser joven, no te quedas corto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "事実ですからしゃあないっす警官も綺麗事じゃ飯食えねェっすかぁ...",
+          "traduccion_es": "Es la realidad. No se puede vivir solo de palabras bonitas, ¿verdad, oficial?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "けど萩原さん今の時代にヤクザやるか何でそんなことなんて...",
+          "traduccion_es": "Pero, Hagihara-san, ¿por qué alguien querría ser yakuza en esta época?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "その理由は...",
+          "traduccion_es": "La razón es...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そんな厳しい状況でも一定数ヤクザになる若い奴は現実的に存在している...",
+          "traduccion_es": "En estas condiciones tan duras, todavía existen jóvenes que, por realidad, se vuelven yakuza...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "つまりは木村のような今の若者にそれをどう考えているのか聞いてみただけだ..",
+          "traduccion_es": "Solo quería saber qué piensa un joven como Kimura sobre eso...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

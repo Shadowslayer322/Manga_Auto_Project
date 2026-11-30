@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "83c9c77027ee41f5ad8fcc6966ba0f56db9c9a0c3394e7e360a5cb5b9a8ba936",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あの女 アラサーで若い男連れてて",
+          "traduccion_es": "«Esa tipa casi treintona viene con un chico joven»...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ママ活してるって思われてたらどーしよ!?",
+          "traduccion_es": "¡¿Y si creen que soy su sugar mommy?!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "さすがにネガティブすぎません？",
+          "traduccion_es": "¿No le parece que ya es demasiado negativa?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "違うんですっ あたしと理人くんは友達で決してママ活では…",
+          "traduccion_es": "¡Se equivoca! ¡Rihito-kun y yo solo somos amigos, para nada soy su sugar mommy...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "4個差ですけど",
+          "traduccion_es": "Solo son cuatro años de diferencia...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だって理人くんまだ23で超若いし…",
+          "traduccion_es": "¡Es que tú apenas tienes 23, estás súper joven...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "のあ先輩もう黙っててください",
+          "traduccion_es": "Noa-senpai, ya guarde silencio, por favor.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "お客様 お会計…",
+          "traduccion_es": "Disculpen, aquí tienen la cuenta...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "c3087dc308cb76f6f718bbe511572f74ecc5fe153ae2b1c05a94135c6eefe6c8",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人く〜ん ムキになっちゃって〜",
+          "traduccion_es": "Rihito-kun~ ya te pusiste todo serio~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "かわいいな〜",
+          "traduccion_es": "Qué lindo eres~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "あ",
+          "traduccion_es": "Ah.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "捕まえた…",
+          "traduccion_es": "Te atrapé...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あっ!?",
+          "traduccion_es": "¡¿Ah?!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

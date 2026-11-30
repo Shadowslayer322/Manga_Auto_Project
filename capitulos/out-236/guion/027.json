@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "027.jpg",
+      "raw_sha256": "4383c76043583b5f5749b519f823376e1abcb733932ab8155989c4600eb21fb3",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第236話",
+          "traduccion_es": "Capítulo 236",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "はっはーッコイツァ俺の獲物だァ!!",
+          "traduccion_es": "¡Jajaja! ¡Ella es mi presa!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オメェら絶対手ェ出すんじゃねぇぞォ!!",
+          "traduccion_es": "¡Les digo que no se acerquen!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "邪魔した野郎は全員ぶっ殺スからヨォー!!!",
+          "traduccion_es": "¡Voy a matar a cualquiera que se interponga!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

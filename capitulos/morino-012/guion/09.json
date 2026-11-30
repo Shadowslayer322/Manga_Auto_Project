@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "09.jpg",
+      "bloques": [
+        {
+          "id": "p09_01",
+          "texto_original": "I wouldn’t mind being touched a little...",
+          "traduccion_es": "No me molesta que me toquen un poco…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p09_02",
+          "texto_original": "...if it’s you, Mejiro-kun.",
+          "traduccion_es": "…si eres tú, Mejiro-kun.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

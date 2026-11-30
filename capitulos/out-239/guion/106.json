@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "106.jpg",
+      "raw_sha256": "5d0480089354aaca950e968e01b21b57faab29f15963918b492eb619dd1856df",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "その当時事故現場にいた斬人の仲間に聞いた話じゃ...",
+          "traduccion_es": "Según lo que escuché de un compañero de Kirihito que estaba en la escena del accidente...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "国道沿いのカラオク屋の複数の警官とバーキングでバトカーに愚狼数人と囲まれた揉めてた時",
+          "traduccion_es": "Había una pelea entre varios policías y un bar de karaoke junto a la carretera, cuando varios tipos de la banda de \"Barking\" los rodearon en sus autos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そこで斬人の仲間の一人が単車で逃げようとした際",
+          "traduccion_es": "En ese momento, cuando uno de los compañeros de Kirihito intentó escapar en su moto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "誤ってギャラリーに突っ込んじまった。中に...らしく...石だの孫娘がいたんだ..",
+          "traduccion_es": "Chocó por error contra la",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "この事故で孫娘を含めた数人が重軽傷を負い",
+          "traduccion_es": "En este accidente, varias personas, incluida la nieta, resultaron heridas de gravedad y leves.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "そして最も重傷だった約二週間後石戸の孫娘亡くなっちだけが",
+          "traduccion_es": "Y unas dos semanas después, la nieta de Ishido, que estaba más grave, falleció. Solo yo...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

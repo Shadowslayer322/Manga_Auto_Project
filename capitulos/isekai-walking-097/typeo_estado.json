@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": {
+    "001.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/001.psd",
+      "raw_sha256": "aeed540cbd48ae8ba2fe1ef829704d4e7089e8b0b321c3d887d8fcd2eaa07a4e",
+      "items": 3
+    },
+    "002.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/002.psd",
+      "raw_sha256": "77bb8ba680de48b3b7af13ffb824d4c99c5b42139bc4da4dfd22833641f03776",
+      "items": 3
+    },
+    "003.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/003.psd",
+      "raw_sha256": "ad0845685cd710f344fb65696532b0726c6db46152d4d68dbcae9d9a4afb8200",
+      "items": 12
+    },
+    "004.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/004.psd",
+      "raw_sha256": "503ee3417c2df236175658a7812aad7a47c660e78a6de638a847b3d834e75c97",
+      "items": 3
+    },
+    "005.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/005.psd",
+      "raw_sha256": "cfaf9969d8c6d2fbb3f085b78a9c4379c67fe41a6eb6607326b6c6767ef3dc91",
+      "items": 5
+    },
+    "006.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/006.psd",
+      "raw_sha256": "8bc0621ebc51474096e20b500dee681683154609a104bde5191c70ec3e025717",
+      "items": 5
+    },
+    "007.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/007.psd",
+      "raw_sha256": "a29a33d5fb61053932f0875fc5de8663fd002858c50f9891e8405d7c13cb2bcf",
+      "items": 7
+    },
+    "008.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/008.psd",
+      "raw_sha256": "5a716e2ac47b2fa0bb6bfdcfede3172500a68f46c9aaf578cdbc9334581eea57",
+      "items": 12
+    },
+    "009.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/009.psd",
+      "raw_sha256": "360164d9c0f5fe16d461bdc13e8a1a97e7f65eba655578366e07eb7ebf4e5f11",
+      "items": 11
+    },
+    "010.png": {
+      "status": "complete",
+      "psd": "C:/Users/USER/Desktop/MANGAIA/outputs/isekai-walking-097/psd_capitulo/010.psd",
+      "raw_sha256": "a763d82c4afaaa3bc6cdb38fbeebce0540c2cb9e92e348dfd1b86a9c7d8e0772",
+      "items": 2
+    }
+  }
+}

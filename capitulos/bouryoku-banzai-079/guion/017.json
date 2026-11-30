@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "38e1fa1ff207dd5130929774a755a85437fe0337dfcd449200b9f98f6d6e070b",
+      "bloques": [
+        {
+          "id": "p017_b01_texto",
+          "texto_original": "死ね",
+          "traduccion_es": "Muere.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p017_b02_texto",
+          "texto_original": "凡人",
+          "traduccion_es": "Mediocre.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p017_b03_texto",
+          "texto_original": "ダル…",
+          "traduccion_es": "Qué fastidio...",
+          "rol_fuente": "normal"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p017_b01_texto",
+          "texto_original": "死ね",
+          "pos": [
+            825,
+            132
+          ],
+          "rol": "normal"
+        },
+        {
+          "id": "p017_b02_texto",
+          "texto_original": "凡人",
+          "pos": [
+            157,
+            502
+          ],
+          "rol": "normal"
+        },
+        {
+          "id": "p017_b03_texto",
+          "texto_original": "ダル…",
+          "pos": [
+            146,
+            846
+          ],
+          "rol": "normal"
+        }
+      ]
+    }
+  ]
+}

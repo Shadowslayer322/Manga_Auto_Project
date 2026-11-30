@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "09.jpg",
+      "raw_sha256": "8ea3c150e935257617decb1fb5f03fc056060468f3cf95f210205b419ac5d7d4",
+      "bloques": [
+        {
+          "id": "p09_01",
+          "texto_original": "ああ…僕ももっと…",
+          "traduccion_es": "Ah… Yo también debí…",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p09_02",
+          "texto_original": "七難八苦を求めて修行しとくんだったぁ〜!!",
+          "traduccion_es": "¡Debí haber buscado más pruebas y penurias para entrenar!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p09_03",
+          "texto_original": "オン！ 阿毘羅吽欠…",
+          "traduccion_es": "¡Om! Abira Unken…",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p09_04",
+          "texto_original": "あっ",
+          "traduccion_es": "¡Ah!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p09_05",
+          "texto_original": "なんか やばい！",
+          "traduccion_es": "¡Esto se ve mal!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p09_06",
+          "texto_original": "この技は!?",
+          "traduccion_es": "¿¡Esa técnica!?",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

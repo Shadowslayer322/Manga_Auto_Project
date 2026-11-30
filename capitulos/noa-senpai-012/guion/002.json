@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "576cc2f1b4667a56328f33c7ea6aca8c81c2e01164157e5d2a576d021f384dfb",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くん！今日もププラトゥーンしよ〜！",
+          "traduccion_es": "¡Rihito-kun! ¡Juguemos Pplatoon hoy también~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "のあ先輩…ここ最近毎日じゃないですか…",
+          "traduccion_es": "Noa-senpai... llevamos jugando todos los días últimamente...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "だって新しい武器出たじゃん！",
+          "traduccion_es": "¡Es que sacaron armas nuevas!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "全部試したいし…",
+          "traduccion_es": "¡Las quiero probar todas!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あ！豊武さん！",
+          "traduccion_es": "¡Ah! ¡Toyotake-san!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "おっ 大塚もいる",
+          "traduccion_es": "Oh, ahí está Otsuka también.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "お疲れ様です！",
+          "traduccion_es": "¡Buen trabajo hoy!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "お〜い 早乙女〜",
+          "traduccion_es": "Oye, Saotome~",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "118.jpg",
+      "raw_sha256": "32b78c1cb73f27390a489ac0e5de839f8499f538809ad8d8ca6fe335dbad2c81",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "斬伐会とかいう...",
+          "traduccion_es": "Esa tal... Zanpaku-kai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "極道組織の件はな...",
+          "traduccion_es": "Sobre el asunto de la organización yakuza...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

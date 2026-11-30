@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "08a89103f537278fbb9696d93ed1a83e43cf23fac7859f384ed99d315203efa1",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あぁ… あれ確かに一歩間違えてたら怪我しそうですもんね すいませんでした",
+          "traduccion_es": "Ah... Es verdad, si nos descuidábamos un poco pudo haberse lastimado. Perdóneme.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "まぁ のあ先輩に引っ張られてああなったんだけど",
+          "traduccion_es": "Aunque fue porque usted me jaló que acabamos así...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "全部のあ先輩が原因な気もするけど",
+          "traduccion_es": "Siento que todo fue culpa suya, la verdad...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あたしが気にしてるだけで…",
+          "traduccion_es": "Soy solo yo, que me quedé pensando en...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "なのでもう仲直りしましょう トウィッチ",
+          "traduccion_es": "Así que ya hagamos las paces, mi Twiitch...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "あれ… 思い出すと…",
+          "traduccion_es": "cuando me acuerdo de eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "あやまらなくていいよ…！",
+          "traduccion_es": "¡No hace falta que te disculpes...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "なんか… あの…",
+          "traduccion_es": "como... bueno...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "え…",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

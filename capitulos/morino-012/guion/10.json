@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "10.jpg",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "Of all places, she had it there...!",
+          "traduccion_es": "¡Tenía que guardarlo justo ahí…!",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "There’s no way I can grab it from there!",
+          "traduccion_es": "¡Cómo voy a sacarlo de ahí!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "If you were gonna hand it over, do that from the start.",
+          "traduccion_es": "Si me lo ibas a dar, me lo hubieras dado desde el principio.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "That’d be no fun.",
+          "traduccion_es": "¿Y qué gracia tendría?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "Don’t forget it next time.",
+          "traduccion_es": "Que no se te vuelva a olvidar.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

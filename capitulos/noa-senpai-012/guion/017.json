@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "13c894cee7c031638973db324f91e6b21a599defac3ddbe231b79403426ffee0",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんと一緒にいる時が",
+          "traduccion_es": "¡Porque cuando estoy contigo, Rihito-kun...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "今は一番楽しいから…！",
+          "traduccion_es": "es cuando más me divierto ahora mismo!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

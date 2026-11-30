@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "03.jpg",
+      "raw_sha256": "b91547e6f576704979b1abf5d901277f62bda065bed95ef88a35e1676f6ad57e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "RYUGA-KUN, MAYBE?",
+          "traduccion_es": "¿Quizá Ryuga-kun?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THEN I PICK RYUGA-KUN TOO!",
+          "traduccion_es": "¡Entonces yo también elijo a Ryuga-kun!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_whaaat",
+          "texto_original": "WHAA-AAAT?!",
+          "traduccion_es": "¿¡QUÉEE?!",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "W-WAIT! NO, NO, NO!",
+          "traduccion_es": "¡E-esperen! ¡No, no, no!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'VE SWORN MY SOUL TO MY CHILDHOOD FRIEND MANDA! SO THAT'S NO GOOOOOD!",
+          "traduccion_es": "¡Le juré mi alma a mi amiga de la infancia Manda! ¡Así que eso no se valeee!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I'M SORRY, BUT I CAN'T RETURN YOUR FEELINGS!",
+          "traduccion_es": "¡Lo siento, pero no puedo corresponder sus sentimientos!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "RYUGA-KUN'S THE FUNNY TYPE, HUH!",
+          "traduccion_es": "¡Ryuga-kun es del tipo gracioso, eh!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "SO HILARI-OUS!",
+          "traduccion_es": "¡Qué risa da!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OH, I DON'T HAVE A CRUSH, BUT I GUESS I'VE GOT A FAVE.",
+          "traduccion_es": "Ah, no me gusta nadie, pero supongo que sí tengo un favorito.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

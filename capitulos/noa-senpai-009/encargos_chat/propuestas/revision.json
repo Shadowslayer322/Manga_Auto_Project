@@ -1,0 +1,537 @@
+[
+  {
+    "pagina": "001.jpg",
+    "origen": "detección local",
+    "globos": 1,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          960,
+          1530,
+          1179,
+          1578
+        ],
+        "confianza": 0.705,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          30,
+          20,
+          238,
+          64
+        ],
+        "confianza": 0.669,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          567,
+          134,
+          593,
+          157
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          825,
+          1282,
+          1050,
+          1338
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          810,
+          1318,
+          838,
+          1327
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          798,
+          1318,
+          813,
+          1327
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          90,
+          1432,
+          193,
+          1447
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 23.3
+  },
+  {
+    "pagina": "002.jpg",
+    "origen": "detección local",
+    "globos": 5,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          26,
+          15,
+          246,
+          69
+        ],
+        "confianza": 0.662,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          844,
+          570,
+          1200,
+          802
+        ],
+        "confianza": 0.644,
+        "fraccion_sin_cubrir": 0.994,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          214,
+          1106,
+          236,
+          1121
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 20.332
+  },
+  {
+    "pagina": "003.jpg",
+    "origen": "detección local",
+    "globos": 8,
+    "alertas": [
+      {
+        "confianza": 0.742,
+        "motivo": "globo vacío o sin texto editable omitido"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          96,
+          70,
+          491,
+          123
+        ],
+        "confianza": 0.776,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          598,
+          1234,
+          729,
+          1249
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 40.695
+  },
+  {
+    "pagina": "004.jpg",
+    "origen": "detección local",
+    "globos": 9,
+    "alertas": [
+      {
+        "origen": "linea",
+        "caja": [
+          46,
+          34,
+          215,
+          50
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 49.366
+  },
+  {
+    "pagina": "005.jpg",
+    "origen": "detección local",
+    "globos": 8,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          1012,
+          1532,
+          1180,
+          1582
+        ],
+        "confianza": 0.62,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 68.489
+  },
+  {
+    "pagina": "006.jpg",
+    "origen": "detección local",
+    "globos": 5,
+    "alertas": [
+      {
+        "clase": 1,
+        "caja": [
+          430,
+          773,
+          535,
+          1004
+        ],
+        "confianza": 0.773,
+        "fraccion_sin_cubrir": 0.298,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          28,
+          17,
+          240,
+          66
+        ],
+        "confianza": 0.734,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          495,
+          1425,
+          513,
+          1440
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 59.507
+  },
+  {
+    "pagina": "007.jpg",
+    "origen": "detección local",
+    "globos": 11,
+    "alertas": [
+      {
+        "clase": 1,
+        "caja": [
+          478,
+          217,
+          618,
+          379
+        ],
+        "confianza": 0.818,
+        "fraccion_sin_cubrir": 0.209,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          864,
+          1258,
+          1079,
+          1441
+        ],
+        "confianza": 0.625,
+        "fraccion_sin_cubrir": 0.966,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 72.819
+  },
+  {
+    "pagina": "008.jpg",
+    "origen": "detección local",
+    "globos": 8,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          478,
+          1190,
+          617,
+          1399
+        ],
+        "confianza": 0.898,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          960,
+          1532,
+          1181,
+          1583
+        ],
+        "confianza": 0.723,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 72.247
+  },
+  {
+    "pagina": "009.jpg",
+    "origen": "detección local",
+    "globos": 7,
+    "alertas": [],
+    "segundos": 64.301
+  },
+  {
+    "pagina": "010.jpg",
+    "origen": "detección local",
+    "globos": 3,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          960,
+          1531,
+          1181,
+          1584
+        ],
+        "confianza": 0.701,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 58.435
+  },
+  {
+    "pagina": "011.jpg",
+    "origen": "detección local",
+    "globos": 9,
+    "alertas": [
+      {
+        "clase": 1,
+        "caja": [
+          166,
+          374,
+          289,
+          516
+        ],
+        "confianza": 0.782,
+        "fraccion_sin_cubrir": 0.492,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          960,
+          1530,
+          1181,
+          1583
+        ],
+        "confianza": 0.734,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 63.097
+  },
+  {
+    "pagina": "012.jpg",
+    "origen": "detección local",
+    "globos": 14,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          26,
+          17,
+          242,
+          68
+        ],
+        "confianza": 0.664,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 74.419
+  },
+  {
+    "pagina": "013.jpg",
+    "origen": "detección local",
+    "globos": 6,
+    "alertas": [],
+    "segundos": 57.555
+  },
+  {
+    "pagina": "014.jpg",
+    "origen": "detección local",
+    "globos": 8,
+    "alertas": [
+      {
+        "origen": "linea",
+        "caja": [
+          96,
+          37,
+          141,
+          50
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          615,
+          585,
+          657,
+          672
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 65.261
+  },
+  {
+    "pagina": "015.jpg",
+    "origen": "detección local",
+    "globos": 5,
+    "alertas": [
+      {
+        "origen": "linea",
+        "caja": [
+          110,
+          34,
+          191,
+          49
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 66.164
+  },
+  {
+    "pagina": "016.jpg",
+    "origen": "detección local",
+    "globos": 0,
+    "alertas": [
+      {
+        "confianza": 0.544,
+        "motivo": "globo vacío o sin texto editable omitido"
+      },
+      {
+        "confianza": 0.482,
+        "motivo": "globo vacío o sin texto editable omitido"
+      }
+    ],
+    "segundos": 64.7
+  },
+  {
+    "pagina": "017.jpg",
+    "origen": "detección local",
+    "globos": 10,
+    "alertas": [],
+    "segundos": 60.54
+  },
+  {
+    "pagina": "018.jpg",
+    "origen": "detección local",
+    "globos": 8,
+    "alertas": [
+      {
+        "confianza": 0.454,
+        "motivo": "globo vacío o sin texto editable omitido"
+      },
+      {
+        "clase": 1,
+        "caja": [
+          857,
+          119,
+          1122,
+          548
+        ],
+        "confianza": 0.869,
+        "fraccion_sin_cubrir": 0.275,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 1,
+        "caja": [
+          184,
+          138,
+          448,
+          551
+        ],
+        "confianza": 0.779,
+        "fraccion_sin_cubrir": 0.2,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 42.554
+  }
+]

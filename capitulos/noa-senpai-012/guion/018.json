@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "9c06747d8df7db92bca2c6b1a6459d792fb36100a394e7ac239f16930706dc15",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だからこれからも遊んでっ！",
+          "traduccion_es": "¡Así que sigue pasando el rato conmigo!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "はい…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "翌日",
+          "traduccion_es": "Al día siguiente",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "結局こうなるか…",
+          "traduccion_es": "Al final terminamos igual...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "うえ〜〜ん",
+          "traduccion_es": "¡Buaaaah!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "中田くん(同期)も結婚したらしいよ〜！",
+          "traduccion_es": "¡Parece que Nakata-kun, el de tu generación, también se casó~!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "ラッシュだね〜！",
+          "traduccion_es": "¡Es toda una racha~!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "raw_sha256": "45e5cfca8878e91bbf36bf10600747437e428813dcd517e85fc4ef6af30dccfa",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "...",
+          "pos": [
+            857,
+            151
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "チラ… GLANCE",
+          "pos": [
+            888,
+            454
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ RUMBLE",
+          "pos": [
+            284,
+            417
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ゴゴゴゴゴ RUMBLE",
+          "pos": [
+            518,
+            773
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

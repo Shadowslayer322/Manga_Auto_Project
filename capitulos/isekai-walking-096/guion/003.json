@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "raw_sha256": "a002ded6026421b356a5e07ef961e6661fffeba32d603268324219816ceddf31",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I'M PUTTING MORE MANA INTO THESE ONES THAN I DID THE WALL AROUND THE INN.",
+          "traduccion_es": "Estoy poniendo más maná en estas que en el muro alrededor de la posada.",
+          "rol_fuente": "narrador",
+          "pos": [
+            836,
+            202
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'LL MAKE THEM TALLER, THICKER, AND BUILT TO LAST.",
+          "traduccion_es": "Las haré más altas, más gruesas y resistentes.",
+          "rol_fuente": "narrador",
+          "pos": [
+            595,
+            325
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND...",
+          "traduccion_es": "Y...",
+          "rol_fuente": "narrador",
+          "pos": [
+            173,
+            350
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "TO MAKE IT EASIER TO KEEP WATCH AND TO FIGHT DEFENSIVELY IN CASE OF A MONSTER ATTACK...",
+          "traduccion_es": "Para facilitar la vigilancia y la defensa en caso de un ataque de monstruos...",
+          "rol_fuente": "narrador",
+          "pos": [
+            822,
+            610
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I'LL ADD COVER POINTS ON THE TOP AND A WALKING PATH BEHIND THEM.",
+          "traduccion_es": "...añadiré almenas arriba y un camino para caminar detrás.",
+          "rol_fuente": "narrador",
+          "pos": [
+            214,
+            655
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OOOH...",
+          "traduccion_es": "Oooh...",
+          "rol_fuente": "normal",
+          "pos": [
+            204,
+            880
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I'M PUTTING MORE MANA INTO THESE ONES THAN I DID THE WALL AROUND THE INN.",
+          "pos": [
+            836,
+            202
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'LL MAKE THEM TALLER, THICKER, AND BUILT TO LAST.",
+          "pos": [
+            595,
+            325
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND...",
+          "pos": [
+            173,
+            350
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "TO MAKE IT EASIER TO KEEP WATCH AND TO FIGHT DEFENSIVELY IN CASE OF A MONSTER ATTACK...",
+          "pos": [
+            822,
+            610
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I'LL ADD COVER POINTS ON THE TOP AND A WALKING PATH BEHIND THEM.",
+          "pos": [
+            214,
+            655
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OOOH...",
+          "pos": [
+            204,
+            880
+          ]
+        },
+        {
+          "texto_original": "ヒョイ FLEX ヒョイ FLEX",
+          "pos": [
+            190,
+            170
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ずずずず SHOOOM",
+          "pos": [
+            450,
+            460
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

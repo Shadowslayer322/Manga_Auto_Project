@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "098.jpg",
+      "raw_sha256": "38cc2fd41877fd24430cd49c06cabbb3c2975d0f74fe8f0979698c7209da753a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "考えてもみてよ一般人巻き込んだら警察だって族の抗争どころの騒ぎじゃなくなる!!",
+          "traduccion_es": "¡Piénsalo! ¡Si involucramos a civiles, la policía no se limitaría a una guerra de bandas!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "だが...達也の様子から見て...",
+          "traduccion_es": "Pero... por la actitud de Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "流石に俺でもそんなヤバい指示出すわけないじゃん!?",
+          "traduccion_es": "¡Ni siquiera yo daría una orden tan peligrosa, ¿verdad?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "適当な事を言ってるようには思えない...",
+          "traduccion_es": "No parece que esté diciendo tonterías...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "け...けどそんな事俺に言われても...",
+          "traduccion_es": "P... Pero aunque me digas eso...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

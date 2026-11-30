@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "e26d6f9f671a5b6c319a4e7dc0e06b99f5b8410bb575c9668863d63999190752",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ランクSSS!?",
+          "traduccion_es": "¡¿Rango SSS?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "え!? 3日前Dでしたよね？",
+          "traduccion_es": "¡¿Eh?! Hace tres días era rango D, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "うん",
+          "traduccion_es": "Ajá.",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "なんだ…",
+          "traduccion_es": "¿Qué...?",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "そういうチートとかあんのかな…",
+          "traduccion_es": "¿Existe algún\ntruco o hack\npara esto...?",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "いや…",
+          "traduccion_es": "No...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "これは…",
+          "traduccion_es": "Esto es...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "してない",
+          "traduccion_es": "No usa nada.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "本物の実力だ…",
+          "traduccion_es": "Es pura habilidad\nreal...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

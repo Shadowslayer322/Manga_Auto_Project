@@ -1,0 +1,93 @@
+{
+  "hojas_contacto": [
+    "vista_revision_01.jpg"
+  ],
+  "paginas": [
+    {
+      "pagina": "001.jpg",
+      "size": [
+        768,
+        1024
+      ],
+      "globos_propuestos": 5,
+      "textos_propuestos": 10,
+      "margenes_blancos": 4,
+      "cajas_revisar": [
+        {
+          "clase": 2,
+          "caja": [
+            541,
+            363,
+            768,
+            513
+          ],
+          "confianza": 0.61,
+          "fraccion_sin_cubrir": 0.994,
+          "sugerencia": "posible_sfx_exterior",
+          "motivo": "texto independiente con trazos fuera de la propuesta"
+        },
+        {
+          "origen": "linea",
+          "caja": [
+            31,
+            22,
+            133,
+            32
+          ],
+          "fraccion_sin_cubrir": 1.0,
+          "sugerencia": "revisar_rotulo_o_dialogo",
+          "motivo": "texto independiente con trazos fuera de la propuesta"
+        },
+        {
+          "origen": "linea",
+          "caja": [
+            136,
+            708,
+            150,
+            717
+          ],
+          "fraccion_sin_cubrir": 1.0,
+          "sugerencia": "revisar_rotulo_o_dialogo",
+          "motivo": "texto independiente con trazos fuera de la propuesta"
+        }
+      ]
+    },
+    {
+      "pagina": "002.jpg",
+      "size": [
+        768,
+        1024
+      ],
+      "globos_propuestos": 8,
+      "textos_propuestos": 10,
+      "margenes_blancos": 3,
+      "cajas_revisar": [
+        {
+          "clase": 2,
+          "caja": [
+            62,
+            45,
+            315,
+            79
+          ],
+          "confianza": 0.795,
+          "fraccion_sin_cubrir": 1.0,
+          "sugerencia": "posible_sfx_exterior",
+          "motivo": "texto independiente con trazos fuera de la propuesta"
+        },
+        {
+          "origen": "linea",
+          "caja": [
+            383,
+            790,
+            465,
+            799
+          ],
+          "fraccion_sin_cubrir": 1.0,
+          "sugerencia": "revisar_rotulo_o_dialogo",
+          "motivo": "texto independiente con trazos fuera de la propuesta"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "68711b7bcfd017cd0189f812ac4933fa3d7d482701a6526d1c2da84c898a434e",
+      "bloques": [
+        {
+          "id": "p004_b01_texto",
+          "texto_original": "よぉ後輩〜",
+          "traduccion_es": "Oye, muchacho~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p004_b02_texto",
+          "texto_original": "秋田だっけか？",
+          "traduccion_es": "¿Eras Akita, verdad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p004_b03_texto",
+          "texto_original": "ひとつだけアドバイスしてやる",
+          "traduccion_es": "Te daré solo un consejo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p004_t01",
+          "texto_original": "第79話 初撃",
+          "traduccion_es": "CAPÍTULO 79: PRIMER GOLPE",
+          "rol_fuente": "titulo"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "ワァアアアア",
+          "pos": [
+            550,
+            119
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de ovación"
+        },
+        {
+          "texto_original": "※この物語はフィクションであり、登場する人物・団体等は実在のものといっさい関係ありません。",
+          "pos": [
+            406,
+            192
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Aviso editorial de ficción"
+        },
+        {
+          "id": "p004_b01_texto",
+          "texto_original": "よぉ後輩〜",
+          "pos": [
+            279,
+            323
+          ],
+          "rol": "normal"
+        },
+        {
+          "id": "p004_b02_texto",
+          "texto_original": "秋田だっけか？",
+          "pos": [
+            177,
+            441
+          ],
+          "rol": "normal"
+        },
+        {
+          "id": "p004_t01",
+          "texto_original": "第79話 初撃",
+          "pos": [
+            812,
+            523
+          ],
+          "rol": "titulo"
+        },
+        {
+          "texto_original": "4",
+          "pos": [
+            73,
+            573
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p004_b03_texto",
+          "texto_original": "ひとつだけアドバイスしてやる",
+          "pos": [
+            865,
+            728
+          ],
+          "rol": "normal"
+        },
+        {
+          "texto_original": "？",
+          "pos": [
+            705,
+            875
+          ],
+          "estado": "conservar",
+          "motivo": "Signo aislado en globo"
+        }
+      ]
+    }
+  ]
+}

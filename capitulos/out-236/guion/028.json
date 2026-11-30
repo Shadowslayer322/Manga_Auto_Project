@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "028.jpg",
+      "raw_sha256": "d13a097952c49d2d0dfa670131bca3a126f051f2abeace22442f941fcd853d06",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "な...何馬鹿な事言ってんだハルケン!?",
+          "traduccion_es": "¿De qué demonios hablas, Harken?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "コイツはさっさと拉致って消える予定だっただろが!!",
+          "traduccion_es": "¡El plan era secuestrarla y desaparecer rápido!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "警察来たらどうすんだ!!?",
+          "traduccion_es": "¡¿Qué pasa si llega la policía?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "え!?",
+          "traduccion_es": "¡¿Eh?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "俺らは今絶対捕まるわけにゃいかねぇんだぞ!!",
+          "traduccion_es": "¡No podemos permitirnos que nos atrapen ahora!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

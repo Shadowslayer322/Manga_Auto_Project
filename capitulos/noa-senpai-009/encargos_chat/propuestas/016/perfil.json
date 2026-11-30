@@ -1,0 +1,51 @@
+{
+  "size": [
+    1200,
+    1600
+  ],
+  "balloons": [],
+  "text": [],
+  "deteccion_raw": {
+    "bloques": [
+      {
+        "clase": 2,
+        "caja": [
+          28,
+          16,
+          240,
+          66
+        ],
+        "confianza": 0.794
+      }
+    ],
+    "lineas": [
+      [
+        121,
+        34,
+        216,
+        49
+      ]
+    ],
+    "detector_bloques_disponible": true
+  },
+  "margenes_blancos": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        127,
+        0
+      ],
+      [
+        127,
+        1599
+      ],
+      [
+        0,
+        1599
+      ]
+    ]
+  ]
+}

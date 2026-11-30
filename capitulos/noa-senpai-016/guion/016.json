@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "f64795bdc2824982c8c398b4a5a12f8e8fbee78914638e0caa33e7d2e7b5a67e",
+      "bloques": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "えっ…",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "あれって…",
+          "traduccion_es": "¿A qué te refieres...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "一瞬だったから見えてないって…",
+          "traduccion_es": "Fue solo un instante, me dijiste que no viste nada...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "理人くん言ってた…",
+          "traduccion_es": "Eso dijiste, Rihito-kun...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "よね………？",
+          "traduccion_es": "¿verdad...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "本当に一瞬でした",
+          "traduccion_es": "Fue solo un segundo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "大事なところは見えてません",
+          "traduccion_es": "No vi ninguna parte comprometedora.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "えっ… みっ…み… 見え…",
+          "traduccion_es": "¿Eh...? V-v... vis...",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

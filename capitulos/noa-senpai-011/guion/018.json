@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "70439226eef3f11f5521de38a96d0f27dd0b035dff3a15566ca507084955e996",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あ！そうだアイス!!",
+          "traduccion_es": "¡Ah! ¡Cierto, helado!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "アイスあるよ！食べない!?",
+          "traduccion_es": "¡Tengo helado! ¿Quieres?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "やっぱよくないのでは…",
+          "traduccion_es": "Creo que esto no está bien...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "取ってくるね！",
+          "traduccion_es": "¡Voy por él!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "服も着替えてくる〜！",
+          "traduccion_es": "¡Y de paso me cambio de ropa~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "いつもは気張ってるみたいだし…",
+          "traduccion_es": "Normalmente\nse esfuerza\nmucho en el\ntrabajo...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

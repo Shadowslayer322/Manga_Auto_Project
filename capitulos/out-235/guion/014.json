@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "3acb3f29f69b6bf08fa3ee94c35adf098ea456e8f828260e10e4648bb5bea53a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オイ海...今達也が言った事はどういう事だ!?",
+          "traduccion_es": "¡Oye, Kai! ¡¿A qué se refiere lo que dijo Tatsuya?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "い...いや正直言って俺もよく聞いたわからないし..",
+          "traduccion_es": "No... para ser sincero, yo tampoco entendí nada.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "つーか達也 三塁でガス爆発なんて…",
+          "traduccion_es": "Pero, Tatsuya… ¿una explosión de gas en el Sanrui?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "よくもぬけぬけとそんな事を…",
+          "traduccion_es": "¡Qué descaro…!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "事故か何かあったのか!?",
+          "traduccion_es": "¡¿Hubo algún accidente o algo así?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "テメェのやった事はなァ...",
+          "traduccion_es": "Lo que tú hiciste...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "もう全部バレてんだよ!!",
+          "traduccion_es": "¡Ya nos dimos cuenta de todo!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

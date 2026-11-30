@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "194.jpg",
+      "raw_sha256": "73b671dc1317c611fa1bd537ac287e539297110b10121dcc269e4766f0005888",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "正直言ってアンタにゃ同情するよ......",
+          "traduccion_es": "Para ser sincero, te tengo lástima...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺を襲ってきた時のやり取りを尽くしてたんだ見てると...",
+          "traduccion_es": "Vi cómo te esforzaste por aguantar cuando nos atacaron...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そんなアンタをあのクソ野郎は無茶苦茶にしやがってよ...",
+          "traduccion_es": "Y ese maldito desastre te dejó hecho pedazos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "大島さん腹を割って話そう...",
+          "traduccion_es": "Oshima, hablemos con sinceridad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "俺にはどう考えてもアンタらが...",
+          "traduccion_es": "Por más que lo piense, no entiendo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "何も関係ねェウチの店を爆破した理由が見えてこねぇ...",
+          "traduccion_es": "...por qué ustedes explotaron nuestro bar.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

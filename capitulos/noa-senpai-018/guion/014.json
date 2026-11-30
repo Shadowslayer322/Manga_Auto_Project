@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "7e3321663aee7575eb25aa44e9a09d8c4fd317ccae2a51f050e48532d13a7ae3",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "翌日",
+          "traduccion_es": "Al día siguiente",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ちょ〜おもしろかったっ!!",
+          "traduccion_es": "¡¡Estuvo increíble!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "スゴいね このマンガ！",
+          "traduccion_es": "¡Es genial este manga!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "よすぎて一気読みしちゃった〜",
+          "traduccion_es": "Me encantó tanto que me lo leí de corrido~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あたしも久々にグッときた〜 教えてくれてありがと！",
+          "traduccion_es": "¡Hacía mucho que no me atrapaba tanto algo~! ¡Gracias por recomendármelo!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "15巻を？",
+          "traduccion_es": "¿Los 15 tomos?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "はい…",
+          "traduccion_es": "De nada...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

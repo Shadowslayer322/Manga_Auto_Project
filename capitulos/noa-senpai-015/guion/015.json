@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "1f36a2fe1283b7a70727ddce8af3dfb0f916ebed657ba5fe6b244674ae9a188a",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "えっ!? ちょ…",
+          "traduccion_es": "¡¿Eh?! Espe...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "返してよぉ!!",
+          "traduccion_es": "¡¡Devuélvemelo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "嫌です",
+          "traduccion_es": "Me niego.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "俺の写真は削除しますから",
+          "traduccion_es": "Voy a borrar mis fotos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いやあ",
+          "traduccion_es": "¡Nooo!",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

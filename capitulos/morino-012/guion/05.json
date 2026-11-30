@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "05.jpg",
+      "raw_sha256": "b97124c78a7da86479527f400d95d367b762418e203e2c9ded45c840c4634790",
+      "bloques": [
+        {
+          "id": "dialogo_01",
+          "texto_original": "Don’t make a game out of my stuff.",
+          "traduccion_es": "No uses mis cosas para tus juegos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_02",
+          "texto_original": "What happens if I say no?",
+          "traduccion_es": "¿Y si digo que no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_03",
+          "texto_original": "I’d probably whine...",
+          "traduccion_es": "Seguro me pondría a quejarme…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_04",
+          "texto_original": "...for about three hours.",
+          "traduccion_es": "…unas tres horas.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_05",
+          "texto_original": "So I can’t even say no.",
+          "traduccion_es": "O sea que ni siquiera puedo decir que no.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_06",
+          "texto_original": "I wanna get home soon, though.",
+          "traduccion_es": "Pero quiero llegar temprano a casa.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_07",
+          "texto_original": "Then you’d better hurry and find it.",
+          "traduccion_es": "Entonces apúrate a buscarlo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_08",
+          "texto_original": "That’s not what I meant...",
+          "traduccion_es": "No me refería a eso…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

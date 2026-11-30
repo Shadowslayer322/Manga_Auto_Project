@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "df1c5325341bc43fa9057b1db8a0b25531da5e2bac6ec0562526302d29210f8d",
+      "bloques": [
+        {
+          "id": "p008_b01_texto",
+          "texto_original": "それでは始めェエ！！",
+          "traduccion_es": "¡¡Entonces, comiencen!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p008_r01",
+          "texto_original": "初撃だ",
+          "traduccion_es": "El primer golpe.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p008_r02",
+          "texto_original": "初撃で終わらせる",
+          "traduccion_es": "Lo terminaré con el primer golpe.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p008_r03",
+          "texto_original": "僕が勝つにはそれしかない！",
+          "traduccion_es": "¡Es la única forma de que gane!",
+          "rol_fuente": "fuera_globo"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p008_r01",
+          "texto_original": "初撃だ",
+          "pos": [
+            874,
+            120
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p008_r02",
+          "texto_original": "初撃で終わらせる",
+          "pos": [
+            210,
+            239
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "texto_original": "8",
+          "pos": [
+            73,
+            472
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p008_r03",
+          "texto_original": "僕が勝つにはそれしかない！",
+          "pos": [
+            845,
+            597
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p008_b01_texto",
+          "texto_original": "それでは始めェエ！！",
+          "pos": [
+            572,
+            845
+          ],
+          "rol": "grito"
+        },
+        {
+          "texto_original": "ワァアア",
+          "pos": [
+            827,
+            789
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de ovación"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "068.jpg",
+      "raw_sha256": "b8f79640922aa845fe3264d53823e45d4311f539fe40ad8d80a82ec40af5a164",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ナメたこと抜かしてんじゃねぇぞコラァ!!",
+          "traduccion_es": "¡No te burles de nosotros, maldito!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

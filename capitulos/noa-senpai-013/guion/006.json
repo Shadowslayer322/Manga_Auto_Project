@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "fac7ca2dafb63e4c84a37b6bb8c8e023dd081b720537dbeca8847b0e5d4fa799",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "おう 大塚ー!!",
+          "traduccion_es": "¡Oh, Otsuka!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "見つかった",
+          "traduccion_es": "Me descubrió",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "久しぶりやーん 元気しとった〜？",
+          "traduccion_es": "¡Cuánto tiempo~! ¿Cómo has estado~?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あ…はい 元気です…",
+          "traduccion_es": "Ah... sí, estoy bien...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ちょお見て〜",
+          "traduccion_es": "¡Mira, mira~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "3万もろた〜",
+          "traduccion_es": "¡Me gané treinta mil~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "いや 奪ってたろ",
+          "traduccion_es": "¡Más bien los extorsionó!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "さっきモメてませんでした…？",
+          "traduccion_es": "¿No estaba peleando hace un momento...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "あ〜しつこいナンパでな〜 シカトしてたらブス言うてきたんよ〜",
+          "traduccion_es": "Ah~ Es que un tipo insistente me estaba ligando y, como lo ignoré, me llamó fea~",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "057.jpg",
+      "raw_sha256": "fdc37ee62655d4fd9eef91efa9a12e6b9c4982e7502fb3704f1f90eb698e1a43",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "大丈夫スか達也くん!?",
+          "traduccion_es": "¡¿Estás bien, Tatsuya-kun?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "む...武藤...",
+          "traduccion_es": "Mu... Muto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "皆こっちだ早く!!!",
+          "traduccion_es": "¡Todos por aquí, rápido!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "やっぱりオメェ...爆神卿の大島だったか..",
+          "traduccion_es": "Así que tú... eras Oshima, el \"Señor Explosión\".",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "オメェら何やったかわかってんだろうな!?",
+          "traduccion_es": "¡¿Entienden lo que acaban de hacer?!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

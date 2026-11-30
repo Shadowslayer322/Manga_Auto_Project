@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "2b71f16a64741bf8cee2c6253e5f43f90a0a4775a8ac4488d3d1666f52cd800c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "えっ 寝るの!?",
+          "traduccion_es": "¡¿Eh?! ¡¿Te vas a dormir?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ちょっと横に…",
+          "traduccion_es": "Solo me recuesto un poco...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "えーっ やだやだ待って！",
+          "traduccion_es": "¡Nooo, ni hablar, espera!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ちょっとだけですよ…",
+          "traduccion_es": "Es solo un momentito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "昨日ドラマ見てて地味に寝不足で…",
+          "traduccion_es": "Ayer vi una serie y me faltó algo de sueño...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "えー…",
+          "traduccion_es": "¿Ehh...?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そもそも12時間ゲームやってるじゃないですか…",
+          "traduccion_es": "Además, ya llevamos doce horas jugando...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "疲れませんか…？",
+          "traduccion_es": "¿No está cansada...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "あたしまだまだ元気だよ!?",
+          "traduccion_es": "¡Yo sigo llena de energía, ¿eh?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "なんでそんな体力あるんですか…",
+          "traduccion_es": "¿De dónde saca tanta resistencia...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "27歳",
+          "traduccion_es": "27 años",
+          "rol_fuente": "impreso"
+        }
+      ]
+    }
+  ]
+}

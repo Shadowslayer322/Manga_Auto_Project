@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "88b0e78850cd36edd08d107aeeeaa30461074aea7bc655802747ea8d46858eec",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "FILE.013 葱衛門と焼肉",
+          "traduccion_es": "Archivo 013: Negiemon y el yakiniku",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

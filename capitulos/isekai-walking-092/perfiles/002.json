@@ -1,0 +1,302 @@
+{
+  "size": [
+    960,
+    1378
+  ],
+  "balloons": [
+    {
+      "id": "globo_01",
+      "method": "polygon",
+      "polygon": [
+        [
+          437,
+          125
+        ],
+        [
+          437,
+          175
+        ],
+        [
+          573,
+          175
+        ],
+        [
+          573,
+          125
+        ]
+      ],
+      "parts": [],
+      "shape": "cuadrado",
+      "rol_fuente": "pensamiento",
+      "fondo": "negro"
+    }
+  ],
+  "text": [
+    {
+      "id": "globo_01_texto",
+      "balloon": "globo_01",
+      "role": "dialogo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          439,
+          160
+        ],
+        [
+          439,
+          170
+        ],
+        [
+          443,
+          173
+        ],
+        [
+          453,
+          171
+        ],
+        [
+          494,
+          171
+        ],
+        [
+          499,
+          173
+        ],
+        [
+          510,
+          173
+        ],
+        [
+          515,
+          171
+        ],
+        [
+          561,
+          173
+        ],
+        [
+          571,
+          171
+        ],
+        [
+          571,
+          160
+        ],
+        [
+          562,
+          157
+        ],
+        [
+          558,
+          153
+        ],
+        [
+          556,
+          148
+        ],
+        [
+          543,
+          145
+        ],
+        [
+          538,
+          139
+        ],
+        [
+          538,
+          131
+        ],
+        [
+          536,
+          127
+        ],
+        [
+          485,
+          128
+        ],
+        [
+          481,
+          134
+        ],
+        [
+          481,
+          140
+        ],
+        [
+          476,
+          146
+        ],
+        [
+          470,
+          148
+        ],
+        [
+          451,
+          148
+        ],
+        [
+          445,
+          152
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "rotulo_01",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          695,
+          120
+        ],
+        [
+          850,
+          120
+        ],
+        [
+          850,
+          182
+        ],
+        [
+          695,
+          182
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "rotulo_02",
+      "role": "rotulo",
+      "rol_fuente": "pensamiento",
+      "polygon": [
+        [
+          165,
+          120
+        ],
+        [
+          316,
+          120
+        ],
+        [
+          316,
+          180
+        ],
+        [
+          165,
+          180
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "rotulo_03",
+      "role": "rotulo",
+      "rol_fuente": "emocion",
+      "polygon": [
+        [
+          730,
+          835
+        ],
+        [
+          926,
+          835
+        ],
+        [
+          926,
+          975
+        ],
+        [
+          730,
+          975
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    }
+  ],
+  "margenes_blancos": []
+}

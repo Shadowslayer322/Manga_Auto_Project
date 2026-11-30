@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "08961022c19aa10c7a9041c8a7c88c9299ee9cf191faa92b43574fce2459eb57",
+      "bloques": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ちょっと待って カメラロール見てる!?",
+          "traduccion_es": "¡Espera un segundo! ¡¿Estás viendo mi galería?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "やめて 見ないで",
+          "traduccion_es": "¡Para, no mires!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "でぇ",
+          "traduccion_es": "¡Dámelo!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

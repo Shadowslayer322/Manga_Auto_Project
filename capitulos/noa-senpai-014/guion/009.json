@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "1e807989c93a9fa402e768a9abd8b3d607cec9c0e502c6bf03fdb0dee6552410",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "俺も…",
+          "traduccion_es": "Yo también...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そっちのが楽です…",
+          "traduccion_es": "prefiero así, es más cómodo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "この前も言ったけどさ〜",
+          "traduccion_es": "Como te dije el otro día~,",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "あたし 理人くんとこうしておしゃべりしてる時が本当に楽しいの",
+          "traduccion_es": "de verdad me la paso increíble platicando contigo así.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "アラサーでこんな友達が出来るなんてって… 改めて感動してるんだ！",
+          "traduccion_es": "Pensar que casi a mis treinta iba a hacer un amigo así... ¡de verdad me emociona!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ありがとね！",
+          "traduccion_es": "¡Gracias!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "2bdd379bad2fb2aa0498b981b84977dd47910fcc2f829801241e7c36ea11fa0b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くん…",
+          "traduccion_es": "Rihito-kun...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ごはんを奢って差し上げます…",
+          "traduccion_es": "Permíteme invitarte a comer...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "えっ のあ先輩",
+          "traduccion_es": "¿Eh? Noa-senpai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "なんすか急に",
+          "traduccion_es": "¿y eso tan de repente?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "えっと…",
+          "traduccion_es": "Esto...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "この前色々話聞いてくれたからお礼したくて…",
+          "traduccion_es": "Quería agradecerte por haberme escuchado el otro día...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あぁ",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "※8話",
+          "traduccion_es": "*Cap. 8",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

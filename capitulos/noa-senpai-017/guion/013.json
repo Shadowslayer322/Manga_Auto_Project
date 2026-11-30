@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "379e09c1cea1ef673c34e02d6c27ea41cf1ec1d6a38f85ad794fdd22554df71e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "早乙女さんのことちょっと雑に扱ってませんか？",
+          "traduccion_es": "¿No siente que trata un poco a la ligera a Saotome-san?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いつも不愛想な感じですし…",
+          "traduccion_es": "Siempre le responde algo seco...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "だってダル絡み凄いし…",
+          "traduccion_es": "Es que se pone bien pesada...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あの人本当に凄い人なんですよ？",
+          "traduccion_es": "¡¿Sabe lo increíble que es esa persona?!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "友達でいられるのをもっとありがたく思ってください!!!",
+          "traduccion_es": "¡¡Debería agradecer mucho más poder ser su amigo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ううう… いいないいな なんでなんで いいないいな…",
+          "traduccion_es": "Uuh... qué suerte, qué suerte, por qué, por qué...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "またのあ先輩…",
+          "traduccion_es": "Otra vez Noa-senpai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "……立花さん…ちょっと怖いな…",
+          "traduccion_es": "...Tachibana-san...\nda un poco de miedo...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

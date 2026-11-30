@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "178.jpg",
+      "raw_sha256": "3cbe0d93e74ea2e033b7ad2c63dcf795bfd9e8bc9b2b01766a99e3b619ec424f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だけどよ要...",
+          "traduccion_es": "Pero mira, Kaname...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺も三塁とオッちゃんと叔母ちゃうが酷ェ目にあってる...",
+          "traduccion_es": "Tatsuya y el viejo también están pasando por un momento difícil...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺もはいそーですかっつって...",
+          "traduccion_es": "Yo también tengo que decirles que sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ここで引く訳にゃいかねェよ...",
+          "traduccion_es": "No puedo echarme atrás ahora...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "確かにオメェの立場ならそうなるよな...",
+          "traduccion_es": "Es cierto, en tu posición sería lo lógico...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "だから...オメェにゃ悪ィが...",
+          "traduccion_es": "Así que... lo siento mucho...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "だがこつちにはこっちの事情っつーもんがある...",
+          "traduccion_es": "Pero nosotros tenemos nuestras propias circunstancias...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "ここで諦めてもらうしかねェ...",
+          "traduccion_es": "Pero no tienes más remedio que rendirte aquí...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

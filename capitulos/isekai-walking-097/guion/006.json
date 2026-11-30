@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.png",
+      "raw_sha256": "8bc0621ebc51474096e20b500dee681683154609a104bde5191c70ec3e025717",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SUNSET, THAT EVENING",
+          "traduccion_es": "Al atardecer de ese día",
+          "rol_fuente": "narrador",
+          "pos": [
+            861,
+            140
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "FORTIFICATION STATUS: 1/4 COMPLETE",
+          "traduccion_es": "Avance de la fortificación: 1/4 completado",
+          "rol_fuente": "narrador",
+          "pos": [
+            180,
+            161
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "M—",
+          "traduccion_es": "M—",
+          "rol_fuente": "normal",
+          "pos": [
+            151,
+            459
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "MASTER!",
+          "traduccion_es": "¡MAESTRO!",
+          "rol_fuente": "emocion",
+          "pos": [
+            854,
+            753
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "MASTER?!",
+          "traduccion_es": "¡¿MAESTRO?!",
+          "rol_fuente": "emocion",
+          "pos": [
+            266,
+            639
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SUNSET, THAT EVENING",
+          "pos": [
+            861,
+            140
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "FORTIFICATION STATUS: 1/4 COMPLETE",
+          "pos": [
+            180,
+            161
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "M—",
+          "pos": [
+            151,
+            459
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "MASTER!",
+          "pos": [
+            854,
+            753
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "MASTER?!",
+          "pos": [
+            266,
+            639
+          ]
+        },
+        {
+          "texto_original": "ふう… WHEW",
+          "pos": [
+            805,
+            460
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "どーん!!! BAM",
+          "pos": [
+            705,
+            945
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

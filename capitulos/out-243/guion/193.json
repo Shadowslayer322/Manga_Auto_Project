@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "193.jpg",
+      "raw_sha256": "eed49227110cbc044fc634fe97c69a813d76bbe0640bd59eef2688e3b1e83336",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "大丈夫ですかね達也くん...",
+          "traduccion_es": "¿Estará bien, Tatsuya...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "恐らくな道世もそこまでバカじゃねェ...そう過ぎてパカじやねェ...チクられでもすりゃ自分がなかに逆戻りなんだからよ..",
+          "traduccion_es": "Probablemente Michiyo no es tan estúpida... No es tan idiota... Si la traicionan, ella sería la primera en caer...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だが最悪の状況になったらわかってるな...",
+          "traduccion_es": "Pero si las cosas se ponen feas, ya saben qué hacer...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "は...はい...",
+          "traduccion_es": "S-sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "フン...ハルケンオメェは安心してろや...",
+          "traduccion_es": "Hmph... Haruken, puedes estar tranquilo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "オメェが口を割らねェのは十分わかってっからよ...",
+          "traduccion_es": "Sé perfectamente que no vas a abrir la boca...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "期待してんのは大島さんアンタだよ...",
+          "traduccion_es": "La que está esperando algo eres tú, Oshima...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

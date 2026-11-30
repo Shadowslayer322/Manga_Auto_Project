@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "356d60f09445aa537dd9d51d6f61071da499a148e30862728d19151fe3e96fad",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "SORA HASN'T BEEN SLEEPING MUCH LATELY...",
+          "traduccion_es": "Sora no ha estado durmiendo mucho últimamente...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            795,
+            136
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BY THE TIME I WAKE UP...",
+          "traduccion_es": "Para cuando despierto...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            360,
+            129
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "...HE'S NOT THERE.",
+          "traduccion_es": "...ya no está.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            164,
+            122
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Let's go, Ciel!",
+          "traduccion_es": "¡Vamos, Ciel!",
+          "rol_fuente": "murmullo",
+          "pos": [
+            586,
+            811
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "Breakfast time!",
+          "traduccion_es": "¡Hora de desayunar!",
+          "rol_fuente": "murmullo",
+          "pos": [
+            371,
+            808
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "SORA HASN'T BEEN SLEEPING MUCH LATELY...",
+          "pos": [
+            795,
+            136
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BY THE TIME I WAKE UP...",
+          "pos": [
+            360,
+            129
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "...HE'S NOT THERE.",
+          "pos": [
+            164,
+            122
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Let's go, Ciel!",
+          "pos": [
+            586,
+            811
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "Breakfast time!",
+          "pos": [
+            371,
+            808
+          ]
+        },
+        {
+          "texto_original": "ひょこっ PEEK",
+          "pos": [
+            130,
+            474
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

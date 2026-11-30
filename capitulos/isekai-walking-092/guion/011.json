@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.png",
+      "raw_sha256": "c5c10bd99bed3a39cfbfebeb14e477d9656b52e7ee5930cc837ecde9f5b52f4e",
+      "bloques": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "I'M SHAKING...",
+          "traduccion_es": "Estoy temblando...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            805,
+            466
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BUT I'VE FOUGHT ORCS MANY TIMES BEFORE!",
+          "traduccion_es": "¡Pero ya he peleado contra orcos muchas veces!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            245,
+            490
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "SO WHY...?",
+          "traduccion_es": "Entonces, ¿por qué...?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            818,
+            842
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "WHY AM I AFRAID?",
+          "traduccion_es": "¿Por qué tengo miedo?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            671,
+            842
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "OH... I GET IT.",
+          "traduccion_es": "Ah... ya entiendo.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            103,
+            891
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "?!",
+          "pos": [
+            460,
+            415
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "I'M SHAKING...",
+          "pos": [
+            805,
+            466
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BUT I'VE FOUGHT ORCS MANY TIMES BEFORE!",
+          "pos": [
+            245,
+            490
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "SO WHY...?",
+          "pos": [
+            818,
+            842
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "WHY AM I AFRAID?",
+          "pos": [
+            671,
+            842
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "OH... I GET IT.",
+          "pos": [
+            103,
+            891
+          ]
+        },
+        {
+          "texto_original": "カタカタ TREMBLE",
+          "pos": [
+            195,
+            245
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "カタカタ TREMBLE",
+          "pos": [
+            630,
+            180
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

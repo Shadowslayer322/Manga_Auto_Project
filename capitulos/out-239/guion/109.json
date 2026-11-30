@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "109.jpg",
+      "raw_sha256": "5364272bee977bce89bbb0ee2e307de604abb3b909c3888833c67a660a8aa861",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "だから正直言って達也ン家の庭に石戸が来た時はかなり焦った...",
+          "traduccion_es": "Por eso, para ser sincero, me puse nervioso cuando Ishido apareció en el jardín de la casa de Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺は新人の副総で、絡んでくる面が割れて可能性はあるだろうなと思ってはいた...",
+          "traduccion_es": "Como soy el subdirector de los nuevos, sabía que había posibilidades de que alguien involucrado se filtrara...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "実際あの時取り調べた生安の萩原は刑事時代の部下だったらしい...",
+          "traduccion_es": "De hecho, parece que Hagiwara de la oficina de seguridad, a quien interrogamos en ese momento, era mi subordinado cuando era detective...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "だから萩原がオメェを担当したのが偶然だとは考えにくい...",
+          "traduccion_es": "Así que es difícil pensar que fuera coincidencia que Hagiwara fuera el encargado de ti...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

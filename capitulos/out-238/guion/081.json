@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "081.jpg",
+      "raw_sha256": "ac16f921f881a8673fc56d7754f2c03042a9158c28fcac7f3ef669c243903d4e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オメェはダチだが...",
+          "traduccion_es": "Eres mi amigo, pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "やはり斬人の人間だ...",
+          "traduccion_es": "Al final, eres un tipo de Kirihito...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

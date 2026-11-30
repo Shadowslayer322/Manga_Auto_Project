@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "105.jpg",
+      "raw_sha256": "8d4d6034baefee9df4fef2408c5bc5b7f2a5b16ebf67aa8af8ca2ee5bc745e06",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "石戸は以前生活安全課の少年係にいて定年で退職後保護司になった",
+          "traduccion_es": "Ishido trabajó antes en la sección de menores de Seguridad Pública y, tras jubilarse, se convirtió en trabajador social.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "保護司は犯罪や非行に走った人間の更生を手助けする国家公務員だ...",
+          "traduccion_es": "Un trabajador social es un funcionario público que ayuda a la rehabilitación de personas que han cometido delitos o faltas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "だが保護観察官とは違い給料が発生しない非常勤のボランティアになる...",
+          "traduccion_es": "Pero a diferencia de un oficial de libertad condicional, es un voluntario a tiempo parcial sin sueldo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "だから本人の内に強い使命感がないとできる仕事じゃねぇ...",
+          "traduccion_es": "Así que no es un trabajo que puedas hacer si no tienes un fuerte sentido del deber...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "小学当時の田口の話じゃ市民武道館で柔道を教えていて...",
+          "traduccion_es": "Según lo que dijo Taguchi cuando estaba en la primaria, Ishido enseñaba judo en el Dojo Municipal...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "厳しい所もあるがとても面倒見の良い爺さんだったらしい...",
+          "traduccion_es": "Dicen que era un viejo estricto, pero muy dedicado a cuidar a sus alumnos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "だが...そうじゃなくなっちまったのは...",
+          "traduccion_es": "Pero... el hecho de que dejara de ser así...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "今言った抗争時の孫娘の死がキッカケだ...",
+          "traduccion_es": "Fue provocado por la muerte de su nieta durante el conflicto que mencioné...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

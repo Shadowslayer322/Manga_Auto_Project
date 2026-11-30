@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "91ca2bb69f7925fe36e8911c49bcba5624cf7e42d7f8b9f6176d07a168c9930a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "これからはあたしと一緒に遊んでくれる…？",
+          "traduccion_es": "De ahora en adelante, ¿vas a jugar conmigo...?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "はい…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "逆に色々教わりたいです…",
+          "traduccion_es": "Más bien, me gustaría que me enseñara varias cosas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そうだ 今度同期とみんなで…",
+          "traduccion_es": "Ah, cierto, la próxima vez con los de mi generación...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "いや!!",
+          "traduccion_es": "¡¡No!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "えっ",
+          "traduccion_es": "¿Eh?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

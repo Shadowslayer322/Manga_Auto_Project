@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "4193006874a60d8cfd518a2bd31627c7253dcbfb44fab791eeae70692a99c515",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そーゆーの先に行ってよっ！ あたし行く気満々で…",
+          "traduccion_es": "¡Avísame de esas cosas antes! ¡Yo ya estaba súper ilusionada...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "はいはい すいません",
+          "traduccion_es": "Sí, sí, disculpe.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "じゃ 急いでるんで",
+          "traduccion_es": "Bueno, llevo prisa.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あ… ちょ…",
+          "traduccion_es": "Ah... espe...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "うぅ…",
+          "traduccion_es": "Ugh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "今日はありがとうございます",
+          "traduccion_es": "Muchas gracias por el tiempo de hoy,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "大塚さん",
+          "traduccion_es": "Otsuka-san.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "いや 全然 いいですよ",
+          "traduccion_es": "No, para nada,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "立花さん",
+          "traduccion_es": "Tachibana-san.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

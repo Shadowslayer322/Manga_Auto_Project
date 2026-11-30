@@ -1,0 +1,484 @@
+{
+  "size": [
+    1448,
+    2100
+  ],
+  "balloons": [
+    {
+      "id": "thank",
+      "method": "seed",
+      "seed": [
+        379,
+        118
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          224,
+          30
+        ],
+        [
+          544,
+          30
+        ],
+        [
+          544,
+          433
+        ],
+        [
+          224,
+          433
+        ]
+      ]
+    },
+    {
+      "id": "carry",
+      "method": "seed",
+      "seed": [
+        1219,
+        57
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          1036,
+          0
+        ],
+        [
+          1349,
+          0
+        ],
+        [
+          1349,
+          446
+        ],
+        [
+          1036,
+          446
+        ]
+      ]
+    },
+    {
+      "id": "inside",
+      "method": "seed",
+      "seed": [
+        711,
+        457
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          576,
+          382
+        ],
+        [
+          891,
+          382
+        ],
+        [
+          891,
+          772
+        ],
+        [
+          576,
+          772
+        ]
+      ]
+    },
+    {
+      "id": "happy",
+      "method": "seed",
+      "seed": [
+        1117,
+        933
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "type": "alegria",
+      "limit": [
+        [
+          952,
+          821
+        ],
+        [
+          1276,
+          821
+        ],
+        [
+          1276,
+          1289
+        ],
+        [
+          952,
+          1289
+        ]
+      ]
+    },
+    {
+      "id": "return",
+      "method": "seed",
+      "seed": [
+        151,
+        1228
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "type": "alegria",
+      "limit": [
+        [
+          15,
+          1139
+        ],
+        [
+          334,
+          1139
+        ],
+        [
+          334,
+          1613
+        ],
+        [
+          15,
+          1613
+        ]
+      ]
+    },
+    {
+      "id": "night",
+      "method": "seed",
+      "seed": [
+        1080,
+        1815
+      ],
+      "shape": "circular",
+      "threshold": 225,
+      "max_fraction": 0.12,
+      "limit": [
+        [
+          933,
+          1755
+        ],
+        [
+          1256,
+          1755
+        ],
+        [
+          1256,
+          2099
+        ],
+        [
+          933,
+          2099
+        ]
+      ]
+    }
+  ],
+  "text": [
+    {
+      "id": "thank",
+      "method": "dark",
+      "polygon": [
+        [
+          279,
+          159
+        ],
+        [
+          500,
+          159
+        ],
+        [
+          500,
+          323
+        ],
+        [
+          279,
+          323
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "thank"
+    },
+    {
+      "id": "carry",
+      "method": "dark",
+      "polygon": [
+        [
+          1101,
+          76
+        ],
+        [
+          1335,
+          76
+        ],
+        [
+          1335,
+          299
+        ],
+        [
+          1101,
+          299
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "carry"
+    },
+    {
+      "id": "inside",
+      "method": "dark",
+      "polygon": [
+        [
+          604,
+          473
+        ],
+        [
+          858,
+          473
+        ],
+        [
+          858,
+          698
+        ],
+        [
+          604,
+          698
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "inside"
+    },
+    {
+      "id": "happy",
+      "method": "dark",
+      "polygon": [
+        [
+          1014,
+          995
+        ],
+        [
+          1236,
+          995
+        ],
+        [
+          1236,
+          1147
+        ],
+        [
+          1014,
+          1147
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "happy"
+    },
+    {
+      "id": "return",
+      "method": "dark",
+      "polygon": [
+        [
+          40,
+          1260
+        ],
+        [
+          282,
+          1260
+        ],
+        [
+          282,
+          1510
+        ],
+        [
+          40,
+          1510
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "return"
+    },
+    {
+      "id": "night",
+      "method": "dark",
+      "polygon": [
+        [
+          998,
+          1875
+        ],
+        [
+          1200,
+          1875
+        ],
+        [
+          1200,
+          2002
+        ],
+        [
+          998,
+          2002
+        ]
+      ],
+      "threshold": 145,
+      "margin": 1,
+      "min_area": 3,
+      "balloon": "night"
+    },
+    {
+      "id": "wheeze",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          864,
+          477
+        ],
+        [
+          899,
+          470
+        ],
+        [
+          909,
+          492
+        ],
+        [
+          906,
+          528
+        ],
+        [
+          937,
+          536
+        ],
+        [
+          933,
+          552
+        ],
+        [
+          883,
+          571
+        ],
+        [
+          874,
+          551
+        ],
+        [
+          882,
+          537
+        ],
+        [
+          872,
+          512
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 4,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            82
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            222,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 3,
+      "transition": 1,
+      "max_area": 170,
+      "role": "sfx"
+    },
+    {
+      "id": "pant",
+      "method": "ink_and_halo",
+      "polygon": [
+        [
+          1050,
+          522
+        ],
+        [
+          1086,
+          520
+        ],
+        [
+          1088,
+          549
+        ],
+        [
+          1080,
+          570
+        ],
+        [
+          1082,
+          585
+        ],
+        [
+          1091,
+          589
+        ],
+        [
+          1095,
+          608
+        ],
+        [
+          1049,
+          612
+        ],
+        [
+          1048,
+          592
+        ],
+        [
+          1062,
+          580
+        ],
+        [
+          1063,
+          559
+        ]
+      ],
+      "threshold": 145,
+      "margin": 0,
+      "min_area": 4,
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            84
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            222,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 3,
+      "transition": 1,
+      "max_area": 160,
+      "role": "sfx"
+    }
+  ]
+}

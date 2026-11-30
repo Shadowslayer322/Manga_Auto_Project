@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "94094adf4f9ca6a4bd4c06ed6de9545f4b24b65c2b2d75c92aebf590a4e402f8",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "スマホより目の前のあたしに集中してよっ!!",
+          "traduccion_es": "¡¡Concéntrate en mí, que estoy aquí enfrente, en vez de en tu celular!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あ ププラのオン友…",
+          "traduccion_es": "Ah, un amigo en línea de Pplatoon...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "すいませんて",
+          "traduccion_es": "Lo siento.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "なんでなんで あたしは理人くんしかいないのに",
+          "traduccion_es": "¿Por qué? Si yo solo te tengo a ti, Rihito-kun...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ひどいっ ひどいよぉ",
+          "traduccion_es": "¡Qué cruel! ¡Eres muy cruel!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "…のあ先輩もププラやります？",
+          "traduccion_es": "...¿Quiere jugar Pplatoon usted también, Noa-senpai?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "やる…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "やるんだ…",
+          "traduccion_es": "Conque sí juega...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "オン友：ネットの友達",
+          "traduccion_es": "Amigo en línea: amistad de internet.",
+          "rol_fuente": "pantalla"
+        }
+      ]
+    }
+  ]
+}

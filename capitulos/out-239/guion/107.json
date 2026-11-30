@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "107.jpg",
+      "raw_sha256": "6c20a43785723b548af0c89572bede5778f3ca22c29c5e4f1f57799ab220861d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "しかも最悪なのが笑っ込んだ奴がその場からバックレ斬人内で犯人の洗い出しを行ってよ",
+          "traduccion_es": "Lo peor es que el tipo que causó el accidente se largó de ahí. En la organización, intentamos identificar al culpable...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "当時斬人は人の出入りが激しかったから誰だったのか新人外の奴から持定できなかもって...",
+          "traduccion_es": "En ese entonces, había mucha gente entrando y saliendo de la organización, así que era difícil saber quién era entre los nuevos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "まァ...あっちゃんは既に状くん達が先に手を犯人を見つけていたんじゃねェかって..",
+          "traduccion_es": "Bueno... pensé que quizás Atsushi ya había encontrado al culpable antes que nosotros...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "オ...オイオイ",
+          "traduccion_es": "O... oye, oye.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "つまり...",
+          "traduccion_es": "Es decir...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "石戸は斬人に対し…",
+          "traduccion_es": "Ishido, con Kirihito…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

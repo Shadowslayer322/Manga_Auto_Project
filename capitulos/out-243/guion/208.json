@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "208.jpg",
+      "raw_sha256": "cf0008480cf41ce2df978e3715a39324e13314fadfd4ab2f2524c36422f6ba1d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "た…",
+          "traduccion_es": "Ta…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "達也…!!",
+          "traduccion_es": "¡Tatsuya…!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "守るものが…",
+          "traduccion_es": "Si no tienes nada…",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_95_texto",
+          "texto_original": "一切なければ…",
+          "traduccion_es": "…que proteger…",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_96_texto",
+          "texto_original": "「OUT」第㉖巻／完",
+          "traduccion_es": "OUT · Fin del tomo 26",
+          "rol_fuente": "impreso"
+        }
+      ]
+    }
+  ]
+}

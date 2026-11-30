@@ -1,0 +1,105 @@
+{
+  "size": [
+    1448,
+    2100
+  ],
+  "balloons": [
+    {
+      "id": "izquierdo",
+      "method": "seed",
+      "seed": [
+        674,
+        1879
+      ],
+      "threshold": 180,
+      "type": "normal"
+    },
+    {
+      "id": "derecho",
+      "method": "seed",
+      "seed": [
+        1328,
+        1920
+      ],
+      "threshold": 180,
+      "type": "normal"
+    }
+  ],
+  "text": [
+    {
+      "id": "izq",
+      "method": "dark",
+      "balloon": "izquierdo",
+      "polygon": [
+        [
+          618,
+          1912
+        ],
+        [
+          730,
+          1912
+        ],
+        [
+          730,
+          1980
+        ],
+        [
+          618,
+          1980
+        ]
+      ],
+      "threshold": 160,
+      "margin": 3
+    },
+    {
+      "id": "der_1",
+      "method": "dark",
+      "balloon": "derecho",
+      "polygon": [
+        [
+          1214,
+          1753
+        ],
+        [
+          1384,
+          1753
+        ],
+        [
+          1384,
+          1830
+        ],
+        [
+          1214,
+          1830
+        ]
+      ],
+      "threshold": 160,
+      "margin": 3
+    },
+    {
+      "id": "der_2",
+      "method": "dark",
+      "balloon": "derecho",
+      "polygon": [
+        [
+          1213,
+          1829
+        ],
+        [
+          1385,
+          1829
+        ],
+        [
+          1385,
+          1898
+        ],
+        [
+          1213,
+          1898
+        ]
+      ],
+      "threshold": 160,
+      "margin": 3
+    }
+  ]
+}

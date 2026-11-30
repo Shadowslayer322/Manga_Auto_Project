@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.png",
+      "raw_sha256": "3de14d0da8095553511a679cd450453059fdad4264128e34cf5747e3b82bae1c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HEY...",
+          "traduccion_es": "Oye...",
+          "rol_fuente": "normal",
+          "pos": [
+            127,
+            249
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "GOOD LUCK WITH THE WALL TOMORROW.",
+          "traduccion_es": "Suerte mañana con la muralla.",
+          "rol_fuente": "normal",
+          "pos": [
+            766,
+            546
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "SORA.",
+          "traduccion_es": "Sora.",
+          "rol_fuente": "normal",
+          "pos": [
+            698,
+            710
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "YEAH!",
+          "traduccion_es": "¡Sí!",
+          "rol_fuente": "normal",
+          "pos": [
+            247,
+            635
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "THANK YOU, HIKARI!",
+          "traduccion_es": "¡Gracias, Hikari!",
+          "rol_fuente": "normal",
+          "pos": [
+            171,
+            759
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HEY...",
+          "pos": [
+            127,
+            249
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "GOOD LUCK WITH THE WALL TOMORROW.",
+          "pos": [
+            766,
+            546
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "SORA.",
+          "pos": [
+            698,
+            710
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "YEAH!",
+          "pos": [
+            247,
+            635
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "THANK YOU, HIKARI!",
+          "pos": [
+            171,
+            759
+          ]
+        }
+      ]
+    }
+  ]
+}

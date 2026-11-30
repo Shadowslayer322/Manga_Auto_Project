@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "985296ec14c41c4449b3be6f5a52ccde0ab5785101335f2ed73bdc70e9cb8c9f",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "なんかカップル多くない…？",
+          "traduccion_es": "¿No hay como... muchas parejas aquí...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "しかもみんなおしゃれなんだけど!?",
+          "traduccion_es": "¡Y encima todos vienen súper arreglados!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "やっぱオタクなあたし邪魔者だよぉ…",
+          "traduccion_es": "Al final una otaku como yo solo estorba aquí...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "申し訳なさで死にたくなってきたぁ…",
+          "traduccion_es": "Me siento tan apenada que me quiero morir...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "またか…",
+          "traduccion_es": "¿Otra vez...?",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

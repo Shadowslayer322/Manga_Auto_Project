@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "136.jpg",
+      "raw_sha256": "b045da2393d52169961a8a1e433fbd7ab0b33cdc4de53c93ed181b36cbd1c097",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "つまり今の時代でも若くして極道になる人間は...",
+          "traduccion_es": "Es decir, incluso hoy en día, los que se vuelven yakuza siendo jóvenes...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "普通の不良と根本的に意識が違う",
+          "traduccion_es": "Tienen una mentalidad fundamentalmente distinta a la de un delincuente común.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "殴り合いの喧嘩でどっちが強ェかなんて二の次で...",
+          "traduccion_es": "Para ellos, saber quién es más fuerte en una pelea es secundario...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "重要なのは階層最上位の権力:",
+          "traduccion_es": "Lo importante es el poder en la cima de la jerarquía:",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

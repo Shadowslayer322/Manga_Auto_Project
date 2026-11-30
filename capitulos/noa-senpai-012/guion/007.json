@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "f89642d80396f527936fcb3de3167b563a0043e8a8fa709764a8bced6b80f20f",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "でもそう思ってのんびりしてたら",
+          "traduccion_es": "¡Pero si me la paso tan tranquila pensando así...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "いつの間にかおばあちゃんになってそうで怖いっ!!",
+          "traduccion_es": "¡¡Me da miedo convertirme en abuelita sin darme cuenta!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "焦るよぉ…だって27歳だよぉ…？",
+          "traduccion_es": "¡Claro que me angustio! ¡¡Tengo 27 años...!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そんな歳関係あります？",
+          "traduccion_es": "¿De verdad importa tanto la edad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "焦ってますね…",
+          "traduccion_es": "Sí que está desesperada...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あるよぉ!!!",
+          "traduccion_es": "¡¡¡Claro que sí!!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "クラスRINEでアイコンが赤ちゃんになってる子がいたり",
+          "traduccion_es": "En el RINE de\nclase varias ya\ntienen foto de\nsu bebé...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "会社の先輩達がアラサーで結婚してたり…",
+          "traduccion_es": "En la oficina se\ncasan cerca de\nlos treinta...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "昔見てたアニメのママが自分より年下で子供がいたり…",
+          "traduccion_es": "¡Y las mamás del\nanime que veía\ny tienen hijos\nson más jóvenes\nque yo!",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

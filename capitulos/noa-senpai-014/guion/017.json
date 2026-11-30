@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "5d4c9a0591da74c832c1bbed11e68090e0288eac90c8be15ff8515f99c5b4961",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "うわっ 敵のキャラコンうま！",
+          "traduccion_es": "¡Vaya, qué buen manejo del personaje tienen!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SSSだからね〜",
+          "traduccion_es": "Por algo es SSS~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "武器替えようかな…",
+          "traduccion_es": "Quizá cambie de arma...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "やっぱガロンだよ〜",
+          "traduccion_es": "La mejor es la Galón~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "うわっ そこのボム…",
+          "traduccion_es": "¡Cuidado, esa bomba...!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "えぐ〜！",
+          "traduccion_es": "¡Qué bestia~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "22時",
+          "traduccion_es": "22:00",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "globo_08_1",
+          "texto_original": "やっぱSSSってレベル違いますね…",
+          "traduccion_es": "Sí que es otro nivel estar en SSS...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_2",
+          "texto_original": "俺まだまだでした… すいません…",
+          "traduccion_es": "Todavía me falta mucho... Perdón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_1",
+          "texto_original": "でも理人くんボム上手くなったし〜",
+          "traduccion_es": "Pero ya mejoraste bastante con las bombas, ¿eh?~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_09_2",
+          "texto_original": "あとちょっとだよ〜！ 頑張ろ！",
+          "traduccion_es": "¡Falta poquito! ¡Ánimo!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "あ〜 でも…",
+          "traduccion_es": "Ah... pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "そろそろ時間が…",
+          "traduccion_es": "ya se está haciendo tarde...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

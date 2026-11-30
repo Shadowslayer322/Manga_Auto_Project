@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "raw_sha256": "71634c4d3a8f26d725237ed26c62bd25e4dc2e22131deda122304c16c0c92d49",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MORNING, HIKARI!",
+          "traduccion_es": "¡Buenos días, Hikari!",
+          "rol_fuente": "normal",
+          "pos": [
+            865,
+            160
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "LET'S HARVEST LOTS OF VEGGIES TODAY!",
+          "traduccion_es": "¡Cosechemos muchas verduras hoy!",
+          "rol_fuente": "normal",
+          "pos": [
+            712,
+            370
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I MADE ROLLS THAT LOOK LIKE MUSHROOMS! WHAT DO YOU THINK?",
+          "traduccion_es": "¡Hice bollos con forma de champiñón! ¿Qué te parece?",
+          "rol_fuente": "normal",
+          "pos": [
+            538,
+            146
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THEY'RE A LITTLE HARD TO EAT...",
+          "traduccion_es": "Son un poco duros para comer...",
+          "rol_fuente": "normal",
+          "pos": [
+            594,
+            255
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'VE DONE LOTS OF THINGS SINCE COMING TO THE VILLAGE.",
+          "traduccion_es": "He hecho muchas cosas desde que llegué a la aldea.",
+          "rol_fuente": "narrador",
+          "pos": [
+            168,
+            159
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "Dining Hall",
+          "traduccion_es": "Comedor",
+          "rol_fuente": "cartel",
+          "pos": [
+            364,
+            133
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I HELPED FIGHT THE ORCS, AND I'VE TALKED A LOT WITH ALL THE PEOPLE HERE.",
+          "traduccion_es": "Ayudé a pelear contra los orcos y he hablado mucho con toda la gente de aquí.",
+          "rol_fuente": "narrador",
+          "pos": [
+            812,
+            599
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Very good!",
+          "traduccion_es": "¡Muy ricos!",
+          "rol_fuente": "murmullo",
+          "pos": [
+            266,
+            347
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "Whoa! They're suddenly all gone!",
+          "traduccion_es": "¡Vaya! ¡Desaparecieron de golpe!",
+          "rol_fuente": "murmullo",
+          "pos": [
+            662,
+            536
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "Who ate them?!",
+          "traduccion_es": "¡¿Quién se los comió?!",
+          "rol_fuente": "murmullo",
+          "pos": [
+            433,
+            528
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Rui-Rui! Thalia! Let's go to the eastern forest today!",
+          "traduccion_es": "¡Rui-Rui! ¡Thalia! ¡Hoy vayamos al bosque del este!",
+          "rol_fuente": "murmullo",
+          "pos": [
+            182,
+            530
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "GATHERING PLANTS HAS BEEN FUN, TOO, BUT...",
+          "traduccion_es": "Recolectar plantas también ha sido divertido, pero...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            810,
+            873
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MORNING, HIKARI!",
+          "pos": [
+            865,
+            160
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "LET'S HARVEST LOTS OF VEGGIES TODAY!",
+          "pos": [
+            712,
+            370
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I MADE ROLLS THAT LOOK LIKE MUSHROOMS! WHAT DO YOU THINK?",
+          "pos": [
+            538,
+            146
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THEY'RE A LITTLE HARD TO EAT...",
+          "pos": [
+            594,
+            255
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Very good!",
+          "pos": [
+            266,
+            347
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'VE DONE LOTS OF THINGS SINCE COMING TO THE VILLAGE.",
+          "pos": [
+            168,
+            159
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "Dining Hall",
+          "pos": [
+            364,
+            133
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I HELPED FIGHT THE ORCS, AND I'VE TALKED A LOT WITH ALL THE PEOPLE HERE.",
+          "pos": [
+            812,
+            599
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "Whoa! They're suddenly all gone!",
+          "pos": [
+            662,
+            536
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "Who ate them?!",
+          "pos": [
+            433,
+            528
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "Rui-Rui! Thalia! Let's go to the eastern forest today!",
+          "pos": [
+            182,
+            530
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "GATHERING PLANTS HAS BEEN FUN, TOO, BUT...",
+          "pos": [
+            810,
+            873
+          ]
+        },
+        {
+          "texto_original": "もっもっもっ MUNCH MUNCH MUNCH",
+          "pos": [
+            365,
+            250
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ゲフッ URP",
+          "pos": [
+            680,
+            624
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "DASH!!",
+          "pos": [
+            167,
+            642
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

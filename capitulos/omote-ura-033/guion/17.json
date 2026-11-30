@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "17.jpg",
+      "raw_sha256": "fad8f5ec6c3387e17741b4b6b8bc38bcc80914e6026bd7b3ccd3e2c4181c13b9",
+      "bloques": [
+        {
+          "id": "p17_01",
+          "texto_original": "ん？ 梁山泊の弟子の気が…",
+          "traduccion_es": "¿Eh? El ki del discípulo de Ryozanpaku…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p17_02",
+          "texto_original": "うむ… 明らかに変わったな。",
+          "traduccion_es": "Sí… Su ki cambió claramente.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p17_03",
+          "texto_original": "…へえ、",
+          "traduccion_es": "…Vaya.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p17_04",
+          "texto_original": "鍛治摩君が肩入れする訳だ。",
+          "traduccion_es": "Con razón Kajima está de su lado.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

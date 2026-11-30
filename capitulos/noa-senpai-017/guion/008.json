@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "00abfa5f0fe3440f51a95ae76a772e429d4df0779ef7cd09608dfb53677fed7d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "羨ましい羨ましい羨ましい…",
+          "traduccion_es": "Qué envidia, qué envidia, qué envidia, qué envidia, qué envidia...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いいないいないいないいな…",
+          "traduccion_es": "Qué suerte, qué suerte, qué suerte, qué suerte, qué suerte...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "えっ… 立花さん……？",
+          "traduccion_es": "¿Eh...? ¿Tachibana-san...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

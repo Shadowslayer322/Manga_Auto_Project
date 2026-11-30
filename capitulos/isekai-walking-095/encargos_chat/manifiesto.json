@@ -1,0 +1,1383 @@
+{
+  "paginas": {
+    "001": {
+      "rotulos": [
+        {
+          "id": "titulo_01",
+          "box": [
+            525,
+            35,
+            905,
+            78
+          ],
+          "estilo": "blanco",
+          "rol": "titulo",
+          "orig": "95th Step: Division of Duties",
+          "es": "Paso 95: Reparto de tareas",
+          "pos": [
+            740,
+            44
+          ],
+          "extra": {
+            "alineacion": "derecha",
+            "trazo_px": 0
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "95th Step: Division of Duties",
+          "pos": [
+            740,
+            44
+          ]
+        }
+      ]
+    },
+    "002": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                740,
+                102,
+                889,
+                460
+              ],
+              "texto_box": [
+                755,
+                115,
+                880,
+                395
+              ],
+              "orig": "WE HAVE SEVERAL VILLAGERS WHO ARE GOOD AT IDENTIFYING EDIBLE PLANTS. I'LL SEND THEM WITH YOU TO GUIDE YOU.",
+              "es": "Tenemos varios aldeanos expertos en identificar plantas comestibles. Los enviaré con ustedes para guiarlos.",
+              "pos": [
+                850,
+                185
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                593,
+                130,
+                745,
+                460
+              ],
+              "texto_box": [
+                615,
+                225,
+                735,
+                385
+              ],
+              "orig": "THE HERBS AND PLANTS HERE KEEP WELL WHEN DRIED...",
+              "es": "Las hierbas y plantas de aquí se conservan bien al secarlas...",
+              "pos": [
+                705,
+                220
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "...SO, SINCE YOU HAVE AN ITEM BAG, YOU'LL BE ABLE TO TAKE A LARGE AMOUNT WITH YOU.",
+          "es": "...así que, como tienes una bolsa de objetos, podrás llevarte una gran cantidad.",
+          "pos": [
+            338,
+            210
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "THANK YOU SO MUCH!",
+          "es": "¡Muchas gracias!",
+          "pos": [
+            175,
+            225
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "FORAGING FOR FOOD SOUNDS FUN!",
+          "es": "¡Recolectar comida suena divertido!",
+          "pos": [
+            855,
+            450
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "box": [
+                418,
+                518,
+                480,
+                608
+              ],
+              "texto_box": [
+                425,
+                545,
+                476,
+                592
+              ],
+              "orig": "HIKA-RI.",
+              "es": "Hikari.",
+              "pos": [
+                469,
+                412
+              ],
+              "rol": "normal",
+              "extra": {
+                "minimo_px": 10,
+                "margen_revision_px": 4
+              }
+            },
+            {
+              "id": "globo_05_2",
+              "box": [
+                346,
+                596,
+                479,
+                820
+              ],
+              "texto_box": [
+                358,
+                608,
+                476,
+                772
+              ],
+              "orig": "I WANT TO PUT UP THE WALLS RIGHT AWAY, OKAY?",
+              "es": "Quiero levantar las murallas de inmediato, ¿sí?",
+              "pos": [
+                435,
+                501
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_06": {
+          "shape": "pensamiento",
+          "fondo": "tramado",
+          "estilo": "generativa",
+          "rol": "pensamiento",
+          "orig": "CAN YOU TAKE CIEL AND GO WITHOUT ME?",
+          "es": "¿Puedes llevar a Ciel e ir sin mí?",
+          "pos": [
+            185,
+            445
+          ]
+        },
+        "globo_07": {
+          "orig": "I'LL GATHER MORE THAN YOU, SORA!",
+          "es": "¡Voy a juntar más que tú, Sora!",
+          "pos": [
+            578,
+            541
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "AWW... YOU'RE NOT COMING?",
+          "es": "Oh... ¿no vas a venir?",
+          "pos": [
+            152,
+            592
+          ],
+          "rol": "normal"
+        },
+        "globo_09": {
+          "orig": "WE'LL COME FORAGING WITH YOU!",
+          "es": "¡Nosotras iremos a recolectar contigo!",
+          "pos": [
+            838,
+            786
+          ],
+          "rol": "normal"
+        },
+        "globo_10": {
+          "orig": "IT'LL BE SAFER WITH US ALONG IF A MONSTER ATTACKS!",
+          "es": "¡Será más seguro si vamos nosotras por si ataca algún monstruo!",
+          "pos": [
+            228,
+            785
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            196,
+            705,
+            235,
+            765
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WE HAVE SEVERAL VILLAGERS WHO ARE GOOD AT IDENTIFYING EDIBLE PLANTS. I'LL SEND THEM WITH YOU TO GUIDE YOU.",
+          "pos": [
+            850,
+            185
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "THE HERBS AND PLANTS HERE KEEP WELL WHEN DRIED...",
+          "pos": [
+            705,
+            220
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...SO, SINCE YOU HAVE AN ITEM BAG, YOU'LL BE ABLE TO TAKE A LARGE AMOUNT WITH YOU.",
+          "pos": [
+            338,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THANK YOU SO MUCH!",
+          "pos": [
+            175,
+            225
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "FORAGING FOR FOOD SOUNDS FUN!",
+          "pos": [
+            855,
+            450
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HIKARI.",
+          "pos": [
+            469,
+            412
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I WANT TO PUT UP THE WALLS RIGHT AWAY, OKAY?",
+          "pos": [
+            435,
+            501
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I'LL GATHER MORE THAN YOU, SORA!",
+          "pos": [
+            578,
+            541
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "CAN YOU TAKE CIEL AND GO WITHOUT ME?",
+          "pos": [
+            185,
+            445
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "AWW... YOU'RE NOT COMING?",
+          "pos": [
+            152,
+            592
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "WE'LL COME FORAGING WITH YOU!",
+          "pos": [
+            838,
+            786
+          ]
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "IT'LL BE SAFER WITH US ALONG IF A MONSTER ATTACKS!",
+          "pos": [
+            228,
+            785
+          ]
+        },
+        {
+          "texto_original": "ぶー HMPH",
+          "pos": [
+            215,
+            530
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                205,
+                112,
+                290,
+                295
+              ],
+              "texto_box": [
+                215,
+                145,
+                285,
+                210
+              ],
+              "orig": "SORA!",
+              "es": "¡Sora!",
+              "pos": [
+                262,
+                130
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                99,
+                175,
+                235,
+                418
+              ],
+              "texto_box": [
+                114,
+                215,
+                225,
+                333
+              ],
+              "orig": "PREPARE FOR THE WORST!",
+              "es": "¡Prepárate para lo peor!",
+              "pos": [
+                176,
+                200
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "box": [
+                760,
+                124,
+                856,
+                410
+              ],
+              "texto_box": [
+                770,
+                235,
+                850,
+                320
+              ],
+              "orig": "OKAY, HIKARI?",
+              "es": "¿Bien, Hikari?",
+              "pos": [
+                845,
+                200
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_02_2",
+              "box": [
+                594,
+                240,
+                770,
+                605
+              ],
+              "texto_box": [
+                635,
+                300,
+                765,
+                512
+              ],
+              "orig": "LET'S GATHER SO MANY PLANTS THAT SORA WON'T BELIEVE HIS EYES!",
+              "es": "¡Juntemos tantas plantas que Sora no dé crédito a sus ojos!",
+              "pos": [
+                725,
+                295
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_03": {
+          "orig": "YEAH!",
+          "es": "¡Sí!",
+          "pos": [
+            466,
+            165
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "YOU MEAN PREPARE FOR THE BEST, I HOPE!",
+          "es": "¡Querrás decir para lo mejor, espero!",
+          "pos": [
+            232,
+            370
+          ],
+          "rol": "emocion"
+        },
+        "globo_05": {
+          "orig": "ALL RIGHT! LET'S MAKE THE DIVISION OF DUTIES OFFICIAL!",
+          "es": "¡Muy bien! ¡Hagamos oficial el reparto de tareas!",
+          "pos": [
+            805,
+            610
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "TO START, SORA WILL STAY HERE TO FOCUS ON CONSTRUCTION...",
+          "es": "Para empezar, Sora se quedará aquí concentrado en la construcción...",
+          "pos": [
+            785,
+            845
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "...WHILE RUI-RUI, THALIA, AND HIKARI GO TO THE FOREST.",
+          "es": "...mientras que Rui-Rui, Thalia y Hikari irán al bosque.",
+          "pos": [
+            165,
+            845
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            340,
+            1185,
+            390,
+            1280
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "OKAY, HIKARI?",
+          "pos": [
+            845,
+            200
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "LET'S GATHER SO MANY PLANTS THAT SORA WON'T BELIEVE HIS EYES!",
+          "pos": [
+            725,
+            295
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YEAH!",
+          "pos": [
+            466,
+            165
+          ]
+        },
+        {
+          "id": "globo_01_1",
+          "texto_original": "SORA!",
+          "pos": [
+            262,
+            130
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "PREPARE FOR THE WORST!",
+          "pos": [
+            176,
+            200
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU MEAN PREPARE FOR THE BEST, I HOPE!",
+          "pos": [
+            232,
+            370
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ALL RIGHT! LET'S MAKE THE DIVISION OF DUTIES OFFICIAL!",
+          "pos": [
+            805,
+            610
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "TO START, SORA WILL STAY HERE TO FOCUS ON CONSTRUCTION...",
+          "pos": [
+            785,
+            845
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "...WHILE RUI-RUI, THALIA, AND HIKARI GO TO THE FOREST.",
+          "pos": [
+            165,
+            845
+          ]
+        },
+        {
+          "texto_original": "はあい",
+          "pos": [
+            380,
+            895
+          ],
+          "estado": "conservar",
+          "motivo": "SFX / exclamación japonesa"
+        }
+      ]
+    },
+    "004": {
+      "globos": {
+        "globo_01": {
+          "orig": "TRICIA AND MR. RITT'S COMPANY WILL SEE TO THE VILLAGERS' NEEDS AND CARE FOR THE CHILDREN.",
+          "es": "Tricia y la compañía del señor Ritt atenderán las necesidades de los aldeanos y cuidarán a los niños.",
+          "pos": [
+            795,
+            275
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "URK...",
+          "es": "Ugh...",
+          "pos": [
+            466,
+            121
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "ALL RIGHT!",
+          "es": "¡Entendido!",
+          "pos": [
+            250,
+            124
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "box": [
+                750,
+                605,
+                890,
+                960
+              ],
+              "texto_box": [
+                765,
+                690,
+                882,
+                830
+              ],
+              "orig": "LASTLY, KACEY, YORU AND I...",
+              "es": "Por último, Kacey, Yoru y yo...",
+              "pos": [
+                856,
+                552
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "box": [
+                605,
+                680,
+                760,
+                1038
+              ],
+              "texto_box": [
+                626,
+                750,
+                750,
+                965
+              ],
+              "orig": "...WILL PATROL THE AREAS NEAR THE VILLAGE FOR THREATS.",
+              "es": "...patrullaremos los alrededores de la aldea en busca de amenazas.",
+              "pos": [
+                715,
+                622
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_05": {
+          "orig": "ACTUALLY...",
+          "es": "En realidad...",
+          "pos": [
+            324,
+            531
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "GOT IT!",
+          "es": "¡Entendido!",
+          "pos": [
+            414,
+            497
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "MISS LAYLA?",
+          "es": "¿Señorita Layla?",
+          "pos": [
+            148,
+            676
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "WOULD YOU MIND TOO TERRIBLY MUCH...",
+          "es": "¿Le importaría mucho...",
+          "pos": [
+            797,
+            855
+          ],
+          "rol": "normal"
+        },
+        "globo_09": {
+          "orig": "...IF I OBSERVED MR. SORA AT WORK CONSTRUCTING THE WALLS?",
+          "es": "...si observo al señor Sora mientras construye las murallas?",
+          "pos": [
+            232,
+            852
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            495,
+            65,
+            595,
+            255
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            550,
+            285,
+            624,
+            560
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "TRICIA AND MR. RITT'S COMPANY WILL SEE TO THE VILLAGERS' NEEDS AND CARE FOR THE CHILDREN.",
+          "pos": [
+            795,
+            275
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "URK...",
+          "pos": [
+            466,
+            121
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ALL RIGHT!",
+          "pos": [
+            250,
+            124
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "LASTLY, KACEY, YORU AND I...",
+          "pos": [
+            856,
+            552
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "...WILL PATROL THE AREAS NEAR THE VILLAGE FOR THREATS.",
+          "pos": [
+            715,
+            622
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "GOT IT!",
+          "pos": [
+            414,
+            497
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ACTUALLY...",
+          "pos": [
+            324,
+            531
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "MISS LAYLA?",
+          "pos": [
+            148,
+            676
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "WOULD YOU MIND TOO TERRIBLY MUCH...",
+          "pos": [
+            797,
+            855
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "...IF I OBSERVED MR. SORA AT WORK CONSTRUCTING THE WALLS?",
+          "pos": [
+            232,
+            852
+          ]
+        },
+        {
+          "texto_original": "あはははは AH HA HA HA HA",
+          "pos": [
+            555,
+            115
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "カンチョー リットさん気に入られてるようですし！",
+          "pos": [
+            635,
+            310
+          ],
+          "estado": "conservar",
+          "motivo": "SFX / nota dibujada japonesa"
+        }
+      ]
+    },
+    "005": {
+      "globos": {
+        "globo_01": {
+          "orig": "OF COURSE NOT! YOU'RE VERY CURIOUS ABOUT SORA'S MAGIC, AREN'T YOU?",
+          "es": "¡Claro que no! Te da mucha curiosidad la magia de Sora, ¿verdad?",
+          "pos": [
+            768,
+            165
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "NOT AT ALL!",
+          "es": "¡Para nada!",
+          "pos": [
+            418,
+            160
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "BUT I'M NOT SURE HOW MUCH VALUE \"OBSERVING\" ME WOULD BE...",
+          "es": "Pero no estoy seguro de qué tanto sirva \"observarme\"...",
+          "pos": [
+            152,
+            295
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "SORA, DO YOU MIND IF SHE ACCOMPANIES YOU?",
+          "es": "Sora, ¿te molesta que te acompañe?",
+          "pos": [
+            565,
+            380
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "box": [
+                646,
+                693,
+                846,
+                952
+              ],
+              "texto_box": [
+                666,
+                780,
+                820,
+                846
+              ],
+              "orig": "IT'S GOOD TO BE HUMBLE, SORA...",
+              "es": "Es bueno ser humilde, Sora...",
+              "pos": [
+                774,
+                590
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_05_2",
+              "box": [
+                472,
+                694,
+                648,
+                953
+              ],
+              "texto_box": [
+                480,
+                718,
+                634,
+                914
+              ],
+              "orig": "...BUT DOING SO WHEN YOU'RE AS STRONG AS YOU ARE CAN COME OFF THE WRONG WAY.",
+              "es": "...pero serlo cuando eres tan fuerte puede malinterpretarse.",
+              "pos": [
+                580,
+                592
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_05_3",
+              "box": [
+                399,
+                765,
+                478,
+                953
+              ],
+              "texto_box": [
+                414,
+                800,
+                472,
+                885
+              ],
+              "orig": "ALL RIGHT, SORA?",
+              "es": "¿Entendido, Sora?",
+              "pos": [
+                460,
+                610
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_06": {
+          "orig": "OKAY. YORU WILL ACCOMPANY SORA TO OBSERVE HIS WORK.",
+          "es": "Bien. Yoru acompañará a Sora para observar su trabajo.",
+          "pos": [
+            703,
+            830
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "OF COURSE NOT! YOU'RE VERY CURIOUS ABOUT SORA'S MAGIC, AREN'T YOU?",
+          "pos": [
+            768,
+            165
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SORA, DO YOU MIND IF SHE ACCOMPANIES YOU?",
+          "pos": [
+            565,
+            380
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "NOT AT ALL!",
+          "pos": [
+            418,
+            160
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT I'M NOT SURE HOW MUCH VALUE \"OBSERVING\" ME WOULD BE...",
+          "pos": [
+            152,
+            295
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "IT'S GOOD TO BE HUMBLE, SORA...",
+          "pos": [
+            774,
+            590
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "...BUT DOING SO WHEN YOU'RE AS STRONG AS YOU ARE CAN COME OFF THE WRONG WAY.",
+          "pos": [
+            580,
+            592
+          ]
+        },
+        {
+          "id": "globo_05_3",
+          "texto_original": "ALL RIGHT, SORA?",
+          "pos": [
+            460,
+            610
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OKAY. YORU WILL ACCOMPANY SORA TO OBSERVE HIS WORK.",
+          "pos": [
+            703,
+            830
+          ]
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "orig": "I HOPE YOU LEARN A LOT!",
+          "es": "¡Espero que aprendas mucho!",
+          "pos": [
+            845,
+            204
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "I'LL TRY TO STAY OUT OF YOUR WAY AS MUCH AS I CAN!",
+          "es": "¡Intentaré estorbar lo menos posible!",
+          "pos": [
+            548,
+            241
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "THANK YOU FOR THIS OPPORTUNITY!",
+          "es": "¡Gracias por esta oportunidad!",
+          "pos": [
+            208,
+            242
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "I'LL DO MY BEST!",
+          "es": "¡Haré mi mejor esfuerzo!",
+          "pos": [
+            705,
+            355
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "OF COURSE!",
+          "es": "¡Por supuesto!",
+          "pos": [
+            823,
+            798
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            160,
+            550,
+            320,
+            765
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            60,
+            935,
+            365,
+            1065
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I HOPE YOU LEARN A LOT!",
+          "pos": [
+            845,
+            204
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'LL DO MY BEST!",
+          "pos": [
+            705,
+            355
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'LL TRY TO STAY OUT OF YOUR WAY AS MUCH AS I CAN!",
+          "pos": [
+            548,
+            241
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THANK YOU FOR THIS OPPORTUNITY!",
+          "pos": [
+            208,
+            242
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE!",
+          "pos": [
+            823,
+            798
+          ]
+        },
+        {
+          "texto_original": "ペコっ BOW",
+          "pos": [
+            250,
+            475
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ててててて TIP TAP TIP TAP TIP TAP",
+          "pos": [
+            220,
+            725
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "007": {
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            125,
+            125,
+            275,
+            285
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            625,
+            700,
+            815,
+            995
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "ぎゅっ HUG",
+          "pos": [
+            205,
+            145
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐっ!!! GLARE",
+          "pos": [
+            745,
+            615
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "orig": "IT'S ALL RIGHT.",
+          "es": "Está bien.",
+          "pos": [
+            560,
+            149
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "I'M NOT GOING TO STEAL HIM FROM YOU.",
+          "es": "No te lo voy a robar.",
+          "pos": [
+            182,
+            213
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "NOT WORRIED AT ALL!",
+          "es": "¡No estoy preocupada para nada!",
+          "pos": [
+            195,
+            796
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "I—",
+              "es": "N-",
+              "pos": [
+                846,
+                701
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "I'M NOT WORRIED!",
+              "es": "¡No estoy preocupada!",
+              "pos": [
+                812,
+                825
+              ],
+              "rol": "normal"
+            }
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            615,
+            120,
+            725,
+            240
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            630,
+            520,
+            865,
+            770
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S ALL RIGHT.",
+          "pos": [
+            560,
+            149
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I'M NOT GOING TO STEAL HIM FROM YOU.",
+          "pos": [
+            182,
+            213
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "I—",
+          "pos": [
+            846,
+            701
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M NOT WORRIED!",
+          "pos": [
+            812,
+            825
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "NOT WORRIED AT ALL!",
+          "pos": [
+            195,
+            796
+          ]
+        },
+        {
+          "texto_original": "ふふっ HEE HEE",
+          "pos": [
+            695,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "カアアアア BLUUUSH",
+          "pos": [
+            775,
+            465
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "orig": "HURRY UP, THALIA, RUI-RUI! LET'S GET GOING!",
+          "es": "¡Apúrense, Thalia, Rui-Rui! ¡Vámonos ya!",
+          "pos": [
+            775,
+            251
+          ],
+          "rol": "emocion"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            135,
+            55,
+            585,
+            225
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            60,
+            880,
+            295,
+            1345
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HURRY UP, THALIA, RUI-RUI! LET'S GET GOING!",
+          "pos": [
+            775,
+            251
+          ]
+        },
+        {
+          "texto_original": "ふふふふふふ HEE HEE HEE HEE HEE HEE",
+          "pos": [
+            375,
+            100
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドスドス!!! STOMP STOMP",
+          "pos": [
+            185,
+            810
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "e4643398a4104a3512d9898a0e4089951b31278c2c21ffb858f662c85bd00c1f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ちょっとキツいけど",
+          "traduccion_es": "Me queda un poco apretado...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "ねえどお？",
+          "traduccion_es": "Oye, ¿qué tal?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "どお〜？",
+          "traduccion_es": "¿Qué te parece~?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "良くない!? どお!?",
+          "traduccion_es": "¿Verdad que está lindo? ¡¿Cómo me queda?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "……変な状況ですよね…",
+          "traduccion_es": "...Es una situación muy rara, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そーゆーことじゃなくてぇ！",
+          "traduccion_es": "¡No me refería a eso!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "はいはいかわいい",
+          "traduccion_es": "Sí, sí, muy lindo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "かわいいし汚れてもいいしお掃除モードって感じで…",
+          "traduccion_es": "Es lindo, no importa si se ensucia y me pone en modo limpieza...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "はい いいですね",
+          "traduccion_es": "Sí, me parece bien.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "かわいいとかないの",
+          "traduccion_es": "¿No vas a decir que se ve lindo?",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

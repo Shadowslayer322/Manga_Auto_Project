@@ -1,0 +1,153 @@
+{
+  "serie": "bouryoku-banzai",
+  "aliases": [
+    "bouryoku-banzai",
+    "bouryoku"
+  ],
+  "titulo_es": "BOURYOKU BANZAI",
+  "resolucion_estandar": [1127, 1600],
+  "roles_fuentes": {
+    "titulo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [28, 72],
+      "interlineado_ratio": 0.95,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "normal": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Regular.ttf",
+      "postscript": "CCMarianChurchland-Regular",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pensamiento": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "grito": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "emocion": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "miedo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "murmullo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "cartel": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "pantalla": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "impreso": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "fuera_globo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMarianChurchland-Italic.ttf",
+      "postscript": "CCMarianChurchland-Italic",
+      "faux_bold": true,
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "narrador": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Deadhead Rough.ttf",
+      "postscript": "DeadheadRough",
+      "tamano_px_rango": [14, 22],
+      "tamano_max_estricto": true,
+      "interlineado_ratio": 0.909091,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 5,
+      "trazo_rgb": [255, 255, 255]
+    }
+  }
+}

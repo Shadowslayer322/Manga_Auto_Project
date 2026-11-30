@@ -1,0 +1,617 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "208.jpg",
+      "width": 1125,
+      "height": 1600,
+      "raw_sha256": "cf0008480cf41ce2df978e3715a39324e13314fadfd4ab2f2524c36422f6ba1d",
+      "zonas": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "た…",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            932,
+            117,
+            1016,
+            282
+          ],
+          "poligono_globo": [
+            [
+              1015,
+              117
+            ],
+            [
+              948,
+              117
+            ],
+            [
+              936,
+              142
+            ],
+            [
+              936,
+              152
+            ],
+            [
+              935,
+              153
+            ],
+            [
+              935,
+              163
+            ],
+            [
+              934,
+              164
+            ],
+            [
+              934,
+              178
+            ],
+            [
+              933,
+              179
+            ],
+            [
+              933,
+              193
+            ],
+            [
+              932,
+              194
+            ],
+            [
+              933,
+              209
+            ],
+            [
+              943,
+              228
+            ],
+            [
+              958,
+              248
+            ],
+            [
+              971,
+              261
+            ],
+            [
+              976,
+              263
+            ],
+            [
+              976,
+              267
+            ],
+            [
+              972,
+              282
+            ],
+            [
+              978,
+              278
+            ],
+            [
+              993,
+              263
+            ],
+            [
+              995,
+              259
+            ],
+            [
+              1015,
+              254
+            ],
+            [
+              1015,
+              205
+            ],
+            [
+              1016,
+              204
+            ],
+            [
+              1015,
+              203
+            ],
+            [
+              1016,
+              202
+            ],
+            [
+              1015,
+              201
+            ],
+            [
+              1016,
+              198
+            ],
+            [
+              1016,
+              193
+            ],
+            [
+              1015,
+              192
+            ],
+            [
+              1016,
+              191
+            ],
+            [
+              1015,
+              189
+            ],
+            [
+              1015,
+              184
+            ],
+            [
+              1016,
+              183
+            ],
+            [
+              1016,
+              176
+            ],
+            [
+              1015,
+              175
+            ],
+            [
+              1015,
+              168
+            ],
+            [
+              1016,
+              167
+            ],
+            [
+              1016,
+              157
+            ],
+            [
+              1015,
+              156
+            ],
+            [
+              1015,
+              150
+            ],
+            [
+              1016,
+              149
+            ],
+            [
+              1015,
+              145
+            ],
+            [
+              1016,
+              143
+            ],
+            [
+              1015,
+              142
+            ],
+            [
+              1016,
+              120
+            ],
+            [
+              1015,
+              119
+            ],
+            [
+              1016,
+              118
+            ]
+          ],
+          "poligono_panel": [
+            [
+              588,
+              112
+            ],
+            [
+              1019,
+              112
+            ],
+            [
+              1019,
+              647
+            ],
+            [
+              588,
+              647
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01",
+          "tamano_px": 34,
+          "minimo_px": 13,
+          "margen_revision_px": 4,
+          "trazo_px": 0
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "守るものが…",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            433,
+            125,
+            571,
+            349
+          ],
+          "poligono_globo": [
+            [
+              433,
+              125
+            ],
+            [
+              433,
+              349
+            ],
+            [
+              571,
+              349
+            ],
+            [
+              571,
+              139
+            ],
+            [
+              570,
+              138
+            ],
+            [
+              571,
+              127
+            ],
+            [
+              570,
+              125
+            ]
+          ],
+          "poligono_panel": [
+            [
+              105,
+              114
+            ],
+            [
+              579,
+              114
+            ],
+            [
+              579,
+              647
+            ],
+            [
+              105,
+              647
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": "globo_02",
+          "tamano_px": 34,
+          "minimo_px": 13,
+          "margen_revision_px": 4,
+          "trazo_px": 3,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "達也…!!",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            591,
+            438,
+            708,
+            644
+          ],
+          "poligono_globo": [
+            [
+              661,
+              439
+            ],
+            [
+              655,
+              439
+            ],
+            [
+              654,
+              438
+            ],
+            [
+              604,
+              439
+            ],
+            [
+              603,
+              440
+            ],
+            [
+              602,
+              439
+            ],
+            [
+              596,
+              444
+            ],
+            [
+              591,
+              452
+            ],
+            [
+              591,
+              644
+            ],
+            [
+              672,
+              644
+            ],
+            [
+              675,
+              637
+            ],
+            [
+              680,
+              630
+            ],
+            [
+              680,
+              628
+            ],
+            [
+              684,
+              623
+            ],
+            [
+              684,
+              621
+            ],
+            [
+              688,
+              615
+            ],
+            [
+              696,
+              598
+            ],
+            [
+              696,
+              582
+            ],
+            [
+              695,
+              581
+            ],
+            [
+              694,
+              556
+            ],
+            [
+              698,
+              549
+            ],
+            [
+              708,
+              523
+            ],
+            [
+              694,
+              532
+            ],
+            [
+              692,
+              531
+            ],
+            [
+              691,
+              528
+            ],
+            [
+              691,
+              502
+            ],
+            [
+              690,
+              501
+            ],
+            [
+              690,
+              497
+            ],
+            [
+              683,
+              482
+            ],
+            [
+              683,
+              480
+            ],
+            [
+              680,
+              476
+            ]
+          ],
+          "poligono_panel": [
+            [
+              587,
+              114
+            ],
+            [
+              1018,
+              114
+            ],
+            [
+              1018,
+              648
+            ],
+            [
+              587,
+              648
+            ]
+          ],
+          "forma_globo": "flash_uni",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_03",
+          "tamano_px": 46,
+          "minimo_px": 13,
+          "margen_revision_px": 4,
+          "trazo_px": 0
+        },
+        {
+          "id": "globo_95_texto",
+          "texto_original": "一切なければ…",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            146,
+            1139,
+            305,
+            1411
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              120,
+              679
+            ],
+            [
+              1018,
+              679
+            ],
+            [
+              1018,
+              1485
+            ],
+            [
+              120,
+              1485
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "tamano_px": 34,
+          "minimo_px": 13,
+          "margen_revision_px": 4,
+          "trazo_px": 3,
+          "box_composicion": [
+            146,
+            1139,
+            305,
+            1411
+          ]
+        },
+        {
+          "id": "globo_96_texto",
+          "texto_original": "「OUT」第㉖巻／完",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            108,
+            1497,
+            335,
+            1528
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              103,
+              1492
+            ],
+            [
+              340,
+              1492
+            ],
+            [
+              340,
+              1533
+            ],
+            [
+              103,
+              1533
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_96_texto_area",
+          "tamano_px": 34,
+          "minimo_px": 13,
+          "margen_revision_px": 4,
+          "trazo_px": 0,
+          "box_composicion": [
+            108,
+            1497,
+            335,
+            1528
+          ]
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_00",
+          "poligono": [
+            [
+              106,
+              12
+            ],
+            [
+              292,
+              12
+            ],
+            [
+              292,
+              38
+            ],
+            [
+              106,
+              38
+            ]
+          ]
+        },
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              845,
+              1550
+            ],
+            [
+              1018,
+              1550
+            ],
+            [
+              1018,
+              1590
+            ],
+            [
+              845,
+              1590
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

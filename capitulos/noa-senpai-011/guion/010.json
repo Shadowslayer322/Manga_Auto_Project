@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "b37bb35fa2180e5c277621caff48ccf6dd0d2bee97bc7c486e174ccdf092510f",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "はい…？",
+          "traduccion_es": "¿Sí...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "大学のハロウィン用に買ったの！",
+          "traduccion_es": "¡Lo compré para Halloween en la universidad!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "その時は恥ずかしくて着れなかったけど 捨てるのもったいないから着ちゃった〜",
+          "traduccion_es": "En ese entonces me dio pena ponérmelo, ¡pero me daba lástima tirarlo, así que me lo puse~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "じゃん！",
+          "traduccion_es": "¡Tarán!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "この人片付ける気あるのか…？",
+          "traduccion_es": "¿De verdad piensa limpiar o no...?",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

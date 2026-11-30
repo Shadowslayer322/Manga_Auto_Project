@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "309818718c0fa2ad164b37fbd3acc55a24d2ef25ec1980719d07ed2af7d12c7b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "うち 泊まろうよ！",
+          "traduccion_es": "¡Quédate a dormir hoy!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "え… でも…",
+          "traduccion_es": "Eh... pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "はい！ 理人くん用の布団！",
+          "traduccion_es": "¡Toma! ¡El futón que compré para ti!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "マジであるんだ…",
+          "traduccion_es": "De verdad tenía uno...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "よし…",
+          "traduccion_es": "Bien...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "じゃあ…",
+          "traduccion_es": "entonces...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "FILE.015 のあ先輩とお泊まり",
+          "traduccion_es": "Archivo 015: Noa-senpai y la pijamada",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

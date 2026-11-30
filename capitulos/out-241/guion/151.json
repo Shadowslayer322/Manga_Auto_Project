@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "151.jpg",
+      "raw_sha256": "d24df551af13a864a4759ee4653e404f0b4262fd9ba63eea8165baf76cf9e682",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "さっき今回の抗争は;",
+          "traduccion_es": "Hace un momento les dije que esta guerra...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺らの生存競争だって話をしたよな...",
+          "traduccion_es": "Es una lucha por nuestra supervivencia...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "その理由は7代目斬人が今回の狂乱鬼との抗争の決着を...",
+          "traduccion_es": "La razón es que los patrocinadores están observando...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "どうつけるのかを支援者達が見ているからだ...",
+          "traduccion_es": "Cómo el Séptimo Kirihito resolverá esta guerra contra los Kyoranki...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "つまり今回の抗争に勝利し...",
+          "traduccion_es": "En otras palabras, si ganamos esta guerra...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "支援者に評価され...",
+          "traduccion_es": "Y somos evaluados por los patrocinadores...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "そして何らかの成果を上げた者は...",
+          "traduccion_es": "Aquellos que logren algún tipo de resultado...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "選別対象になる可能性が高ェ...",
+          "traduccion_es": "Tienen muchas posibilidades de ser seleccionados...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

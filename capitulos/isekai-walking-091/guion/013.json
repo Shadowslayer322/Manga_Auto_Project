@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.png",
+      "raw_sha256": "de1fedeaf2e6d4eb105bc2ae3caf9e11111b03d4f1b38f041e2c638a9c20bf6d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THESE ARE JUST INGREDIENTS THAT KEEP REALLY WELL, THAT'S ALL!",
+          "traduccion_es": "¡Son solo ingredientes que se conservan muy bien, eso es todo!",
+          "rol_fuente": "normal",
+          "pos": [
+            173,
+            205
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "H-HUH? N-NO, TH-THAT'S RIDICULOUS!",
+          "traduccion_es": "¿E-eh? ¡N-no, qué cosas dices!",
+          "rol_fuente": "normal",
+          "pos": [
+            796,
+            171
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "FOR A MOMENT THERE, I THOUGHT YOU WERE ONE OF THE RICHEST MERCHANTS ON THE CONTINENT!",
+          "traduccion_es": "¡Por un momento pensé que eras uno de los mercaderes más ricos del continente!",
+          "rol_fuente": "normal",
+          "pos": [
+            180,
+            538
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH, IS THAT ALL?",
+          "traduccion_es": "¿Ah, solo era eso?",
+          "rol_fuente": "normal",
+          "pos": [
+            880,
+            496
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "JEEZ! YOU SCARED ME HALF TO DEATH!",
+          "traduccion_es": "¡Cielos, me diste un susto de muerte!",
+          "rol_fuente": "normal",
+          "pos": [
+            788,
+            504
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH, I SEE! THAT MAKES SENSE.",
+          "traduccion_es": "¡Ah, ya veo! Tiene sentido.",
+          "rol_fuente": "normal",
+          "pos": [
+            568,
+            490
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "SORRY ABOUT THAT!",
+          "traduccion_es": "¡Perdón por eso!",
+          "rol_fuente": "normal",
+          "pos": [
+            845,
+            811
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "...WE'VE HAD OUR SHORT BREAK.",
+          "traduccion_es": "...ya tuvimos nuestro breve descanso.",
+          "rol_fuente": "normal",
+          "pos": [
+            147,
+            829
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "NOW...",
+          "traduccion_es": "Ahora...",
+          "rol_fuente": "normal",
+          "pos": [
+            414,
+            780
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "H-HUH? N-NO, TH-THAT'S RIDICULOUS!",
+          "pos": [
+            796,
+            171
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THESE ARE JUST INGREDIENTS THAT KEEP REALLY WELL, THAT'S ALL!",
+          "pos": [
+            173,
+            205
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH, IS THAT ALL?",
+          "pos": [
+            880,
+            496
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "JEEZ! YOU SCARED ME HALF TO DEATH!",
+          "pos": [
+            788,
+            504
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH, I SEE! THAT MAKES SENSE.",
+          "pos": [
+            568,
+            490
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "FOR A MOMENT THERE, I THOUGHT YOU WERE ONE OF THE RICHEST MERCHANTS ON THE CONTINENT!",
+          "pos": [
+            180,
+            538
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "SORRY ABOUT THAT!",
+          "pos": [
+            845,
+            811
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "NOW...",
+          "pos": [
+            414,
+            780
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "...WE'VE HAD OUR SHORT BREAK.",
+          "pos": [
+            147,
+            829
+          ]
+        },
+        {
+          "texto_original": "はははは AH HA HA HA",
+          "pos": [
+            925,
+            747
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

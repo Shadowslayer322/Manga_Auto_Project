@@ -1,0 +1,43 @@
+# Entornos y caches de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Archivos de sistema y editores
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.vscode/
+.idea/
+
+# Carpetas de trabajo pesado y salidas de procesamiento (Photoshop / render)
+outputs/
+work/
+trabajo_*/
+prueba_*/
+.mask-transfer/
+
+# Archivos pesados y temporales
+*.zip
+*.rar
+*.7z
+*.tar*
+*.psd
+*.psb
+*.tmp
+*.tmp.json
+*.log
+
+# Capturas y pruebas sueltas en la raíz
+004_*.png
+cap3_*.png
+mascara_*.png
+vista_*.jpg
+vista_*.png

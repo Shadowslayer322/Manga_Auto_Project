@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "131.jpg",
+      "raw_sha256": "99c9126e7c6cb6dc98ebf11502f2b5097faf03907084b6a9912e73db455f7a18",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "先天的なサイコハスタイプは脳の構造で感情や衝動抑制を司る部位に間違いがあるのが原因っす...",
+          "traduccion_es": "Los psicópatas congénitos tienen una falla en la estructura cerebral que controla las emociones y los impulsos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_72_texto",
+          "texto_original": "前頭前野",
+          "traduccion_es": "Corteza prefrontal",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_70_texto",
+          "texto_original": "サイコパスは通常人と比べて前頭前皮質腹内側部から扁桃体にかけての活動が低下",
+          "traduccion_es": "En los psicópatas, la actividad entre la corteza prefrontal ventromedial y la amígdala es menor que en otras personas.",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_71_texto",
+          "texto_original": "扁桃体",
+          "traduccion_es": "Amígdala",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "対して後天的なソシオハスタイプは先程話した主に幼少期の家庭環境が影響で反社会的人格が形成された結果と言えます",
+          "traduccion_es": "En cambio, los sociópatas adquiridos son el resultado de una personalidad antisocial formada por factores externos, principalmente el entorno familiar en la infancia.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "両者とも他者への共感能力に欠け思考が冷淡で自己中心的外面が良く魅力的に見えるのが特徴で...",
+          "traduccion_es": "Ambos carecen de empatía, tienen un pensamiento frío y egocéntrico, y se caracterizan por tener una apariencia atractiva...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "心理学では両者とも反社会性人格障害と一括りにされてるんですが...",
+          "traduccion_es": "En psicología, ambos se agrupan bajo el trastorno de personalidad antisocial, pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "当然仮社会性人格障害でも全てが反社会的勢力になる訳ではないし...",
+          "traduccion_es": "Obviamente, tener un trastorno antisocial no significa que todos se convertirán en fuerzas delictivas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "むしろ社会に真面目に生活しながら生きつらさに精神科や心療内科に通っている人がほとんどです",
+          "traduccion_es": "En realidad, la mayoría son personas que viven seriamente en la sociedad y asisten a psiquiatría o medicina interna por la dificultad de su vida.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

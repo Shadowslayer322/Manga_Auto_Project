@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "width": 1127,
+      "height": 1600,
+      "raw_sha256": "cc536682e974cf75450bc1eaf9515cf4a744d0fde3759acef66b78a5bdf28a60",
+      "zonas": [
+        {
+          "id": "p012_r01",
+          "texto_original": "電光",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            130,
+            290,
+            351,
+            711
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              75,
+              0
+            ],
+            [
+              1126,
+              0
+            ],
+            [
+              1126,
+              992
+            ],
+            [
+              75,
+              992
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 5
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "p012_sfx01",
+          "poligono": [
+            [
+              600,
+              0
+            ],
+            [
+              1060,
+              0
+            ],
+            [
+              1060,
+              410
+            ],
+            [
+              600,
+              410
+            ]
+          ]
+        },
+        {
+          "id": "p012_sfx02",
+          "poligono": [
+            [
+              715,
+              1090
+            ],
+            [
+              880,
+              1090
+            ],
+            [
+              880,
+              1265
+            ],
+            [
+              715,
+              1265
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

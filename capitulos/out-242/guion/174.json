@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "174.jpg",
+      "raw_sha256": "0b1dbcf41a9cf3d144e294928184bf9101c30a7168fa3e382e1602d4b9eee3d7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "確かにそれは俺も考えた..",
+          "traduccion_es": "Es cierto, yo también lo pensé...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "だがこの件をアイツが俺に話していたのは..",
+          "traduccion_es": "Pero el hecho de que él me contara esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ヤングボウルで死んだ状くんを目の前にしての状況で...",
+          "traduccion_es": "Frente a la situación de tener a Sho, quien murió en Young Bowl, delante de sus ojos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "とても嘘を言っているようには見えなかったんだ...",
+          "traduccion_es": "No parecía para nada que estuviera mintiendo...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

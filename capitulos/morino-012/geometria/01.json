@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "01.jpg",
+      "width": 1402,
+      "height": 2100,
+      "raw_sha256": "e0e04021ede0568bf190c991d3ab7f46a4669595fa3c0f00d36887f8b8f03445",
+      "zonas": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "CHAPTER 12: LANGUID DOWSING",
+          "rol_revisado": "titulo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            85,
+            12,
+            1317,
+            148
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1401,
+              0
+            ],
+            [
+              1401,
+              2099
+            ],
+            [
+              0,
+              2099
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "box_composicion": [
+            85,
+            12,
+            1317,
+            148
+          ],
+          "tamano_px": 64,
+          "trazo_px": 5,
+          "margen_revision_px": 4,
+          "interlineado_ratio": 1.04,
+          "lineas_maximas": 1
+        },
+        {
+          "id": "logo_serie",
+          "texto_original": "MORINO-SAN JUST WON'T LEAVE ME BE",
+          "rol_revisado": "titulo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            527,
+            1712,
+            1384,
+            2064
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1401,
+              0
+            ],
+            [
+              1401,
+              2099
+            ],
+            [
+              0,
+              2099
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "box_composicion": [
+            527,
+            1712,
+            1384,
+            2064
+          ],
+          "tamano_px": 105,
+          "trazo_px": 5,
+          "margen_revision_px": 4,
+          "interlineado_ratio": 1.04,
+          "lineas_maximas": 2
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "03.jpg",
+      "raw_sha256": "b5ecc57014e9b8ce97e1e5ffc629c1bc6ca9d785b98f85cb6005c988f7288a30",
+      "bloques": [
+        {
+          "id": "marca_dulce",
+          "texto_original": "ポアロ",
+          "traduccion_es": "POIROT",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "chocolate",
+          "texto_original": "チョコレート",
+          "traduccion_es": "CHOCOLATE",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "asiento",
+          "texto_original": "WHY ARE YOU IN MY SEAT?",
+          "traduccion_es": "¿Por qué estás en mi asiento?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

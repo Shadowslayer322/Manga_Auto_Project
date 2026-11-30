@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "e5901a2d591c8646c3a11dacd7ac2f146f45b802f313599d73f643bb6c9619a0",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くん！ ランチ行こ〜！",
+          "traduccion_es": "¡Rihito-kun! ¡Vamos a almorzar~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "美味しそうなイタリアン見つけたんだ〜 理人くんイタリアン好き？",
+          "traduccion_es": "¡Encontré un restaurante italiano buenísimo~! ¿Te gusta la comida italiana?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あたしまたピザ食べたくて〜っ 窯焼きのお店なんだって！",
+          "traduccion_es": "¡Tengo antojo de pizza otra vez~! ¡Dicen que la hacen al horno de leña!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あ… のあ先輩 すいません",
+          "traduccion_es": "Ah... perdón, Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "先約があるので無理です",
+          "traduccion_es": "Ya tengo otro compromiso, así que no puedo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "え…",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

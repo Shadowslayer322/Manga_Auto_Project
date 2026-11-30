@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "7a6f6ebd8e5ab413d39202eb82f410d84712ef7f3050195bae96a0312e2deb89",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くん… 飲みいこ…♡",
+          "traduccion_es": "Rihito-kun... vamos a tomar algo... ♡",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "え 今から？",
+          "traduccion_es": "¿Eh? ¿Ahorita?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "いーじゃん 久々じゃん!!",
+          "traduccion_es": "¡Anda, qué tiene! ¡Hace mucho que no vamos!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "ねえ 行こうよー ねぇーっ!!",
+          "traduccion_es": "¡Vamos, por favor, sí~!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "はぁ… もう…",
+          "traduccion_es": "Ay... ya qué...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "はいはい…",
+          "traduccion_es": "Sí, sí, vamos...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

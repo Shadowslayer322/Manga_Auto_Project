@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "18.jpg",
+      "width": 1303,
+      "height": 2048,
+      "raw_sha256": "1f6cf35a6cac2f1eeae9a18f8ca39b97e586982d60007c4932c2e8e26c97d17d",
+      "zonas": [
+        {
+          "id": "p18_01",
+          "texto_original": "ひ〜!!",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            199,
+            102,
+            385,
+            333
+          ],
+          "poligono_globo": [
+            [
+              369,
+              146
+            ],
+            [
+              384,
+              213
+            ],
+            [
+              384,
+              215
+            ],
+            [
+              382,
+              276
+            ],
+            [
+              301,
+              332
+            ],
+            [
+              264,
+              309
+            ],
+            [
+              219,
+              268
+            ],
+            [
+              199,
+              207
+            ],
+            [
+              199,
+              205
+            ],
+            [
+              208,
+              132
+            ],
+            [
+              262,
+              111
+            ],
+            [
+              332,
+              102
+            ]
+          ],
+          "poligono_panel": [
+            [
+              85,
+              90
+            ],
+            [
+              391,
+              90
+            ],
+            [
+              391,
+              715
+            ],
+            [
+              85,
+              715
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p18_01_area",
+          "box_composicion": [
+            226,
+            141,
+            362,
+            287
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p18_02",
+          "texto_original": "カァ！",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            680,
+            301,
+            819,
+            439
+          ],
+          "poligono_globo": [
+            [
+              780,
+              314
+            ],
+            [
+              818,
+              372
+            ],
+            [
+              775,
+              435
+            ],
+            [
+              724,
+              438
+            ],
+            [
+              683,
+              420
+            ],
+            [
+              680,
+              351
+            ],
+            [
+              680,
+              348
+            ],
+            [
+              699,
+              309
+            ],
+            [
+              749,
+              301
+            ]
+          ],
+          "poligono_panel": [
+            [
+              367,
+              196
+            ],
+            [
+              1213,
+              196
+            ],
+            [
+              1213,
+              713
+            ],
+            [
+              367,
+              713
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p18_02_area",
+          "box_composicion": [
+            698,
+            325,
+            784,
+            418
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p18_03",
+          "texto_original": "おちるううううう",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            1073,
+            975,
+            1292,
+            1046
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              85,
+              754
+            ],
+            [
+              1302,
+              754
+            ],
+            [
+              1302,
+              2047
+            ],
+            [
+              85,
+              2047
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "box_composicion": [
+            1073,
+            975,
+            1292,
+            1046
+          ],
+          "tamano_px": 32,
+          "margen_revision_px": 5,
+          "trazo_px": 3
+        },
+        {
+          "id": "p18_04",
+          "texto_original": "時間稼ぎは見破られた…頼むぜカラスさん!!",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            161,
+            1323,
+            354,
+            1711
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              85,
+              754
+            ],
+            [
+              1302,
+              754
+            ],
+            [
+              1302,
+              2047
+            ],
+            [
+              85,
+              2047
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "box_composicion": [
+            161,
+            1323,
+            354,
+            1711
+          ],
+          "tamano_px": 32,
+          "margen_revision_px": 5,
+          "trazo_px": 4,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "p18_05",
+          "texto_original": "単行本情報アリ！ 第33話・完",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            182,
+            1944,
+            776,
+            2011
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              85,
+              754
+            ],
+            [
+              1302,
+              754
+            ],
+            [
+              1302,
+              2047
+            ],
+            [
+              85,
+              2047
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "box_composicion": [
+            182,
+            1944,
+            776,
+            2011
+          ],
+          "tamano_px": 32,
+          "margen_revision_px": 5,
+          "trazo_px": 3
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              85,
+              716
+            ],
+            [
+              111,
+              716
+            ],
+            [
+              111,
+              749
+            ],
+            [
+              85,
+              749
+            ]
+          ]
+        },
+        {
+          "id": "reserva_02",
+          "poligono": [
+            [
+              133,
+              1950
+            ],
+            [
+              181,
+              1950
+            ],
+            [
+              181,
+              2010
+            ],
+            [
+              133,
+              2010
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

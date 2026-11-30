@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "raw_sha256": "a337503eafd6be3a85ef123c1d282670c54b3985cc8cac06c76af8abcae70a4c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "グリード殿？",
+          "traduccion_es": "¿Señor Greed?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "exterior_01",
+          "texto_original": "直視できるか――!!",
+          "traduccion_es": "¡¿Cómo voy a sostenerle la mirada?!",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

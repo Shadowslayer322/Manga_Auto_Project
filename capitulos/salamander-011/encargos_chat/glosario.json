@@ -1,0 +1,48 @@
+{
+  "serie": "Salamander",
+  "capitulo": "11 - The Estrangement Cherry Tree",
+  "titulo_capitulo_es": "Capítulo 11: El cerezo del distanciamiento",
+  "perfil_editorial": "manga-general",
+  "idioma_origen": "en",
+  "idioma_destino": "es-419",
+  "personajes": {
+    "Manda Miyahira": {
+      "genero": "femenino",
+      "honorifico": "Manda-san",
+      "notas": "Amiga de la infancia de Ryuga; protagonista femenina."
+    },
+    "Ryuga": {
+      "genero": "masculino",
+      "honorifico": "Ryuga-kun",
+      "notas": "Estudiante transferido de la cinta en la cabeza; amigo de la infancia de Manda."
+    },
+    "Misaki Oshida": {
+      "genero": "femenino",
+      "honorifico": "Oshida-chan",
+      "alias": "Oshimie",
+      "notas": "Integrante del dúo influencer Canal Oshidori."
+    },
+    "Eru Torigoshi": {
+      "genero": "masculino",
+      "honorifico": "Torigoshi-kun / Eru-kun",
+      "alias": "Doriel",
+      "notas": "Integrante del dúo influencer Canal Oshidori."
+    },
+    "Sara": {
+      "genero": "femenino",
+      "honorifico": "Sara-senpai",
+      "notas": "Senpai del Consejo Estudiantil; habla en registro ligeramente solemne/formal."
+    }
+  },
+  "terminos": {
+    "Oshidori Channel": "Canal Oshidori",
+    "Estrangement Cherry Tree": "Cerezo del Distanciamiento",
+    "DORIEL × OSHIMIE": "DORIEL × OSHIMIE (decoración original conservada)",
+    "Soft P": "Soft P (interfaz de celular conservada)",
+    "@AN_AN_TANAKA": "@AN_AN_TANAKA (usuario conservado)"
+  },
+  "notas_pipeline": [
+    "06.jpg globo_01 ('HAH!') conservado como decoracion sin limpiar por politica de text_policy.SOUNDS.",
+    "15.jpg globo_01 ('!!') conservado como decoracion sin limpiar por politica de puntuacion pura de text_policy."
+  ]
+}

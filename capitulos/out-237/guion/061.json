@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "061.jpg",
+      "raw_sha256": "3555c9a3099c3639aa680a120e871789802abf6060ffab3428e22d3f71917261",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "へへッ...大島先輩",
+          "traduccion_es": "Je... Oshima-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "アンタらが警察に思ったより早くおかった鑑別出てこられて",
+          "traduccion_es": "Ustedes fueron capturados por la policía más rápido de lo que pensábamos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "しっかし...アンタにゃさすがに俺も同情するぜ...",
+          "traduccion_es": "Pero la verdad... hasta yo siento lástima por usted...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ハルケンみてぇな酷ェ野郎についていってるばっかりにヨォ...",
+          "traduccion_es": "Solo por andar siguiendo a un tipo tan malo como Haruken...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "まァ正直田口っさんより酷ェかもな...",
+          "traduccion_es": "Aunque, siendo honesto, puede que sea peor que el señor Iguchi...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "グッ...グクッ...",
+          "traduccion_es": "Guh... kkh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "オイお前...",
+          "traduccion_es": "Oye, tú...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

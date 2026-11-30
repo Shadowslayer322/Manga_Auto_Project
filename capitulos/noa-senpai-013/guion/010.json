@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "83c2d9d2bd9408325692a92d1453e7a88740240844ef5a71308d17dd610e1683",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あいつ正直しんどいっしょ？",
+          "traduccion_es": "Ella, siendo francos, es bastante pesadita, ¿no?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "……まぁ 正直…",
+          "traduccion_es": "...Bueno, siendo sincero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "はい…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "アハハ やっぱりな!!",
+          "traduccion_es": "¡Jajaja! ¡Sabía que sí!",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

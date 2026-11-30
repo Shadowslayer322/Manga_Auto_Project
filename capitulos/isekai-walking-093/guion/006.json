@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.png",
+      "raw_sha256": "a8eb9f483e6ca0db8d7e9f31c2512b4155af1856b10fd0bad01dc070a504cce8",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THAT LAYLA OF YOURS TRUSTS YOU WITH HER WHOLE HEART!",
+          "traduccion_es": "¡Esa Layla confía en ti con todo su corazón!",
+          "rol_fuente": "normal",
+          "pos": [
+            722,
+            257
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "DON'T WORRY.",
+          "traduccion_es": "No se preocupen.",
+          "rol_fuente": "normal",
+          "pos": [
+            423,
+            766
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SURE SHE CAN DO IT.",
+          "traduccion_es": "Estoy segura de que puede lograrlo.",
+          "rol_fuente": "normal",
+          "pos": [
+            133,
+            853
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "MISS LAYLA...",
+          "traduccion_es": "Señorita Layla...",
+          "rol_fuente": "normal",
+          "pos": [
+            522,
+            906
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THAT LAYLA OF YOURS TRUSTS YOU WITH HER WHOLE HEART!",
+          "pos": [
+            722,
+            257
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "MISS LAYLA...",
+          "pos": [
+            522,
+            906
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "DON'T WORRY.",
+          "pos": [
+            423,
+            766
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SURE SHE CAN DO IT.",
+          "pos": [
+            133,
+            853
+          ]
+        },
+        {
+          "texto_original": "タタタタタ… TIP TAP TIP TAP TIP",
+          "pos": [
+            835,
+            730
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

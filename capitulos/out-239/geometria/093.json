@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "093.jpg",
+      "width": 1125,
+      "height": 1600,
+      "raw_sha256": "8ba8be8360cd3de37ece773306f3c99aee8a85e09e303b802c853d952cb2f21a",
+      "zonas": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第239話",
+          "rol_revisado": "titulo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            102,
+            42,
+            370,
+            108
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              97,
+              37
+            ],
+            [
+              375,
+              37
+            ],
+            [
+              375,
+              113
+            ],
+            [
+              97,
+              113
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "area_titulo",
+          "tamano_px": 43,
+          "minimo_px": 13,
+          "margen_revision_px": 4,
+          "trazo_px": 0,
+          "box_composicion": [
+            102,
+            42,
+            370,
+            108
+          ],
+          "lineas_maximas": 1
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_00",
+          "poligono": [
+            [
+              106,
+              12
+            ],
+            [
+              292,
+              12
+            ],
+            [
+              292,
+              38
+            ],
+            [
+              106,
+              38
+            ]
+          ]
+        },
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              845,
+              1550
+            ],
+            [
+              1018,
+              1550
+            ],
+            [
+              1018,
+              1590
+            ],
+            [
+              845,
+              1590
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

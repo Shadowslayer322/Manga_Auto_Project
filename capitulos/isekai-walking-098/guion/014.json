@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.png",
+      "raw_sha256": "80ce3c8127a4b49d92212c7c3d00c7408972bd9e73c809160ede6ec03e0adc73",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I WAS JUST LONELY.",
+          "traduccion_es": "Solo me sentía sola.",
+          "rol_fuente": "narrador",
+          "pos": [
+            843,
+            252
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SO GOOD!",
+          "traduccion_es": "¡Qué rico!",
+          "rol_fuente": "emocion",
+          "pos": [
+            672,
+            178
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WAY BETTER THAN RUI-RUI'S MUSHROOM ROLLS!",
+          "traduccion_es": "¡Mucho mejor que los bollos de champiñón de Rui-Rui!",
+          "rol_fuente": "emocion",
+          "pos": [
+            221,
+            218
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "RUI-RUI MADE MUSHROOM BREAD TOO?!",
+          "traduccion_es": "¡¿Rui-Rui también hizo pan de champiñón?!",
+          "rol_fuente": "normal",
+          "pos": [
+            172,
+            514
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HEH...",
+          "traduccion_es": "Je...",
+          "rol_fuente": "normal",
+          "pos": [
+            877,
+            755
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I'M GLAD YOU LIKE IT.",
+          "traduccion_es": "Me alegra que te guste.",
+          "rol_fuente": "normal",
+          "pos": [
+            853,
+            877
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I WAS JUST LONELY.",
+          "pos": [
+            843,
+            252
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SO GOOD!",
+          "pos": [
+            672,
+            178
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WAY BETTER THAN RUI-RUI'S MUSHROOM ROLLS!",
+          "pos": [
+            221,
+            218
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "RUI-RUI MADE MUSHROOM BREAD TOO?!",
+          "pos": [
+            172,
+            514
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HEH...",
+          "pos": [
+            877,
+            755
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I'M GLAD YOU LIKE IT.",
+          "pos": [
+            853,
+            877
+          ]
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            110,
+            865
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "がつ CHOMP がつ CHOMP",
+          "pos": [
+            581,
+            733
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

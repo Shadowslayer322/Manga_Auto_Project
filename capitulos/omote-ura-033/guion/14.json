@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "14.jpg",
+      "raw_sha256": "1a5f4e38490e16ee19cf293fe8a1103cdb73896e3d54ce1ffcc69c3b041994cb",
+      "bloques": [
+        {
+          "id": "p14_01",
+          "texto_original": "…鍛治摩、貴様の師の一人 風林寺砕牙は暗鶚を混乱させ しかも、もう一人の師である暗鶚の首領を手にかけた男…",
+          "traduccion_es": "Kajima, uno de tus maestros, Saiga Furinji, sumió a Kuremisago en el caos y mató a tu otro maestro, el líder de Kuremisago…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p14_02",
+          "texto_original": "そうだぞ、貴様はもとよりよそ者！立場をわきまえておろうのう？",
+          "traduccion_es": "¡Exacto! Siempre has sido un forastero. Sabes cuál es tu lugar, ¿verdad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p14_03",
+          "texto_original": "…わかってますって。",
+          "traduccion_es": "…Ya lo sé.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p14_04",
+          "texto_original": "まあまあ…",
+          "traduccion_es": "Calma…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p14_05",
+          "texto_original": "遠い昔に達人になった皆さんは もはやお忘れとは思いますが…",
+          "traduccion_es": "Supongo que ya lo olvidaron, pues todos ustedes se convirtieron en maestros hace mucho…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p14_06",
+          "texto_original": "「達人一歩手前の妙手」には ありがちなことでしてね。",
+          "traduccion_es": "Es algo que suele pasarles a los expertos que están a un paso de convertirse en maestros.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p14_07",
+          "texto_original": "格下との手合わせで 技が格下に引っ張られてしまったのですよ。",
+          "traduccion_es": "Al pelear con alguien de menor nivel, su técnica se ajustó a la de él.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p14_08",
+          "texto_original": "誰です？",
+          "traduccion_es": "¿Quién es?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p14_09",
+          "texto_original": "格下連発してるの",
+          "traduccion_es": "Y no para de decir «de menor nivel».",
+          "rol_fuente": "impreso"
+        }
+      ]
+    }
+  ]
+}

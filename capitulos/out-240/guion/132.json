@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "132.jpg",
+      "raw_sha256": "49ea9a58fc2b3e2f2c6b1678cfeb7e8e6e877c471085a68ff39ae6c6d56bff4c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ですがやはりそうした環境的要国や個人的要因の...",
+          "traduccion_es": "Pero, debido",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "特性ゆえに一定数不良になる可能性が高くなるっす",
+          "traduccion_es": "Por su naturaleza, hay muchas probabilidades de que salgan defectuosos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "その後過程の中でツルが非行貨団のスケヤンキーの小さなチームから始まり...",
+          "traduccion_es": "Después de que Tsuru empezó en un pequeño equipo de \"skyankies\" delincuentes...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "最終的にヤクザや半グレ等のプロの反社になっていく可能性が高くなったいく...",
+          "traduccion_es": "...las probabilidades de que terminara siendo un profesional, como un yakuza o un \"han-gure\", aumentaron...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "つまりネガティブな何かたった一つの要因で決定する訳ではなく...",
+          "traduccion_es": "Es decir, no se decide por un solo factor negativo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "複数の要因が、結果的に有機的に関連、仮社会的人物を作り出していくしながら...",
+          "traduccion_es": "Sino que múltiples factores se relacionan orgánicamente, creando a una persona con problemas sociales...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そう考えると最終的にはコスパの悪いヤクザになる理由なんて...",
+          "traduccion_es": "Si lo piensas, no hay una sola razón para que alguien termine siendo un yakuza con mala relación costo-beneficio...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

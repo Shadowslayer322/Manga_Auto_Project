@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.png",
+      "raw_sha256": "26331a00f09ebbe513578337135b96557da727e7616b20953d95be1240b073de",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THANK YOU VERY MUCH...",
+          "traduccion_es": "Muchas gracias...",
+          "rol_fuente": "normal",
+          "pos": [
+            794,
+            173
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...FOR YOUR INCREDIBLE PROPOSAL.",
+          "traduccion_es": "...por su increíble propuesta.",
+          "rol_fuente": "normal",
+          "pos": [
+            660,
+            231
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "BUT...",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal",
+          "pos": [
+            139,
+            261
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SO, UMM...",
+          "traduccion_es": "Pues, em...",
+          "rol_fuente": "normal",
+          "pos": [
+            308,
+            438
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AS YOU CAN SEE, OUR VILLAGE IS IN RUINS.",
+          "traduccion_es": "Como puede ver, nuestra aldea está en ruinas.",
+          "rol_fuente": "normal",
+          "pos": [
+            792,
+            504
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ABOUT THAT...",
+          "traduccion_es": "Sobre eso...",
+          "rol_fuente": "normal",
+          "pos": [
+            112,
+            518
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "MAYOR!",
+          "traduccion_es": "¡Alcalde!",
+          "rol_fuente": "normal",
+          "pos": [
+            427,
+            636
+          ]
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "I HEARD FROM MISS FREDERICA...",
+          "traduccion_es": "Escuché de la señorita Frederica...",
+          "rol_fuente": "normal",
+          "pos": [
+            797,
+            845
+          ]
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "...THAT YOUR VILLAGE GATHERS HERBS AND EDIBLE PLANTS FROM THE NEARBY FORESTED HILLS.",
+          "traduccion_es": "...que en su aldea recolectan hierbas y plantas comestibles en las colinas boscosas cercanas.",
+          "rol_fuente": "normal",
+          "pos": [
+            624,
+            848
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "IF IT'S ALL RIGHT WITH YOU...",
+          "traduccion_es": "Si no tiene inconveniente...",
+          "rol_fuente": "normal",
+          "pos": [
+            149,
+            851
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "THERE'S NO WAY WE CAN REPAY YOU FOR—",
+          "traduccion_es": "No tenemos cómo pagarle por...",
+          "rol_fuente": "normal",
+          "pos": [
+            492,
+            509
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THANK YOU VERY MUCH...",
+          "pos": [
+            794,
+            173
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...FOR YOUR INCREDIBLE PROPOSAL.",
+          "pos": [
+            660,
+            231
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "BUT...",
+          "pos": [
+            139,
+            261
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AS YOU CAN SEE, OUR VILLAGE IS IN RUINS.",
+          "pos": [
+            792,
+            504
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "THERE'S NO WAY WE CAN REPAY YOU FOR—",
+          "pos": [
+            492,
+            509
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "MAYOR!",
+          "pos": [
+            427,
+            636
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SO, UMM...",
+          "pos": [
+            308,
+            438
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ABOUT THAT...",
+          "pos": [
+            112,
+            518
+          ]
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "I HEARD FROM MISS FREDERICA...",
+          "pos": [
+            797,
+            845
+          ]
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "...THAT YOUR VILLAGE GATHERS HERBS AND EDIBLE PLANTS FROM THE NEARBY FORESTED HILLS.",
+          "pos": [
+            624,
+            848
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "IF IT'S ALL RIGHT WITH YOU...",
+          "pos": [
+            149,
+            851
+          ]
+        }
+      ]
+    }
+  ]
+}

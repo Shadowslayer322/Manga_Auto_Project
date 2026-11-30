@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "07.jpg",
+      "raw_sha256": "ea29c1d37406b91cb2defed3128c43c63d05a3e345ddc3250a71cf79ee98b6f8",
+      "bloques": [
+        {
+          "id": "p07_01",
+          "texto_original": "兼一、お前と戦ってから なんだか体の調子が良くなってな！",
+          "traduccion_es": "¡Kenichi, desde que peleé contigo, por alguna razón mi cuerpo se siente mucho mejor!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p07_02",
+          "texto_original": "この一年の修行で 武の神髄に近づけた気さえしているぜ!!",
+          "traduccion_es": "¡Con un año de entrenamiento, hasta siento que me acerqué a la esencia de las artes marciales!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p07_03",
+          "texto_original": "この気当たり… やはり達人のそれと同じものを感じる！",
+          "traduccion_es": "La presión de su ki… ¡Es igual a la que emana de un maestro!",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p07_04",
+          "texto_original": "俺とお前、どちらが更なる武の高みに近づいたか知りたいだろ？",
+          "traduccion_es": "Quieres saber cuál de los dos ha llegado más lejos en las artes marciales, ¿verdad?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

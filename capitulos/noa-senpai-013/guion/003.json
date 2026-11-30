@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "65565b85c31d5aeb52a781e33feaf0998a872a74ad1caf0725abb9ea23b99642",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あたしと会えないの寂しくないの？",
+          "traduccion_es": "¿No te da pena no poder estar conmigo?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "恋しくならない？",
+          "traduccion_es": "¿No me vas a extrañar...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "……別に",
+          "traduccion_es": "...No.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "少しはなってよぉ!!",
+          "traduccion_es": "¡¡Dime que aunque sea un poco!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "もういいだろっ！",
+          "traduccion_es": "¡Ya déjalo!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

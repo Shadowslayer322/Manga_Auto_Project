@@ -1,0 +1,46 @@
+{
+  "size": [
+    960,
+    1378
+  ],
+  "balloons": [],
+  "text": [],
+  "deteccion_raw": {
+    "bloques": [],
+    "lineas": [
+      [
+        250,
+        126,
+        264,
+        154
+      ],
+      [
+        241,
+        126,
+        255,
+        151
+      ]
+    ],
+    "detector_bloques_disponible": true
+  },
+  "margenes_blancos": [
+    [
+      [
+        896,
+        0
+      ],
+      [
+        959,
+        0
+      ],
+      [
+        959,
+        1377
+      ],
+      [
+        896,
+        1377
+      ]
+    ]
+  ]
+}

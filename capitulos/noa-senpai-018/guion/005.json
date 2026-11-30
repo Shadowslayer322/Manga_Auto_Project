@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "8997eef867c43707d11258b60918eb30e8520fc129c31066953916782a9646b4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "3日後",
+          "traduccion_es": "Tres días después",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "おもしろかった…",
+          "traduccion_es": "Estuvo\nbuenísimo...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "凄いマンガだった… 余韻がまだある",
+          "traduccion_es": "Fue un manga increíble...\nAún me dura\nel impacto.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "同じ作者の別のも買おう…",
+          "traduccion_es": "Debería comprar otro del mismo autor...",
+          "rol_fuente": "fuera_globo",
+          "pos": [
+            795.83,
+            577.19
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "あれ モデルの左腕がない",
+          "traduccion_es": "¿Eh? Al modelo\nle falta el\nbrazo izquierdo.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "バグか…",
+          "traduccion_es": "¿Será\nun bug...?",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

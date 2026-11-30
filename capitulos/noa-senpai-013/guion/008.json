@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "ade1e3c834d7b07fcb50f3c0a52e589cab492b867702416bb02692053dc80264",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "葱衛門さんって大阪でしたよね",
+          "traduccion_es": "Negiemon-san, ¿verdad que usted era de Osaka?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そうやで〜",
+          "traduccion_es": "¡Así es~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "てかなんでこっちエスカレーター左乗るん？",
+          "traduccion_es": "Oye, ¿por qué aquí en las escaleras eléctricas se paran a la izquierda?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "海外も右やし全員ウチらに合わせや〜",
+          "traduccion_es": "En el extranjero también es a la derecha, ¡además así nos alinearíamos todos!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "てか今日 のあ子 来ないん？",
+          "traduccion_es": "¿Y hoy no viene Noako?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "残業なので…",
+          "traduccion_es": "Tiene horas extras...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ふーん…",
+          "traduccion_es": "Mmm...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "あんたさー",
+          "traduccion_es": "Oye...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "のあ子としょっちゅう遊んどるやろー",
+          "traduccion_es": "tú sales bien seguido con Noako, ¿verdad~?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "俺に言われても…",
+          "traduccion_es": "¿Y eso qué tiene que ver conmigo...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

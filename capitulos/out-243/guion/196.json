@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "196.jpg",
+      "raw_sha256": "0f40a3520c913965733955f097d45d9954966b62e69b95cd0490df023e26c943",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "話してくれりゃアンタら全員解放してやる...通報したりしねェとと約束する...",
+          "traduccion_es": "Si hablan, los liberaré a todos... Prometo no llamar a la policía...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "~~~っ...",
+          "traduccion_es": "~~~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "~~~っ...",
+          "traduccion_es": "~~~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "オイコラ大島!!",
+          "traduccion_es": "¡Oye, Oshima!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "そんな口車に乗んじゃねェゾ!!",
+          "traduccion_es": "¡No te dejes engañar por sus palabras!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "裏切ったら一生イジメ殺してやっからな!!",
+          "traduccion_es": "¡Si nos traicionas, te haré la vida imposible hasta que mueras!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "一生イジメ殺スだと...",
+          "traduccion_es": "¿Hacerme la vida imposible hasta que muera...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "この野郎ォ......",
+          "traduccion_es": "¡Maldito seas...!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

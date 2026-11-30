@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "049.jpg",
+      "raw_sha256": "cb0a83611e17d4b7ffbb47b98d0b041d626fdd8b0cc8ef0194cd00285c8b76c3",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オイ...",
+          "traduccion_es": "Oye...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "立てコラ......",
+          "traduccion_es": "¡Levántate, carajo!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "オメェにゃ聞きてェ事が山ほどある...",
+          "traduccion_es": "Tengo un montón de cosas que preguntarte...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "わ...わかった",
+          "traduccion_es": "E... entendido.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "だからちょっと待ってくれ..",
+          "traduccion_es": "Así que espérame un poco...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

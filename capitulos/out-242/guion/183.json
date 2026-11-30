@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "183.jpg",
+      "raw_sha256": "d6988e26f19b8d0f50e027de831a24db1dae62060464f7fec7a465e9e22745ec",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ハルケンと大島は...",
+          "traduccion_es": "Harken y Oshima...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "全く口を割りません...",
+          "traduccion_es": "No están diciendo nada...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "しかもどうやら下っ端の連中は...",
+          "traduccion_es": "Además, parece que los subordinados...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "達也くんを拉致る事以外ほとんど何も聞かされてないみたいです...",
+          "traduccion_es": "No les dijeron casi nada más que secuestrar a Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "何だよオメェら俺に黙って先に始めてたのかよ?",
+          "traduccion_es": "¿Qué onda? ¿Me estaban ocultando que ya habían empezado?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "クッ…!",
+          "traduccion_es": "¡Tsk!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "俺をこの件に関わらせたくねェのは充分わかったがよ...",
+          "traduccion_es": "Entiendo que no quieran involucrarme en esto...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

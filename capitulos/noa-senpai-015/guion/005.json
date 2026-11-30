@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "c118b3896ce2e4e0e9e22bad5e8c2eb3f5f2752f5620062b0d77eb710270e888",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "今日はほんとに楽しい！",
+          "traduccion_es": "¡Hoy me la estoy pasando increíble!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "おっ!! 理人くん いいねっ！",
+          "traduccion_es": "¡Oh!! ¡Bien hecho, Rihito-kun!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "いい波きてる〜",
+          "traduccion_es": "¡Traemos muy buena racha~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "あと一勝すればSSS行けるよ！",
+          "traduccion_es": "¡Con una victoria más llegamos a SSS!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "……ですね…",
+          "traduccion_es": "...Es verdad...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "02.jpg",
+      "width": 1401,
+      "height": 2100,
+      "raw_sha256": "ea10c7da318e761729bf019812da0c2b30608c7a594e3cc66e77d68af1ff85c2",
+      "zonas": [
+        {
+          "id": "estuche",
+          "texto_original": "KEY CASE",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            594,
+            254,
+            703,
+            393
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              138,
+              0
+            ],
+            [
+              1380,
+              0
+            ],
+            [
+              1380,
+              732
+            ],
+            [
+              138,
+              732
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "box_composicion": [
+            590,
+            262,
+            698,
+            388
+          ],
+          "tamano_px": 27,
+          "trazo_px": 0,
+          "margen_revision_px": 4,
+          "rotacion": -12,
+          "minimo_px": 16
+        },
+        {
+          "id": "salon",
+          "texto_original": "THE CLASSROOM, HUH.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            48,
+            806,
+            311,
+            1111
+          ],
+          "poligono_globo": [
+            [
+              134,
+              815
+            ],
+            [
+              115,
+              824
+            ],
+            [
+              96,
+              837
+            ],
+            [
+              72,
+              864
+            ],
+            [
+              59,
+              889
+            ],
+            [
+              53,
+              906
+            ],
+            [
+              48,
+              933
+            ],
+            [
+              49,
+              969
+            ],
+            [
+              56,
+              999
+            ],
+            [
+              67,
+              1024
+            ],
+            [
+              80,
+              1044
+            ],
+            [
+              98,
+              1064
+            ],
+            [
+              121,
+              1081
+            ],
+            [
+              152,
+              1094
+            ],
+            [
+              170,
+              1097
+            ],
+            [
+              195,
+              1096
+            ],
+            [
+              218,
+              1090
+            ],
+            [
+              219,
+              1102
+            ],
+            [
+              224,
+              1108
+            ],
+            [
+              231,
+              1110
+            ],
+            [
+              243,
+              1108
+            ],
+            [
+              257,
+              1100
+            ],
+            [
+              269,
+              1086
+            ],
+            [
+              272,
+              1075
+            ],
+            [
+              266,
+              1062
+            ],
+            [
+              286,
+              1038
+            ],
+            [
+              304,
+              996
+            ],
+            [
+              309,
+              971
+            ],
+            [
+              310,
+              943
+            ],
+            [
+              306,
+              917
+            ],
+            [
+              298,
+              890
+            ],
+            [
+              289,
+              869
+            ],
+            [
+              275,
+              847
+            ],
+            [
+              256,
+              828
+            ],
+            [
+              233,
+              814
+            ],
+            [
+              203,
+              806
+            ],
+            [
+              171,
+              806
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              770
+            ],
+            [
+              1380,
+              770
+            ],
+            [
+              1380,
+              1238
+            ],
+            [
+              0,
+              1238
+            ]
+          ],
+          "forma_globo": "pensamiento",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_salon",
+          "box_composicion": [
+            72,
+            863,
+            280,
+            1036
+          ],
+          "tamano_px": 30,
+          "trazo_px": 0,
+          "margen_revision_px": 4
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "signo_reaccion",
+          "poligono": [
+            [
+              264,
+              138
+            ],
+            [
+              314,
+              138
+            ],
+            [
+              314,
+              202
+            ],
+            [
+              264,
+              202
+            ]
+          ]
+        },
+        {
+          "id": "sfx_hurgar_1",
+          "poligono": [
+            [
+              456,
+              220
+            ],
+            [
+              526,
+              202
+            ],
+            [
+              534,
+              230
+            ],
+            [
+              464,
+              250
+            ]
+          ]
+        },
+        {
+          "id": "sfx_hurgar_2",
+          "poligono": [
+            [
+              424,
+              274
+            ],
+            [
+              490,
+              254
+            ],
+            [
+              500,
+              280
+            ],
+            [
+              426,
+              304
+            ]
+          ]
+        },
+        {
+          "id": "sfx_puerta",
+          "poligono": [
+            [
+              210,
+              1700
+            ],
+            [
+              344,
+              1670
+            ],
+            [
+              366,
+              1972
+            ],
+            [
+              252,
+              1976
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

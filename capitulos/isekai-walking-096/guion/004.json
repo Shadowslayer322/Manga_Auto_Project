@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "raw_sha256": "1956f7b73beeed7345a2a0b442fc2758bfc747478e31b3e163707c1acebfda9d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HE ADDED SMALL DETAILS TO THE HUGE WALLS?!",
+          "traduccion_es": "¡¿Añadió pequeños detalles a unas murallas enormes?!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            758,
+            213
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT MUST HAVE TAKEN TONS OF MANA TO MAKE WALLS THIS BIG!",
+          "traduccion_es": "¡Debe haber necesitado muchísimo maná para levantar unas murallas tan grandes!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            735,
+            488
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND YET, HE CAN ADJUST HIS POWER FOR THE DETAIL WORK, TOO!",
+          "traduccion_es": "¡Y aun así también puede ajustar su poder para los detalles finos!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            196,
+            496
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WOW!!",
+          "traduccion_es": "¡¡GUAU!!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            792,
+            778
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HE'S EVEN MAKING STOOLS FOR THE GUARDS TO USE FOR REST!",
+          "traduccion_es": "¡Hasta está haciendo bancos para que descansen los guardias!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            622,
+            795
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "SO MUCH DETAIL!",
+          "traduccion_es": "¡Tanto detalle!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            480,
+            842
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HE ADDED SMALL DETAILS TO THE HUGE WALLS?!",
+          "pos": [
+            758,
+            213
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT MUST HAVE TAKEN TONS OF MANA TO MAKE WALLS THIS BIG!",
+          "pos": [
+            735,
+            488
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND YET, HE CAN ADJUST HIS POWER FOR THE DETAIL WORK, TOO!",
+          "pos": [
+            196,
+            496
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WOW!!",
+          "pos": [
+            792,
+            778
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "HE'S EVEN MAKING STOOLS FOR THE GUARDS TO USE FOR REST!",
+          "pos": [
+            622,
+            795
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "SO MUCH DETAIL!",
+          "pos": [
+            480,
+            842
+          ]
+        }
+      ]
+    }
+  ]
+}

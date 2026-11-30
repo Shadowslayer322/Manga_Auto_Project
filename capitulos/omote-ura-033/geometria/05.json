@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "05.jpg",
+      "width": 1303,
+      "height": 2048,
+      "raw_sha256": "87bd8ccb4b8e9cf7e4d30196dbabd859721ce402903e60fc854fbff747aec7fd",
+      "zonas": [
+        {
+          "id": "p05_01",
+          "texto_original": "表裏一体の存在なんだ!!!",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            810,
+            642,
+            1253,
+            1170
+          ],
+          "poligono_globo": [
+            [
+              810,
+              642
+            ],
+            [
+              1252,
+              642
+            ],
+            [
+              1252,
+              1169
+            ],
+            [
+              810,
+              1169
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1271,
+              0
+            ],
+            [
+              1271,
+              2047
+            ],
+            [
+              0,
+              2047
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "negro",
+          "globo_perfil": "p05_01_area",
+          "box_composicion": [
+            907,
+            750,
+            1170,
+            1083
+          ],
+          "tamano_px": 53,
+          "margen_revision_px": 5,
+          "trazo_px": 0,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ]
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              1222,
+              1859
+            ],
+            [
+              1242,
+              1859
+            ],
+            [
+              1242,
+              1887
+            ],
+            [
+              1222,
+              1887
+            ]
+          ]
+        },
+        {
+          "id": "reserva_02",
+          "poligono": [
+            [
+              358,
+              717
+            ],
+            [
+              429,
+              717
+            ],
+            [
+              429,
+              821
+            ],
+            [
+              358,
+              821
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

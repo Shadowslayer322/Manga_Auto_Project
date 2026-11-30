@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "10.jpg",
+      "raw_sha256": "718cd3f997feea60d16dadbc1d3bc2f2a54004ef390aaa61b37eb2267ef4c2b1",
+      "bloques": [
+        {
+          "id": "p10_01",
+          "texto_original": "鎬断!!!",
+          "traduccion_es": "¡Corte de la Arista!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

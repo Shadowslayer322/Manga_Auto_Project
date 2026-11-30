@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "width": 1200,
+      "height": 1600,
+      "raw_sha256": "add2d96c2b86fffe4525569bde7cb1fcabe22ac1272da2404635d5306e0a0331",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "…のあ先輩忙しそうだな…",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            915,
+            140,
+            1070,
+            340
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              890,
+              0
+            ],
+            [
+              1088,
+              0
+            ],
+            [
+              1088,
+              1482
+            ],
+            [
+              890,
+              1482
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "こうして見るとほんとに…",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            685,
+            965,
+            865,
+            1175
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              108,
+              945
+            ],
+            [
+              875,
+              945
+            ],
+            [
+              875,
+              1599
+            ],
+            [
+              108,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "しっかりしてる人に見える…",
+          "rol_revisado": "fuera_globo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            225,
+            1118,
+            415,
+            1340
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              108,
+              945
+            ],
+            [
+              875,
+              945
+            ],
+            [
+              875,
+              1599
+            ],
+            [
+              108,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

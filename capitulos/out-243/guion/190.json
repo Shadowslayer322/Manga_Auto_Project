@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "190.jpg",
+      "raw_sha256": "5d30bb8991b43a2577253befee9090dd88cde5d925f312f3e1856b3977611b85",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "それにこっちゃあ最悪いつでも警察に向かってもいいんだぞ...",
+          "traduccion_es": "Además, por mi parte, puedo ir a la policía en cualquier momento...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "それが嫌なら俺を邪魔すんじゃねェ!!!",
+          "traduccion_es": "¡Si no quieres eso, no me estorbes!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "オ...オイ...",
+          "traduccion_es": "O... oye...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "それに現状オメェらじゃどうしようもねェんだろが?",
+          "traduccion_es": "¿Y además, ustedes no pueden hacer nada con la situación actual?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そもそもオメェや武藤はこういう事を上手くやれるタイプじゃねェ...",
+          "traduccion_es": "Para empezar, tú y Muto no son del tipo que sabe manejar estas cosas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "まァ...田口みてェに多少頭が回る野郎なら...",
+          "traduccion_es": "Bueno... si fuera un tipo con algo de cerebro como Iguchi...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "話は別なんだろうがよ..",
+          "traduccion_es": "Aunque eso sea otra historia...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "要くんも斬人の副総として色々あるとは思いますけど…",
+          "traduccion_es": "Sé que ser subjefe de Kirihito te complica las cosas, Kaname…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "達也くんが言ってる事はもっともだ...",
+          "traduccion_es": "Pero lo que dice Tatsuya tiene sentido...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

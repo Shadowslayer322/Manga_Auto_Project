@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "16.jpg",
+      "raw_sha256": "087fb6b62d302ee53a9ef5e8b14ee711552ed53981b05fc92bfd5e709bf2dd45",
+      "bloques": [
+        {
+          "id": "p16_01",
+          "texto_original": "……美羽さんを殺したら…",
+          "traduccion_es": "…Cuando mates a Miu…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p16_02",
+          "texto_original": "か？",
+          "traduccion_es": "¿verdad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p16_03",
+          "texto_original": "……ああ。",
+          "traduccion_es": "…Sí.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

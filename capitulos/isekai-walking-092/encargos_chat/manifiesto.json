@@ -1,0 +1,1696 @@
+{
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "orig": "BEFORE WE SET OUT FOR TITHE VILLAGE...",
+              "es": "Antes de partir hacia la aldea Tithe...",
+              "pos": [
+                826,
+                426
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "orig": "...I'D LIKE TO SCOUT OUT THE SITUATION THERE.",
+              "es": "...me gustaría explorar cómo está la situación allá.",
+              "pos": [
+                693,
+                448
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "PLEASE DO, RUI-RUI.",
+          "es": "Por favor hazlo, Rui-Rui.",
+          "pos": [
+            166,
+            512
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "titulo_01",
+          "box": [
+            530,
+            38,
+            905,
+            82
+          ],
+          "estilo": "blanco",
+          "rol": "titulo",
+          "orig": "92nd Step: Separation Anxiety",
+          "es": "Paso 92: Ansiedad por separación",
+          "pos": [
+            740,
+            44
+          ],
+          "extra": {
+            "alineacion": "derecha",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_01",
+          "box": [
+            665,
+            970,
+            892,
+            1030
+          ],
+          "estilo": "negro",
+          "rol": "emocion",
+          "orig": "\"SYMPATHY!\"",
+          "es": "\"¡Simpatía!\"",
+          "pos": [
+            810,
+            725
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 0
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "92nd Step: Separation Anxiety",
+          "pos": [
+            740,
+            44
+          ]
+        },
+        {
+          "id": "globo_01_1",
+          "texto_original": "BEFORE WE SET OUT FOR TITHE VILLAGE...",
+          "pos": [
+            826,
+            426
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...I'D LIKE TO SCOUT OUT THE SITUATION THERE.",
+          "pos": [
+            693,
+            448
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "PLEASE DO, RUI-RUI.",
+          "pos": [
+            166,
+            512
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"SYMPATHY!\"",
+          "pos": [
+            810,
+            725
+          ]
+        }
+      ]
+    },
+    "002": {
+      "globos": {
+        "globo_01": {
+          "fondo": "negro",
+          "estilo": "negro",
+          "rol": "pensamiento",
+          "orig": "KEEP SEARCHING...",
+          "es": "Sigue buscando...",
+          "pos": [
+            526,
+            109
+          ]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            695,
+            120,
+            850,
+            182
+          ],
+          "estilo": "negro",
+          "rol": "pensamiento",
+          "orig": "KEEP SEARCHING...",
+          "es": "Sigue buscando...",
+          "pos": [
+            805,
+            109
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            165,
+            120,
+            316,
+            180
+          ],
+          "estilo": "negro",
+          "rol": "pensamiento",
+          "orig": "KEEP SEARCHING...",
+          "es": "Sigue buscando...",
+          "pos": [
+            251,
+            109
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            730,
+            835,
+            926,
+            975
+          ],
+          "estilo": "negro",
+          "rol": "emocion",
+          "orig": "FOUND ONE!",
+          "es": "¡Encontré uno!",
+          "pos": [
+            862,
+            655
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 0
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "KEEP SEARCHING...",
+          "pos": [
+            805,
+            109
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "KEEP SEARCHING...",
+          "pos": [
+            526,
+            109
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "KEEP SEARCHING...",
+          "pos": [
+            251,
+            109
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "FOUND ONE!",
+          "pos": [
+            862,
+            655
+          ]
+        }
+      ]
+    },
+    "003": {
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            695,
+            70,
+            875,
+            315
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            505,
+            375,
+            745,
+            595
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "ぐッ… CLENCH",
+          "pos": [
+            818,
+            140
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "カッ FLASH",
+          "pos": [
+            650,
+            350
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "004": {
+      "inventario_raw": []
+    },
+    "005": {
+      "globos": {
+        "globo_01": {
+          "orig": "I SEE IT!",
+          "es": "¡Lo veo!",
+          "pos": [
+            172,
+            167
+          ],
+          "rol": "emocion"
+        },
+        "globo_02": {
+          "shape": "circular",
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "box": [
+                715,
+                470,
+                888,
+                905
+              ],
+              "texto_box": [
+                722,
+                570,
+                882,
+                755
+              ],
+              "orig": "HENRIQUE'S CARAVAN WAS ATTACKED BY ORCS.",
+              "es": "La caravana de Henrique fue atacada por orcos.",
+              "pos": [
+                835,
+                480
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_02_2",
+              "box": [
+                547,
+                515,
+                725,
+                905
+              ],
+              "texto_box": [
+                575,
+                650,
+                718,
+                835
+              ],
+              "orig": "HIS PARTY ABANDONED THE WAGONS AND IS RETURNING TO THE VILLAGE ON FOOT.",
+              "es": "Su grupo abandonó las carretas y está regresando a pie a la aldea.",
+              "pos": [
+                673,
+                540
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_03": {
+          "orig": "BUT 15 ORCS ARE HEADED FOR THE VILLAGE, FOLLOWING AFTER THEM!",
+          "es": "¡Pero quince orcos van rumbo a la aldea, persiguiéndolos!",
+          "pos": [
+            355,
+            508
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "I'M GLAD LOCKE AND THE OTHERS ARE THERE TO FEND OFF THE ORCS...",
+          "es": "Me alegra que Locke y los demás estén allí para repeler a los orcos...",
+          "pos": [
+            870,
+            818
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "box": [
+                175,
+                954,
+                311,
+                1320
+              ],
+              "texto_box": [
+                185,
+                1010,
+                304,
+                1210
+              ],
+              "orig": "THE VILLAGE IS PROTECTED BY THE FORTIFICATIONS SORA MADE.",
+              "es": "La aldea está protegida por las fortificaciones que hizo Sora.",
+              "pos": [
+                255,
+                805
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_05_2",
+              "box": [
+                48,
+                954,
+                185,
+                1320
+              ],
+              "texto_box": [
+                53,
+                1020,
+                175,
+                1235
+              ],
+              "orig": "AND YORU IS A SEASONED ADVENTURER, JUST LIKE THE REST OF US.",
+              "es": "Y Yoru es una aventurera experimentada, igual que el resto de nosotros.",
+              "pos": [
+                120,
+                818
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_06": {
+          "orig": "...BUT I'M NERVOUS ABOUT YORU BEING WITHOUT US.",
+          "es": "...pero me pone nerviosa que Yoru esté sin nosotras.",
+          "pos": [
+            649,
+            843
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "DON'T WORRY.",
+          "es": "No te preocupes.",
+          "pos": [
+            551,
+            852
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            615,
+            70,
+            875,
+            290
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            25,
+            535,
+            180,
+            625
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I SEE IT!",
+          "pos": [
+            172,
+            167
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "HENRIQUE'S CARAVAN WAS ATTACKED BY ORCS.",
+          "pos": [
+            835,
+            480
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "HIS PARTY ABANDONED THE WAGONS AND IS RETURNING TO THE VILLAGE ON FOOT.",
+          "pos": [
+            673,
+            540
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT 15 ORCS ARE HEADED FOR THE VILLAGE, FOLLOWING AFTER THEM!",
+          "pos": [
+            355,
+            508
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M GLAD LOCKE AND THE OTHERS ARE THERE TO FEND OFF THE ORCS...",
+          "pos": [
+            870,
+            818
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...BUT I'M NERVOUS ABOUT YORU BEING WITHOUT US.",
+          "pos": [
+            649,
+            843
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "DON'T WORRY.",
+          "pos": [
+            551,
+            852
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "THE VILLAGE IS PROTECTED BY THE FORTIFICATIONS SORA MADE.",
+          "pos": [
+            255,
+            805
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "AND YORU IS A SEASONED ADVENTURER, JUST LIKE THE REST OF US.",
+          "pos": [
+            120,
+            818
+          ]
+        },
+        {
+          "texto_original": "ばっ FWIP",
+          "pos": [
+            775,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ざわ… SHUDDER",
+          "pos": [
+            105,
+            420
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "orig": "UP HERE! QUICKLY!",
+          "es": "¡Por aquí! ¡Rápido!",
+          "pos": [
+            158,
+            169
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "HEY!",
+          "es": "¡OIGAN!",
+          "pos": [
+            707,
+            159
+          ],
+          "rol": "grito"
+        },
+        "globo_03": {
+          "orig": "SAVE US!",
+          "es": "¡SÁLVENNOS!",
+          "pos": [
+            256,
+            444
+          ],
+          "rol": "grito"
+        },
+        "globo_04": {
+          "orig": "AAH!",
+          "es": "¡AAH!",
+          "pos": [
+            776,
+            424
+          ],
+          "rol": "grito"
+        },
+        "globo_05": {
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "orig": "THE ORCS...",
+              "es": "Los orcos...",
+              "pos": [
+                393,
+                782
+              ],
+              "rol": "grito"
+            },
+            {
+              "id": "globo_05_2",
+              "orig": "THE ORCS ARE COMING!",
+              "es": "¡AHÍ VIENEN LOS ORCOS!",
+              "pos": [
+                282,
+                866
+              ],
+              "rol": "grito"
+            }
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            380,
+            35,
+            515,
+            370
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            510,
+            610,
+            595,
+            760
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HEY!",
+          "pos": [
+            707,
+            159
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "UP HERE! QUICKLY!",
+          "pos": [
+            158,
+            169
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AAH!",
+          "pos": [
+            776,
+            424
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SAVE US!",
+          "pos": [
+            256,
+            444
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "THE ORCS...",
+          "pos": [
+            393,
+            782
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "THE ORCS ARE COMING!",
+          "pos": [
+            282,
+            866
+          ]
+        },
+        {
+          "texto_original": "ブン VOOM",
+          "pos": [
+            465,
+            145
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドドッ THWAM",
+          "pos": [
+            575,
+            495
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "007": {
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            110,
+            35,
+            320,
+            210
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            535,
+            360,
+            740,
+            540
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            95,
+            480,
+            285,
+            650
+          ]
+        },
+        {
+          "id": "sfx_04",
+          "role": "sfx",
+          "box": [
+            230,
+            825,
+            325,
+            925
+          ]
+        },
+        {
+          "id": "sfx_05",
+          "role": "sfx",
+          "box": [
+            475,
+            770,
+            660,
+            1020
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            220,
+            90
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            665,
+            325
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            195,
+            410
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ふんっ HMPH",
+          "pos": [
+            290,
+            635
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            590,
+            650
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "orig": "IN HERE, EVERYONE! I'LL SEE TO YOUR INJURIES!",
+          "es": "¡Por aquí, todos! ¡Atenderé sus heridas!",
+          "pos": [
+            839,
+            630
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "ALL RIGHT!",
+          "es": "¡Muy bien!",
+          "pos": [
+            538,
+            840
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "YOU'RE THE LAST ONES!",
+          "es": "¡Son los últimos!",
+          "pos": [
+            188,
+            864
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            515,
+            50,
+            915,
+            395
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            380,
+            65,
+            550,
+            175
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            68,
+            70,
+            180,
+            260
+          ]
+        },
+        {
+          "id": "sfx_04",
+          "role": "sfx",
+          "box": [
+            525,
+            345,
+            755,
+            675
+          ]
+        },
+        {
+          "id": "sfx_05",
+          "role": "sfx",
+          "box": [
+            200,
+            935,
+            635,
+            1045
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IN HERE, EVERYONE! I'LL SEE TO YOUR INJURIES!",
+          "pos": [
+            839,
+            630
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ALL RIGHT!",
+          "pos": [
+            538,
+            840
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU'RE THE LAST ONES!",
+          "pos": [
+            188,
+            864
+          ]
+        },
+        {
+          "texto_original": "ドン!! VOOM",
+          "pos": [
+            745,
+            160
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "フワ… FLOAT",
+          "pos": [
+            485,
+            85
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "トスッ THUP",
+          "pos": [
+            130,
+            120
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "うわあああ!! WAAAH",
+          "pos": [
+            665,
+            370
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぞろぞろ〜 HERD HERD",
+          "pos": [
+            435,
+            720
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "orig": "TIE HIM UP JUST IN CASE!",
+          "es": "¡Átenlo por si acaso!",
+          "pos": [
+            826,
+            733
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "GOT IT!",
+          "es": "¡Entendido!",
+          "pos": [
+            385,
+            732
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            275,
+            25,
+            600,
+            170
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            70,
+            420,
+            845,
+            665
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "TIE HIM UP JUST IN CASE!",
+          "pos": [
+            826,
+            733
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "GOT IT!",
+          "pos": [
+            385,
+            732
+          ]
+        },
+        {
+          "texto_original": "ばちっ… CRACKLE",
+          "pos": [
+            455,
+            70
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "わああ WAAH ポーイ TOSS",
+          "pos": [
+            475,
+            395
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_01": {
+          "orig": "THE ORCS...",
+          "es": "Los orcos...",
+          "pos": [
+            732,
+            496
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_02": {
+          "orig": "...ARE APPROACHING...",
+          "es": "...se acercan...",
+          "pos": [
+            277,
+            509
+          ],
+          "rol": "pensamiento"
+        },
+        "globo_03": {
+          "orig": "ARE YOU READY, LITTLE MISSY?",
+          "es": "¿Lista, jovencita?",
+          "pos": [
+            819,
+            784
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "YOU BET!",
+          "es": "¡Por supuesto!",
+          "pos": [
+            399,
+            757
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            50,
+            10,
+            860,
+            165
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE ORCS...",
+          "pos": [
+            732,
+            496
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...ARE APPROACHING...",
+          "pos": [
+            277,
+            509
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ARE YOU READY, LITTLE MISSY?",
+          "pos": [
+            819,
+            784
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU BET!",
+          "pos": [
+            399,
+            757
+          ]
+        },
+        {
+          "texto_original": "ドタ TMP",
+          "pos": [
+            475,
+            65
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "011": {
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            685,
+            600,
+            870,
+            686
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "I'M SHAKING...",
+          "es": "Estoy temblando...",
+          "pos": [
+            805,
+            466
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            110,
+            605,
+            360,
+            745
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "BUT I'VE FOUGHT ORCS MANY TIMES BEFORE!",
+          "es": "¡Pero ya he peleado contra orcos muchas veces!",
+          "pos": [
+            245,
+            490
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            700,
+            1125,
+            870,
+            1195
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "SO WHY...?",
+          "es": "Entonces, ¿por qué...?",
+          "pos": [
+            818,
+            842
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            580,
+            1125,
+            708,
+            1195
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "WHY AM I AFRAID?",
+          "es": "¿Por qué tengo miedo?",
+          "pos": [
+            671,
+            842
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3,
+            "minimo_px": 10
+          }
+        },
+        {
+          "id": "rotulo_05",
+          "box": [
+            48,
+            1192,
+            150,
+            1265
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "OH... I GET IT.",
+          "es": "Ah... ya entiendo.",
+          "pos": [
+            103,
+            891
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3,
+            "minimo_px": 10
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            115,
+            70,
+            260,
+            610
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            515,
+            65,
+            695,
+            430
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "?!",
+          "pos": [
+            460,
+            415
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "I'M SHAKING...",
+          "pos": [
+            805,
+            466
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "BUT I'VE FOUGHT ORCS MANY TIMES BEFORE!",
+          "pos": [
+            245,
+            490
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "SO WHY...?",
+          "pos": [
+            818,
+            842
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "WHY AM I AFRAID?",
+          "pos": [
+            671,
+            842
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "OH... I GET IT.",
+          "pos": [
+            103,
+            891
+          ]
+        },
+        {
+          "texto_original": "カタカタ TREMBLE",
+          "pos": [
+            195,
+            245
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "カタカタ TREMBLE",
+          "pos": [
+            630,
+            180
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "012": {
+      "globos": {
+        "globo_01": {
+          "fondo": "negro",
+          "estilo": "negro",
+          "rol": "pensamiento",
+          "orig": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "es": "La señorita Layla no está conmigo hoy.",
+          "pos": [
+            838,
+            168
+          ]
+        },
+        "globo_02": {
+          "fondo": "negro",
+          "estilo": "negro",
+          "rol": "pensamiento",
+          "orig": "NEITHER ARE THE OTHER MEMBERS OF BLOODY ROSE.",
+          "es": "Tampoco están las demás integrantes de Rosa Sangrienta.",
+          "pos": [
+            240,
+            192
+          ]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            775,
+            965,
+            935,
+            1062
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "EVER SINCE I FIRST BECAME AN ADVENTURER...",
+          "es": "Desde que me convertí en aventurera...",
+          "pos": [
+            892,
+            735
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            470,
+            1138,
+            595,
+            1235
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "...THEY'VE ALWAYS FOUGHT AT MY SIDE.",
+          "es": "...siempre han peleado a mi lado.",
+          "pos": [
+            555,
+            862
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3,
+            "box_composicion": [
+              472,
+              1125,
+              622,
+              1245
+            ],
+            "minimo_px": 10
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            340,
+            950,
+            440,
+            1015
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "CAN I REALLY...",
+          "es": "¿De verdad podré...",
+          "pos": [
+            405,
+            713
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3,
+            "box_composicion": [
+              320,
+              935,
+              444,
+              1030
+            ],
+            "minimo_px": 10
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            85,
+            929,
+            190,
+            1045
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "...GET THROUGH THIS?",
+          "es": "...superar esto?",
+          "pos": [
+            141,
+            716
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3,
+            "box_composicion": [
+              78,
+              925,
+              215,
+              1048
+            ],
+            "minimo_px": 10
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "pos": [
+            838,
+            168
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "NEITHER ARE THE OTHER MEMBERS OF BLOODY ROSE.",
+          "pos": [
+            240,
+            192
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVER SINCE I FIRST BECAME AN ADVENTURER...",
+          "pos": [
+            892,
+            735
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...THEY'VE ALWAYS FOUGHT AT MY SIDE.",
+          "pos": [
+            555,
+            862
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "CAN I REALLY...",
+          "pos": [
+            405,
+            713
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "...GET THROUGH THIS?",
+          "pos": [
+            141,
+            716
+          ]
+        }
+      ]
+    },
+    "013": {
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            660,
+            168,
+            795,
+            258
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "CAN I FIGHT...",
+          "es": "¿Podré pelear...",
+          "pos": [
+            757,
+            155
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            100,
+            174,
+            226,
+            294
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "...ALL ON MY OWN?",
+          "es": "...completamente sola?",
+          "pos": [
+            169,
+            170
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "CAN I FIGHT...",
+          "pos": [
+            757,
+            155
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...ALL ON MY OWN?",
+          "pos": [
+            169,
+            170
+          ]
+        }
+      ]
+    }
+  }
+}

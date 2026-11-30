@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "060.jpg",
+      "raw_sha256": "7b9ce8b4ad3655ce121f07eca04d2fc1e96afa5ca03e32c790abb147a1f9b060",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オイコラ!オメェらが乗ってきた車だろが...",
+          "traduccion_es": "¡Oigan! Este es el carro en el que vinieron...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "さっさと鍵出せ鍵!!!",
+          "traduccion_es": "¡Suelten las llaves rápido!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "オラもう逃げらんねェンだよ!!",
+          "traduccion_es": "¡¡Ya no puedo escapar!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "チャッチャと車に乗れや!!!",
+          "traduccion_es": "¡¡Suban al carro de una vez!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

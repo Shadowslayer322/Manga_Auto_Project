@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "a2d427fd9cd2cdfef0944cda7eabe557731fdee8dc807bdd078b5425c683390b",
+      "bloques": [
+        {
+          "id": "p009_b02_texto",
+          "texto_original": "グローブタッチ！？ うわ バカだアイツ",
+          "traduccion_es": "¿¡Choque de guantes!? ¡Uff, qué idiota!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p009_n01_texto",
+          "texto_original": "グローブタッチ",
+          "traduccion_es": "Choque de guantes",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "p009_n02_texto",
+          "texto_original": "試合開始時に相手と拳を合わせて敬意を示す行為",
+          "traduccion_es": "Acto de chocar los puños con el rival al inicio del combate para mostrar respeto.",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "p009_n03_texto",
+          "texto_original": "グローブタッチは任意であり要求に従う必要はない",
+          "traduccion_es": "Es opcional y no hay obligación de aceptarlo.",
+          "rol_fuente": "narrador"
+        },
+        {
+          "id": "p009_n04_texto",
+          "texto_original": "そして——",
+          "traduccion_es": "Y entonces...",
+          "rol_fuente": "narrador"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "ス…",
+          "pos": [
+            821,
+            181
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de movimiento"
+        },
+        {
+          "texto_original": "……",
+          "pos": [
+            156,
+            102
+          ],
+          "estado": "conservar",
+          "motivo": "Puntos suspensivos aislados en globo"
+        },
+        {
+          "id": "p009_b02_texto",
+          "texto_original": "グローブタッチ！？ うわ バカだアイツ",
+          "pos": [
+            155,
+            377
+          ],
+          "rol": "grito"
+        },
+        {
+          "texto_original": "9",
+          "pos": [
+            918,
+            640
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p009_n01_texto",
+          "texto_original": "グローブタッチ",
+          "pos": [
+            861,
+            759
+          ],
+          "rol": "narrador"
+        },
+        {
+          "id": "p009_n02_texto",
+          "texto_original": "試合開始時に相手と拳を合わせて敬意を示す行為",
+          "pos": [
+            712,
+            816
+          ],
+          "rol": "narrador"
+        },
+        {
+          "id": "p009_n03_texto",
+          "texto_original": "グローブタッチは任意であり要求に従う必要はない",
+          "pos": [
+            204,
+            747
+          ],
+          "rol": "narrador"
+        },
+        {
+          "id": "p009_n04_texto",
+          "texto_original": "そして——",
+          "pos": [
+            105,
+            918
+          ],
+          "rol": "narrador"
+        }
+      ]
+    }
+  ]
+}

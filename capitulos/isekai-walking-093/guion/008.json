@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.png",
+      "raw_sha256": "da52d9338f1b360840c4fa676488c7c6d11fbdf0464bdd693b61fc49d8b08620",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "\"BLAZING ARROW!\"",
+          "traduccion_es": "\"¡FLECHA ARDIENTE!\"",
+          "rol_fuente": "grito",
+          "pos": [
+            210,
+            267
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...INCREDIBLY STRONG, JUST BY HERSELF!",
+          "traduccion_es": "...¡increíblemente fuerte por sí sola!",
+          "rol_fuente": "narrador",
+          "pos": [
+            827,
+            238
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...INCREDIBLY STRONG, JUST BY HERSELF!",
+          "pos": [
+            827,
+            238
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "\"BLAZING ARROW!\"",
+          "pos": [
+            210,
+            267
+          ]
+        },
+        {
+          "texto_original": "!!",
+          "pos": [
+            133,
+            698
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "ボゥッ FWOOOM",
+          "pos": [
+            585,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ウッ",
+          "pos": [
+            695,
+            435
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ギャアア…",
+          "pos": [
+            695,
+            770
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

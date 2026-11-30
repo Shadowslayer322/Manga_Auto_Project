@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "raw_sha256": "360164d9c0f5fe16d461bdc13e8a1a97e7f65eba655578366e07eb7ebf4e5f11",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I WANT TO GET A LITTLE MORE WORK DONE ON THE WALL.",
+          "traduccion_es": "Quiero avanzar un poco más en la muralla.",
+          "rol_fuente": "normal",
+          "pos": [
+            867,
+            223
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MM...",
+          "traduccion_es": "Mm...",
+          "rol_fuente": "normal",
+          "pos": [
+            451,
+            123
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHY DON'T YOU AND CIEL GO AHEAD AND GET SOME REST?",
+          "traduccion_es": "¿Por qué no van tú y Ciel a descansar?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            596,
+            364
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OKAY.",
+          "traduccion_es": "Está bien.",
+          "rol_fuente": "normal",
+          "pos": [
+            164,
+            377
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "SLEEP WELL, HIKARI.",
+          "traduccion_es": "Que descanses, Hikari.",
+          "rol_fuente": "normal",
+          "pos": [
+            687,
+            560
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "GOOD NIGHT!",
+          "traduccion_es": "¡Buenas noches!",
+          "rol_fuente": "normal",
+          "pos": [
+            878,
+            575
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "GOOD NIGHT...",
+          "traduccion_es": "Buenas noches...",
+          "rol_fuente": "normal",
+          "pos": [
+            194,
+            586
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YOU NEED YOUR REST, TOO!",
+          "traduccion_es": "¡Tú también necesitas descansar!",
+          "rol_fuente": "normal",
+          "pos": [
+            571,
+            812
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "YOU'RE PLANNING TO WORK EVEN MORE TODAY, MR. SORA?!",
+          "traduccion_es": "¡¿Piensa seguir trabajando hoy, señor Sora?!",
+          "rol_fuente": "normal",
+          "pos": [
+            867,
+            835
+          ]
+        },
+        {
+          "id": "globo_10_1",
+          "texto_original": "I KNOW.",
+          "traduccion_es": "Lo sé.",
+          "rol_fuente": "normal",
+          "pos": [
+            494,
+            812
+          ]
+        },
+        {
+          "id": "globo_10_2",
+          "texto_original": "THANK YOU.",
+          "traduccion_es": "Gracias.",
+          "rol_fuente": "normal",
+          "pos": [
+            514,
+            886
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I WANT TO GET A LITTLE MORE WORK DONE ON THE WALL.",
+          "pos": [
+            867,
+            223
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHY DON'T YOU AND CIEL GO AHEAD AND GET SOME REST?",
+          "pos": [
+            596,
+            364
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MM...",
+          "pos": [
+            451,
+            123
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OKAY.",
+          "pos": [
+            164,
+            377
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "GOOD NIGHT!",
+          "pos": [
+            878,
+            575
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "SLEEP WELL, HIKARI.",
+          "pos": [
+            687,
+            560
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "GOOD NIGHT...",
+          "pos": [
+            194,
+            586
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "YOU'RE PLANNING TO WORK EVEN MORE TODAY, MR. SORA?!",
+          "pos": [
+            867,
+            835
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YOU NEED YOUR REST, TOO!",
+          "pos": [
+            571,
+            812
+          ]
+        },
+        {
+          "id": "globo_10_1",
+          "texto_original": "I KNOW.",
+          "pos": [
+            494,
+            812
+          ]
+        },
+        {
+          "id": "globo_10_2",
+          "texto_original": "THANK YOU.",
+          "pos": [
+            514,
+            886
+          ]
+        }
+      ]
+    }
+  ]
+}

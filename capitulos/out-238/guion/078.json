@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "078.jpg",
+      "raw_sha256": "c21996fff7f04b773c34d91e62a3a707e1ac6a3d4d72ca55b1c2c80426e9c00d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そしてその瞬間気づいたん三塁にいたガス会社の男が...",
+          "traduccion_es": "Y en ese momento me di cuenta de que el tipo de la empresa de gas en el Sanrui...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そこにいる元・爆神蜘副総の大島だったって事に...",
+          "traduccion_es": "Era Oshima, el ex subdirector de Bakushin Kumo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "つまり...俺が病院で...",
+          "traduccion_es": "Es decir... que yo en el hospital...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "達也と警察が一緒にいる所に絶対近づけなかった理由は...",
+          "traduccion_es": "La razón por la que jamás pude acercarme a donde estaban Tatsuya y la policía...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "俺は既に三塁の事件の…",
+          "traduccion_es": "Yo ya estaba al tanto de lo del Sanrui…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "犯人に目星がついちまっていたからなんだ...",
+          "traduccion_es": "Sospechas sobre quién era el culpable del incidente en tercera base...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

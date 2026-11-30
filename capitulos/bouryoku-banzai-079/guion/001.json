@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "81851cca70374fa18a3b43dbc683d74a4b5e48be4be481c9edb53225b8850714",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "待望の温泉編収録ッ！",
+          "pos": [
+            140,
+            224
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Promo de revista"
+        },
+        {
+          "texto_original": "最新単行本第8巻、12月4日(金)発売！",
+          "pos": [
+            106,
+            584
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Promo de tomo recopilatorio"
+        },
+        {
+          "texto_original": "クールに見えて、身も心もアツアツ♡",
+          "pos": [
+            796,
+            397
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Frase promocional de portada"
+        },
+        {
+          "texto_original": "原作：河本ほむら 漫画：なだいにし",
+          "pos": [
+            131,
+            959
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Créditos de autores"
+        }
+      ]
+    }
+  ]
+}

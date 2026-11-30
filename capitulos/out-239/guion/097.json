@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "097.jpg",
+      "raw_sha256": "fccd2f295e58edcc855d62588a92d65847a03ef4cdb4e45bb49afbc97eba0b87",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オメェは俺を狙うためにハルケンと大島に指示を出して",
+          "traduccion_es": "¡Le diste órdenes a Haruken y a Oshima para ir tras mí!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "事故に見せかけ三塁をガス爆破したんだろが!!",
+          "traduccion_es": "¡Hiciste explotar el Sanrui con gas para que pareciera un accidente!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ハ...ハルケンと大島!?",
+          "traduccion_es": "¿H... Haruken y Oshima?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "マ...マジか!?",
+          "traduccion_es": "¿¡E-en serio!?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "か...海...お前二人にそんな指示を出してたのか!?",
+          "traduccion_es": "¿K... Kaito... ¿les diste esas órdenes a ellos dos?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "イヤイヤィヤ無い無いさすがにそれは無いって!!",
+          "traduccion_es": "¡No, no, no! ¡Eso es imposible!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

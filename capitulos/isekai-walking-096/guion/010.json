@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.png",
+      "raw_sha256": "da8ef900c515876fa0a43c3b3dfbe390b897776899a9c3658d4f800aed894f06",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "INSTEAD OF LEARNING TO CONTROL MANA THE HARD WAY...",
+          "traduccion_es": "En lugar de aprender a controlar el maná por las malas...",
+          "rol_fuente": "narrador",
+          "pos": [
+            815,
+            215
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...BY HONING THAT ABILITY HUNDREDS OF TIMES OVER, UNTIL IT WAS SECOND NATURE...",
+          "traduccion_es": "...puliendo esa capacidad cientos de veces hasta volverla algo natural...",
+          "rol_fuente": "narrador",
+          "pos": [
+            665,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...I GET ALL THE SAME BENEFITS THROUGH THE USE OF MY SKILL.",
+          "traduccion_es": "...obtengo todos esos mismos beneficios mediante el uso de mi habilidad.",
+          "rol_fuente": "narrador",
+          "pos": [
+            166,
+            226
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "...THROUGH REPEATED, FOCUSED, DILIGENT TRAINING...",
+          "traduccion_es": "...mediante entrenamiento constante, concentrado y diligente...",
+          "rol_fuente": "narrador",
+          "pos": [
+            265,
+            502
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...LEARN THESE SAME SKILLS.",
+          "traduccion_es": "...adquirir esas mismas habilidades.",
+          "rol_fuente": "narrador",
+          "pos": [
+            135,
+            512
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SURE THAT AT A HIGH ENOUGH LEVEL OF MAGIC, SOME PEOPLE CAN, TO A CERTAIN EXTENT...",
+          "traduccion_es": "Estoy seguro de que con un nivel mágico lo bastante alto, algunas personas pueden, hasta cierto punto...",
+          "rol_fuente": "narrador",
+          "pos": [
+            757,
+            506
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "AND I THINK...",
+          "traduccion_es": "Y creo...",
+          "rol_fuente": "narrador",
+          "pos": [
+            822,
+            730
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "...SOMEONE WITH YORU'S DEDICATION AND APTITUDE IS JUST THE PERSON TO DO IT.",
+          "traduccion_es": "...que alguien con la dedicación y aptitud de Yoru es justo la persona indicada para lograrlo.",
+          "rol_fuente": "narrador",
+          "pos": [
+            660,
+            795
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "INSTEAD OF LEARNING TO CONTROL MANA THE HARD WAY...",
+          "pos": [
+            815,
+            215
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...BY HONING THAT ABILITY HUNDREDS OF TIMES OVER, UNTIL IT WAS SECOND NATURE...",
+          "pos": [
+            665,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...I GET ALL THE SAME BENEFITS THROUGH THE USE OF MY SKILL.",
+          "pos": [
+            166,
+            226
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SURE THAT AT A HIGH ENOUGH LEVEL OF MAGIC, SOME PEOPLE CAN, TO A CERTAIN EXTENT...",
+          "pos": [
+            757,
+            506
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "...THROUGH REPEATED, FOCUSED, DILIGENT TRAINING...",
+          "pos": [
+            265,
+            502
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...LEARN THESE SAME SKILLS.",
+          "pos": [
+            135,
+            512
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "AND I THINK...",
+          "pos": [
+            822,
+            730
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "...SOMEONE WITH YORU'S DEDICATION AND APTITUDE IS JUST THE PERSON TO DO IT.",
+          "pos": [
+            660,
+            795
+          ]
+        }
+      ]
+    }
+  ]
+}

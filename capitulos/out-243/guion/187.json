@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "187.jpg",
+      "raw_sha256": "b5d307b717d52520ec6326c839993ab691b1b04517f04b8721d260d303c3049d",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "待て達也......",
+          "traduccion_es": "Espera, Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "さっきも言った通りオメェをこれ以上...",
+          "traduccion_es": "Como dije antes, no puedo hacerte nada más...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "この件に関わらせる訳にゃいかねェ...",
+          "traduccion_es": "No puedo dejar que te metas en esto...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

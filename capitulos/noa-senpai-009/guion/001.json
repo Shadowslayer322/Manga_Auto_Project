@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "580dc3c3c482513141715b933aa669d647ba84ab9ce210de27f39e7f30f2dc4c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "のあ先輩とアフタヌーンティー",
+          "traduccion_es": "Archivo 009: Noa-senpai y el té de la tarde",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

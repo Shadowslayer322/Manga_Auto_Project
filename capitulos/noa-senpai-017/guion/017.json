@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "ceedcaf2dadb6d9a1e455c751ba539dd09c8aae262918ab6c8fa1307b8e13a4d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "うっ…",
+          "traduccion_es": "Urgh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "え…… 大丈夫？",
+          "traduccion_es": "¿Eh...? ¿Estás bien?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ぅう… すいませ… 失礼します…",
+          "traduccion_es": "Ugh... disculpen... con permiso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あたし 嫌われてる…？",
+          "traduccion_es": "¿Acaso... le caigo mal...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いや それはないです",
+          "traduccion_es": "No, para nada.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "どーしよ〜!? 理人くん どーしよ!?",
+          "traduccion_es": "¡¿Qué hago~?! ¡¿Qué hago, Rihito-kun?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "だからないですって……",
+          "traduccion_es": "Que no es eso...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

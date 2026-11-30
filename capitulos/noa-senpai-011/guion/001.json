@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "a2449f83dcbc13c6f838936c792e73591cade083da31f96dcd6862c2c79ae663",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "のあ先輩と片付け",
+          "traduccion_es": "Archivo 011: Noa-senpai y la limpieza",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "137.jpg",
+      "raw_sha256": "e6208679aab8e2051498a16edfc5807c06eba5c8e3cd46bb4fa22748e6d886c9",
+      "bloques": [
+        {
+          "id": "globo_70_texto",
+          "texto_original": "そんな地位的欲求の強い支配者タイプの人間だ…",
+          "traduccion_es": "Es de los que ansían estatus y quieren dominar a los demás…",
+          "rol_fuente": "narrador"
+        }
+      ]
+    }
+  ]
+}

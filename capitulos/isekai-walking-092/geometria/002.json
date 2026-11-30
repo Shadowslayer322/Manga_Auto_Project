@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "002.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "24649d9b1053c7110e4e27dec8a62653d10b2297c4dd586676803e3f0678e386",
+      "zonas": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "KEEP SEARCHING...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            437,
+            125,
+            574,
+            176
+          ],
+          "poligono_globo": [
+            [
+              437,
+              125
+            ],
+            [
+              437,
+              175
+            ],
+            [
+              573,
+              175
+            ],
+            [
+              573,
+              125
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "negro",
+          "globo_perfil": "globo_01",
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "KEEP SEARCHING...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            695,
+            120,
+            851,
+            183
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "negro",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "KEEP SEARCHING...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            165,
+            120,
+            317,
+            181
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "negro",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "FOUND ONE!",
+          "rol_revisado": "emocion",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            730,
+            835,
+            927,
+            976
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "negro",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

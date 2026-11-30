@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "088.jpg",
+      "raw_sha256": "7ea5e293f1ff93165117ff270e7fc00136ed8cfc5580d6c3db1a12e89be80daa",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "よし...アイツら全員一番奥の倉庫に連れていってくれ",
+          "traduccion_es": "Bien... lleven a todos ellos al almacén del fondo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ウス!!!",
+          "traduccion_es": "¡Entendido!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

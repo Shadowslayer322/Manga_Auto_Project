@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "09.jpg",
+      "raw_sha256": "b87d50015239f6db57ddabc5f702fba2927418cdc49b5571bf1d7fe7971b6aa2",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "YESTERDAY'S LIVESTREAM WAS AT THE ESTRANGEMENT CHERRY TREE.",
+          "traduccion_es": "El directo de ayer fue en el Cerezo del Distanciamiento.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHAT?",
+          "traduccion_es": "¿Qué?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...ESTRANGEMENT CHERRY TREE?",
+          "traduccion_es": "…¿El Cerezo del Distanciamiento?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_noway",
+          "texto_original": "NO WAY! NO FRICKING WAY! JUST NO FRICKING WAY!",
+          "traduccion_es": "¡NI DE BROMA! ¡NI POR ASOMO! ¡NO PUEDE SER!",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_dangerous",
+          "texto_original": "TO THINK SOMETHING SO DANGEROUS WAS RIGHT HERE AT THIS SCHOOL!",
+          "traduccion_es": "¡Y pensar que algo tan peligroso estaba justo aquí en esta escuela!",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

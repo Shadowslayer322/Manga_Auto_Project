@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "3d3c9a2d6858c7a4a04276af6d8b56ca9bbe95ae97f9a8bf08d344da219b6492",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あたし漫画はジャンプ系と少女マンガしか読まないんだけど〜",
+          "traduccion_es": "Yo normalmente solo leía manga tipo Jump y shojo~,",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "理人くんの好きなレトロ系とかおしゃれ系も好きになってきた〜！",
+          "traduccion_es": "¡pero ya me empezó a gustar lo retro y estiloso que te gusta a ti!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "理人くんのおかげで知らない世界知れたし〜",
+          "traduccion_es": "Gracias a ti conocí mundos nuevos y~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "インプットの幅も増えて嬉し〜！ えへへ",
+          "traduccion_es": "¡qué feliz me hace ampliar mis referencias! Ehehe~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "……のあ先輩って",
+          "traduccion_es": "...Noa-senpai,",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "こういうところは尊敬できるんだよな…",
+          "traduccion_es": "es admirable\nen cosas así...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "199.jpg",
+      "raw_sha256": "6ac41e43dde5f1c40c5534fb157ab4a3dbb89870aa29ddb6fe0d396c9a6fb9f6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "いいかよく聞け...",
+          "traduccion_es": "Bien, escucha con atención...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "大島さん...アンタが正直に仲間の耳を答えを言うまで一人ずつ切り落として...",
+          "traduccion_es": "Oshima... voy a ir cortándote los dedos uno por uno hasta que me digas la verdad sobre tus compañeros...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "う...",
+          "traduccion_es": "Ugh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ううっ…!!",
+          "traduccion_es": "¡Uh…!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "んーーッ!!!",
+          "traduccion_es": "¡Mm!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "んーーッ!!!",
+          "traduccion_es": "¡Mm!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "んーーーッ!!",
+          "traduccion_es": "¡Mm!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "んーーーッ!!",
+          "traduccion_es": "¡Mm!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "ケッ!!下らねェハッタリかましやがって!!",
+          "traduccion_es": "¡Tsk! ¡Qué amenaza tan estúpida!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "やれんならさっさとやってみろ!!!とーせ俺のほじゃねェし!!",
+          "traduccion_es": "¡Si puedes, hazlo de una vez! ¡No soy yo a quien estás amenazando!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "18.jpg",
+      "raw_sha256": "a9f1dba5f619358f11c68f0c0de735fec76091375ce4e2bf4558c0b26dde4f5b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "...IS THIS PARADISE?",
+          "traduccion_es": "…¿Esto es el paraíso?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "NO, BUT... THE ESTRANGEMENT CHERRY TREE! MANDA?!",
+          "traduccion_es": "No, pero… ¡el Cerezo del Distanciamiento! ¿¡Manda?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WH-WHAT'S GOING ON?!",
+          "traduccion_es": "¿¡Q-qué está pasando?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "IT'S A REVERSE POWER SPOT.",
+          "traduccion_es": "Es un punto de poder inverso.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

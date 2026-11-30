@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "f6553daf4f11dbd3a8f8dc2fa13c19a798614dcc161dfdad317a31694b72d8d2",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "大丈夫ですよ",
+          "traduccion_es": "No se preocupe.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "…まあ確かに子供っぽくはありますけど",
+          "traduccion_es": "...Bueno, es cierto que a veces parece una niña...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ふぇっ…？",
+          "traduccion_es": "¿Fueh...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そこがおもしろくもあるし…",
+          "traduccion_es": "pero eso también la hace divertida...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "うっ",
+          "traduccion_es": "Uh...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "仕事熱心だし",
+          "traduccion_es": "Es muy dedicada en su trabajo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "技術も凄いし…",
+          "traduccion_es": "tiene un talento increíble...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "素直で嘘もつかないし…",
+          "traduccion_es": "y es sincera, incapaz de mentir...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

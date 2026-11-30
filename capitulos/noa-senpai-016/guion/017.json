@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "072e8990ada8124e2fc67e2b3fdb569d5f0d38e13c24e5cf3ce16201d896d284",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "乳首は出てないってこと!?",
+          "traduccion_es": "¡¿Quieres decir que no se vio nada importante?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "ねえ！ そういうこと!?",
+          "traduccion_es": "¡Oye! ¿Eso quisiste decir?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "嘘じゃないよね!?",
+          "traduccion_es": "¡¿No me estás mintiendo, verdad?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "え…",
+          "traduccion_es": "Eh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "えっ… ちょ 声…",
+          "traduccion_es": "Eh... oiga, la voz...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あたしの画面ではモロ出てたんだけど!?",
+          "traduccion_es": "¡¡En mi pantalla se veía todo clarísimo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いや… 肌色だけで… ちっ… …は俺の指で隠れてて…",
+          "traduccion_es": "No... solo algo de piel... El resto quedó tapado por mi dedo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "それ結構見えてるじゃん!!!",
+          "traduccion_es": "¡¡¡Pues entonces sí viste bastante!!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

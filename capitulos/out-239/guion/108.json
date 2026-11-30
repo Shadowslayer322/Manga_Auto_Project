@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "108.jpg",
+      "raw_sha256": "005c7436dabc60be37c633a532421c618c796da3062b0b38d9380ea855731e99",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "相当激しい...",
+          "traduccion_es": "Debe ser bastante intenso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "憎悪があるはずだ...",
+          "traduccion_es": "Seguro hay mucho odio...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "148.jpg",
+      "raw_sha256": "af55ca128d7a5d6b45665a27ed7b5dd81b476d8458126ecea0a909639a5ace97",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "プッ...ククッ...",
+          "traduccion_es": "Pff... jojojo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ヤー公共がエリートヤンキーの何だよその話為に「家用意してる」のV-シネでもそんなって!?説定ねえき!?",
+          "traduccion_es": "¡Qué onda con esa historia! ¿Qué tiene que ver el sector público con los yankees de élite? ¡Ni en una película de serie B dirían que \"prepararon una casa\"! ¡No tiene sentido!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ギャハハハけどもしかしたらネトフリならあるかもしんねェぞ!!?",
+          "traduccion_es": "¡Jajajaja! ¡Pero igual en Netflix podría pasar!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ネットフリックスこそ絶対有り得えねェだろ!!",
+          "traduccion_es": "¡En Netflix es imposible que pase!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "だよなァーッ!!こんな話のネタKADOKAWAぐれェしか拾わねェ~~~っ!!",
+          "traduccion_es": "¡¡¡Es cierto!! ¡Solo un idiota como KADOKAWA se atrevería a contar algo así!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

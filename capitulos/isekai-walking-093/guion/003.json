@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "raw_sha256": "a341a7981f4dde8ea17fbe130ef4454c910c8dcbb620c6448133694099d6380f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I'M SORRY, MR. LOCKE!",
+          "traduccion_es": "¡Lo siento, señor Locke!",
+          "rol_fuente": "normal",
+          "pos": [
+            769,
+            698
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I...",
+          "traduccion_es": "Yo...",
+          "rol_fuente": "normal",
+          "pos": [
+            161,
+            691
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "DON'T WORRY ABOUT IT, YORU!",
+          "traduccion_es": "¡No te preocupes por eso, Yoru!",
+          "rol_fuente": "normal",
+          "pos": [
+            815,
+            875
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "JUST GET THE NEXT ONE, ALL RIGHT, LITTLE MISSY?",
+          "traduccion_es": "Solo acierta el siguiente, ¿vale, jovencita?",
+          "rol_fuente": "normal",
+          "pos": [
+            175,
+            877
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "OH NO!",
+          "traduccion_es": "¡Oh, no!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            291,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I TIMED IT WRONG!",
+          "traduccion_es": "¡Calculé mal el momento!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            232,
+            323
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "OH NO!",
+          "pos": [
+            291,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I TIMED IT WRONG!",
+          "pos": [
+            232,
+            323
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I'M SORRY, MR. LOCKE!",
+          "pos": [
+            769,
+            698
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I...",
+          "pos": [
+            161,
+            691
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "DON'T WORRY ABOUT IT, YORU!",
+          "pos": [
+            815,
+            875
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "JUST GET THE NEXT ONE, ALL RIGHT, LITTLE MISSY?",
+          "pos": [
+            175,
+            877
+          ]
+        },
+        {
+          "texto_original": "ド THIP THAP",
+          "pos": [
+            630,
+            215
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

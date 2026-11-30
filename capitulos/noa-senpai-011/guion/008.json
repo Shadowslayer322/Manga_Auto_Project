@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "b8be7a8503a732d0962d0551f81a25fa714cb9c1cff4bfa8b55128e4b01ad8d8",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "いや―――――",
+          "traduccion_es": "¡¡Nooo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "自分でやるここは！",
+          "traduccion_es": "¡Esta parte la hago yo sola!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "じゃあ俺こっちやるので",
+          "traduccion_es": "Entonces yo me encargo de esto.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ふぇえ〜",
+          "traduccion_es": "Fueee~",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "よくこの状態で俺呼びましたね",
+          "traduccion_es": "Qué valor tuvo al invitarme con el cuarto así.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

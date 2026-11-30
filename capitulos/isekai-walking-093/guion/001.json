@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "557f715efec2aac71250f2b22c70fc3182f32913ca8ddeeeb51506513805bf3a",
+      "bloques": [
+        {
+          "id": "titulo_01",
+          "texto_original": "93rd Step: Yoru's Resolve",
+          "traduccion_es": "Paso 93: La determinación de Yoru",
+          "rol_fuente": "titulo",
+          "pos": [
+            740,
+            44
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "OH...",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            792,
+            189
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I GET IT.",
+          "traduccion_es": "Ya entiendo.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            227,
+            189
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "traduccion_es": "La señorita Layla no está conmigo hoy.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            802,
+            704
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "NEITHER ARE THE OTHERS.",
+          "traduccion_es": "Las demás tampoco.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            99,
+            704
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "93rd Step: Yoru's Resolve",
+          "pos": [
+            740,
+            44
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "OH...",
+          "pos": [
+            792,
+            189
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I GET IT.",
+          "pos": [
+            227,
+            189
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "pos": [
+            802,
+            704
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "NEITHER ARE THE OTHERS.",
+          "pos": [
+            99,
+            704
+          ]
+        }
+      ]
+    }
+  ]
+}

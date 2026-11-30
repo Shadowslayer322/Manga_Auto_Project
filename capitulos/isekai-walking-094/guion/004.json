@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "raw_sha256": "afc27e2403d2da2a4afdf13ee2a108d7bbdd77ac069ce43bc8239b488ba8fd85",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "ON OUR END, WE WERE ABLE TO RECOVER ALL FOUR HOSTAGES SAFELY.",
+          "traduccion_es": "Por nuestra parte, logramos rescatar sanas y salvas a las cuatro rehenes.",
+          "rol_fuente": "normal",
+          "pos": [
+            791,
+            200
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "IN ALL, WE DEFEATED 36 ORCS AND ONE ORC GENERAL.",
+          "traduccion_es": "En total, derrotamos a 36 orcos y a un general orco.",
+          "rol_fuente": "normal",
+          "pos": [
+            622,
+            223
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AND...WE ENCOUNTERED AN ORC LORD AS WELL.",
+          "traduccion_es": "Y... también nos topamos con un señor orco.",
+          "rol_fuente": "normal",
+          "pos": [
+            181,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AN ORC LORD?!",
+          "traduccion_es": "¡¿Un señor orco?!",
+          "rol_fuente": "emocion",
+          "pos": [
+            828,
+            480
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SO RELIEVED YOU GOT AWAY SAFELY!",
+          "traduccion_es": "¡Qué alivio que lograran escapar a salvo!",
+          "rol_fuente": "normal",
+          "pos": [
+            497,
+            483
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HE WAS DEFEATED.",
+          "traduccion_es": "Fue derrotado.",
+          "rol_fuente": "normal",
+          "pos": [
+            365,
+            450
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "BY SORA. WITH HIS MAGIC.",
+          "traduccion_es": "Por Sora. Con su magia.",
+          "rol_fuente": "normal",
+          "pos": [
+            124,
+            537
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WH-?!",
+          "traduccion_es": "¿EH?!",
+          "rol_fuente": "normal",
+          "pos": [
+            358,
+            586
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YOU TOLD ME YOU WERE A MERCHANT!",
+          "traduccion_es": "¡Me dijiste que eras mercader!",
+          "rol_fuente": "normal",
+          "pos": [
+            399,
+            776
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "SORA!",
+          "traduccion_es": "¡Sora!",
+          "rol_fuente": "normal",
+          "pos": [
+            847,
+            758
+          ]
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "WELL...",
+          "traduccion_es": "Bueno...",
+          "rol_fuente": "normal",
+          "pos": [
+            121,
+            861
+          ]
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "WHAT?!!",
+          "traduccion_es": "¡¿QUÉ?!!",
+          "rol_fuente": "grito",
+          "pos": [
+            720,
+            818
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "ON OUR END, WE WERE ABLE TO RECOVER ALL FOUR HOSTAGES SAFELY.",
+          "pos": [
+            791,
+            200
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "IN ALL, WE DEFEATED 36 ORCS AND ONE ORC GENERAL.",
+          "pos": [
+            622,
+            223
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AND...WE ENCOUNTERED AN ORC LORD AS WELL.",
+          "pos": [
+            181,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AN ORC LORD?!",
+          "pos": [
+            828,
+            480
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SO RELIEVED YOU GOT AWAY SAFELY!",
+          "pos": [
+            497,
+            483
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HE WAS DEFEATED.",
+          "pos": [
+            365,
+            450
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "BY SORA. WITH HIS MAGIC.",
+          "pos": [
+            124,
+            537
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WH-?!",
+          "pos": [
+            358,
+            586
+          ]
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "WHAT?!!",
+          "pos": [
+            720,
+            818
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "SORA!",
+          "pos": [
+            847,
+            758
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YOU TOLD ME YOU WERE A MERCHANT!",
+          "pos": [
+            399,
+            776
+          ]
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "WELL...",
+          "pos": [
+            121,
+            861
+          ]
+        }
+      ]
+    }
+  ]
+}

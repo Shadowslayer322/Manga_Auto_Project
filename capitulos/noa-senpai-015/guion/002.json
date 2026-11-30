@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "38040b3c1ce9db329a57bee14425f73983112ff60aed140600ba2a1bfb005434",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "朝までププラトゥーンSSSランク昇格目指すぞっ!!",
+          "traduccion_es": "¡¡Hasta el amanecer vamos por el ascenso a rango SSS en Pplatún!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "え… もう疲れました…",
+          "traduccion_es": "Eh... ya estoy cansado...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "でもこういうのって勢いが大事でしょ!!",
+          "traduccion_es": "¡Pero en estas cosas el impulso lo es todo!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "仕事と一緒だよ！",
+          "traduccion_es": "¡Es igual que en el trabajo!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "体で覚えるコツとかやり方ってあるでしょ",
+          "traduccion_es": "Hay trucos y formas que se aprenden con el cuerpo, ¿sabes?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "これは継続しないと忘れちゃう…",
+          "traduccion_es": "Si no practicas seguido se te olvida...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "筋トレみたいなものだと思うの…",
+          "traduccion_es": "Es como entrenar los músculos...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

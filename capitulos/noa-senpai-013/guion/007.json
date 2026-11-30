@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "de2bf9fc32427605ff4559335be30b8cf5ef1ce2469162e0716bc9e2d2450e19",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "せやから慰謝料！",
+          "traduccion_es": "¡Es compensación por daños!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いや？こんな美人が時間使ってやったんやし",
+          "traduccion_es": "¿O no? Al fin y al cabo, una belleza como yo le dedicó su tiempo.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "パパ活ってやつやな！",
+          "traduccion_es": "¡A eso le llaman sugar daddy, ¿no?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "カツアゲでは？",
+          "traduccion_es": "¿No será más bien extorsión...?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "これで肉でも行こうや〜",
+          "traduccion_es": "¡Con esto vámonos por carne a la parrilla~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いえ…おかまいなく…",
+          "traduccion_es": "No... no se moleste...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "2人のが色んな部位食えんねん 行くぞ!!",
+          "traduccion_es": "¡Entre dos se pueden pedir más cortes! ¡¡Vámonos!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "うぐっ…",
+          "traduccion_es": "Urgh...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

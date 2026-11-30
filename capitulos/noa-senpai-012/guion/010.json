@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "947033cc56d06e515f2a7d5df9a09f1a0ee0227ab6bdab4c747dfe1887db83e7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんの前だと素になっちゃうんだってば!!",
+          "traduccion_es": "¡¡Te digo que contigo me sale mi verdadero yo!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "素……",
+          "traduccion_es": "Su verdadero yo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "絶対今ガキだなって思ってるよね!? うえぇ〜ん!!",
+          "traduccion_es": "¡¿Seguro estás pensando que parezco una mocosa?! ¡¡Buaaaah!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "すいません 言いすぎました",
+          "traduccion_es": "Disculpe, me pasé de la raya.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "うっうっうぅ…",
+          "traduccion_es": "Snif... snif...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "ううん…",
+          "traduccion_es": "No...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "いっ…いいの…",
+          "traduccion_es": "Es-Está bien...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "やっぱ理人くんのが落ち着いてて大人っぽいし…",
+          "traduccion_es": "Al fin y al cabo tú eres mucho más sereno y maduro...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "事実だもん…",
+          "traduccion_es": "Si es la verdad...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "それに比べてあたし…",
+          "traduccion_es": "Y en comparación, yo...",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

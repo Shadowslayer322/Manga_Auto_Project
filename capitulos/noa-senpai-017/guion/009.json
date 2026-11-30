@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "66ae4a39547c07572c33eb4ac28f4dc84c79d2c56be222011dc800de3adbfa61",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "早乙女さんと友達なんて羨ましい",
+          "traduccion_es": "¡Qué envidia que seas amigo de Saotome-san!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "顔コワッ",
+          "traduccion_es": "Qué cara tan tenebrosa...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "……友達になりたいなら… 声かければいいじゃないですか…",
+          "traduccion_es": "...Si quieres ser su amiga, ¿por qué no le hablas y ya?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "いいないいないいないいな…",
+          "traduccion_es": "Qué suerte, qué suerte, qué suerte...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "こんなに言っといて？",
+          "traduccion_es": "¿Después de todo lo que dijiste?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "むりむりむり恐れ多いッ",
+          "traduccion_es": "¡Imposible, imposible! ¡Sería un atrevimiento!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "私なんかが近づいていい方じゃないですッ",
+          "traduccion_es": "¡Alguien como yo no merece ni acercársele!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "のあ先輩そんな人じゃないですよ",
+          "traduccion_es": "Noa-senpai no es tan intimidante.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "気軽に行けば…",
+          "traduccion_es": "Puedes acercarte con confianza...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

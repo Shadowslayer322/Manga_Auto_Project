@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "150.jpg",
+      "raw_sha256": "93741fc334760bd5b661a1bc238e36f5cbdc4661bed18ec5ad36e917045f9109",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ああ...そうだ...",
+          "traduccion_es": "Sí... es cierto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺もその選別者の中の一人だ...",
+          "traduccion_es": "Yo también soy uno de esos Seleccionados...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "7代目斬人の選別対象は今のところ...",
+          "traduccion_es": "Los objetivos de selección del Séptimo Kirihito por ahora son...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "俺...",
+          "traduccion_es": "Yo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "あっちゃん...圭吾...この3人..",
+          "traduccion_es": "Acchan... Keigo... estos tres...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "そして次点で目黒と田口が候補に上がっている...",
+          "traduccion_es": "Y como siguientes candidatos están Meguro y Taguchi...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

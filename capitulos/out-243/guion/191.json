@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "191.jpg",
+      "raw_sha256": "f5c358e0c27660a7fa2278cbb2323515051492d0143393ee7c20fef6f79bf943",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "一番の被害者は達也くんです...",
+          "traduccion_es": "La víctima principal es Tatsuya-kun...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "やっぱりここはワンチャン任せるべきじゃないっすか!?",
+          "traduccion_es": "¡¿No deberíamos dejarle esto a él por una vez?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "チッ...",
+          "traduccion_es": "Tch...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "わかったよ...",
+          "traduccion_es": "Entendido...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "決まりだな",
+          "traduccion_es": "Está decidido.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "沢村...ここにある得物はバットだけか?",
+          "traduccion_es": "Sawamura... ¿es el bate lo único que hay aquí?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "え!?持ってんのはそれだけですが...あとはってはい...あと家の帰ってた",
+          "traduccion_es": "¡¿Eh?! Solo tengo eso... lo demás... lo demás está en mi casa.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "他に何か使えそうな得物は?",
+          "traduccion_es": "¿Hay algo más que podamos usar?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "敷地の入り口にある倉庫には工具とかはあるはずですが...",
+          "traduccion_es": "Debería haber herramientas en el almacén a la entrada del terreno...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "だったら沢村そこに案内してくれ...",
+          "traduccion_es": "Entonces, Sawamura, guíame hasta allá...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_12_texto",
+          "texto_original": "は...はい...",
+          "traduccion_es": "S-sí...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

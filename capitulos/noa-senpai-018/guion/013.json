@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "71a9734af1f92724baa9df8478fd5da6c16d76733583f7cc064ce8440876251a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そのマンガ…",
+          "traduccion_es": "Ese manga...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "読みたい…",
+          "traduccion_es": "quiero leerlo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "読むんだ…",
+          "traduccion_es": "Lo voy a leer...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "理人くんの表情筋がちょっと動いてたし…",
+          "traduccion_es": "Hasta se te movieron un poquito los músculos de la cara...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "えっ そう ですか？",
+          "traduccion_es": "¿En serio?",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "タイトルは？",
+          "traduccion_es": "¿Cuál es el título?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "LAND2040ってやつで",
+          "traduccion_es": "Se llama LAND 2040...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "あっ 3話読める",
+          "traduccion_es": "Ah, hay 3 capítulos gratis.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "えっ…! めっちゃいい〜っ!!",
+          "traduccion_es": "¡¿Eh?! ¡¡Está buenísimo~!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "機嫌直るの早…",
+          "traduccion_es": "Qué rápido se le pasó el mal humor...",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

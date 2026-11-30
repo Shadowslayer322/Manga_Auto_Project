@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "ffec96ea9872557cd33c81516125db6d2b2ea24a507b33bb3c48d378713330fe",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "よく飲み行っとるし",
+          "traduccion_es": "Se la pasan yendo a beber seguido.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "はい…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "うーん…",
+          "traduccion_es": "Mmm...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "元々尊敬してた先輩ってのは",
+          "traduccion_es": "Originalmente la respetaba como mi superior...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ありますね",
+          "traduccion_es": "así que eso pesa.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "奢ってくれますし…",
+          "traduccion_es": "Además siempre me invita...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "話も色々してくれますし…",
+          "traduccion_es": "y me cuenta muchas cosas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "最近はもう",
+          "traduccion_es": "Aunque últimamente",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "ほぼ愚痴ですけど…",
+          "traduccion_es": "ya casi todo son quejas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "結構…",
+          "traduccion_es": "A veces...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

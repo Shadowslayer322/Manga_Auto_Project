@@ -1,0 +1,297 @@
+{
+  "size": [
+    1125,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "aviso_revista_reserva_00",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          106,
+          12
+        ],
+        [
+          292,
+          12
+        ],
+        [
+          292,
+          38
+        ],
+        [
+          106,
+          38
+        ]
+      ],
+      "limpieza": "negro"
+    },
+    {
+      "id": "aviso_revista_reserva_01",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          845,
+          1550
+        ],
+        [
+          1018,
+          1550
+        ],
+        [
+          1018,
+          1590
+        ],
+        [
+          845,
+          1590
+        ]
+      ],
+      "limpieza": "negro"
+    },
+    {
+      "id": "folio_03",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          99,
+          795
+        ],
+        [
+          123,
+          795
+        ],
+        [
+          123,
+          820
+        ],
+        [
+          99,
+          820
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_04",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          12,
+          844
+        ],
+        [
+          30,
+          844
+        ],
+        [
+          30,
+          856
+        ],
+        [
+          12,
+          856
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_05",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          32,
+          850
+        ],
+        [
+          45,
+          850
+        ],
+        [
+          45,
+          863
+        ],
+        [
+          32,
+          863
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_06",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          0,
+          863
+        ],
+        [
+          19,
+          863
+        ],
+        [
+          19,
+          879
+        ],
+        [
+          0,
+          879
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_07",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          115,
+          905
+        ],
+        [
+          134,
+          905
+        ],
+        [
+          134,
+          919
+        ],
+        [
+          115,
+          919
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_08",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          3,
+          965
+        ],
+        [
+          26,
+          965
+        ],
+        [
+          26,
+          987
+        ],
+        [
+          3,
+          987
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_09",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          67,
+          994
+        ],
+        [
+          89,
+          994
+        ],
+        [
+          89,
+          1009
+        ],
+        [
+          67,
+          1009
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_10",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          121,
+          994
+        ],
+        [
+          137,
+          994
+        ],
+        [
+          137,
+          1006
+        ],
+        [
+          121,
+          1006
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_11",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          11,
+          1007
+        ],
+        [
+          27,
+          1007
+        ],
+        [
+          27,
+          1019
+        ],
+        [
+          11,
+          1019
+        ]
+      ],
+      "limpieza": "blanco"
+    },
+    {
+      "id": "folio_12",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          42,
+          1023
+        ],
+        [
+          64,
+          1023
+        ],
+        [
+          64,
+          1037
+        ],
+        [
+          42,
+          1037
+        ]
+      ],
+      "limpieza": "blanco"
+    }
+  ]
+}

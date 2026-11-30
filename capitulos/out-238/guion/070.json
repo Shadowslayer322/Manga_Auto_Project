@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "070.jpg",
+      "raw_sha256": "a53d10e1c3d9b219eb842aa1b0979f30df82de0fe19a1b3c91f45ab74503883c",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "カッとなって悪かったよ...",
+          "traduccion_es": "Perdón por perder los estribos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "謝んなくていい...",
+          "traduccion_es": "No tienes que pedir perdón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そもそもオメェを巻き込んじまった落ち度は",
+          "traduccion_es": "La culpa de haberte involucrado",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "斬人にある…",
+          "traduccion_es": "Es responsabilidad de Kirihito…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

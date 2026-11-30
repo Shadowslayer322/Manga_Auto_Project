@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "ea8d502f291a5ca5d04a7c231be357810978a27c7b21d7f9b846531442e0fee1",
+      "bloques": [
+        {
+          "id": "titulo_01",
+          "texto_original": "95th Step: Division of Duties",
+          "traduccion_es": "Paso 95: Reparto de tareas",
+          "rol_fuente": "titulo",
+          "pos": [
+            740,
+            44
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "95th Step: Division of Duties",
+          "pos": [
+            740,
+            44
+          ]
+        }
+      ]
+    }
+  ]
+}

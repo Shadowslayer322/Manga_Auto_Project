@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.png",
+      "raw_sha256": "dcec2b09ed712a8436c8c52349e4e386a14d0404054b79e2d0b10c57590bbc89",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "UP HERE! QUICKLY!",
+          "traduccion_es": "¡Por aquí! ¡Rápido!",
+          "rol_fuente": "normal",
+          "pos": [
+            158,
+            169
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HEY!",
+          "traduccion_es": "¡OIGAN!",
+          "rol_fuente": "grito",
+          "pos": [
+            707,
+            159
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SAVE US!",
+          "traduccion_es": "¡SÁLVENNOS!",
+          "rol_fuente": "grito",
+          "pos": [
+            256,
+            444
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AAH!",
+          "traduccion_es": "¡AAH!",
+          "rol_fuente": "grito",
+          "pos": [
+            776,
+            424
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "THE ORCS...",
+          "traduccion_es": "Los orcos...",
+          "rol_fuente": "grito",
+          "pos": [
+            393,
+            782
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "THE ORCS ARE COMING!",
+          "traduccion_es": "¡AHÍ VIENEN LOS ORCOS!",
+          "rol_fuente": "grito",
+          "pos": [
+            282,
+            866
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HEY!",
+          "pos": [
+            707,
+            159
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "UP HERE! QUICKLY!",
+          "pos": [
+            158,
+            169
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AAH!",
+          "pos": [
+            776,
+            424
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SAVE US!",
+          "pos": [
+            256,
+            444
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "THE ORCS...",
+          "pos": [
+            393,
+            782
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "THE ORCS ARE COMING!",
+          "pos": [
+            282,
+            866
+          ]
+        },
+        {
+          "texto_original": "ブン VOOM",
+          "pos": [
+            465,
+            145
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ドドッ THWAM",
+          "pos": [
+            575,
+            495
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

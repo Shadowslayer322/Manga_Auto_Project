@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "047.jpg",
+      "raw_sha256": "89106fd4c48cdd58447e0322c214cb65673526c31a1530851dd8f75c3df08920",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第237話",
+          "traduccion_es": "Capítulo 237",
+          "rol_fuente": "titulo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "う.....お...",
+          "traduccion_es": "U... oh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そんな...",
+          "traduccion_es": "No puede ser...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ハ..ハルケンが......",
+          "traduccion_es": "H... Harken...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ワンパンで!!?",
+          "traduccion_es": "¡¿De un solo golpe?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "マ...マジかよ!?",
+          "traduccion_es": "¡¿Es... es en serio?!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

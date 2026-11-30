@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.png",
+      "raw_sha256": "83cdd287735881ca759f620874d147ecdb4d062365b65b5a6e7b33948a5f664b",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "SORA!",
+          "traduccion_es": "¡Sora!",
+          "rol_fuente": "normal",
+          "pos": [
+            262,
+            130
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "PREPARE FOR THE WORST!",
+          "traduccion_es": "¡Prepárate para lo peor!",
+          "rol_fuente": "normal",
+          "pos": [
+            176,
+            200
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "OKAY, HIKARI?",
+          "traduccion_es": "¿Bien, Hikari?",
+          "rol_fuente": "normal",
+          "pos": [
+            845,
+            200
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "LET'S GATHER SO MANY PLANTS THAT SORA WON'T BELIEVE HIS EYES!",
+          "traduccion_es": "¡Juntemos tantas plantas que Sora no dé crédito a sus ojos!",
+          "rol_fuente": "normal",
+          "pos": [
+            725,
+            295
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YEAH!",
+          "traduccion_es": "¡Sí!",
+          "rol_fuente": "normal",
+          "pos": [
+            466,
+            165
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU MEAN PREPARE FOR THE BEST, I HOPE!",
+          "traduccion_es": "¡Querrás decir para lo mejor, espero!",
+          "rol_fuente": "emocion",
+          "pos": [
+            232,
+            370
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ALL RIGHT! LET'S MAKE THE DIVISION OF DUTIES OFFICIAL!",
+          "traduccion_es": "¡Muy bien! ¡Hagamos oficial el reparto de tareas!",
+          "rol_fuente": "normal",
+          "pos": [
+            805,
+            610
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "TO START, SORA WILL STAY HERE TO FOCUS ON CONSTRUCTION...",
+          "traduccion_es": "Para empezar, Sora se quedará aquí concentrado en la construcción...",
+          "rol_fuente": "normal",
+          "pos": [
+            785,
+            845
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "...WHILE RUI-RUI, THALIA, AND HIKARI GO TO THE FOREST.",
+          "traduccion_es": "...mientras que Rui-Rui, Thalia y Hikari irán al bosque.",
+          "rol_fuente": "normal",
+          "pos": [
+            165,
+            845
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "OKAY, HIKARI?",
+          "pos": [
+            845,
+            200
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "LET'S GATHER SO MANY PLANTS THAT SORA WON'T BELIEVE HIS EYES!",
+          "pos": [
+            725,
+            295
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YEAH!",
+          "pos": [
+            466,
+            165
+          ]
+        },
+        {
+          "id": "globo_01_1",
+          "texto_original": "SORA!",
+          "pos": [
+            262,
+            130
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "PREPARE FOR THE WORST!",
+          "pos": [
+            176,
+            200
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU MEAN PREPARE FOR THE BEST, I HOPE!",
+          "pos": [
+            232,
+            370
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ALL RIGHT! LET'S MAKE THE DIVISION OF DUTIES OFFICIAL!",
+          "pos": [
+            805,
+            610
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "TO START, SORA WILL STAY HERE TO FOCUS ON CONSTRUCTION...",
+          "pos": [
+            785,
+            845
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "...WHILE RUI-RUI, THALIA, AND HIKARI GO TO THE FOREST.",
+          "pos": [
+            165,
+            845
+          ]
+        },
+        {
+          "texto_original": "はあい",
+          "pos": [
+            380,
+            895
+          ],
+          "estado": "conservar",
+          "motivo": "SFX / exclamación japonesa"
+        }
+      ]
+    }
+  ]
+}

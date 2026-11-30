@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "296787cafeb3315031c84d6d81f7af4b3e62737e4dbc89a610df717a97eeeec8",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "のあ先輩って結婚願望あるんですか？",
+          "traduccion_es": "Noa-senpai, ¿usted quiere casarse algún día?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "もちろんだよ!!",
+          "traduccion_es": "¡¡Pues claro!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ひとりで死にたくないもんっ！",
+          "traduccion_es": "¡No me quiero morir sola!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "理由重っ…",
+          "traduccion_es": "Qué razón tan pesada...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "うう どうしよう",
+          "traduccion_es": "Ugh, ¿qué hago?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "ついに同期が結婚なんて…",
+          "traduccion_es": "Que hasta alguien de mi generación se case...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "はぁっ…あたしっ…大丈夫かな…",
+          "traduccion_es": "Ay... ¿estaré bien...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "大丈夫なんじゃないですか",
+          "traduccion_es": "Seguro que sí estará bien.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "すげえ飲む…",
+          "traduccion_es": "Cómo bebe...",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

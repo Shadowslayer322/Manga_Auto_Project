@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "508b11b7e9c541e8ea105a7054c550883a12494ad300470e465518e255ad98f7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "既読がつかない… 仕事中だろうと秒でつくのに",
+          "traduccion_es": "Ni siquiera lo lee... Cuando siempre contesta al segundo, incluso trabajando.",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "確実に避けられてる…",
+          "traduccion_es": "Definitivamente me está evitando...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "何でだ… 俺なんかしたっけ",
+          "traduccion_es": "¿Por qué...? ¿Habré hecho algo?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "のあ先輩 気分で動くからな",
+          "traduccion_es": "Noa-senpai suele actuar según su estado de ánimo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "今日は憂鬱な日だったとか…",
+          "traduccion_es": "A lo mejor hoy tuvo un día depresivo...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "うーん… 何も分からん 寝よう",
+          "traduccion_es": "Mmh... No entiendo nada. Mejor a dormir.",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

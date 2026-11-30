@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "raw_sha256": "78120f08317d3941348234bde2b83fe1724972473550b17b82df7c05eb7593fa",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HIKARI?",
+          "traduccion_es": "¿Hikari?",
+          "rol_fuente": "normal",
+          "pos": [
+            886,
+            207
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SORRY. I'M REALLY TIRED.",
+          "traduccion_es": "Perdón. Estoy muy cansada.",
+          "rol_fuente": "normal",
+          "pos": [
+            469,
+            249
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'LL GO UP.",
+          "traduccion_es": "Ya me voy a acostar.",
+          "rol_fuente": "normal",
+          "pos": [
+            156,
+            308
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SORRY TO KEEP YOU WAITING, HIKARI!",
+          "traduccion_es": "¡Perdón por hacerte esperar, Hikari!",
+          "rol_fuente": "normal",
+          "pos": [
+            655,
+            730
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "HIKARI?",
+          "pos": [
+            886,
+            207
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "SORRY. I'M REALLY TIRED.",
+          "pos": [
+            469,
+            249
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'LL GO UP.",
+          "pos": [
+            156,
+            308
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "SORRY TO KEEP YOU WAITING, HIKARI!",
+          "pos": [
+            655,
+            730
+          ]
+        }
+      ]
+    }
+  ]
+}

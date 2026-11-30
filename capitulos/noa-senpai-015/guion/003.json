@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "462be1c20ea04f4646f20b24f4ad3620736a05ad71c99cd3bf3d94fb4e446be5",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "理人くんは体が戦いを覚え始めてる…",
+          "traduccion_es": "Tu cuerpo ya está empezando a recordar la batalla...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SSSランクに行くのは今しかないよ…",
+          "traduccion_es": "¡Ahora es el momento de subir a SSS!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "なんでここでバリキャリ感出すんですか？",
+          "traduccion_es": "¿Por qué saca ese aire de profesional imparable justo ahora?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "いいからいいから！",
+          "traduccion_es": "¡Ya, ya, da igual!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "いくぞー!!",
+          "traduccion_es": "¡¡Vamos!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ただのあ先輩がやりたいだけだろ…",
+          "traduccion_es": "Solo quiere seguir jugando...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ふぁいとっ ふぁいとっ",
+          "traduccion_es": "¡Vamos, con fuerza!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "はぁ…",
+          "traduccion_es": "Agh...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

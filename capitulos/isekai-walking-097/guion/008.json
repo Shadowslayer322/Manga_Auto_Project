@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.png",
+      "raw_sha256": "5a716e2ac47b2fa0bb6bfdcfede3172500a68f46c9aaf578cdbc9334581eea57",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THE TASTE AND TEXTURE...",
+          "traduccion_es": "El sabor y la textura...",
+          "rol_fuente": "normal",
+          "pos": [
+            513,
+            165
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "ARE BOTH JUUUST RIGHT!",
+          "traduccion_es": "¡están en su punto!",
+          "rol_fuente": "normal",
+          "pos": [
+            412,
+            168
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "COMMON ROOM AT THE INN",
+          "traduccion_es": "Sala común de la posada",
+          "rol_fuente": "narrador",
+          "pos": [
+            832,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THAT NIGHT",
+          "traduccion_es": "Esa noche",
+          "rol_fuente": "narrador",
+          "pos": [
+            837,
+            125
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "HEE HEE...",
+          "traduccion_es": "Je, je...",
+          "rol_fuente": "normal",
+          "pos": [
+            216,
+            138
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M HAPPY TO HEAR THAT YOU LIKE THEM!",
+          "traduccion_es": "¡Me alegra mucho que les gusten!",
+          "rol_fuente": "normal",
+          "pos": [
+            172,
+            200
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "I LOVE THESE EDIBLE PLANTS!",
+          "traduccion_es": "¡Me encantan estas plantas comestibles!",
+          "rol_fuente": "normal",
+          "pos": [
+            712,
+            190
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "SORA!",
+          "traduccion_es": "¡Sora!",
+          "rol_fuente": "normal",
+          "pos": [
+            825,
+            551
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "I'M SO FULL! I CAN'T STAY AWAKE...",
+          "traduccion_es": "¡Estoy tan llena! Ya no puedo quedarme despierta...",
+          "rol_fuente": "normal",
+          "pos": [
+            671,
+            586
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "LET'S GO LIE DOWN TOGETHER.",
+          "traduccion_es": "Vamos a acostarnos juntos.",
+          "rol_fuente": "normal",
+          "pos": [
+            754,
+            821
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "SORRY, HIKARI.",
+          "traduccion_es": "Perdón, Hikari.",
+          "rol_fuente": "normal",
+          "pos": [
+            156,
+            823
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Oh!",
+          "traduccion_es": "¡Oh!",
+          "rol_fuente": "emocion",
+          "pos": [
+            222,
+            755
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THAT NIGHT",
+          "pos": [
+            837,
+            125
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "COMMON ROOM AT THE INN",
+          "pos": [
+            832,
+            210
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "I LOVE THESE EDIBLE PLANTS!",
+          "pos": [
+            712,
+            190
+          ]
+        },
+        {
+          "id": "globo_01_1",
+          "texto_original": "THE TASTE AND TEXTURE...",
+          "pos": [
+            513,
+            165
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "ARE BOTH JUUUST RIGHT!",
+          "pos": [
+            412,
+            168
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "HEE HEE...",
+          "pos": [
+            216,
+            138
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "I'M HAPPY TO HEAR THAT YOU LIKE THEM!",
+          "pos": [
+            172,
+            200
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "SORA!",
+          "pos": [
+            825,
+            551
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "I'M SO FULL! I CAN'T STAY AWAKE...",
+          "pos": [
+            671,
+            586
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "LET'S GO LIE DOWN TOGETHER.",
+          "pos": [
+            754,
+            821
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Oh!",
+          "pos": [
+            222,
+            755
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "SORRY, HIKARI.",
+          "pos": [
+            156,
+            823
+          ]
+        },
+        {
+          "texto_original": "ふあああ YAAAWN",
+          "pos": [
+            145,
+            595
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

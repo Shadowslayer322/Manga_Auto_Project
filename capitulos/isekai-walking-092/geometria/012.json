@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "012.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "29d7d62f88c909a7d116f5380afba0e10aaf586eec16e65c2a767f4112d7eaa7",
+      "zonas": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            695,
+            175,
+            914,
+            286
+          ],
+          "poligono_globo": [
+            [
+              695,
+              175
+            ],
+            [
+              695,
+              285
+            ],
+            [
+              913,
+              285
+            ],
+            [
+              913,
+              175
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "negro",
+          "globo_perfil": "globo_01",
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "NEITHER ARE THE OTHER MEMBERS OF BLOODY ROSE.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            111,
+            178,
+            350,
+            352
+          ],
+          "poligono_globo": [
+            [
+              111,
+              178
+            ],
+            [
+              111,
+              351
+            ],
+            [
+              349,
+              351
+            ],
+            [
+              349,
+              178
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "negro",
+          "globo_perfil": "globo_02",
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 0
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "EVER SINCE I FIRST BECAME AN ADVENTURER...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            775,
+            965,
+            936,
+            1063
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "...THEY'VE ALWAYS FOUGHT AT MY SIDE.",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            470,
+            1138,
+            596,
+            1236
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ],
+          "box_composicion": [
+            472,
+            1125,
+            622,
+            1245
+          ],
+          "minimo_px": 10
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "CAN I REALLY...",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            340,
+            950,
+            441,
+            1016
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ],
+          "box_composicion": [
+            320,
+            935,
+            444,
+            1030
+          ],
+          "minimo_px": 10
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "...GET THROUGH THIS?",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            85,
+            929,
+            191,
+            1046
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ],
+          "box_composicion": [
+            78,
+            925,
+            215,
+            1048
+          ],
+          "minimo_px": 10
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

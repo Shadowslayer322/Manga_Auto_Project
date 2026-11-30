@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.png",
+      "raw_sha256": "8a3c4608c3b5b123ec19f8b80b1aa184a86ed2e29d0908b2c6e97b565c714d6b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THERE ARE SO MANY THINGS I WANT TO ASK YOU!",
+          "traduccion_es": "¡Hay tantas cosas que quiero preguntarle!",
+          "rol_fuente": "normal",
+          "pos": [
+            824,
+            182
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "WHAT DOES IT FEEL LIKE WHEN YOU STRENGTHEN OR WEAKEN YOUR SPELL?",
+          "traduccion_es": "¿Qué se siente al fortalecer o debilitar un hechizo?",
+          "rol_fuente": "normal",
+          "pos": [
+            342,
+            212
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "DOES CHANGING THE POWER OF A SPELL ALSO CHANGE ITS MANA CONSUMPTION? BY HOW MUCH?!",
+          "traduccion_es": "¿Cambiar la potencia de un hechizo también cambia su consumo de maná? ¡¿Cuánto?!",
+          "rol_fuente": "normal",
+          "pos": [
+            160,
+            235
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AH!",
+          "traduccion_es": "¡Ah!",
+          "rol_fuente": "normal",
+          "pos": [
+            435,
+            462
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "SORRY! I'M NOT GIVING YOU SPACE TO REPLY!",
+          "traduccion_es": "¡Perdón! ¡Ni siquiera lo dejo responder!",
+          "rol_fuente": "normal",
+          "pos": [
+            380,
+            530
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH!",
+          "traduccion_es": "¡Ah!",
+          "rol_fuente": "normal",
+          "pos": [
+            120,
+            439
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "IT'S NOT THAT.",
+          "traduccion_es": "No es eso.",
+          "rol_fuente": "normal",
+          "pos": [
+            126,
+            497
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HEE HEE...",
+          "traduccion_es": "Je, je...",
+          "rol_fuente": "normal",
+          "pos": [
+            569,
+            472
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "IT REMINDS ME OF A DEAR FRIEND OF MINE.",
+          "traduccion_es": "Me recuerda a una gran amiga mía.",
+          "rol_fuente": "normal",
+          "pos": [
+            190,
+            816
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I WAS JUST THINKING ABOUT HOW INTENSE YOU ARE WHEN IT COMES TO MAGIC.",
+          "traduccion_es": "Solo pensaba en lo apasionada que te vuelves cuando se trata de magia.",
+          "rol_fuente": "normal",
+          "pos": [
+            775,
+            818
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THERE ARE SO MANY THINGS I WANT TO ASK YOU!",
+          "pos": [
+            824,
+            182
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "WHAT DOES IT FEEL LIKE WHEN YOU STRENGTHEN OR WEAKEN YOUR SPELL?",
+          "pos": [
+            342,
+            212
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "DOES CHANGING THE POWER OF A SPELL ALSO CHANGE ITS MANA CONSUMPTION? BY HOW MUCH?!",
+          "pos": [
+            160,
+            235
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HEE HEE...",
+          "pos": [
+            569,
+            472
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AH!",
+          "pos": [
+            435,
+            462
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "SORRY! I'M NOT GIVING YOU SPACE TO REPLY!",
+          "pos": [
+            380,
+            530
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "OH!",
+          "pos": [
+            120,
+            439
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "IT'S NOT THAT.",
+          "pos": [
+            126,
+            497
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I WAS JUST THINKING ABOUT HOW INTENSE YOU ARE WHEN IT COMES TO MAGIC.",
+          "pos": [
+            775,
+            818
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "IT REMINDS ME OF A DEAR FRIEND OF MINE.",
+          "pos": [
+            190,
+            816
+          ]
+        },
+        {
+          "texto_original": "ずんっ ZWIP",
+          "pos": [
+            585,
+            335
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ペラペラ BLAB BLAB",
+          "pos": [
+            790,
+            470
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "はっ GASP",
+          "pos": [
+            255,
+            440
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

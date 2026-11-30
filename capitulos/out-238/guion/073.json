@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "073.jpg",
+      "raw_sha256": "958ef35c1b9fa5b3ec63f6fd5625316d05b94fd12af2aee07d369e9181609f27",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺は昨日の段階ではガス火災が起きたってのは仕事中に聞いてたんだが...",
+          "traduccion_es": "Escuché sobre el incendio de gas mientras estaba trabajando ayer...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "その場所が三塁でおじちゃん達が重体だってのを知ったのは今日の昼飯の時でよ",
+          "traduccion_es": "En el almuerzo me enteré de que fue en el Sanrui y de que los tíos estaban graves.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "それは何気に見てたネットニュースの地方版だったんだ",
+          "traduccion_es": "Fue por casualidad, estaba viendo la versión regional de las noticias en internet.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_70_texto",
+          "texto_original": "23日午後、千葉県・西千葉市…焼肉店で、ガス漏れによる…",
+          "traduccion_es": "El 23 por la tarde, en un restaurante de Nishi-Chiba, una fuga de gas…",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "俺はその後すぐにオメェに連絡したんだが全く出ねェし...",
+          "traduccion_es": "Te llamé de inmediato después de eso, pero no contestaste...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "三塁行ってみりゃ店が無茶苦茶になってんし...",
+          "traduccion_es": "Cuando fui al Sanrui, el lugar estaba hecho un desastre...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "とりあえず片っ端から病院連絡して",
+          "traduccion_es": "Así que empecé a llamar a los hospitales uno por uno.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "夕方前にやっとオメェの居場所を突き止めたんだ...",
+          "traduccion_es": "No fue hasta antes de la tarde que por fin localicé dónde estabas...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

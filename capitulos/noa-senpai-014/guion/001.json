@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "fc964d96eb8b26d068f23aad62acba78d9d1ae16c48e47ae82b3bd36af96bea0",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "FILE.014 のあ先輩とピザパ",
+          "traduccion_es": "Archivo 014: Noa-senpai y la fiesta de pizza",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "01.jpg",
+      "width": 1303,
+      "height": 2048,
+      "raw_sha256": "1ffb00c1184d71ddb3cef02a50c186a65edd401e7677f7ab0a9b471b52d7a11e",
+      "zonas": [
+        {
+          "id": "p01_01",
+          "texto_original": "第33話 表と裏",
+          "rol_revisado": "titulo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            163,
+            41,
+            276,
+            203
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1242,
+              0
+            ],
+            [
+              1242,
+              1876
+            ],
+            [
+              0,
+              1876
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p01_01_area",
+          "box_composicion": [
+            163,
+            41,
+            276,
+            203
+          ],
+          "tamano_px": 36,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p01_02",
+          "texto_original": "狙いを定めて。",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            38,
+            1002,
+            205,
+            1345
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1242,
+              0
+            ],
+            [
+              1242,
+              1876
+            ],
+            [
+              0,
+              1876
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p01_02_area",
+          "box_composicion": [
+            38,
+            1002,
+            205,
+            1345
+          ],
+          "tamano_px": 36,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p01_03",
+          "texto_original": "愛蔵版最新第5巻 大好評発売中!!",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            1047,
+            396,
+            1233,
+            789
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1242,
+              0
+            ],
+            [
+              1242,
+              1876
+            ],
+            [
+              0,
+              1876
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p01_03_area",
+          "box_composicion": [
+            1047,
+            396,
+            1233,
+            789
+          ],
+          "tamano_px": 36,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              46,
+              42
+            ],
+            [
+              140,
+              42
+            ],
+            [
+              140,
+              398
+            ],
+            [
+              46,
+              398
+            ]
+          ]
+        },
+        {
+          "id": "reserva_02",
+          "poligono": [
+            [
+              985,
+              29
+            ],
+            [
+              1216,
+              29
+            ],
+            [
+              1216,
+              353
+            ],
+            [
+              985,
+              353
+            ]
+          ]
+        },
+        {
+          "id": "reserva_03",
+          "poligono": [
+            [
+              476,
+              1892
+            ],
+            [
+              751,
+              1892
+            ],
+            [
+              751,
+              2023
+            ],
+            [
+              476,
+              2023
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

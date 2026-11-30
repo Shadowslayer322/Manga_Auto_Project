@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "2a2c24111a594b9db01bac028dca92a915897c68dbea841d6b3b108e3e8f3575",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "コントローラー使っていいよ〜",
+          "traduccion_es": "Puedes usar este control~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "えっ のあ先輩は…",
+          "traduccion_es": "¿Eh? ¿Y usted, Noa-senpai...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あ〜 2個あるから！",
+          "traduccion_es": "¡Ah~ tengo dos!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "理人くん用に買っといたの！",
+          "traduccion_es": "¡Compré uno especial para ti!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "え…？",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "7,678円",
+          "traduccion_es": "¥7,678",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "あ… ありがとうございます…",
+          "traduccion_es": "Ah... muchas gracias...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "よし〜 やるぞ〜っ",
+          "traduccion_es": "¡Listo~! ¡A jugar~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "SSSって昇格戦けっこーキツいよ〜",
+          "traduccion_es": "La serie de ascenso a SSS es algo pesada~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "頑張ります",
+          "traduccion_es": "Daré lo mejor.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

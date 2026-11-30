@@ -1,0 +1,129 @@
+{
+  "serie": "blue-ursus",
+  "titulo_es": "BLUE URSUS",
+  "scan_referencia": "C:\\Users\\USER\\Desktop\\SCAN\\BKUE URSUS",
+  "resolucion_estandar": [2000, 2835],
+  "resolucion_doble": [2400, 1707],
+  "roles_fuentes": {
+    "normal": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Jaws Comic Pro JY.ttf",
+      "postscript": "LaffayetteComicPro",
+      "tamano_px_rango": [46, 56],
+      "interlineado_ratio": 1.08,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pensamiento": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Astro City Int Italic.ttf",
+      "postscript": "CCAstroCityIntItalic",
+      "alternativa_globo_burbuja_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\NeetsHand-Modificado.otf",
+      "alternativa_globo_burbuja_postscript": "NeetsHandRegular",
+      "tamano_px_rango": [42, 52],
+      "interlineado_ratio": 1.1,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px_sobre_trama": 7,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "fuera_globo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Astro City Int Bold Italic.ttf",
+      "postscript": "CCAstroCityInt-BoldItalic",
+      "tamano_px_rango": [44, 56],
+      "interlineado_ratio": 1.1,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 7,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "grito": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC Slaphappy.otf",
+      "postscript": "CCSlaphappy",
+      "tamano_px_rango": [58, 96],
+      "interlineado_ratio": 1.02,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px_globo_oscuro": 5,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "emocion": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\KGLETHERGOSOLID.ttf",
+      "postscript": "KGLETHERGOSOLID",
+      "alternativa_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Hot Potato.ttf",
+      "alternativa_postscript": "HotPotatoRegular",
+      "tamano_px_rango": [72, 135],
+      "interlineado_ratio": 1.0,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px_sobre_arte": 8,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "narrador": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCTimSaleBrush Italic.ttf",
+      "postscript": "CCTimSaleBrush-Italic",
+      "alternativa_rugosa_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\DK Canoodle.otf",
+      "alternativa_rugosa_postscript": "DKCanoodle-Regular",
+      "tamano_px_rango": [48, 68],
+      "interlineado_ratio": 1.08,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "impreso": {
+      "archivo": "C:\\Windows\\Fonts\\cambriab.ttf",
+      "postscript": "Cambria-Bold",
+      "tamano_px_rango": [34, 56],
+      "interlineado_ratio": 1.06,
+      "caso": "small_caps",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px_sobre_arte": 6,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "cartel": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [38, 58],
+      "interlineado_ratio": 1.05,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pantalla": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Bebas Neue.otf",
+      "postscript": "BebasNeue",
+      "tamano_px_rango": [38, 52],
+      "interlineado_ratio": 1.1,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "titulo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Agency FB Bold.TTF",
+      "postscript": "AgencyFB-Bold",
+      "tamano_px_rango": [95, 145],
+      "interlineado_ratio": 1.05,
+      "caso": "upper",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 6,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "miedo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\KomikaBoo.ttf",
+      "postscript": "KomikaBoo",
+      "tamano_px_rango": [36, 46],
+      "interlineado_ratio": 1.05,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "murmullo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\NeetsHand-Modificado.otf",
+      "postscript": "NeetsHandRegular",
+      "tamano_px_rango": [36, 46],
+      "interlineado_ratio": 1.1,
+      "caso": "mixed",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    }
+  }
+}

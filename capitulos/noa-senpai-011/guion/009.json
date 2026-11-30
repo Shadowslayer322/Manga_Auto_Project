@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "76b506805e0342b032c1816788d632d5337c8908ab283e604e6c41a8f414ec78",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "段ボールもどんどん開けていきましょう",
+          "traduccion_es": "Sigamos abriendo las cajas también.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "はい！",
+          "traduccion_es": "¡Sí!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "にしても",
+          "traduccion_es": "Aun así...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "物が",
+          "traduccion_es": "tiene tantas",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "のあ先輩…コレ…",
+          "traduccion_es": "Noa-senpai... esto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ねえ見て〜",
+          "traduccion_es": "Oye, mira~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "よし…床は見えた…",
+          "traduccion_es": "Bien... ya se ve\nel piso...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "多…",
+          "traduccion_es": "cosas...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "あ…",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "これ気になってたやつ…",
+          "traduccion_es": "Este es el que\nquería leer...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

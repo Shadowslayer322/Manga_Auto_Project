@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "093.jpg",
+      "raw_sha256": "8ba8be8360cd3de37ece773306f3c99aee8a85e09e303b802c853d952cb2f21a",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第239話",
+          "traduccion_es": "Capítulo 239",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

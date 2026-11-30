@@ -1,0 +1,561 @@
+{
+  "size": [
+    1200,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "rotulo_01",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          905,
+          195
+        ],
+        [
+          1140,
+          195
+        ],
+        [
+          1140,
+          365
+        ],
+        [
+          905,
+          365
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "limp_watermark_01",
+      "role": "aviso_revista",
+      "polygon": [
+        [
+          31,
+          21
+        ],
+        [
+          236,
+          21
+        ],
+        [
+          236,
+          67
+        ],
+        [
+          31,
+          67
+        ]
+      ],
+      "method": "polygon",
+      "limpieza": "generativa"
+    },
+    {
+      "id": "limp_watermark_02",
+      "role": "aviso_revista",
+      "polygon": [
+        [
+          964,
+          1538
+        ],
+        [
+          1177,
+          1538
+        ],
+        [
+          1177,
+          1574
+        ],
+        [
+          964,
+          1574
+        ]
+      ],
+      "method": "polygon",
+      "limpieza": "generativa"
+    },
+    {
+      "id": "ficha_nombre",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          104,
+          46
+        ],
+        [
+          191,
+          48
+        ],
+        [
+          254,
+          26
+        ],
+        [
+          430,
+          30
+        ],
+        [
+          454,
+          47
+        ],
+        [
+          793,
+          48
+        ],
+        [
+          949,
+          75
+        ],
+        [
+          962,
+          186
+        ],
+        [
+          941,
+          199
+        ],
+        [
+          918,
+          207
+        ],
+        [
+          899,
+          237
+        ],
+        [
+          889,
+          272
+        ],
+        [
+          811,
+          273
+        ],
+        [
+          800,
+          245
+        ],
+        [
+          705,
+          257
+        ],
+        [
+          629,
+          250
+        ],
+        [
+          545,
+          247
+        ],
+        [
+          465,
+          251
+        ],
+        [
+          470,
+          230
+        ],
+        [
+          342,
+          243
+        ],
+        [
+          328,
+          264
+        ],
+        [
+          178,
+          259
+        ],
+        [
+          171,
+          231
+        ],
+        [
+          103,
+          231
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            155
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            156,
+            240
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "ficha_edad",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          994,
+          75
+        ],
+        [
+          1033,
+          42
+        ],
+        [
+          1073,
+          48
+        ],
+        [
+          1115,
+          37
+        ],
+        [
+          1143,
+          97
+        ],
+        [
+          1007,
+          136
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            155
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            156,
+            240
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "ficha_pareja",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          775,
+          382
+        ],
+        [
+          899,
+          382
+        ],
+        [
+          899,
+          450
+        ],
+        [
+          775,
+          450
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            155
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            156,
+            240
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "ficha_personalidad",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          603,
+          489
+        ],
+        [
+          1072,
+          489
+        ],
+        [
+          1072,
+          782
+        ],
+        [
+          603,
+          782
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            155
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            156,
+            240
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "ficha_apariencia",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          739,
+          821
+        ],
+        [
+          945,
+          821
+        ],
+        [
+          945,
+          1075
+        ],
+        [
+          739,
+          1075
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            155
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            156,
+            240
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "ficha_ropa",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          731,
+          1114
+        ],
+        [
+          945,
+          1114
+        ],
+        [
+          945,
+          1182
+        ],
+        [
+          731,
+          1182
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            155
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            156,
+            240
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "ficha_gustos",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          777,
+          1221
+        ],
+        [
+          909,
+          1221
+        ],
+        [
+          909,
+          1357
+        ],
+        [
+          777,
+          1357
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            155
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            156,
+            240
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "ficha_demonio",
+      "role": "rotulo",
+      "rol_fuente": "impreso",
+      "polygon": [
+        [
+          744,
+          1392
+        ],
+        [
+          937,
+          1392
+        ],
+        [
+          937,
+          1461
+        ],
+        [
+          744,
+          1461
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            155
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            156,
+            240
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    }
+  ],
+  "margenes_blancos": [
+    [
+      [
+        227,
+        1502
+      ],
+      [
+        242,
+        1502
+      ],
+      [
+        242,
+        1517
+      ],
+      [
+        227,
+        1517
+      ]
+    ]
+  ]
+}

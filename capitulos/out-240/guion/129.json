@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "129.jpg",
+      "raw_sha256": "ce41292cc170d8fafd17977649e7f62b004acc775d94d75f349685b7c1fc1f84",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "俺って以前大学で犯罪心理学なったった経験を取ってたんすよ...含めて鑑みると..",
+          "traduccion_es": "Antes estudié psicología criminal en la universidad... Teniendo eso en cuenta...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "俺の知る限り基本的にヤンチャクサや半グレ等のし等のレ等めに、途中まではほぼ同じって認識っすね",
+          "traduccion_es": "Hasta donde yo sé, básicamente los delincuentes juveniles y las bandas menores son casi iguales hasta cierto punto.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ほね...続けてみろ.....",
+          "traduccion_es": "Eh... continúa...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "結論から言えば一人の人間が反社になる理由は...",
+          "traduccion_es": "Para ir directo al grano, las razones por las que una persona se vuelve un criminal...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "環境的要因",
+          "traduccion_es": "Entorno",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "個人的要因",
+          "traduccion_es": "Rasgos propios",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "環境的要国と個人的要因の二つが大きな要因だと考えているからっす",
+          "traduccion_es": "Creo que hay dos factores principales: el entorno y los factores personales.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "例えば環境的に貧しく一人親家庭で放置や虐待がある機能不全家族の場合...",
+          "traduccion_es": "Por ejemplo, en entornos pobres, familias monoparentales con abandono o abuso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "躾やマナー学校の成績は悪くなり不良になる可能性は高く高くなる",
+          "traduccion_es": "La falta de disciplina y modales hace que bajen sus notas y tengan más probabilidades de volverse delincuentes.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

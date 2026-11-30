@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.png",
+      "raw_sha256": "70b051ce346b3fde6ea0ec59c35b996e085b6a0095d943f4f5a1c6c91840c689",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "AAAH!!",
+          "traduccion_es": "¡¡AAAH!!",
+          "rol_fuente": "emocion",
+          "pos": [
+            207,
+            524
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S HUGE!!",
+          "traduccion_es": "¡¡ES ENORME!!",
+          "rol_fuente": "emocion",
+          "pos": [
+            728,
+            834
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "AAAH!!",
+          "pos": [
+            207,
+            524
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S HUGE!!",
+          "pos": [
+            728,
+            834
+          ]
+        },
+        {
+          "texto_original": "ボゥッ FOOOOM",
+          "pos": [
+            490,
+            230
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

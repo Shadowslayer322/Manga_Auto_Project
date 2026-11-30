@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "030.jpg",
+      "raw_sha256": "ca1f36e9d5ce740c216a6e6bca0e35e260ae7c8125068ffc21c8eb333acaef06",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あっぎっ!!!",
+          "traduccion_es": "¡Agh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あぁあああーーーッ!!!",
+          "traduccion_es": "¡Aaaaaah!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "な!?",
+          "traduccion_es": "¡¿Qué?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "うっせェ大島ァ!!!",
+          "traduccion_es": "¡Cállate, Oshima!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "俺はァ気が済まねェンだよォ!!",
+          "traduccion_es": "¡Y yo no me voy a quedar tranquilo!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ひっぎっぐっ...",
+          "traduccion_es": "Hic...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "コイツァ良くんのスペオキらしいじゃねえかァ!!",
+          "traduccion_es": "¡Parece que esta es la reserva de Ryo!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "な...何言って.....",
+          "traduccion_es": "¿Qué... qué dices...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

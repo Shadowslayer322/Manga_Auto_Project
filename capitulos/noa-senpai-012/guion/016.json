@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "7d39c5ef848e6ea3670828c55fd603fb1d38a6f12f7baa186cca9558bc36d44b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "じゃあやめる…",
+          "traduccion_es": "Entonces mejor no...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "えっ…",
+          "traduccion_es": "¿Eh...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "理人くんと離れるのやだもん…",
+          "traduccion_es": "No quiero alejarme de ti, Rihito-kun...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "やっぱしばらく…",
+          "traduccion_es": "Mejor dejo eso del amor...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "恋愛はいいや…",
+          "traduccion_es": "por un tiempo...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "うん…そう…",
+          "traduccion_es": "Sí... mejor...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "だって",
+          "traduccion_es": "Porque...",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

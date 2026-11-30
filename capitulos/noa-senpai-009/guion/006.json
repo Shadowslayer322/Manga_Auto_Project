@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "006.jpg",
+      "raw_sha256": "4d4c5c203146ba4ffa70fe94f8e19f72f56eb7d2b0254f850eb4fc3bd62f0232",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "アフタヌーンティーセットでございます",
+          "traduccion_es": "Aquí tienen su juego de té de la tarde.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ふっ…ふわぁ～～～～",
+          "traduccion_es": "F... ¡Fuaaa~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あ…あわあわあ…",
+          "traduccion_es": "A... ¡Ah, ay, ay...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ごはん…？",
+          "traduccion_es": "¿Comida...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "かわい…しゅごい…",
+          "traduccion_es": "Qué lindo... es increíble...",
+          "rol_fuente": "miedo"
+        }
+      ]
+    }
+  ]
+}

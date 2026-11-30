@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "013.jpg",
+      "raw_sha256": "0678b2430cf0aaa8a257dc84d9b9263955edecce0c6beee2fb15cc83f7d5eace",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "泣くのめんどくさいなぁとは思いますけど",
+          "traduccion_es": "me cansa un poco verla llorar tanto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "結構言うな!!",
+          "traduccion_es": "¡Eres bastante directo!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "すぐ泣くもんなあいつ 水分足りんくなるやろ",
+          "traduccion_es": "En serio que llora por todo. Se va a deshidratar algún día~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ですよね",
+          "traduccion_es": "¿Verdad que sí?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "まあでも",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "面倒くさいけど悪い人ではないし",
+          "traduccion_es": "aunque sea problemático, no es mala persona,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "あと見てて面白いので…",
+          "traduccion_es": "y además es divertido verla...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "036.jpg",
+      "raw_sha256": "05b5fa630a8ad0c8e52c37177864d3248fcbedadb2137b7f288a49619b05e7fa",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "オルアッ!!!",
+          "traduccion_es": "¡¡¡Oruaa!!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

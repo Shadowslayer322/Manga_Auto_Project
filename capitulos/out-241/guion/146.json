@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "146.jpg",
+      "raw_sha256": "bd28a54b56e5fa020fb63ed7db169c0f0a1c548ef107ba41f0ff9bca176f45c7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "結論から言えば斬伐会ってのは...",
+          "traduccion_es": "Para ir al grano, Zanvaku-kai es...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "力重さんを中心とした支援者達が後見人となり...",
+          "traduccion_es": "Una organización preparada para los elegidos de Kirihito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "斬人の内で選別された者達のために用意されてる...",
+          "traduccion_es": "Bajo la tutela de los patrocinadores, con Rikishige como centro...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "一本独銃の極道一家の事だ",
+          "traduccion_es": "Se trata de una familia de yakuza de un solo hombre.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

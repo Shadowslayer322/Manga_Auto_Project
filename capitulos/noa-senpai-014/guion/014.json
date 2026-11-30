@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "46607de615c9765eadad081c127857d7721c269cb41f7aebfd6076c62329891b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ふ〜っ 美味しかったね〜っ！",
+          "traduccion_es": "Fiu~ ¡Estuvo buenísima~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ですね",
+          "traduccion_es": "Sí que sí.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ピザって結構腹に溜まりますよね…",
+          "traduccion_es": "La pizza sí que llena bastante...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ね！",
+          "traduccion_es": "¡Verdad!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "じゃ お腹いっぱいになったところで〜",
+          "traduccion_es": "Bueno, ya que estamos bien llenos~",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

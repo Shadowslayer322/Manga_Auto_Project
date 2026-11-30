@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "9d2aca1bd915aa1e40441c4091515ee9da3a86ed137d39313a38ee3a07a05c04",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くん…",
+          "traduccion_es": "Rihito-kun...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "今日残業だからって",
+          "traduccion_es": "Como hoy hay horas extras,",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "飲みにいったりしないでね？",
+          "traduccion_es": "nada de salir a beber, ¿eh?",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "のあ先輩…",
+          "traduccion_es": "Noa-senpai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "承知です お疲れ様でした",
+          "traduccion_es": "Entendido. Buen trabajo hoy.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "なんでそんなにサッパリしてるのさっ",
+          "traduccion_es": "¿Por qué te lo tomas tan tranquilo?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "えっ そーですか？",
+          "traduccion_es": "¿Eh? ¿Eso cree?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "020.jpg",
+      "raw_sha256": "3d766ab95b1ea3b956da71eab43c80092ba506ef1ac2f70bbde5864614e21c92",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "最初から喧嘩になんねぇのはわかってるはずだ......",
+          "traduccion_es": "Deberías saber que esto no es una pelea desde el principio...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "大人しく俺らについてこい:",
+          "traduccion_es": "Solo síguenos en silencio.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "黙ってろタコ...",
+          "traduccion_es": "Cállate, pulpo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "テメェにゃ聞きてェ事が腐る程あんだよ...",
+          "traduccion_es": "Tengo mil cosas que preguntarte...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "それに最初から喧嘩になんねぇのは:",
+          "traduccion_es": "Además, los que no quieren pelear...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "オメェらの方だよバカ野郎",
+          "traduccion_es": "¡Son ustedes, idiotas!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

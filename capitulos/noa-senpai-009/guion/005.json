@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "a8134cb0482aae9bbf3f151841cf5054e28842b6b2532a3d923dc3cb0afc2e7a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あたし…ここにいちゃダメじゃない…？",
+          "traduccion_es": "Oye... ¿No será que yo no encajo aquí...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "自分で来たのに？",
+          "traduccion_es": "¿Aunque usted misma quiso venir?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あたしの存在がお店の格を下げてる!!",
+          "traduccion_es": "¡Mi sola presencia está bajando la categoría del local!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "だっておしゃれ空間すぎる！",
+          "traduccion_es": "¡Es que este lugar es demasiado elegante!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "あたしキモオタすぎて空気汚してる！",
+          "traduccion_es": "¡Soy tan otaku rara que estoy contaminando el aire!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "お客様 こちらご予約の…",
+          "traduccion_es": "Disculpen, aquí tienen lo de su reserva...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "まだ何も食べてないんですが",
+          "traduccion_es": "Pero todavía no hemos comido nada...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "うぅ…もう…帰りたいかも…",
+          "traduccion_es": "Ugh... Creo que... ya me quiero ir...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "お飯かな",
+          "traduccion_es": "¿La comida?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

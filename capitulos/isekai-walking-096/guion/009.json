@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "raw_sha256": "68c52d80c222db4d927f7f3d7c342c037099de42b4c573eb74e1a36e0ab5e226",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE BASIC IDEA OF MANA CONTROL...",
+          "traduccion_es": "La idea básica del control de maná...",
+          "rol_fuente": "narrador",
+          "pos": [
+            856,
+            197
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...IS TO ADJUST THE FLOW OF THE MANA YOU CHANNEL TO INCREASE OR DECREASE THE POWER OF YOUR SPELL.",
+          "traduccion_es": "...consiste en ajustar el flujo del maná que canalizas para aumentar o reducir el poder de tu hechizo.",
+          "rol_fuente": "narrador",
+          "pos": [
+            190,
+            308
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHEN I FIRST LEARNED MAGIC...",
+          "traduccion_es": "Cuando recién aprendí magia...",
+          "rol_fuente": "narrador",
+          "pos": [
+            871,
+            615
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "BUT ONCE I LEARNED THE \"MANA CONTROL\" SKILL...",
+          "traduccion_es": "Pero una vez que aprendí la habilidad \"Control de maná\"...",
+          "rol_fuente": "narrador",
+          "pos": [
+            433,
+            666
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I THOUGHT INTONING THE NAME OF THE SPELL WAS ALL THERE WAS TO IT.",
+          "traduccion_es": "...pensaba que bastaba con recitar el nombre del hechizo.",
+          "rol_fuente": "narrador",
+          "pos": [
+            583,
+            682
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...I QUICKLY BECAME AWARE OF THE FLOW OF MANA AND HOW TO DIRECT MY MAGIC TO MY WILL.",
+          "traduccion_es": "...rápidamente percibí el flujo del maná y cómo dirigir mi magia a voluntad.",
+          "rol_fuente": "narrador",
+          "pos": [
+            191,
+            680
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YES...",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "narrador",
+          "pos": [
+            848,
+            909
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "IF I HAD TO SUM IT UP...",
+          "traduccion_es": "Si tuviera que resumirlo...",
+          "rol_fuente": "narrador",
+          "pos": [
+            161,
+            919
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"SPELL OF CLEANSING!\"",
+          "traduccion_es": "\"¡Hechizo de limpieza!\"",
+          "rol_fuente": "emocion",
+          "pos": [
+            731,
+            577
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE BASIC IDEA OF MANA CONTROL...",
+          "pos": [
+            856,
+            197
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...IS TO ADJUST THE FLOW OF THE MANA YOU CHANNEL TO INCREASE OR DECREASE THE POWER OF YOUR SPELL.",
+          "pos": [
+            190,
+            308
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHEN I FIRST LEARNED MAGIC...",
+          "pos": [
+            871,
+            615
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"SPELL OF CLEANSING!\"",
+          "pos": [
+            731,
+            577
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I THOUGHT INTONING THE NAME OF THE SPELL WAS ALL THERE WAS TO IT.",
+          "pos": [
+            583,
+            682
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "BUT ONCE I LEARNED THE \"MANA CONTROL\" SKILL...",
+          "pos": [
+            433,
+            666
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...I QUICKLY BECAME AWARE OF THE FLOW OF MANA AND HOW TO DIRECT MY MAGIC TO MY WILL.",
+          "pos": [
+            191,
+            680
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YES...",
+          "pos": [
+            848,
+            909
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "IF I HAD TO SUM IT UP...",
+          "pos": [
+            161,
+            919
+          ]
+        }
+      ]
+    }
+  ]
+}

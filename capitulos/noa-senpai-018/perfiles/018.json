@@ -1,0 +1,135 @@
+{
+  "size": [
+    1200,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "rotulo_01",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          920,
+          1000
+        ],
+        [
+          1110,
+          1000
+        ],
+        [
+          1110,
+          1265
+        ],
+        [
+          920,
+          1265
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "rotulo_02",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          185,
+          995
+        ],
+        [
+          370,
+          995
+        ],
+        [
+          370,
+          1345
+        ],
+        [
+          185,
+          1345
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    }
+  ],
+  "margenes_blancos": [
+    [
+      [
+        31,
+        21
+      ],
+      [
+        236,
+        21
+      ],
+      [
+        236,
+        66
+      ],
+      [
+        31,
+        66
+      ]
+    ],
+    [
+      [
+        965,
+        1538
+      ],
+      [
+        1176,
+        1538
+      ],
+      [
+        1176,
+        1574
+      ],
+      [
+        965,
+        1574
+      ]
+    ]
+  ]
+}

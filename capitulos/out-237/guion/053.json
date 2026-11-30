@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "053.jpg",
+      "raw_sha256": "a4efbf4e528c380f873109d40c7c2195d196b3c53732498f9ac33c9dbb0f2bf0",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "久しぶり",
+          "traduccion_es": "Cuánto tiempo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "大島先輩!!",
+          "traduccion_es": "¡¡Oshima-senpai!!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

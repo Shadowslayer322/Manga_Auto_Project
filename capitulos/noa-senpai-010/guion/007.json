@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "822254c725b8607bce6a1f1e472a0443a008796ebb9b1086a88fcf95914d3039",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あっ やられたっ",
+          "traduccion_es": "¡Ah, me dieron!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "うにゃーっ!!",
+          "traduccion_es": "¡¡Unyaaa!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "のあたん D 507p 15デス 0キル",
+          "traduccion_es": "Noa-tan  D\n507 pts\n15 muertes\n0 bajas",
+          "rol_fuente": "cartel"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "のあ先輩弱くね…？",
+          "traduccion_es": "Noa-senpai...\n¿no es bastante\nmala...?",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

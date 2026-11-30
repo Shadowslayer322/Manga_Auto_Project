@@ -1,0 +1,1722 @@
+{
+  "paginas": {
+    "001": {
+      "rotulos": [
+        {
+          "id": "titulo_01",
+          "box": [
+            565,
+            35,
+            905,
+            80
+          ],
+          "estilo": "blanco",
+          "rol": "titulo",
+          "orig": "93rd Step: Yoru's Resolve",
+          "es": "Paso 93: La determinación de Yoru",
+          "pos": [
+            740,
+            44
+          ],
+          "extra": {
+            "alineacion": "derecha",
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_01",
+          "box": [
+            700,
+            228,
+            820,
+            295
+          ],
+          "estilo": "blanco",
+          "rol": "pensamiento",
+          "orig": "OH...",
+          "es": "Ah...",
+          "pos": [
+            792,
+            189
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            130,
+            228,
+            308,
+            295
+          ],
+          "estilo": "blanco",
+          "rol": "pensamiento",
+          "orig": "I GET IT.",
+          "es": "Ya entiendo.",
+          "pos": [
+            227,
+            189
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            665,
+            915,
+            875,
+            1025
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "es": "La señorita Layla no está conmigo hoy.",
+          "pos": [
+            802,
+            704
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            28,
+            918,
+            165,
+            1025
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "NEITHER ARE THE OTHERS.",
+          "es": "Las demás tampoco.",
+          "pos": [
+            99,
+            704
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "93rd Step: Yoru's Resolve",
+          "pos": [
+            740,
+            44
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "OH...",
+          "pos": [
+            792,
+            189
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I GET IT.",
+          "pos": [
+            227,
+            189
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "MISS LAYLA ISN'T WITH ME TODAY.",
+          "pos": [
+            802,
+            704
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "NEITHER ARE THE OTHERS.",
+          "pos": [
+            99,
+            704
+          ]
+        }
+      ]
+    },
+    "002": {
+      "globos": {
+        "globo_01": {
+          "fondo": "negro",
+          "estilo": "negro",
+          "rol": "pensamiento",
+          "orig": "I JUST NEED TO NOT PANIC.",
+          "es": "Solo tengo que mantener la calma.",
+          "pos": [
+            199,
+            140
+          ],
+          "extra": {
+            "minimo_px": 10
+          }
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            700,
+            160,
+            815,
+            232
+          ],
+          "estilo": "negro",
+          "rol": "pensamiento",
+          "orig": "IT'S ALL RIGHT...",
+          "es": "Está bien...",
+          "pos": [
+            786,
+            142
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            610,
+            638,
+            860,
+            775
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "I MAY BE FIGHTING ALONGSIDE MR. LOCKE TODAY, BUT THAT DOESN'T CHANGE ANYTHING.",
+          "es": "Puede que hoy esté peleando junto al señor Locke, pero eso no cambia nada.",
+          "pos": [
+            767,
+            512
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            92,
+            638,
+            275,
+            772
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "I'LL USE MY MAGIC TO HELP OUT LIKE I ALWAYS DO.",
+          "es": "Usaré mi magia para apoyar como siempre lo hago.",
+          "pos": [
+            190,
+            512
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            685,
+            1002,
+            822,
+            1112
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "JUST LIKE I DO WITH MISS LAYLA.",
+          "es": "Igual que cuando estoy con la señorita Layla.",
+          "pos": [
+            783,
+            766
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_05",
+          "box": [
+            80,
+            968,
+            305,
+            1145
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "I'LL JUST WAIT A BEAT AFTER MR. LOCKE OPENS UP SOME DISTANCE TO LAY DOWN SOME COVER FIRE, AND...",
+          "es": "Solo esperaré un instante tras que el señor Locke abra distancia para lanzar fuego de cobertura, y...",
+          "pos": [
+            200,
+            766
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "IT'S ALL RIGHT...",
+          "pos": [
+            786,
+            142
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I JUST NEED TO NOT PANIC.",
+          "pos": [
+            199,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I MAY BE FIGHTING ALONGSIDE MR. LOCKE TODAY, BUT THAT DOESN'T CHANGE ANYTHING.",
+          "pos": [
+            767,
+            512
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'LL USE MY MAGIC TO HELP OUT LIKE I ALWAYS DO.",
+          "pos": [
+            190,
+            512
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "JUST LIKE I DO WITH MISS LAYLA.",
+          "pos": [
+            783,
+            766
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "I'LL JUST WAIT A BEAT AFTER MR. LOCKE OPENS UP SOME DISTANCE TO LAY DOWN SOME COVER FIRE, AND...",
+          "pos": [
+            200,
+            766
+          ]
+        }
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_01": {
+          "orig": "I'M SORRY, MR. LOCKE!",
+          "es": "¡Lo siento, señor Locke!",
+          "pos": [
+            769,
+            698
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "I...",
+          "es": "Yo...",
+          "pos": [
+            161,
+            691
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "DON'T WORRY ABOUT IT, YORU!",
+          "es": "¡No te preocupes por eso, Yoru!",
+          "pos": [
+            815,
+            875
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "JUST GET THE NEXT ONE, ALL RIGHT, LITTLE MISSY?",
+          "es": "Solo acierta el siguiente, ¿vale, jovencita?",
+          "pos": [
+            175,
+            877
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            195,
+            160,
+            345,
+            225
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "OH NO!",
+          "es": "¡Oh, no!",
+          "pos": [
+            291,
+            140
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            130,
+            398,
+            316,
+            492
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "I TIMED IT WRONG!",
+          "es": "¡Calculé mal el momento!",
+          "pos": [
+            232,
+            323
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            410,
+            15,
+            845,
+            580
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "OH NO!",
+          "pos": [
+            291,
+            140
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "I TIMED IT WRONG!",
+          "pos": [
+            232,
+            323
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I'M SORRY, MR. LOCKE!",
+          "pos": [
+            769,
+            698
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I...",
+          "pos": [
+            161,
+            691
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "DON'T WORRY ABOUT IT, YORU!",
+          "pos": [
+            815,
+            875
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "JUST GET THE NEXT ONE, ALL RIGHT, LITTLE MISSY?",
+          "pos": [
+            175,
+            877
+          ]
+        },
+        {
+          "texto_original": "ド THIP THAP",
+          "pos": [
+            630,
+            215
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "004": {
+      "globos": {
+        "globo_04": {
+          "orig": "LITTLE MISSY!",
+          "es": "¡Jovencita!",
+          "pos": [
+            291,
+            767
+          ],
+          "rol": "emocion"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            775,
+            62,
+            928,
+            148
+          ],
+          "estilo": "blanco",
+          "rol": "pensamiento",
+          "orig": "WHAT'S WRONG WITH ME?",
+          "es": "¿Qué me pasa?",
+          "pos": [
+            885,
+            76
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            455,
+            62,
+            616,
+            130
+          ],
+          "estilo": "blanco",
+          "rol": "pensamiento",
+          "orig": "THAT'S BASIC TEAMWORK!",
+          "es": "¡Eso es trabajo en equipo básico!",
+          "pos": [
+            558,
+            70
+          ],
+          "extra": {
+            "trazo_px": 0
+          }
+        },
+        {
+          "id": "rotulo_03",
+          "box": [
+            270,
+            80,
+            418,
+            184
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "I'M GETTING CARELESS BECAUSE I'M NERVOUS...",
+          "es": "Me estoy descuidando por los nervios...",
+          "pos": [
+            358,
+            95
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_04",
+          "box": [
+            74,
+            79,
+            234,
+            186
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "THINGS JUST AREN'T GOING WELL FOR ME.",
+          "es": "Las cosas simplemente no me están saliendo bien.",
+          "pos": [
+            160,
+            95
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_05",
+          "box": [
+            715,
+            725,
+            885,
+            792
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "WHY DID MISS LAYLA...",
+          "es": "¿Por qué la señorita Layla...",
+          "pos": [
+            833,
+            550
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_06",
+          "box": [
+            108,
+            672,
+            244,
+            754
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "...LEAVE ME BEHIND LIKE THIS?",
+          "es": "...me dejó atrás así?",
+          "pos": [
+            182,
+            517
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_07",
+          "box": [
+            786,
+            936,
+            936,
+            996
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "WITHOUT THE OTHERS...",
+          "es": "Sin las demás...",
+          "pos": [
+            896,
+            701
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        },
+        {
+          "id": "rotulo_08",
+          "box": [
+            360,
+            936,
+            505,
+            996
+          ],
+          "estilo": "luz_trama",
+          "rol": "pensamiento",
+          "orig": "...I'M HOPELESS...!",
+          "es": "...no sirvo para nada...!",
+          "pos": [
+            450,
+            701
+          ],
+          "extra": {
+            "relleno_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "WHAT'S WRONG WITH ME?",
+          "pos": [
+            885,
+            76
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "THAT'S BASIC TEAMWORK!",
+          "pos": [
+            558,
+            70
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'M GETTING CARELESS BECAUSE I'M NERVOUS...",
+          "pos": [
+            358,
+            95
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "THINGS JUST AREN'T GOING WELL FOR ME.",
+          "pos": [
+            160,
+            95
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "WHY DID MISS LAYLA...",
+          "pos": [
+            833,
+            550
+          ]
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "...LEAVE ME BEHIND LIKE THIS?",
+          "pos": [
+            182,
+            517
+          ]
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "WITHOUT THE OTHERS...",
+          "pos": [
+            896,
+            701
+          ]
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "...I'M HOPELESS...!",
+          "pos": [
+            450,
+            701
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "LITTLE MISSY!",
+          "pos": [
+            291,
+            767
+          ]
+        }
+      ]
+    },
+    "005": {
+      "globos": {
+        "globo_01": {
+          "orig": "SHE SAID, \"I HAVE FULL CONFIDENCE IN YORU!\"",
+          "es": "Dijo: \"¡Confío plenamente en Yoru!\"",
+          "pos": [
+            182,
+            235
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "YOU KNOW WHAT LAYLA TOLD ME?",
+          "es": "¿Sabes qué me dijo Layla?",
+          "pos": [
+            835,
+            229
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "THAT'S HOW SHE CONVINCED US TO LET YOU JOIN THE DEFENDERS.",
+          "es": "Así nos convenció de dejarte unirte a la defensa.",
+          "pos": [
+            786,
+            841
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "DON'T YOU GET IT?",
+              "es": "¿No lo entiendes?",
+              "pos": [
+                284,
+                826
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "YORU...",
+              "es": "Yoru...",
+              "pos": [
+                182,
+                861
+              ],
+              "rol": "normal"
+            }
+          ]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            640,
+            720,
+            862,
+            830
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "\"IF YOU INCLUDE HER IN THE SIEGE DEFENSE SQUAD...\"",
+          "es": "\"Si la incluyes en el escuadrón de defensa...\"",
+          "pos": [
+            783,
+            562
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        },
+        {
+          "id": "rotulo_02",
+          "box": [
+            108,
+            768,
+            368,
+            900
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "pensamiento",
+          "orig": "\"...I KNOW SHE'LL BECOME AN UNBREAKABLE BULWARK DEFENDING THE VILLAGERS!\"",
+          "es": "\"...sé que se convertirá en un baluarte inquebrantable para defender a los aldeanos.\"",
+          "pos": [
+            248,
+            605
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 4
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YOU KNOW WHAT LAYLA TOLD ME?",
+          "pos": [
+            835,
+            229
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "SHE SAID, \"I HAVE FULL CONFIDENCE IN YORU!\"",
+          "pos": [
+            182,
+            235
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"IF YOU INCLUDE HER IN THE SIEGE DEFENSE SQUAD...\"",
+          "pos": [
+            783,
+            562
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "\"...I KNOW SHE'LL BECOME AN UNBREAKABLE BULWARK DEFENDING THE VILLAGERS!\"",
+          "pos": [
+            248,
+            605
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "THAT'S HOW SHE CONVINCED US TO LET YOU JOIN THE DEFENDERS.",
+          "pos": [
+            786,
+            841
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "DON'T YOU GET IT?",
+          "pos": [
+            284,
+            826
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "YORU...",
+          "pos": [
+            182,
+            861
+          ]
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "orig": "THAT LAYLA OF YOURS TRUSTS YOU WITH HER WHOLE HEART!",
+          "es": "¡Esa Layla confía en ti con todo su corazón!",
+          "pos": [
+            722,
+            257
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "DON'T WORRY.",
+          "es": "No se preocupen.",
+          "pos": [
+            423,
+            766
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "I'M SURE SHE CAN DO IT.",
+          "es": "Estoy segura de que puede lograrlo.",
+          "pos": [
+            133,
+            853
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "MISS LAYLA...",
+          "es": "Señorita Layla...",
+          "pos": [
+            522,
+            906
+          ],
+          "rol": "normal",
+          "extra": {
+            "minimo_px": 10
+          }
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            650,
+            945,
+            860,
+            1095
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THAT LAYLA OF YOURS TRUSTS YOU WITH HER WHOLE HEART!",
+          "pos": [
+            722,
+            257
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "MISS LAYLA...",
+          "pos": [
+            522,
+            906
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "DON'T WORRY.",
+          "pos": [
+            423,
+            766
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SURE SHE CAN DO IT.",
+          "pos": [
+            133,
+            853
+          ]
+        },
+        {
+          "texto_original": "タタタタタ… TIP TAP TIP TAP TIP",
+          "pos": [
+            835,
+            730
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "orig": "THE ONLY THING SHE LACKS IS CONFIDENCE IN HERSELF.",
+          "es": "Lo único que le falta es confianza en sí misma.",
+          "pos": [
+            842,
+            214
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "IT'S TIME FOR YOU TO FIGHT ON YOUR OWN.",
+          "es": "Es hora de que pelees por tu cuenta.",
+          "pos": [
+            430,
+            200
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "YORU IS, QUITE FRANKLY...",
+          "es": "Yoru es, francamente...",
+          "pos": [
+            427,
+            432
+          ]
+        },
+        "globo_04": {
+          "orig": "OKAY, YORU...",
+          "es": "Bien, Yoru...",
+          "pos": [
+            568,
+            493
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "YES, MISS LAYLA!",
+          "es": "¡Sí, señorita Layla!",
+          "pos": [
+            779,
+            776
+          ],
+          "rol": "emocion"
+        },
+        "globo_06": {
+          "orig": "\"FIRE MAGIC!\"",
+          "es": "\"¡Magia de fuego!\"",
+          "pos": [
+            120,
+            884
+          ],
+          "rol": "emocion"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            115,
+            455,
+            220,
+            725
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE ONLY THING SHE LACKS IS CONFIDENCE IN HERSELF.",
+          "pos": [
+            842,
+            214
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OKAY, YORU...",
+          "pos": [
+            568,
+            493
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S TIME FOR YOU TO FIGHT ON YOUR OWN.",
+          "pos": [
+            430,
+            200
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YORU IS, QUITE FRANKLY...",
+          "pos": [
+            427,
+            432
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YES, MISS LAYLA!",
+          "pos": [
+            779,
+            776
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "\"FIRE MAGIC!\"",
+          "pos": [
+            120,
+            884
+          ]
+        },
+        {
+          "texto_original": "すうっ HFFF",
+          "pos": [
+            175,
+            425
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "orig": "\"BLAZING ARROW!\"",
+          "es": "\"¡FLECHA ARDIENTE!\"",
+          "pos": [
+            210,
+            267
+          ],
+          "rol": "grito"
+        },
+        "globo_02": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "...INCREDIBLY STRONG, JUST BY HERSELF!",
+          "es": "...¡increíblemente fuerte por sí sola!",
+          "pos": [
+            827,
+            238
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            395,
+            5,
+            680,
+            360
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            565,
+            505,
+            765,
+            690
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            425,
+            765,
+            920,
+            1365
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...INCREDIBLY STRONG, JUST BY HERSELF!",
+          "pos": [
+            827,
+            238
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "\"BLAZING ARROW!\"",
+          "pos": [
+            210,
+            267
+          ]
+        },
+        {
+          "texto_original": "!!",
+          "pos": [
+            133,
+            698
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "ボゥッ FWOOOM",
+          "pos": [
+            585,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ウッ",
+          "pos": [
+            695,
+            435
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ギャアア…",
+          "pos": [
+            695,
+            770
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "orig": "MR. LOCKE! BEHIND YOU!",
+          "es": "¡Señor Locke! ¡Detrás de usted!",
+          "pos": [
+            640,
+            308
+          ],
+          "rol": "emocion"
+        },
+        "globo_02": {
+          "orig": "THANKS FOR THE HEADS-UP!",
+          "es": "¡Gracias por el aviso!",
+          "pos": [
+            832,
+            630
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "YOU'RE A LIFESAVER!",
+          "es": "¡Me salvaste la vida!",
+          "pos": [
+            166,
+            635
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "NOT AT ALL!",
+          "es": "¡Para nada!",
+          "pos": [
+            552,
+            866
+          ],
+          "rol": "emocion"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            5,
+            65,
+            430,
+            560
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            565,
+            560,
+            725,
+            750
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MR. LOCKE! BEHIND YOU!",
+          "pos": [
+            640,
+            308
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THANKS FOR THE HEADS-UP!",
+          "pos": [
+            832,
+            630
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "YOU'RE A LIFESAVER!",
+          "pos": [
+            166,
+            635
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "NOT AT ALL!",
+          "pos": [
+            552,
+            866
+          ]
+        },
+        {
+          "texto_original": "ガキィィィーン KA-TEEEENG",
+          "pos": [
+            225,
+            225
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ズバッ SNAKK",
+          "pos": [
+            670,
+            475
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_01": {
+          "orig": "NOW LET'S TAKE OUT EVERY LAST ONE OF THESE ORCS...",
+          "es": "¡Ahora acabemos con cada uno de estos orcos...",
+          "pos": [
+            793,
+            160
+          ],
+          "rol": "emocion"
+        },
+        "globo_02": {
+          "orig": "...AND MAKE SURE THE VILLAGERS COME OUT OF THIS WITHOUT A SCRATCH!",
+          "es": "...y asegurémonos de que los aldeanos salgan de esto sin un rasguño!",
+          "pos": [
+            193,
+            196
+          ],
+          "rol": "emocion"
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "orig": "YES...",
+              "es": "¡Sí...",
+              "pos": [
+                801,
+                737
+              ],
+              "rol": "emocion"
+            },
+            {
+              "id": "globo_03_2",
+              "orig": "MISS YORU!",
+              "es": "...señorita Yoru!",
+              "pos": [
+                664,
+                783
+              ],
+              "rol": "emocion"
+            }
+          ]
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "WHAA?!",
+              "es": "¿QUÉ?!",
+              "pos": [
+                420,
+                733
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "D-",
+              "es": "N-",
+              "pos": [
+                355,
+                750
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_04_3",
+              "orig": "DON'T CALL ME THAT!",
+              "es": "¡NO ME LLAMEN ASÍ!",
+              "pos": [
+                258,
+                811
+              ],
+              "rol": "emocion"
+            }
+          ]
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "NOW LET'S TAKE OUT EVERY LAST ONE OF THESE ORCS...",
+          "pos": [
+            793,
+            160
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...AND MAKE SURE THE VILLAGERS COME OUT OF THIS WITHOUT A SCRATCH!",
+          "pos": [
+            193,
+            196
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "YES...",
+          "pos": [
+            801,
+            737
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "MISS YORU!",
+          "pos": [
+            664,
+            783
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "WHAA?!",
+          "pos": [
+            420,
+            733
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "D-",
+          "pos": [
+            355,
+            750
+          ]
+        },
+        {
+          "id": "globo_04_3",
+          "texto_original": "DON'T CALL ME THAT!",
+          "pos": [
+            258,
+            811
+          ]
+        }
+      ]
+    },
+    "011": {
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            135,
+            110,
+            325,
+            250
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            685,
+            975,
+            895,
+            1345
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "タタタタタ… TIP TAP TIP TAP TIP",
+          "pos": [
+            240,
+            130
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "くるっ TURN",
+          "pos": [
+            820,
+            840
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "012": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "orig": "WELCOME BACK...",
+              "es": "Bienvenida de vuelta...",
+              "pos": [
+                853,
+                424
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "orig": "...MISS LAYLA!",
+              "es": "...¡señorita Layla!",
+              "pos": [
+                818,
+                734
+              ],
+              "rol": "emocion"
+            }
+          ]
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "WELCOME BACK...",
+          "pos": [
+            853,
+            424
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...MISS LAYLA!",
+          "pos": [
+            818,
+            734
+          ]
+        }
+      ]
+    }
+  }
+}

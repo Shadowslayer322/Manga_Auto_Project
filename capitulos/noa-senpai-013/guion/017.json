@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "017.jpg",
+      "raw_sha256": "33c39ee23c09cebcf1c3a6eb8c4d2d2353be103f068df81b638fe637a6286c2a",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "それにあんたがおらんかったら全部ウチに来るから",
+          "traduccion_es": "Aparte, si tú no estuvieras, vendría a cargarme todo a mí...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "ダルいねん!!",
+          "traduccion_es": "¡sería muy pesado!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "たしかに…",
+          "traduccion_es": "Ciertamente...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "まあでも",
+          "traduccion_es": "Bueno, aunque...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "目離したらなんかヤバいことしそうな怖さありますね",
+          "traduccion_es": "si la pierdo de vista me da miedo que haga alguna locura.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "それなッッッ!!!",
+          "traduccion_es": "¡¡Totalmente cierto!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "大塚 兄弟おる？",
+          "traduccion_es": "Otsuka, ¿tienes hermanos?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "妹います",
+          "traduccion_es": "Una hermana menor.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "やっぱり！ウチも弟おんねん！",
+          "traduccion_es": "¡Lo sabía! ¡Yo también tengo un hermano menor!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "なんかこう",
+          "traduccion_es": "Tal vez se nos activa...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "上のきょうだいの世話焼き精神が刺激されんのかな…",
+          "traduccion_es": "el instinto de hermano mayor que cuida a los demás...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "そうかもですね…",
+          "traduccion_es": "Supongo que sí...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

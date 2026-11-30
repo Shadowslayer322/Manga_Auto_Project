@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "8d0eb8ede99eb02fbdf4d6e019050f7c3b1b8a284c6311aa71f98323077b2796",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "のあ先輩とゲーム",
+          "traduccion_es": "Archivo 010: Noa-senpai y los videojuegos",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

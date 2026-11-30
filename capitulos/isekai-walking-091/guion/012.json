@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.png",
+      "raw_sha256": "bb055cc5aaae5ea2d2bd44e43c2e245111496cee777f5e3376c8fabdaa502b5a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "FETHYS IS THE WAYPOINT CITY, RIGHT? THAT MAJOR TRADE HUB?",
+          "traduccion_es": "Fethys es la ciudad de paso, ¿no? ¿Ese gran centro comercial?",
+          "rol_fuente": "normal",
+          "pos": [
+            810,
+            187
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YEAH! AND THE MINES AROUND THERE ARE SO HUGE!",
+          "traduccion_es": "¡Sí! ¡Y las minas de por ahí son enormes!",
+          "rol_fuente": "normal",
+          "pos": [
+            188,
+            176
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT IF THAT'S TRUE, YOU'D NEED A...",
+          "traduccion_es": "Pero si eso es cierto, necesitarías una...",
+          "rol_fuente": "normal",
+          "pos": [
+            150,
+            470
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "YOU GOT THOSE INGREDIENTS BEFORE COMING TO FRIARA...",
+          "traduccion_es": "Conseguiste esos ingredientes antes de venir a Friara...",
+          "rol_fuente": "normal",
+          "pos": [
+            788,
+            454
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "AND THEY'RE STILL FRESH?",
+          "traduccion_es": "¿...y siguen frescos?",
+          "rol_fuente": "normal",
+          "pos": [
+            648,
+            461
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU DON'T JUST HAVE AN ITEM BAG! YOU HAVE AN INCREDIBLY RARE MAGIC BAG, DON'T YOU?!",
+          "traduccion_es": "¡No tienes una simple bolsa de objetos! ¡Tienes una rarísima bolsa mágica, verdad?!",
+          "rol_fuente": "emocion",
+          "pos": [
+            797,
+            745
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "Magic-Bag Keeps contents fresh for a long time",
+          "traduccion_es": "Bolsa mágica: Mantiene fresco su contenido por mucho tiempo.",
+          "rol_fuente": "impreso",
+          "pos": [
+            318,
+            631
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "Item-Bag Doesn't preserve the contents",
+          "traduccion_es": "Bolsa de objetos: No conserva el contenido.",
+          "rol_fuente": "impreso",
+          "pos": [
+            318,
+            702
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "NOT EVEN YORU, WHO IS SUPER RICH, CAN AFFORD ONE OF THOSE!",
+          "traduccion_es": "¡Ni siquiera Yoru, que es superrica, puede permitirse una de esas!",
+          "rol_fuente": "emocion",
+          "pos": [
+            231,
+            862
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "FETHYS IS THE WAYPOINT CITY, RIGHT? THAT MAJOR TRADE HUB?",
+          "pos": [
+            810,
+            187
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YEAH! AND THE MINES AROUND THERE ARE SO HUGE!",
+          "pos": [
+            188,
+            176
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "YOU GOT THOSE INGREDIENTS BEFORE COMING TO FRIARA...",
+          "pos": [
+            788,
+            454
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "AND THEY'RE STILL FRESH?",
+          "pos": [
+            648,
+            461
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "BUT IF THAT'S TRUE, YOU'D NEED A...",
+          "pos": [
+            150,
+            470
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU DON'T JUST HAVE AN ITEM BAG! YOU HAVE AN INCREDIBLY RARE MAGIC BAG, DON'T YOU?!",
+          "pos": [
+            797,
+            745
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "Magic-Bag Keeps contents fresh for a long time",
+          "pos": [
+            318,
+            631
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "Item-Bag Doesn't preserve the contents",
+          "pos": [
+            318,
+            702
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "NOT EVEN YORU, WHO IS SUPER RICH, CAN AFFORD ONE OF THOSE!",
+          "pos": [
+            231,
+            862
+          ]
+        }
+      ]
+    }
+  ]
+}

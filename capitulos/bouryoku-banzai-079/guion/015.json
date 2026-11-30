@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "d76846f15145d952c0340afe55c721cd87a91174c42d63bc093e259df17352d5",
+      "bloques": [],
+      "inventario_raw": [
+        {
+          "texto_original": "ドゴン",
+          "pos": [
+            295,
+            550
+          ],
+          "estado": "conservar",
+          "motivo": "SFX de golpe directo"
+        }
+      ]
+    }
+  ]
+}

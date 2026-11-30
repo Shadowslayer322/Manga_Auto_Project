@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "06827223c60b58778f7ce7786762b674f2a80a145189968a57fbef8f78a60015",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "FILE.016 のあ先輩と恥じらい",
+          "traduccion_es": "Archivo 016: Noa-senpai y la vergüenza",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

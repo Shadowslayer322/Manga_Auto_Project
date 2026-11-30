@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.png",
+      "raw_sha256": "daa1a053fab6dea2ab5b705e7dffb8efddc11aa3cd146df69eca93696a99a897",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "CAN YOU STAY UP THAT LATE, LITTLE HIKARI?",
+          "traduccion_es": "¿Podrás aguantar despierta hasta tan tarde, pequeña Hikari?",
+          "rol_fuente": "normal",
+          "pos": [
+            846,
+            179
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "OF COURSE I CAN!",
+          "traduccion_es": "¡Claro que sí!",
+          "rol_fuente": "normal",
+          "pos": [
+            609,
+            155
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "LET'S WATCH IT TOGETHER, SORA!",
+          "traduccion_es": "¡Veámosla juntos, Sora!",
+          "rol_fuente": "normal",
+          "pos": [
+            431,
+            177
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "SURE!",
+          "traduccion_es": "¡Claro!",
+          "rol_fuente": "normal",
+          "pos": [
+            253,
+            144
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "BUT...",
+          "traduccion_es": "Pero...",
+          "rol_fuente": "normal",
+          "pos": [
+            167,
+            170
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I WANNA DO SOME MORE WORK ON THE WALLS FIRST.",
+          "traduccion_es": "...quiero avanzar un poco más en las murallas primero.",
+          "rol_fuente": "normal",
+          "pos": [
+            828,
+            566
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "CAN YOU GO WITH LAYLA AND THE OTHERS, AND I'LL CATCH UP?",
+          "traduccion_es": "¿Puedes ir con Layla y las demás y luego te alcanzo?",
+          "rol_fuente": "normal",
+          "pos": [
+            220,
+            571
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "CAN YOU STAY UP THAT LATE, LITTLE HIKARI?",
+          "pos": [
+            846,
+            179
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "OF COURSE I CAN!",
+          "pos": [
+            609,
+            155
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "LET'S WATCH IT TOGETHER, SORA!",
+          "pos": [
+            431,
+            177
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "SURE!",
+          "pos": [
+            253,
+            144
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "BUT...",
+          "pos": [
+            167,
+            170
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I WANNA DO SOME MORE WORK ON THE WALLS FIRST.",
+          "pos": [
+            828,
+            566
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "CAN YOU GO WITH LAYLA AND THE OTHERS, AND I'LL CATCH UP?",
+          "pos": [
+            220,
+            571
+          ]
+        },
+        {
+          "texto_original": "ふふ HEE HEE",
+          "pos": [
+            854,
+            350
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

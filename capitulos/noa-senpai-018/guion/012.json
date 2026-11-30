@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "012.jpg",
+      "raw_sha256": "93b225f2360ce9d79495f77e040f2a7e6d22f352ea141bc17266246655ab660e",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "あの… 前も言いましたけど",
+          "traduccion_es": "Esto... ya se lo había dicho antes,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "飲みすぎは健康に…",
+          "traduccion_es": "pero tomar en exceso hace daño a la salud...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あたしは理人くんといることが健康にいいのっ!!",
+          "traduccion_es": "¡¡Estar contigo es lo que me hace bien a la salud!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "今 死にたがってたのに？",
+          "traduccion_es": "¿No se quería morir hace un segundo?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "健康か…",
+          "traduccion_es": "Salud, ¿eh?...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ふうっ",
+          "traduccion_es": "Fiu...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

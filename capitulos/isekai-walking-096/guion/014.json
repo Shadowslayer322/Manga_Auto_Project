@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.png",
+      "raw_sha256": "c8c777526c5c56488eb26af2e203ebc75fea2aa4800dd64f193a777a12d1f1d4",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S OKAY.",
+          "traduccion_es": "No pasa nada.",
+          "rol_fuente": "normal",
+          "pos": [
+            137,
+            144
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "S-SORRY...",
+          "traduccion_es": "P-perdón...",
+          "rol_fuente": "normal",
+          "pos": [
+            826,
+            182
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "I CAN'T SEEM TO HOLD MY FLAME STEADY...",
+          "traduccion_es": "No logro mantener estable la llama...",
+          "rol_fuente": "normal",
+          "pos": [
+            713,
+            187
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AND THAT ITSELF...",
+          "traduccion_es": "¡Y eso mismo...",
+          "rol_fuente": "emocion",
+          "pos": [
+            453,
+            393
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...IS MANA CONTROL!",
+          "traduccion_es": "...es Control de maná!",
+          "rol_fuente": "emocion",
+          "pos": [
+            391,
+            502
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "IF YOU PRACTICE, I KNOW YOU'LL FIGURE OUT HOW TO KEEP IT STEADY.",
+          "traduccion_es": "Si practicas, seguro descubrirás cómo mantenerla estable.",
+          "rol_fuente": "normal",
+          "pos": [
+            809,
+            456
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU REALLY ARE INCREDIBLE...",
+          "traduccion_es": "De verdad es increíble...",
+          "rol_fuente": "normal",
+          "pos": [
+            122,
+            537
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OKAY!",
+          "traduccion_es": "¡Sí!",
+          "rol_fuente": "normal",
+          "pos": [
+            831,
+            771
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I'LL TRY MY BEST!",
+          "traduccion_es": "¡Daré mi mejor esfuerzo!",
+          "rol_fuente": "emocion",
+          "pos": [
+            176,
+            790
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Whoa...",
+          "traduccion_es": "Vaya...",
+          "rol_fuente": "murmullo",
+          "pos": [
+            122,
+            387
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "S-SORRY...",
+          "pos": [
+            826,
+            182
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "I CAN'T SEEM TO HOLD MY FLAME STEADY...",
+          "pos": [
+            713,
+            187
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S OKAY.",
+          "pos": [
+            137,
+            144
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "IF YOU PRACTICE, I KNOW YOU'LL FIGURE OUT HOW TO KEEP IT STEADY.",
+          "pos": [
+            809,
+            456
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "AND THAT ITSELF...",
+          "pos": [
+            453,
+            393
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...IS MANA CONTROL!",
+          "pos": [
+            391,
+            502
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Whoa...",
+          "pos": [
+            122,
+            387
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU REALLY ARE INCREDIBLE...",
+          "pos": [
+            122,
+            537
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "OKAY!",
+          "pos": [
+            831,
+            771
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I'LL TRY MY BEST!",
+          "pos": [
+            176,
+            790
+          ]
+        },
+        {
+          "texto_original": "ボゥッ FOOM",
+          "pos": [
+            570,
+            535
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

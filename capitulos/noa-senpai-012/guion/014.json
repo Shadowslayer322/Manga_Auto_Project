@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "014.jpg",
+      "raw_sha256": "c8fb1a442b37b230f070dabc6a71e7036a0932163f0a647f435bd20ddc3682c3",
+      "bloques": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そうだよね…理人くんの言う通り…",
+          "traduccion_es": "Tienes razón... es tal como dices, Rihito-kun...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "グズってるより行動だよね…",
+          "traduccion_es": "En vez de lloriquear, hay que actuar...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "いいんじゃないですか？",
+          "traduccion_es": "Suena bien, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "とりあえずインスト…",
+          "traduccion_es": "Por lo pronto voy a instalar...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "うん…",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "頑張ってみる…",
+          "traduccion_es": "me voy a esforzar...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "マッチングアプリとかやろっかな…",
+          "traduccion_es": "¿Y si pruebo una app de citas...?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "あっそうだ",
+          "traduccion_es": "Ah, cierto.",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

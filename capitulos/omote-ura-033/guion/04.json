@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "04.jpg",
+      "raw_sha256": "e69b8e65a1f93d8f993f61c6677b1fe16f6f683e521b225a1417b7ebdb37ce55",
+      "bloques": [
+        {
+          "id": "p04_01",
+          "texto_original": "そう、だから…",
+          "traduccion_es": "Sí. Por eso…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p04_02",
+          "texto_original": "殺人拳と活人拳…",
+          "traduccion_es": "El Puño que Mata y el Puño que da Vida…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p04_03",
+          "texto_original": "俺たち二人はまさに…",
+          "traduccion_es": "Tú y yo somos…",
+          "rol_fuente": "pensamiento"
+        }
+      ]
+    }
+  ]
+}

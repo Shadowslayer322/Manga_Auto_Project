@@ -1,0 +1,128 @@
+{
+  "size": [
+    1125,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "aviso_revista_reserva_00",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          106,
+          12
+        ],
+        [
+          292,
+          12
+        ],
+        [
+          292,
+          38
+        ],
+        [
+          106,
+          38
+        ]
+      ],
+      "limpieza": "negro"
+    },
+    {
+      "id": "aviso_revista_reserva_01",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          845,
+          1550
+        ],
+        [
+          1018,
+          1550
+        ],
+        [
+          1018,
+          1590
+        ],
+        [
+          845,
+          1590
+        ]
+      ],
+      "limpieza": "negro"
+    },
+    {
+      "id": "reserva_02",
+      "role": "sfx",
+      "method": "polygon",
+      "polygon": [
+        [
+          369,
+          999
+        ],
+        [
+          464,
+          999
+        ],
+        [
+          464,
+          1142
+        ],
+        [
+          369,
+          1142
+        ]
+      ]
+    },
+    {
+      "id": "aviso_margen_inf_02",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          950,
+          1508
+        ],
+        [
+          970,
+          1508
+        ],
+        [
+          970,
+          1526
+        ],
+        [
+          950,
+          1526
+        ]
+      ],
+      "limpieza": "negro"
+    },
+    {
+      "id": "aviso_margen_inf_03",
+      "role": "aviso_revista",
+      "method": "polygon",
+      "polygon": [
+        [
+          955,
+          1529
+        ],
+        [
+          972,
+          1529
+        ],
+        [
+          972,
+          1544
+        ],
+        [
+          955,
+          1544
+        ]
+      ],
+      "limpieza": "negro"
+    }
+  ]
+}

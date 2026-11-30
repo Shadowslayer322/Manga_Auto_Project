@@ -1,0 +1,523 @@
+[
+  {
+    "pagina": "001.png",
+    "origen": "detección local",
+    "globos": 2,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          667,
+          973,
+          888,
+          1026
+        ],
+        "confianza": 0.814,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 10.496,
+    "raw_sha256": "b3c43d15b9021046a4f9bc13f8cf7bdb602f5d1ba6c26216bd281561a6686b11"
+  },
+  {
+    "pagina": "002.png",
+    "origen": "detección local",
+    "globos": 1,
+    "alertas": [
+      {
+        "globo": "globo_01",
+        "confianza": 0.575,
+        "motivo": "confianza moderada"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          698,
+          122,
+          846,
+          180
+        ],
+        "confianza": 0.911,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          168,
+          122,
+          313,
+          178
+        ],
+        "confianza": 0.9,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          732,
+          839,
+          922,
+          970
+        ],
+        "confianza": 0.799,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 16.735,
+    "raw_sha256": "24649d9b1053c7110e4e27dec8a62653d10b2297c4dd586676803e3f0678e386"
+  },
+  {
+    "pagina": "003.png",
+    "origen": "detección local",
+    "globos": 1,
+    "alertas": [
+      {
+        "confianza": 0.452,
+        "motivo": "globo vacío o sin texto editable omitido"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          350,
+          748,
+          406,
+          797
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 51.054,
+    "raw_sha256": "e321ffe372ee9419af6ccd1f40b27fc08981a7471748893fc465b858e346482d"
+  },
+  {
+    "pagina": "004.png",
+    "origen": "detección local",
+    "globos": 0,
+    "alertas": [],
+    "segundos": 23.1,
+    "raw_sha256": "8ce5bffd3302e4d55fd04198dfb9fc9de3cb1cdb6113da0eb99f5b1c7a9c578a"
+  },
+  {
+    "pagina": "005.png",
+    "origen": "detección local",
+    "globos": 7,
+    "alertas": [
+      {
+        "clase": 1,
+        "caja": [
+          580,
+          1076,
+          661,
+          1250
+        ],
+        "confianza": 0.937,
+        "fraccion_sin_cubrir": 0.203,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          84,
+          549,
+          171,
+          590
+        ],
+        "confianza": 0.719,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 43.423,
+    "raw_sha256": "e7e85b65e5e72936a91c9ac2d3533462e82e8f273636213b5ce068a6305206ad"
+  },
+  {
+    "pagina": "006.png",
+    "origen": "detección local",
+    "globos": 5,
+    "alertas": [
+      {
+        "origen": "linea",
+        "caja": [
+          109,
+          215,
+          189,
+          229
+        ],
+        "fraccion_sin_cubrir": 0.528,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "caja": [
+          385,
+          41,
+          508,
+          366
+        ],
+        "motivo": "letras grandes fuera de los globos detectados; revisar si hay un globo abierto"
+      }
+    ],
+    "segundos": 32.72,
+    "raw_sha256": "dcec2b09ed712a8436c8c52349e4e386a14d0404054b79e2d0b10c57590bbc89"
+  },
+  {
+    "pagina": "007.png",
+    "origen": "detección local",
+    "globos": 0,
+    "alertas": [
+      {
+        "origen": "linea",
+        "caja": [
+          250,
+          126,
+          264,
+          154
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          241,
+          126,
+          255,
+          151
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 48.837,
+    "raw_sha256": "26e57c4a4ada7e945f4faa999b7fec02b6eb7e34b46597d9987268b4e130c268"
+  },
+  {
+    "pagina": "008.png",
+    "origen": "detección local",
+    "globos": 3,
+    "alertas": [
+      {
+        "origen": "linea",
+        "caja": [
+          545,
+          423,
+          593,
+          517
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          549,
+          501,
+          597,
+          562
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "caja": [
+          528,
+          352,
+          812,
+          672
+        ],
+        "motivo": "letras grandes fuera de los globos detectados; revisar si hay un globo abierto"
+      },
+      {
+        "caja": [
+          206,
+          940,
+          470,
+          1036
+        ],
+        "motivo": "letras grandes fuera de los globos detectados; revisar si hay un globo abierto"
+      }
+    ],
+    "segundos": 51.587,
+    "raw_sha256": "ec2a7bc4c0efe86576cc78067fa833de07f6b548c4e78fb051c0bede471b554c"
+  },
+  {
+    "pagina": "009.png",
+    "origen": "detección local",
+    "globos": 2,
+    "alertas": [
+      {
+        "origen": "linea",
+        "caja": [
+          623,
+          654,
+          683,
+          684
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "caja": [
+          0,
+          0,
+          111,
+          230
+        ],
+        "motivo": "letras grandes fuera de los globos detectados; revisar si hay un globo abierto"
+      },
+      {
+        "caja": [
+          297,
+          34,
+          438,
+          202
+        ],
+        "motivo": "letras grandes fuera de los globos detectados; revisar si hay un globo abierto"
+      }
+    ],
+    "segundos": 51.894,
+    "raw_sha256": "d92ca0c16d6ed9d3b99ac499678d98af6e637affadfe56e5c399875337dc6c0f"
+  },
+  {
+    "pagina": "010.png",
+    "origen": "detección local",
+    "globos": 4,
+    "alertas": [],
+    "segundos": 50.398,
+    "raw_sha256": "a05ea5df71ffbab0bd68153c05c66b6870a51f99754a2da916c439b5a2f04c45"
+  },
+  {
+    "pagina": "011.png",
+    "origen": "detección local",
+    "globos": 3,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          698,
+          838,
+          825,
+          905
+        ],
+        "confianza": 0.88,
+        "fraccion_sin_cubrir": 0.786,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          128,
+          815,
+          297,
+          924
+        ],
+        "confianza": 0.873,
+        "fraccion_sin_cubrir": 0.715,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          52,
+          1198,
+          143,
+          1257
+        ],
+        "confianza": 0.844,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          586,
+          1129,
+          703,
+          1190
+        ],
+        "confianza": 0.824,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          764,
+          1131,
+          862,
+          1189
+        ],
+        "confianza": 0.793,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          127,
+          165,
+          159,
+          196
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          129,
+          185,
+          158,
+          209
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "origen": "linea",
+        "caja": [
+          149,
+          314,
+          186,
+          399
+        ],
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "revisar_rotulo_o_dialogo",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "caja": [
+          121,
+          145,
+          187,
+          410
+        ],
+        "motivo": "letras grandes fuera de los globos detectados; revisar si hay un globo abierto"
+      }
+    ],
+    "segundos": 47.99,
+    "raw_sha256": "c5c10bd99bed3a39cfbfebeb14e477d9656b52e7ee5930cc837ecde9f5b52f4e"
+  },
+  {
+    "pagina": "012.png",
+    "origen": "detección local",
+    "globos": 5,
+    "alertas": [
+      {
+        "globo": "globo_01",
+        "confianza": 0.46,
+        "motivo": "confianza moderada"
+      },
+      {
+        "globo": "globo_02",
+        "confianza": 0.644,
+        "motivo": "confianza moderada"
+      },
+      {
+        "globo": "globo_03",
+        "confianza": 0.8,
+        "motivo": "interior oscuro o tramado"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          471,
+          1137,
+          598,
+          1239
+        ],
+        "confianza": 0.892,
+        "fraccion_sin_cubrir": 0.442,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          89,
+          954,
+          197,
+          1032
+        ],
+        "confianza": 0.807,
+        "fraccion_sin_cubrir": 0.995,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          343,
+          953,
+          435,
+          1008
+        ],
+        "confianza": 0.746,
+        "fraccion_sin_cubrir": 1.0,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 47.109,
+    "raw_sha256": "29d7d62f88c909a7d116f5380afba0e10aaf586eec16e65c2a767f4112d7eaa7"
+  },
+  {
+    "pagina": "013.png",
+    "origen": "detección local",
+    "globos": 2,
+    "alertas": [
+      {
+        "clase": 2,
+        "caja": [
+          90,
+          168,
+          231,
+          294
+        ],
+        "confianza": 0.791,
+        "fraccion_sin_cubrir": 0.998,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      },
+      {
+        "clase": 2,
+        "caja": [
+          651,
+          166,
+          801,
+          261
+        ],
+        "confianza": 0.779,
+        "fraccion_sin_cubrir": 0.917,
+        "sugerencia": "posible_sfx_exterior",
+        "motivo": "texto independiente con trazos fuera de la propuesta"
+      }
+    ],
+    "segundos": 44.434,
+    "raw_sha256": "5a27365346fe1f1468fcaaa4d74872da756a30e8dac6cf08776de988ea6cd0c4"
+  }
+]

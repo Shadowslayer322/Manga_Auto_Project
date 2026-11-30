@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "width": 1200,
+      "height": 1600,
+      "raw_sha256": "58153ee298ab2f2b47212c832e5857cfac8d3c4f5a4b06335428a337fd4ae8a1",
+      "zonas": [
+        {
+          "id": "ficha_nombre",
+          "texto_original": "早乙女望愛",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            754,
+            696,
+            1141,
+            783
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "centro",
+          "trazo_px": 0,
+          "margen_revision_px": 2
+        },
+        {
+          "id": "ficha_01",
+          "texto_original": "年齢 27歳",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            910,
+            1139,
+            941
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_02",
+          "texto_original": "誕生日 11月9日 さそり座",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            946,
+            1139,
+            975
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_03",
+          "texto_original": "血液型 B型",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            982,
+            1139,
+            1011
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_04",
+          "texto_original": "MBTI ENFP",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1018,
+            1139,
+            1046
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_05",
+          "texto_original": "身長 155cm（厚底5cm込み）",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1054,
+            1139,
+            1081
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_06",
+          "texto_original": "体重 ひみつ",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1089,
+            1139,
+            1117
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_07",
+          "texto_original": "骨格 骨格ストレート",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1123,
+            1139,
+            1152
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_08",
+          "texto_original": "パーソナルカラー ブルベ夏",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1159,
+            1139,
+            1186
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_09",
+          "texto_original": "家族構成 パパ、ママ",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1194,
+            1139,
+            1223
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_10",
+          "texto_original": "出身地 埼玉",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1230,
+            1139,
+            1257
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_11",
+          "texto_original": "好きなゲーム FF8、ディシディアFF、キングダムハーツ チェインオブメモリーズ",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1264,
+            1139,
+            1361
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_12",
+          "texto_original": "好きな食べ物 パフェ、ストゼロ、サーロイン",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1370,
+            1139,
+            1467
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        },
+        {
+          "id": "ficha_13",
+          "texto_original": "職業 アートディレクター",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            667,
+            1475,
+            1139,
+            1504
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "alineacion": "izquierda",
+          "trazo_px": 0,
+          "margen_revision_px": 2,
+          "minimo_px": 14
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

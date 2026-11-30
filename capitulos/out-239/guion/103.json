@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "103.jpg",
+      "raw_sha256": "4b6a6c16b1811600f78813ffceee04dd33fab8ccb65a717f35af1a5b5515add1",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "以前オメェはあっちゃんから狂命戦争の話を聞いたと言ってたろ...",
+          "traduccion_es": "Dijiste que antes escuchaste hablar de la Guerra de las Locuras por parte de Acchan...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そん時聞いた死んだ人間の数を覚えてっか?",
+          "traduccion_es": "¿Te acuerdas de cuántas personas murieron cuando lo escuchaste?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "確かあっちゃんが把握してるだけで死者が11人とか言ってた気がする...",
+          "traduccion_es": "Si no me equivoco, creo que Acchan dijo que solo tenía registro de 11 muertos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "だけどよ流石に11人は盛り過ぎだろ実際の所どうなんだ!?",
+          "traduccion_es": "Pero, en serio, 11 es exagerado. ¡¿Cuál es la realidad?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "達也...オメェが地元にいた時に周りで死んだ人間の内...",
+          "traduccion_es": "Tatsuya... cuando estabas en el barrio, de las personas que murieron alrededor...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "自分が知る限り何人が事件になり何度かが事故扱いになった?",
+          "traduccion_es": "Hasta donde sabes, ¿cuántas fueron casos criminales y cuántas se trataron como accidentes?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

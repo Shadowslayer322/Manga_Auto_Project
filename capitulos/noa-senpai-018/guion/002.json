@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "1dadd08cc7aab1e6310ec0111a9ff5558eb6272d197f58fd340d0811ad973b9e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ねぇ〜 今日も残業だよぉ〜",
+          "traduccion_es": "Oye~ hoy también tengo horas extras~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "理人くんとまたしばらく飲めないよぉ〜",
+          "traduccion_es": "¡No podré volver a salir a beber contigo en un buen rato, Rihito-kun~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "…たまにはいいんじゃないですか？",
+          "traduccion_es": "¿Y eso no está bien de vez en cuando?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "のあ先輩いつも凄い量飲むし",
+          "traduccion_es": "Usted siempre toma muchísimo, Noa-senpai...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "その 健康的にも…",
+          "traduccion_es": "Por su salud también...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

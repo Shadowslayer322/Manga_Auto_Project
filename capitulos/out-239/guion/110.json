@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "110.jpg",
+      "raw_sha256": "9a1e225c498a8a3e7ebe3e050812dbc50643cd9b68c4ab72ef0d26084f817834",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "なるほど...俺を面倒見てる保護司が斬人に恨みを持ってる人間なら...",
+          "traduccion_es": "Ya veo... Si el tutor que me está cuidando es alguien que guarda rencor contra la organización...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あっちゃん的には簡単に見過ごせねぇわな...",
+          "traduccion_es": "Para mí, esto es imposible de ignorar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "もし部外者の俺に斬人の泣き所を知られて…俺が下手打ってパクられちまって石戸に揚げ足でも取られちまった場合…",
+          "traduccion_es": "Si yo, que soy de fuera, averiguo el punto débil de Kirihito y me atrapan, Ishido podría aprovecharlo…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "年少に戻りたくない俺は下手すりゃ保身のために警察に斬人の情報を流すかもしれねぇし…",
+          "traduccion_es": "Como no quiero volver al reformatorio, hasta podría delatar a Kirihito a la policía para salvarme…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "逆に言えば…",
+          "traduccion_es": "Dicho de otro modo…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "知った情報で俺がオメェら斬人を脅す事にも使えるからな…",
+          "traduccion_es": "También podría usar lo que sé para chantajear a Kirihito…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

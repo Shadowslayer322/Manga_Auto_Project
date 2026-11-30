@@ -1,0 +1,469 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "width": 960,
+      "height": 1378,
+      "raw_sha256": "68c52d80c222db4d927f7f3d7c342c037099de42b4c573eb74e1a36e0ab5e226",
+      "zonas": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THE BASIC IDEA OF MANA CONTROL...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            770,
+            104,
+            873,
+            430
+          ],
+          "poligono_globo": [
+            [
+              770,
+              104
+            ],
+            [
+              770,
+              429
+            ],
+            [
+              872,
+              429
+            ],
+            [
+              872,
+              104
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_01",
+          "minimo_px": 10
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...IS TO ADJUST THE FLOW OF THE MANA YOU CHANNEL TO INCREASE OR DECREASE THE POWER OF YOUR SPELL.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            69,
+            170,
+            292,
+            670
+          ],
+          "poligono_globo": [
+            [
+              69,
+              170
+            ],
+            [
+              69,
+              669
+            ],
+            [
+              291,
+              669
+            ],
+            [
+              291,
+              170
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_02"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHEN I FIRST LEARNED MAGIC...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            789,
+            745,
+            883,
+            940
+          ],
+          "poligono_globo": [
+            [
+              789,
+              745
+            ],
+            [
+              789,
+              939
+            ],
+            [
+              882,
+              939
+            ],
+            [
+              882,
+              745
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_03"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "BUT ONCE I LEARNED THE \"MANA CONTROL\" SKILL...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            356,
+            746,
+            476,
+            1081
+          ],
+          "poligono_globo": [
+            [
+              356,
+              746
+            ],
+            [
+              356,
+              1080
+            ],
+            [
+              475,
+              1080
+            ],
+            [
+              475,
+              746
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_04"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "...I THOUGHT INTONING THE NAME OF THE SPELL WAS ALL THERE WAS TO IT.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            505,
+            748,
+            613,
+            1122
+          ],
+          "poligono_globo": [
+            [
+              505,
+              748
+            ],
+            [
+              505,
+              1121
+            ],
+            [
+              612,
+              1121
+            ],
+            [
+              612,
+              748
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_05"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...I QUICKLY BECAME AWARE OF THE FLOW OF MANA AND HOW TO DIRECT MY MAGIC TO MY WILL.",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            111,
+            749,
+            231,
+            1119
+          ],
+          "poligono_globo": [
+            [
+              111,
+              749
+            ],
+            [
+              111,
+              1118
+            ],
+            [
+              230,
+              1118
+            ],
+            [
+              230,
+              749
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_06"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YES...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            765,
+            1183,
+            865,
+            1315
+          ],
+          "poligono_globo": [
+            [
+              765,
+              1183
+            ],
+            [
+              765,
+              1314
+            ],
+            [
+              864,
+              1314
+            ],
+            [
+              864,
+              1183
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_08"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "IF I HAD TO SUM IT UP...",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            85,
+            1184,
+            225,
+            1340
+          ],
+          "poligono_globo": [
+            [
+              85,
+              1184
+            ],
+            [
+              85,
+              1339
+            ],
+            [
+              224,
+              1339
+            ],
+            [
+              224,
+              1184
+            ]
+          ],
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": "cuadrado",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_09"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"SPELL OF CLEANSING!\"",
+          "rol_revisado": "emocion",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            620,
+            760,
+            783,
+            831
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              959,
+              0
+            ],
+            [
+              959,
+              1377
+            ],
+            [
+              0,
+              1377
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ],
+          "trazo_px": 3,
+          "trazo_rgb": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

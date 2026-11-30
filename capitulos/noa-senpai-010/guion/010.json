@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "0a78f1984d24b34d1a2bea9016699ce3b17e014b22fd3bb1306046f018e1180d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あたしが足引っ張ってるってこと…!?",
+          "traduccion_es": "¡¿O sea que yo te estoy estorbando...?!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "いやそんなこと…",
+          "traduccion_es": "No, para nada...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "いや…まぁ俺も最初そうだったし…",
+          "traduccion_es": "No... bueno, yo al principio también era igual...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "色々教えますし…",
+          "traduccion_es": "Además le puedo enseñar varias cosas...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "やっぱ理人くん あたしみたいなクソ雑魚とやるの楽しくないよね!? 絶対そうだよね!?",
+          "traduccion_es": "¡¿Verdad que no es nada divertido jugar con una manca como yo, Rihito-kun?! ¡¡Seguro que es así!!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あぁ…始まった…",
+          "traduccion_es": "Ay... ya empezó...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いや―――っ",
+          "traduccion_es": "¡¡Nooo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "なんでですか",
+          "traduccion_es": "¿Por qué?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

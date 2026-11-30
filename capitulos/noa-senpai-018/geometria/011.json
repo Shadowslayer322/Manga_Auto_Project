@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "width": 1200,
+      "height": 1600,
+      "raw_sha256": "966fa868f54f7aa3cae38e23dccd224cc0bd8f4d6bc0cca0f3c0ca0eb81a4ab9",
+      "zonas": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "あたしはさみしかったのに…",
+          "rol_revisado": "miedo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            785,
+            120,
+            1020,
+            485
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "理人くんは楽しかったんだ…",
+          "rol_revisado": "miedo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            65,
+            345,
+            320,
+            625
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "あたしっていらない存在なんだ…",
+          "rol_revisado": "miedo",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            765,
+            675,
+            1045,
+            880
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "今 マンガの話しかしてないですよね？",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            135,
+            675,
+            355,
+            875
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "うあ〜死にたい あたしっていっつもこうだ〜",
+          "rol_revisado": "emocion",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            750,
+            965,
+            1025,
+            1205
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "なにでスイッチ入るか分かんないな…",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            495,
+            950,
+            665,
+            1255
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "もう飲むしかっっ!!",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            240,
+            960,
+            445,
+            1185
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              0,
+              0
+            ],
+            [
+              1199,
+              0
+            ],
+            [
+              1199,
+              1599
+            ],
+            [
+              0,
+              1599
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "relleno_rgb": [
+            0,
+            0,
+            0
+          ],
+          "trazo_px": 0,
+          "alineacion": "centro"
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

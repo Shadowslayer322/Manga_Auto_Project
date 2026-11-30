@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "bd897689431d1a85392c0bf59bef0d3e340a7b67ee51e0cb435cdcd37d9a1529",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "シューティングは苦手で…",
+          "traduccion_es": "Es que los juegos de disparos no se me dan...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "のあ先輩…得意なんじゃ…",
+          "traduccion_es": "Noa-senpai... ¿no dijo que se le daban bien?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "いや！あ…得意…ですけど…",
+          "traduccion_es": "¡No! Bueno... ¡sí se me dan, pero...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "あんな出来るムーブしてたのに…",
+          "traduccion_es": "Con lo experta que sonaba hace rato...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "うぅ…ごめん…",
+          "traduccion_es": "Ugh... Perdón...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "慣れれば大丈夫ですよ",
+          "traduccion_es": "Cuando se acostumbre estará bien.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "次行きましょう",
+          "traduccion_es": "Vamos a la siguiente.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "えっ 当たらない！",
+          "traduccion_es": "¡Eh, no le doy!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "敵だっ",
+          "traduccion_es": "¡Un enemigo!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "下向いちゃう〜っ",
+          "traduccion_es": "¡Se me va para abajo~!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "あっ そこは突っ込まないほうが…",
+          "traduccion_es": "Ah, por ahí mejor no se lance...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_12_texto",
+          "texto_original": "コントローラーの角度下がってます",
+          "traduccion_es": "Está inclinando el control hacia abajo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_13_texto",
+          "texto_original": "一旦止まって照準合わせましょう",
+          "traduccion_es": "Deténgase un segundo y apunte.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

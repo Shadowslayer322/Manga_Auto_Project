@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "08.jpg",
+      "raw_sha256": "fa4d7667bd2a8f3dd8f544e413778428ed8e98ba9ee06e7dc19127ea735bb3c3",
+      "bloques": [
+        {
+          "id": "p08_01",
+          "texto_original": "僕だって…この一年…",
+          "traduccion_es": "Yo también… Durante este último año…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p08_02",
+          "texto_original": "血の滲むような修行を重ねてきたんだ…彼にだって引けを取らないはず！",
+          "traduccion_es": "He entrenado hasta sangrar… ¡Debería poder estar a su altura!",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p08_03",
+          "texto_original": "…でも、",
+          "traduccion_es": "Pero…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p08_04",
+          "texto_original": "鍛治摩は自分が慕う二人の師が殺し合い…",
+          "traduccion_es": "Los dos maestros que Kajima tanto admiraba se enfrentaron a muerte…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p08_05",
+          "texto_original": "その後も、立場の悪くなった暗鶚に残って修行を続けてきた…",
+          "traduccion_es": "Y aun con Kuremisago en aprietos, él se quedó y siguió entrenando…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p08_06",
+          "texto_original": "この人の「気」からは…",
+          "traduccion_es": "En su ki se siente…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p08_07",
+          "texto_original": "その日々の凄味を感じる!!",
+          "traduccion_es": "¡Lo brutal que debió de ser todo ese tiempo!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

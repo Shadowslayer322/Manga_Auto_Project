@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "077.jpg",
+      "raw_sha256": "8297bf73740f3922d5c2204db1a25e3a43c317ef0aa7d9beb3a96b9724ec40e6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "え!?",
+          "traduccion_es": "¡¿Qué?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そこの二人と!?",
+          "traduccion_es": "¡¿Con esos dos?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そしてそれと同時に...",
+          "traduccion_es": "Y al mismo tiempo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "先日オメェの店の前であった出来事がフラッシュバックした...",
+          "traduccion_es": "Lo que pasó frente a tu bar el otro día me vino a la mente como un flashback...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "アイツ...",
+          "traduccion_es": "Ese tipo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "あの松葉杖の奴こどかで...",
+          "traduccion_es": "Ese tipo de las muletas, en algún lugar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "ん?",
+          "traduccion_es": "¿Eh?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

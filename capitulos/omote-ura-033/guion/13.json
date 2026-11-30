@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "13.jpg",
+      "raw_sha256": "e8cf9545c6ca6ccb31308e8c281265e28f0ca3c83734c619b11d8177a99b0c68",
+      "bloques": [
+        {
+          "id": "p13_01",
+          "texto_original": "ち、見抜かれたか…",
+          "traduccion_es": "Tch… Se dio cuenta…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p13_02",
+          "texto_original": "そうともよ、俺の分身とも思えるこいつとの再戦を こんな形で終わらせられてたまるかよ！",
+          "traduccion_es": "¡Claro que sí! Kenichi es como mi otro yo. ¡Cómo voy a dejar que nuestra revancha termine así!",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p13_03",
+          "texto_original": "少しでも時間をかければ きっと梁山泊の師匠達が来る！",
+          "traduccion_es": "¡Si gano un poco de tiempo, seguro que llegan los maestros de Ryozanpaku!",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p13_04",
+          "texto_original": "俺の方が少々先へ来ちまっているようだが、兼一よ どうせなら決着は…",
+          "traduccion_es": "Parece que te llevo un poco de ventaja, Kenichi. Ya que estamos, resolvamos esto…",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p13_05",
+          "texto_original": "互いに武のすべてをぶつけ合える その時――",
+          "traduccion_es": "…cuando los dos podamos enfrentarnos con todo lo que sabemos de artes marciales.",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

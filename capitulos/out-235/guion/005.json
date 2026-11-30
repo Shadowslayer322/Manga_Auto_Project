@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "d3054f0b38d15820eab5beb343e47da030924b77ec92836c244e316e40f7a1d2",
+      "bloques": [
+        {
+          "id": "titulo_capitulo",
+          "texto_original": "第235話",
+          "traduccion_es": "Capítulo 235",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

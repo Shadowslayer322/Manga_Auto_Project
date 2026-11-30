@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "483db4db3bd4d0fbea463e29de4b76c79fe0c2d9f15aaeccea139f0597184f52",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "のあ先輩とアラサー",
+          "traduccion_es": "Archivo 012: Noa-senpai y los casi treinta",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

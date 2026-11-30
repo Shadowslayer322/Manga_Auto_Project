@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "043.jpg",
+      "raw_sha256": "27fe8f38de38e3a4e47a7e6a4d2768a08d5e77cebbaeaa3419259cc89d940517",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "ギぐギャあああぁああーーッ!!",
+          "traduccion_es": "¡¡¡Gyaaaaaahhh!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "痛っ!!!",
+          "traduccion_es": "¡Duele!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "グッ…!!",
+          "traduccion_es": "¡Guh!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ヒッ...",
+          "traduccion_es": "Hic...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "クソッたれがァあああーーーっ!!",
+          "traduccion_es": "¡Maldito seas, aaaaaah!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "いっ!!!",
+          "traduccion_es": "¡Agh!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

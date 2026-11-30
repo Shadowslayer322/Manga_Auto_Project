@@ -1,0 +1,2705 @@
+{
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "orig": "WELCOME BACK...",
+          "es": "Bienvenida...",
+          "pos": [
+            880,
+            492
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "...MISS LAYLA!",
+          "es": "...¡señorita Layla!",
+          "pos": [
+            560,
+            512
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "IT'S GOOD TO BE BACK...",
+          "es": "Qué bueno estar de vuelta...",
+          "pos": [
+            828,
+            750
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "...YORU.",
+          "es": "...Yoru.",
+          "pos": [
+            142,
+            762
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "titulo_01",
+          "box": [
+            490,
+            35,
+            905,
+            78
+          ],
+          "estilo": "blanco",
+          "rol": "titulo",
+          "orig": "94th Step: Henrique's Punishment",
+          "es": "Paso 94: El castigo de Henrique",
+          "pos": [
+            740,
+            44
+          ],
+          "extra": {
+            "alineacion": "derecha",
+            "trazo_px": 0
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            405,
+            560,
+            480,
+            720
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "94th Step: Henrique's Punishment",
+          "pos": [
+            740,
+            44
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WELCOME BACK...",
+          "pos": [
+            880,
+            492
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...MISS LAYLA!",
+          "pos": [
+            560,
+            512
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "IT'S GOOD TO BE BACK...",
+          "pos": [
+            828,
+            750
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...YORU.",
+          "pos": [
+            142,
+            762
+          ]
+        },
+        {
+          "texto_original": "ぽん PAT",
+          "pos": [
+            460,
+            465
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "002": {
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            635,
+            390,
+            880,
+            565
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "ゴゴゴゴゴ… RUMBLE",
+          "pos": [
+            785,
+            355
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_01": {
+          "orig": "LOCKE.",
+          "es": "Locke.",
+          "pos": [
+            858,
+            208
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "I AM PLEASED THAT YOU ARE ALL SAFE.",
+          "es": "Me alegra que todos estén a salvo.",
+          "pos": [
+            606,
+            217
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "RIGHT.",
+          "es": "Sí.",
+          "pos": [
+            736,
+            204
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "WE WERE ATTACKED BY A TROOP OF 15 ORCS, LED BY A SINGLE ORC GENERAL.",
+          "es": "Nos atacó un grupo de quince orcos liderado por un general orco.",
+          "pos": [
+            170,
+            332
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "AND THAT TROOP WAS CHASING NONE OTHER THAN HENRIQUE AND HIS MEN.",
+          "es": "Y ese grupo perseguía nada menos que a Henrique y a sus hombres.",
+          "pos": [
+            327,
+            553
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "AND, JUST LIKE YOU SAID, YORU AND TRICIA HERE BOTH WERE INCREDIBLY CAPABLE!",
+          "es": "¡Y, tal como dijiste, tanto Yoru como Tricia demostraron ser increíblemente capaces!",
+          "pos": [
+            854,
+            602
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "THEY WERE BOTH A HUGE HELP!",
+          "es": "¡Las dos fueron de enorme ayuda!",
+          "pos": [
+            470,
+            620
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "HEE HEE... WHAT DID I TELL YOU?",
+          "es": "Je, je... ¿qué te dije?",
+          "pos": [
+            854,
+            791
+          ],
+          "rol": "normal"
+        },
+        "globo_09": {
+          "orig": "THESE TWO ARE THE PRIDE OF BLOODY ROSE!",
+          "es": "¡Ellas dos son el orgullo de Rosa Sangrienta!",
+          "pos": [
+            383,
+            843
+          ],
+          "rol": "normal"
+        }
+      },
+      "globos_nuevos": [
+        {
+          "id": "globo_10_1",
+          "box": [
+            345,
+            565,
+            420,
+            745
+          ],
+          "texto_box": [
+            350,
+            610,
+            412,
+            680
+          ],
+          "shape": "circular",
+          "fondo": "blanco",
+          "rol": "normal",
+          "orig": "N-NO!",
+          "es": "¡N-no!",
+          "pos": [
+            397,
+            468
+          ]
+        },
+        {
+          "id": "globo_10_2",
+          "box": [
+            222,
+            560,
+            355,
+            770
+          ],
+          "texto_box": [
+            240,
+            575,
+            348,
+            725
+          ],
+          "shape": "circular",
+          "fondo": "blanco",
+          "rol": "normal",
+          "orig": "WE ONLY PULLED THROUGH BECAUSE OF YOUR PARTY'S STRENGTH!",
+          "es": "¡Solo lo logramos gracias a la fuerza de tu grupo!",
+          "pos": [
+            306,
+            472
+          ]
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            130,
+            145,
+            250,
+            265
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            100,
+            720,
+            200,
+            910
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            550,
+            960,
+            680,
+            1045
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "LOCKE.",
+          "pos": [
+            858,
+            208
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "RIGHT.",
+          "pos": [
+            736,
+            204
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I AM PLEASED THAT YOU ARE ALL SAFE.",
+          "pos": [
+            606,
+            217
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE WERE ATTACKED BY A TROOP OF 15 ORCS, LED BY A SINGLE ORC GENERAL.",
+          "pos": [
+            170,
+            332
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "AND THAT TROOP WAS CHASING NONE OTHER THAN HENRIQUE AND HIS MEN.",
+          "pos": [
+            327,
+            553
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "AND, JUST LIKE YOU SAID, YORU AND TRICIA HERE BOTH WERE INCREDIBLY CAPABLE!",
+          "pos": [
+            854,
+            602
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THEY WERE BOTH A HUGE HELP!",
+          "pos": [
+            470,
+            620
+          ]
+        },
+        {
+          "id": "globo_10_1_texto",
+          "texto_original": "N-NO!",
+          "pos": [
+            397,
+            468
+          ]
+        },
+        {
+          "id": "globo_10_2_texto",
+          "texto_original": "WE ONLY PULLED THROUGH BECAUSE OF YOUR PARTY'S STRENGTH!",
+          "pos": [
+            306,
+            472
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "HEE HEE... WHAT DID I TELL YOU?",
+          "pos": [
+            854,
+            791
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "THESE TWO ARE THE PRIDE OF BLOODY ROSE!",
+          "pos": [
+            383,
+            843
+          ]
+        },
+        {
+          "texto_original": "フン HMPH",
+          "pos": [
+            200,
+            150
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "コクコク NOD NOD",
+          "pos": [
+            160,
+            595
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐいっ TUG",
+          "pos": [
+            640,
+            725
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "004": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "orig": "ON OUR END, WE WERE ABLE TO RECOVER ALL FOUR HOSTAGES SAFELY.",
+              "es": "Por nuestra parte, logramos rescatar sanas y salvas a las cuatro rehenes.",
+              "pos": [
+                791,
+                200
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "orig": "IN ALL, WE DEFEATED 36 ORCS AND ONE ORC GENERAL.",
+              "es": "En total, derrotamos a 36 orcos y a un general orco.",
+              "pos": [
+                622,
+                223
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "AND...WE ENCOUNTERED AN ORC LORD AS WELL.",
+          "es": "Y... también nos topamos con un señor orco.",
+          "pos": [
+            181,
+            210
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "AN ORC LORD?!",
+          "es": "¡¿Un señor orco?!",
+          "pos": [
+            828,
+            480
+          ],
+          "rol": "emocion"
+        },
+        "globo_04": {
+          "orig": "I'M SO RELIEVED YOU GOT AWAY SAFELY!",
+          "es": "¡Qué alivio que lograran escapar a salvo!",
+          "pos": [
+            497,
+            483
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "HE WAS DEFEATED.",
+          "es": "Fue derrotado.",
+          "pos": [
+            365,
+            450
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "BY SORA. WITH HIS MAGIC.",
+          "es": "Por Sora. Con su magia.",
+          "pos": [
+            124,
+            537
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "WH-?!",
+          "es": "¿EH?!",
+          "pos": [
+            358,
+            586
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "orig": "YOU TOLD ME YOU WERE A MERCHANT!",
+          "es": "¡Me dijiste que eras mercader!",
+          "pos": [
+            399,
+            776
+          ],
+          "rol": "normal"
+        },
+        "globo_09": {
+          "orig": "SORA!",
+          "es": "¡Sora!",
+          "pos": [
+            847,
+            758
+          ],
+          "rol": "normal"
+        },
+        "globo_10": {
+          "orig": "WELL...",
+          "es": "Bueno...",
+          "pos": [
+            121,
+            861
+          ],
+          "rol": "normal"
+        }
+      },
+      "globos_nuevos": [
+        {
+          "id": "globo_11",
+          "box": [
+            615,
+            975,
+            765,
+            1260
+          ],
+          "texto_box": [
+            645,
+            1085,
+            738,
+            1170
+          ],
+          "shape": "explosivo",
+          "fondo": "blanco",
+          "rol": "grito",
+          "orig": "WHAT?!!",
+          "es": "¡¿QUÉ?!!",
+          "pos": [
+            720,
+            818
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "ON OUR END, WE WERE ABLE TO RECOVER ALL FOUR HOSTAGES SAFELY.",
+          "pos": [
+            791,
+            200
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "IN ALL, WE DEFEATED 36 ORCS AND ONE ORC GENERAL.",
+          "pos": [
+            622,
+            223
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AND...WE ENCOUNTERED AN ORC LORD AS WELL.",
+          "pos": [
+            181,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AN ORC LORD?!",
+          "pos": [
+            828,
+            480
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I'M SO RELIEVED YOU GOT AWAY SAFELY!",
+          "pos": [
+            497,
+            483
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HE WAS DEFEATED.",
+          "pos": [
+            365,
+            450
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "BY SORA. WITH HIS MAGIC.",
+          "pos": [
+            124,
+            537
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WH-?!",
+          "pos": [
+            358,
+            586
+          ]
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "WHAT?!!",
+          "pos": [
+            720,
+            818
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "SORA!",
+          "pos": [
+            847,
+            758
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "YOU TOLD ME YOU WERE A MERCHANT!",
+          "pos": [
+            399,
+            776
+          ]
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "WELL...",
+          "pos": [
+            121,
+            861
+          ]
+        }
+      ]
+    },
+    "005": {
+      "globos": {
+        "globo_01": {
+          "orig": "I WAS JUST LUCKY, THAT'S—",
+          "es": "Solo tuve suerte, eso es...",
+          "pos": [
+            290,
+            236
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "shape": "circular",
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "box": [
+                735,
+                126,
+                884,
+                520
+              ],
+              "texto_box": [
+                750,
+                240,
+                875,
+                385
+              ],
+              "orig": "IT'S NOT LIKE I BEAT HIM ALL BY MYSELF!",
+              "es": "¡Tampoco es que lo venciera yo solo!",
+              "pos": [
+                846,
+                227
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_02_2",
+              "box": [
+                579,
+                195,
+                745,
+                565
+              ],
+              "texto_box": [
+                610,
+                285,
+                735,
+                488
+              ],
+              "orig": "AND LAYLA WAS THE ONE WHO ACTUALLY STRUCK THE FINAL BLOW!",
+              "es": "¡Y Layla fue quien en realidad dio el golpe de gracia!",
+              "pos": [
+                701,
+                280
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_03": {
+          "orig": "EXCUSE ME, EVERYONE.",
+          "es": "Disculpen, todos.",
+          "pos": [
+            156,
+            291
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "WE'VE GOT WARM SOUP FOR YOU.",
+          "es": "Les trajimos sopa calientita.",
+          "pos": [
+            821,
+            569
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "HIKARI! YOU HELPED THEM MAKE IT?",
+          "es": "¡Hikari! ¿Les ayudaste a prepararla?",
+          "pos": [
+            856,
+            831
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "I SURE DID!",
+          "es": "¡Claro que sí!",
+          "pos": [
+            508,
+            816
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "OOPS!",
+          "es": "¡Ups!",
+          "pos": [
+            72,
+            795
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            175,
+            975,
+            355,
+            1110
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_1",
+          "texto_original": "IT'S NOT LIKE I BEAT HIM ALL BY MYSELF!",
+          "pos": [
+            846,
+            227
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "AND LAYLA WAS THE ONE WHO ACTUALLY STRUCK THE FINAL BLOW!",
+          "pos": [
+            701,
+            280
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "I WAS JUST LUCKY, THAT'S—",
+          "pos": [
+            290,
+            236
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "EXCUSE ME, EVERYONE.",
+          "pos": [
+            156,
+            291
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE'VE GOT WARM SOUP FOR YOU.",
+          "pos": [
+            821,
+            569
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "HIKARI! YOU HELPED THEM MAKE IT?",
+          "pos": [
+            856,
+            831
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "I SURE DID!",
+          "pos": [
+            508,
+            816
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "OOPS!",
+          "pos": [
+            72,
+            795
+          ]
+        },
+        {
+          "texto_original": "ゴツン THUD",
+          "pos": [
+            275,
+            755
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "shape": "circular",
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                435,
+                50,
+                567,
+                415
+              ],
+              "texto_box": [
+                445,
+                115,
+                558,
+                295
+              ],
+              "orig": "OH, MY! MR. HENRIQUE! DIDN'T SEE YOU THERE.",
+              "es": "¡Vaya! ¡Señor Henrique! No lo había visto ahí.",
+              "pos": [
+                523,
+                149
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                309,
+                175,
+                445,
+                529
+              ],
+              "texto_box": [
+                314,
+                295,
+                435,
+                420
+              ],
+              "orig": "AND HERE I THOUGHT YOU'D LEFT THE VILLAGE?",
+              "es": "¿Y yo que pensaba que ya se había marchado de la aldea?",
+              "pos": [
+                391,
+                259
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "MIND IF I TAKE OUT THE TRASH?",
+          "es": "¿Le importa si saco la basura?",
+          "pos": [
+            626,
+            622
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "MISS LAYLA!",
+          "es": "¡Señorita Layla!",
+          "pos": [
+            809,
+            627
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "YOU CAN'T DO THAT!",
+          "es": "¡No puedes hacer eso!",
+          "pos": [
+            792,
+            822
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            145,
+            5,
+            315,
+            210
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            685,
+            5,
+            830,
+            175
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "OH, MY! MR. HENRIQUE! DIDN'T SEE YOU THERE.",
+          "pos": [
+            523,
+            149
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "AND HERE I THOUGHT YOU'D LEFT THE VILLAGE?",
+          "pos": [
+            391,
+            259
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "MISS LAYLA!",
+          "pos": [
+            809,
+            627
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "MIND IF I TAKE OUT THE TRASH?",
+          "pos": [
+            626,
+            622
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU CAN'T DO THAT!",
+          "pos": [
+            792,
+            822
+          ]
+        },
+        {
+          "texto_original": "!",
+          "pos": [
+            106,
+            800
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "texto_original": "キッ SCOWL",
+          "pos": [
+            240,
+            80
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ギロッ GLARE",
+          "pos": [
+            790,
+            65
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "orig": "WOULDN'T WANT THE ORCS TO GO HUNGRY, WOULD WE?",
+          "es": "No querríamos que los orcos pasen hambre, ¿verdad?",
+          "pos": [
+            176,
+            209
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "IT'S A WASTE OF GOOD ORC BAIT!",
+          "es": "¡Es un desperdicio de buena carnada para orcos!",
+          "pos": [
+            804,
+            206
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "HEY, YOU TWO! STOP IT WITH THE VEILED THREATS!",
+          "es": "¡Oigan, ustedes dos! ¡Basta de amenazas veladas!",
+          "pos": [
+            334,
+            706
+          ],
+          "rol": "emocion"
+        },
+        "globo_04": {
+          "orig": "AWW YEAH!!",
+          "es": "¡SÍ, CLARO QUE SÍ!",
+          "pos": [
+            603,
+            631
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            580,
+            75,
+            625,
+            225
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            765,
+            575,
+            865,
+            715
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            445,
+            1085,
+            565,
+            1185
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "IT'S A WASTE OF GOOD ORC BAIT!",
+          "pos": [
+            804,
+            206
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WOULDN'T WANT THE ORCS TO GO HUNGRY, WOULD WE?",
+          "pos": [
+            176,
+            209
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AWW YEAH!!",
+          "pos": [
+            603,
+            631
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "HEY, YOU TWO! STOP IT WITH THE VEILED THREATS!",
+          "pos": [
+            334,
+            706
+          ]
+        },
+        {
+          "texto_original": "ニヤッ SMIRK",
+          "pos": [
+            655,
+            110
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ニヤリ GRIN",
+          "pos": [
+            845,
+            470
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "パチン SLAP",
+          "pos": [
+            525,
+            825
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "orig": "THAT SAID...",
+          "es": "Dicho eso...",
+          "pos": [
+            851,
+            184
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "...WE CAN'T JUST LEAVE HENRIQUE AND HIS MEN HERE IN THE VILLAGE. THAT WOULD UPSET THE VILLAGERS.",
+          "es": "...no podemos dejar a Henrique y a sus hombres aquí en la aldea. Eso incomodaría a los aldeanos.",
+          "pos": [
+            464,
+            210
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "orig": "IN MY OPINION...",
+              "es": "En mi opinión...",
+              "pos": [
+                816,
+                572
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_03_2",
+              "orig": "...WE SHOULD TAKE HIM TO A NEARBY CITY AND DEPOSIT HIM WITH THE CITY GUARD WITH ALL DUE HASTE.",
+              "es": "...deberíamos llevarlo a una ciudad cercana y entregarlo a la guardia sin demora.",
+              "pos": [
+                615,
+                583
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_04": {
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "DON'T MAKE ME LAUGH!",
+              "es": "¡No me hagan reír!",
+              "pos": [
+                511,
+                840
+              ],
+              "rol": "emocion"
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "YOU THINK MERE ADVENTURERS LIKE YOU CAN JUST LEAVE THE GREAT HENRIQUE TO ROT IN A CITY GUARD'S CELL?!",
+              "es": "¡¿Creen que unos simples aventureros como ustedes pueden encerrar al gran Henrique en una celda de la guardia?!",
+              "pos": [
+                325,
+                840
+              ],
+              "rol": "emocion"
+            }
+          ]
+        },
+        "globo_05": {
+          "orig": "D—",
+          "es": "¡N—",
+          "pos": [
+            836,
+            813
+          ],
+          "rol": "emocion"
+        },
+        "globo_06": {
+          "orig": "IN ALL FAIRNESS, MR. HENRIQUE...",
+          "es": "Siendo justos, señor Henrique...",
+          "pos": [
+            136,
+            853
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "THAT SAID...",
+          "pos": [
+            851,
+            184
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...WE CAN'T JUST LEAVE HENRIQUE AND HIS MEN HERE IN THE VILLAGE. THAT WOULD UPSET THE VILLAGERS.",
+          "pos": [
+            464,
+            210
+          ]
+        },
+        {
+          "id": "globo_03_1",
+          "texto_original": "IN MY OPINION...",
+          "pos": [
+            816,
+            572
+          ]
+        },
+        {
+          "id": "globo_03_2",
+          "texto_original": "...WE SHOULD TAKE HIM TO A NEARBY CITY AND DEPOSIT HIM WITH THE CITY GUARD WITH ALL DUE HASTE.",
+          "pos": [
+            615,
+            583
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "D—",
+          "pos": [
+            836,
+            813
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "DON'T MAKE ME LAUGH!",
+          "pos": [
+            511,
+            840
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "YOU THINK MERE ADVENTURERS LIKE YOU CAN JUST LEAVE THE GREAT HENRIQUE TO ROT IN A CITY GUARD'S CELL?!",
+          "pos": [
+            325,
+            840
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "IN ALL FAIRNESS, MR. HENRIQUE...",
+          "pos": [
+            136,
+            853
+          ]
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "orig": "...PRIORITIZING YOUR CARGO AND LEAVING THE VILLAGE WITH IT IS ALL WELL AND GOOD.",
+              "es": "...priorizar su mercancía e irse de la aldea con ella es comprensible.",
+              "pos": [
+                819,
+                191
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "orig": "I KNOW HOW IMPORTANT YOUR BUSINESS IS TO YOU MERCHANTS.",
+              "es": "Sé lo importante que es el negocio para ustedes los mercaderes.",
+              "pos": [
+                608,
+                240
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "BUT...",
+          "es": "Pero...",
+          "pos": [
+            142,
+            294
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "AND, FROM WHAT WE HEARD...",
+          "es": "y, por lo que escuchamos...",
+          "pos": [
+            345,
+            466
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "...IT'S ANOTHER THING ENTIRELY TO DESTROY A CARRIAGE AND RUIN THE VILLAGE'S STOCK OF FOOD OUT OF PETTY SPITE.",
+          "es": "...otra cosa muy distinta es destruir una carreta y arruinar las provisiones de la aldea por puro rencor.",
+          "pos": [
+            782,
+            533
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "YOU EVEN USED THE PASSENGERS YOU DID TAKE WITH YOU AS BAIT FOR THE ORCS WHEN THEY ATTACKED.",
+          "es": "incluso usó como carnada a los pasajeros que llevaba consigo cuando atacaron los orcos.",
+          "pos": [
+            117,
+            575
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "YOU MAY BE MY EMPLOYER...",
+          "es": "Puede que sea mi empleador...",
+          "pos": [
+            531,
+            801
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "THAT WAS ONLY BECAUSE THEY WERE GETTING ON MY NERVES!",
+          "es": "¡Eso fue solo porque me estaban colmando la paciencia!",
+          "pos": [
+            877,
+            818
+          ],
+          "rol": "emocion"
+        },
+        "globo_08": {
+          "orig": "LET ME APOLOGIZE IN ADVANCE.",
+          "es": "Permítame disculparme de antemano.",
+          "pos": [
+            130,
+            832
+          ],
+          "rol": "normal"
+        },
+        "globo_09": {
+          "orig": "...BUT I HAVE TO DO THIS.",
+          "es": "...pero tengo que hacer esto.",
+          "pos": [
+            667,
+            860
+          ],
+          "rol": "normal"
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            845,
+            925,
+            920,
+            975
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "emocion",
+          "orig": "Ha!",
+          "es": "¡Bah!",
+          "pos": [
+            920,
+            689
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "...PRIORITIZING YOUR CARGO AND LEAVING THE VILLAGE WITH IT IS ALL WELL AND GOOD.",
+          "pos": [
+            819,
+            191
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "I KNOW HOW IMPORTANT YOUR BUSINESS IS TO YOU MERCHANTS.",
+          "pos": [
+            608,
+            240
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "BUT...",
+          "pos": [
+            142,
+            294
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...IT'S ANOTHER THING ENTIRELY TO DESTROY A CARRIAGE AND RUIN THE VILLAGE'S STOCK OF FOOD OUT OF PETTY SPITE.",
+          "pos": [
+            782,
+            533
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "AND, FROM WHAT WE HEARD...",
+          "pos": [
+            345,
+            466
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU EVEN USED THE PASSENGERS YOU DID TAKE WITH YOU AS BAIT FOR THE ORCS WHEN THEY ATTACKED.",
+          "pos": [
+            117,
+            575
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Ha!",
+          "pos": [
+            920,
+            689
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THAT WAS ONLY BECAUSE THEY WERE GETTING ON MY NERVES!",
+          "pos": [
+            877,
+            818
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "LET ME APOLOGIZE IN ADVANCE.",
+          "pos": [
+            130,
+            832
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "YOU MAY BE MY EMPLOYER...",
+          "pos": [
+            531,
+            801
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "...BUT I HAVE TO DO THIS.",
+          "pos": [
+            667,
+            860
+          ]
+        }
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_02": {
+          "orig": "THAT WAS ME HOLDING BACK.",
+          "es": "Eso fue conteniéndome.",
+          "pos": [
+            610,
+            767
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "HOW DARE YOU...!",
+          "es": "¡Cómo te atreves...!",
+          "pos": [
+            868,
+            751
+          ],
+          "rol": "emocion"
+        },
+        "globo_04": {
+          "orig": "WHAT DO YOU THINK YOU'RE DOING?!",
+          "es": "¡¿Qué demonios haces?!",
+          "pos": [
+            475,
+            779
+          ],
+          "rol": "emocion"
+        },
+        "globo_05": {
+          "orig": "YOU SHOULD BE GRATEFUL. I'VE DONE NOTHING WORTH YOUR IRE.",
+          "es": "Debería estar agradecido. No he hecho nada que merezca su ira.",
+          "pos": [
+            150,
+            816
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            495,
+            10,
+            745,
+            170
+          ]
+        },
+        {
+          "id": "sfx_02",
+          "role": "sfx",
+          "box": [
+            160,
+            640,
+            315,
+            720
+          ]
+        },
+        {
+          "id": "sfx_03",
+          "role": "sfx",
+          "box": [
+            710,
+            1140,
+            895,
+            1300
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "HOW DARE YOU...!",
+          "pos": [
+            868,
+            751
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WHAT DO YOU THINK YOU'RE DOING?!",
+          "pos": [
+            475,
+            779
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THAT WAS ME HOLDING BACK.",
+          "pos": [
+            610,
+            767
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU SHOULD BE GRATEFUL. I'VE DONE NOTHING WORTH YOUR IRE.",
+          "pos": [
+            150,
+            816
+          ]
+        },
+        {
+          "texto_original": "バ SMACK",
+          "pos": [
+            645,
+            65
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐうっ…… URGH",
+          "pos": [
+            245,
+            495
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ばっ FWIP",
+          "pos": [
+            835,
+            885
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "011": {
+      "globos": {
+        "globo_01": {
+          "orig": "WE SHOULD GET HIM TO THE CITY AS FAST AS WE'RE ABLE.",
+          "es": "Deberíamos llevarlo a la ciudad lo antes posible.",
+          "pos": [
+            172,
+            209
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "ACTUALLY, IT LOOKS LIKE THERE'S A WAGON TRAIN HEADED TO LENT ON ITS WAY.",
+          "es": "De hecho, parece que viene en camino una caravana de carretas rumbo a Lent.",
+          "pos": [
+            340,
+            544
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "LET'S SEE IF WE CAN FIND OUT WHEN THE FASTEST PASSENGER CARRIAGE WILL COME THROUGH AND GET HIM ON.",
+          "es": "Veamos si podemos averiguar cuándo pasa el carruaje más rápido para subirlo.",
+          "pos": [
+            797,
+            522
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "IT SHOULD PASS BY HERE TOMORROW MORNING.",
+          "es": "Debería pasar por aquí mañana por la mañana.",
+          "pos": [
+            112,
+            552
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "OH!",
+          "es": "¡Ah!",
+          "pos": [
+            481,
+            691
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "partes": [
+            {
+              "id": "globo_06_1",
+              "box": [
+                760,
+                1087,
+                888,
+                1318
+              ],
+              "texto_box": [
+                770,
+                1135,
+                882,
+                1265
+              ],
+              "orig": "YOU CAN EVEN SENSE APPROACHING CARRIAGES?!",
+              "es": "¡¿Hasta puedes percibir carruajes acercándose?!",
+              "pos": [
+                860,
+                865
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_06_2",
+              "box": [
+                649,
+                1087,
+                770,
+                1318
+              ],
+              "texto_box": [
+                665,
+                1140,
+                758,
+                1255
+              ],
+              "orig": "YOU'RE AMAZING, SORA!",
+              "es": "¡Eres increíble, Sora!",
+              "pos": [
+                740,
+                875
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_07": {
+          "orig": "LET'S GET OUR PRISONER HERE ON THAT TRAIN!",
+          "es": "¡Subamos a nuestro prisionero a esa caravana!",
+          "pos": [
+            291,
+            866
+          ],
+          "rol": "normal"
+        },
+        "globo_08": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "THE NEXT MORNING...",
+          "es": "A la mañana siguiente...",
+          "pos": [
+            122,
+            887
+          ]
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            695,
+            10,
+            915,
+            225
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WE SHOULD GET HIM TO THE CITY AS FAST AS WE'RE ABLE.",
+          "pos": [
+            172,
+            209
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "LET'S SEE IF WE CAN FIND OUT WHEN THE FASTEST PASSENGER CARRIAGE WILL COME THROUGH AND GET HIM ON.",
+          "pos": [
+            797,
+            522
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ACTUALLY, IT LOOKS LIKE THERE'S A WAGON TRAIN HEADED TO LENT ON ITS WAY.",
+          "pos": [
+            340,
+            544
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "IT SHOULD PASS BY HERE TOMORROW MORNING.",
+          "pos": [
+            112,
+            552
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OH!",
+          "pos": [
+            481,
+            691
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "YOU CAN EVEN SENSE APPROACHING CARRIAGES?!",
+          "pos": [
+            860,
+            865
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "YOU'RE AMAZING, SORA!",
+          "pos": [
+            740,
+            875
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "LET'S GET OUR PRISONER HERE ON THAT TRAIN!",
+          "pos": [
+            291,
+            866
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "THE NEXT MORNING...",
+          "pos": [
+            122,
+            887
+          ]
+        },
+        {
+          "texto_original": "ガシッ YANK",
+          "pos": [
+            835,
+            85
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "012": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "box": [
+                235,
+                121,
+                385,
+                480
+              ],
+              "texto_box": [
+                245,
+                205,
+                378,
+                395
+              ],
+              "orig": "LOCKE AND HIS PARTY TAGGED ALONG TO KEEP HIM UNDER WATCH...",
+              "es": "Locke y su grupo los acompañaron para vigilarlo...",
+              "pos": [
+                320,
+                220
+              ],
+              "rol": "narrador"
+            },
+            {
+              "id": "globo_01_2",
+              "box": [
+                84,
+                240,
+                245,
+                663
+              ],
+              "texto_box": [
+                90,
+                285,
+                238,
+                577
+              ],
+              "orig": "...WHILE BLOODY ROSE, RITT'S COMPANY, AND HYLE STAYED IN THE VILLAGE WITH ME AND HIKARI.",
+              "es": "...mientras que Rosa Sangrienta, la compañía de Ritt y Hyle se quedaron en la aldea conmigo y con Hikari.",
+              "pos": [
+                170,
+                320
+              ],
+              "rol": "narrador"
+            }
+          ]
+        },
+        "globo_02": {
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "orig": "HENRIQUE AND THE CARAVAN PASSENGERS BOARDED THE WAGON TRAIN HEADING FOR LENT AND LEFT THE VILLAGE.",
+          "es": "Henrique y los pasajeros de la caravana subieron al convoy rumbo a Lent y abandonaron la aldea.",
+          "pos": [
+            769,
+            242
+          ]
+        },
+        "globo_03": {
+          "orig": "I'LL REMEMBER THIS, CRETINS!",
+          "es": "¡Me las van a pagar, cretinos!",
+          "pos": [
+            819,
+            658
+          ],
+          "rol": "emocion"
+        },
+        "globo_04": {
+          "orig": "YOU WON'T GET AWAY WITH THIS!",
+          "es": "¡No se saldrán con la suya!",
+          "pos": [
+            533,
+            680
+          ],
+          "rol": "emocion"
+        },
+        "globo_05": {
+          "orig": "YOU'VE MADE AN ENEMY OF THE AURORA COMPANY, MARK MY WORDS!",
+          "es": "¡Se ganaron a la Compañía Aurora como enemiga, recuérdenlo bien!",
+          "pos": [
+            164,
+            724
+          ],
+          "rol": "emocion"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HENRIQUE AND THE CARAVAN PASSENGERS BOARDED THE WAGON TRAIN HEADING FOR LENT AND LEFT THE VILLAGE.",
+          "pos": [
+            769,
+            242
+          ]
+        },
+        {
+          "id": "globo_01_1",
+          "texto_original": "LOCKE AND HIS PARTY TAGGED ALONG TO KEEP HIM UNDER WATCH...",
+          "pos": [
+            320,
+            220
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...WHILE BLOODY ROSE, RITT'S COMPANY, AND HYLE STAYED IN THE VILLAGE WITH ME AND HIKARI.",
+          "pos": [
+            170,
+            320
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "I'LL REMEMBER THIS, CRETINS!",
+          "pos": [
+            819,
+            658
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "YOU WON'T GET AWAY WITH THIS!",
+          "pos": [
+            533,
+            680
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU'VE MADE AN ENEMY OF THE AURORA COMPANY, MARK MY WORDS!",
+          "pos": [
+            164,
+            724
+          ]
+        }
+      ]
+    },
+    "013": {
+      "globos": {
+        "globo_01": {
+          "orig": "YOU'LL REGRET TREATING ME LIKE THIS!",
+          "es": "¡Se arrepentirán de haberme tratado así!",
+          "pos": [
+            773,
+            234
+          ],
+          "rol": "emocion"
+        },
+        "globo_02": {
+          "orig": "OH, SHUT UP!",
+          "es": "¡Ay, ya cállate!",
+          "pos": [
+            456,
+            165
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "I SUPPOSE THAT PUTS AN END TO THAT CHAPTER.",
+          "es": "Supongo que eso cierra ese capítulo.",
+          "pos": [
+            793,
+            551
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "THE VILLAGE HERE IS STILL IN DANGER.",
+          "es": "La aldea sigue corriendo peligro.",
+          "pos": [
+            578,
+            792
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "partes": [
+            {
+              "id": "globo_06_1",
+              "orig": "YEAH.",
+              "es": "Sí.",
+              "pos": [
+                839,
+                712
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_06_2",
+              "orig": "BUT...",
+              "es": "Pero...",
+              "pos": [
+                858,
+                818
+              ],
+              "rol": "normal"
+            }
+          ]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "box": [
+            675,
+            340,
+            742,
+            405
+          ],
+          "estilo": "halo_oscuro",
+          "rol": "emocion",
+          "orig": "Ow!",
+          "es": "¡Ay!",
+          "pos": [
+            737,
+            270
+          ],
+          "extra": {
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_rgb": [
+              255,
+              255,
+              255
+            ],
+            "trazo_px": 3
+          }
+        }
+      ],
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            540,
+            275,
+            635,
+            360
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "YOU'LL REGRET TREATING ME LIKE THIS!",
+          "pos": [
+            773,
+            234
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Ow!",
+          "pos": [
+            737,
+            270
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "OH, SHUT UP!",
+          "pos": [
+            456,
+            165
+          ]
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            300,
+            385
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "I SUPPOSE THAT PUTS AN END TO THAT CHAPTER.",
+          "pos": [
+            793,
+            551
+          ]
+        },
+        {
+          "id": "globo_06_1",
+          "texto_original": "YEAH.",
+          "pos": [
+            839,
+            712
+          ]
+        },
+        {
+          "id": "globo_06_2",
+          "texto_original": "BUT...",
+          "pos": [
+            858,
+            818
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THE VILLAGE HERE IS STILL IN DANGER.",
+          "pos": [
+            578,
+            792
+          ]
+        },
+        {
+          "texto_original": "ドゴッ THWAM",
+          "pos": [
+            610,
+            230
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    },
+    "014": {
+      "globos": {
+        "globo_01": {
+          "orig": "MAYOR.",
+          "es": "Alcalde.",
+          "pos": [
+            606,
+            151
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "I HAVE A PROPOSAL FOR YOU.",
+          "es": "Tengo una propuesta para usted.",
+          "pos": [
+            154,
+            196
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "WHAT DO YOU THINK ABOUT ME BUILDING A WALL...",
+          "es": "¿Qué le parecería que construyera una muralla...",
+          "pos": [
+            789,
+            623
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "...SURROUNDING THE ENTIRE VILLAGE?",
+          "es": "...que rodee toda la aldea?",
+          "pos": [
+            190,
+            655
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "MAYOR.",
+          "pos": [
+            606,
+            151
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "I HAVE A PROPOSAL FOR YOU.",
+          "pos": [
+            154,
+            196
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHAT DO YOU THINK ABOUT ME BUILDING A WALL...",
+          "pos": [
+            789,
+            623
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...SURROUNDING THE ENTIRE VILLAGE?",
+          "pos": [
+            190,
+            655
+          ]
+        }
+      ]
+    },
+    "015": {
+      "globos": {
+        "globo_01": {
+          "orig": "WHAT DO YOU THINK ABOUT ME BUILDING A WALL...",
+          "es": "¿Qué le parecería que construyera una muralla...",
+          "pos": [
+            810,
+            272
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "...SURROUNDING THE ENTIRE VILLAGE?",
+          "es": "...que rodee toda la aldea?",
+          "pos": [
+            160,
+            274
+          ],
+          "rol": "normal"
+        }
+      },
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WHAT DO YOU THINK ABOUT ME BUILDING A WALL...",
+          "pos": [
+            810,
+            272
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...SURROUNDING THE ENTIRE VILLAGE?",
+          "pos": [
+            160,
+            274
+          ]
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            138,
+            875
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        }
+      ]
+    },
+    "016": {
+      "globos": {
+        "globo_01": {
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "orig": "THANK YOU VERY MUCH...",
+              "es": "Muchas gracias...",
+              "pos": [
+                794,
+                173
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_01_2",
+              "orig": "...FOR YOUR INCREDIBLE PROPOSAL.",
+              "es": "...por su increíble propuesta.",
+              "pos": [
+                660,
+                231
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "BUT...",
+          "es": "Pero...",
+          "pos": [
+            139,
+            261
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "SO, UMM...",
+          "es": "Pues, em...",
+          "pos": [
+            308,
+            438
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "AS YOU CAN SEE, OUR VILLAGE IS IN RUINS.",
+          "es": "Como puede ver, nuestra aldea está en ruinas.",
+          "pos": [
+            792,
+            504
+          ],
+          "rol": "normal"
+        },
+        "globo_05": {
+          "orig": "ABOUT THAT...",
+          "es": "Sobre eso...",
+          "pos": [
+            112,
+            518
+          ],
+          "rol": "normal"
+        },
+        "globo_06": {
+          "orig": "MAYOR!",
+          "es": "¡Alcalde!",
+          "pos": [
+            427,
+            636
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "partes": [
+            {
+              "id": "globo_07_1",
+              "orig": "I HEARD FROM MISS FREDERICA...",
+              "es": "Escuché de la señorita Frederica...",
+              "pos": [
+                797,
+                845
+              ],
+              "rol": "normal"
+            },
+            {
+              "id": "globo_07_2",
+              "orig": "...THAT YOUR VILLAGE GATHERS HERBS AND EDIBLE PLANTS FROM THE NEARBY FORESTED HILLS.",
+              "es": "...que en su aldea recolectan hierbas y plantas comestibles en las colinas boscosas cercanas.",
+              "pos": [
+                624,
+                848
+              ],
+              "rol": "normal"
+            }
+          ]
+        },
+        "globo_08": {
+          "orig": "IF IT'S ALL RIGHT WITH YOU...",
+          "es": "Si no tiene inconveniente...",
+          "pos": [
+            149,
+            851
+          ],
+          "rol": "normal"
+        }
+      },
+      "globos_nuevos": [
+        {
+          "id": "globo_09",
+          "box": [
+            400,
+            540,
+            560,
+            825
+          ],
+          "texto_box": [
+            405,
+            645,
+            540,
+            760
+          ],
+          "shape": "circular",
+          "fondo": "tramado",
+          "estilo": "generativa",
+          "rol": "normal",
+          "orig": "THERE'S NO WAY WE CAN REPAY YOU FOR—",
+          "es": "No tenemos cómo pagarle por...",
+          "pos": [
+            492,
+            509
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THANK YOU VERY MUCH...",
+          "pos": [
+            794,
+            173
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...FOR YOUR INCREDIBLE PROPOSAL.",
+          "pos": [
+            660,
+            231
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "BUT...",
+          "pos": [
+            139,
+            261
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "AS YOU CAN SEE, OUR VILLAGE IS IN RUINS.",
+          "pos": [
+            792,
+            504
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "THERE'S NO WAY WE CAN REPAY YOU FOR—",
+          "pos": [
+            492,
+            509
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "MAYOR!",
+          "pos": [
+            427,
+            636
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SO, UMM...",
+          "pos": [
+            308,
+            438
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ABOUT THAT...",
+          "pos": [
+            112,
+            518
+          ]
+        },
+        {
+          "id": "globo_07_1",
+          "texto_original": "I HEARD FROM MISS FREDERICA...",
+          "pos": [
+            797,
+            845
+          ]
+        },
+        {
+          "id": "globo_07_2",
+          "texto_original": "...THAT YOUR VILLAGE GATHERS HERBS AND EDIBLE PLANTS FROM THE NEARBY FORESTED HILLS.",
+          "pos": [
+            624,
+            848
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "IF IT'S ALL RIGHT WITH YOU...",
+          "pos": [
+            149,
+            851
+          ]
+        }
+      ]
+    },
+    "017": {
+      "globos": {
+        "globo_01": {
+          "orig": "...WOULD YOU GRANT ME THE RIGHT TO HARVEST A PORTION OF THE HERBS AND FOODSTUFFS IN THE FOREST?!",
+          "es": "...¿me concedería el derecho de cosechar una parte de las hierbas y alimentos del bosque?!",
+          "pos": [
+            167,
+            253
+          ],
+          "rol": "normal"
+        },
+        "globo_02": {
+          "orig": "AS REPAYMENT FOR THE WALLS...",
+          "es": "Como pago por las murallas...",
+          "pos": [
+            838,
+            218
+          ],
+          "rol": "normal"
+        },
+        "globo_03": {
+          "orig": "OF...",
+          "es": "Por...",
+          "pos": [
+            354,
+            565
+          ],
+          "rol": "normal"
+        },
+        "globo_04": {
+          "orig": "THAT'S IT?!!",
+          "es": "¡¿SOLO ESO?!!",
+          "pos": [
+            533,
+            586
+          ],
+          "rol": "emocion"
+        },
+        "globo_05": {
+          "orig": "OF COURSE! TAKE ALL YOU WANT!",
+          "es": "¡POR SUPUESTO! ¡TOMA TODO LO QUE QUIERAS!",
+          "pos": [
+            838,
+            803
+          ],
+          "rol": "emocion"
+        },
+        "globo_06": {
+          "orig": "TH-THANK YOU!",
+          "es": "¡Gracias!",
+          "pos": [
+            414,
+            821
+          ],
+          "rol": "normal"
+        },
+        "globo_07": {
+          "orig": "I APPRECIATE IT!",
+          "es": "¡Se lo agradezco mucho!",
+          "pos": [
+            84,
+            831
+          ],
+          "rol": "normal"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "sfx_01",
+          "role": "sfx",
+          "box": [
+            265,
+            1085,
+            325,
+            1285
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "AS REPAYMENT FOR THE WALLS...",
+          "pos": [
+            838,
+            218
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "...WOULD YOU GRANT ME THE RIGHT TO HARVEST A PORTION OF THE HERBS AND FOODSTUFFS IN THE FOREST?!",
+          "pos": [
+            167,
+            253
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "THAT'S IT?!!",
+          "pos": [
+            533,
+            586
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "OF...",
+          "pos": [
+            354,
+            565
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "OF COURSE! TAKE ALL YOU WANT!",
+          "pos": [
+            838,
+            803
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "TH-THANK YOU!",
+          "pos": [
+            414,
+            821
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "I APPRECIATE IT!",
+          "pos": [
+            84,
+            831
+          ]
+        },
+        {
+          "texto_original": "嬉しいです!!",
+          "pos": [
+            305,
+            860
+          ],
+          "estado": "conservar",
+          "motivo": "SFX / texto manuscrito japonés"
+        }
+      ]
+    }
+  }
+}

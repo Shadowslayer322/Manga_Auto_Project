@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "06.jpg",
+      "raw_sha256": "e762bdaaab9c7505bc92c905162d79707db0e380eec8bcf0150e9631ed83f5c1",
+      "bloques": [
+        {
+          "id": "dialogo_01",
+          "texto_original": "Beep...",
+          "traduccion_es": "Bip…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_02",
+          "texto_original": "Beep...",
+          "traduccion_es": "Bip…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_03",
+          "texto_original": "Beep...",
+          "traduccion_es": "Bip…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_04",
+          "texto_original": "Beep.",
+          "traduccion_es": "Bip.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_05",
+          "texto_original": "Beep.",
+          "traduccion_es": "Bip.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_06",
+          "texto_original": "Beep.",
+          "traduccion_es": "Bip.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_07",
+          "texto_original": "Beep.",
+          "traduccion_es": "Bip.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_08",
+          "texto_original": "Beep...",
+          "traduccion_es": "Bip…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_09",
+          "texto_original": "Beep...",
+          "traduccion_es": "Bip…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_10",
+          "texto_original": "Beep...",
+          "traduccion_es": "Bip…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_11",
+          "texto_original": "Here?",
+          "traduccion_es": "¿Aquí?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_12",
+          "texto_original": "Beep... Beep... Beep...",
+          "traduccion_es": "Bip… bip… bip…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_13",
+          "texto_original": "Beep, beep, beep, beep.",
+          "traduccion_es": "Bip, bip, bip, bip.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_14",
+          "texto_original": "How about here?",
+          "traduccion_es": "¿Y aquí?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_15",
+          "texto_original": "...Nope.",
+          "traduccion_es": "…No.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "dialogo_16",
+          "texto_original": "Beep... Beep... Beep...",
+          "traduccion_es": "Bip… bip… bip…",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

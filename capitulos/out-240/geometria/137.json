@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "137.jpg",
+      "width": 1125,
+      "height": 1600,
+      "raw_sha256": "e6208679aab8e2051498a16edfc5807c06eba5c8e3cd46bb4fa22748e6d886c9",
+      "zonas": [
+        {
+          "id": "globo_70_texto",
+          "texto_original": "そんな地位的欲求の強い支配者タイプの人間だ…",
+          "rol_revisado": "narrador",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            118,
+            754,
+            345,
+            1094
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              105,
+              115
+            ],
+            [
+              1124,
+              115
+            ],
+            [
+              1124,
+              1106
+            ],
+            [
+              105,
+              1106
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "relleno_generativo",
+          "globo_perfil": null,
+          "tamano_px": 34,
+          "minimo_px": 13,
+          "margen_revision_px": 4,
+          "trazo_px": 3,
+          "box_composicion": [
+            118,
+            754,
+            345,
+            1094
+          ]
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_00",
+          "poligono": [
+            [
+              106,
+              12
+            ],
+            [
+              292,
+              12
+            ],
+            [
+              292,
+              38
+            ],
+            [
+              106,
+              38
+            ]
+          ]
+        },
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              845,
+              1550
+            ],
+            [
+              1018,
+              1550
+            ],
+            [
+              1018,
+              1590
+            ],
+            [
+              845,
+              1590
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

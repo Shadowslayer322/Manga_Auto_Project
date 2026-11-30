@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "ba21beb249f24161bf190167479ffa2ac7751f32c0a3136a3837676fc6e27623",
+      "bloques": [
+        {
+          "id": "p007_r01",
+          "texto_original": "蘇条一虎",
+          "traduccion_es": "Kazutora Sojo",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p007_r02",
+          "texto_original": "格闘スタイルは鬼堂流…… 柔術ベースの何でもアリ",
+          "traduccion_es": "Su estilo de combate es el Estilo Kido... Todo vale sobre una base de jiujitsu.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p007_r03",
+          "texto_original": "師匠や功さんを真正面から倒し",
+          "traduccion_es": "Derrotó de frente a mi maestro y a Isao-san...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p007_r04",
+          "texto_original": "師匠はキララより強いと言っていた",
+          "traduccion_es": "Mi maestro dijo que era más fuerte que Kirara.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p007_r05",
+          "texto_original": "僕はキララにも師匠にも勝ったことがない",
+          "traduccion_es": "Yo nunca he podido vencer ni a Kirara ni a mi maestro.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p007_r06",
+          "texto_original": "…わかってたことだ…",
+          "traduccion_es": "...Ya lo sabía...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "p007_r07",
+          "texto_original": "実力は圧倒的に蘇条一虎が上",
+          "traduccion_es": "En fuerza real, Kazutora Sojo es muy superior.",
+          "rol_fuente": "fuera_globo"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p007_r01",
+          "texto_original": "蘇条一虎",
+          "pos": [
+            843,
+            166
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p007_r02",
+          "texto_original": "格闘スタイルは鬼堂流…… 柔術ベースの何でもアリ",
+          "pos": [
+            490,
+            756
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p007_r03",
+          "texto_original": "師匠や功さんを真正面から倒し",
+          "pos": [
+            293,
+            123
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p007_r04",
+          "texto_original": "師匠はキララより強いと言っていた",
+          "pos": [
+            95,
+            331
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p007_r05",
+          "texto_original": "僕はキララにも師匠にも勝ったことがない",
+          "pos": [
+            297,
+            613
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p007_r06",
+          "texto_original": "…わかってたことだ…",
+          "pos": [
+            302,
+            888
+          ],
+          "rol": "fuera_globo"
+        },
+        {
+          "id": "p007_r07",
+          "texto_original": "実力は圧倒的に蘇条一虎が上",
+          "pos": [
+            102,
+            900
+          ],
+          "rol": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

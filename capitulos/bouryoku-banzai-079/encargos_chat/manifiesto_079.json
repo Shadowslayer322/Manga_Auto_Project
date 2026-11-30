@@ -1,0 +1,1176 @@
+{
+  "version": 1,
+  "capitulo": "bouryoku-banzai-079",
+  "paginas": {
+    "001": {
+      "solo_limpieza": [
+        {
+          "id": "p001_c01",
+          "role": "aviso_revista",
+          "estilo": "generativa",
+          "box": [20, 260, 295, 455]
+        },
+        {
+          "id": "p001_c02",
+          "role": "aviso_revista",
+          "estilo": "generativa",
+          "box": [30, 480, 210, 1390]
+        },
+        {
+          "id": "p001_c03",
+          "role": "aviso_revista",
+          "estilo": "generativa",
+          "box": [835, 315, 960, 955]
+        },
+        {
+          "id": "p001_c04",
+          "role": "autor",
+          "estilo": "generativa",
+          "box": [35, 1495, 260, 1575]
+        }
+      ],
+      "inventario_raw": [
+        {"texto_original": "待望の温泉編収録ッ！", "pos": [140, 224], "estado": "solo_limpieza", "motivo": "Promo de revista"},
+        {"texto_original": "最新単行本第8巻、12月4日(金)発売！", "pos": [106, 584], "estado": "solo_limpieza", "motivo": "Promo de tomo recopilatorio"},
+        {"texto_original": "クールに見えて、身も心もアツアツ♡", "pos": [796, 397], "estado": "solo_limpieza", "motivo": "Frase promocional de portada"},
+        {"texto_original": "原作：河本ほむら 漫画：なだいにし", "pos": [131, 959], "estado": "solo_limpieza", "motivo": "Créditos de autores"}
+      ]
+    },
+    "002": {
+      "margenes_blancos": [
+        [0, 0, 56, 1599],
+        [56, 431, 1126, 451],
+        [56, 1071, 1126, 1091],
+        [358, 1091, 369, 1599]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p002_b01",
+          "clip": [765, 0, 1110, 420],
+          "seed": [947, 203],
+          "texto_box": [865, 45, 1035, 345],
+          "shape": "explosivo",
+          "rol": "grito",
+          "panel": [60, 0, 1126, 428],
+          "orig": "こーれは驚いた！",
+          "es": "¡Esto sí que es una sorpresa!"
+        },
+        {
+          "id": "p002_b02",
+          "clip": [775, 455, 1070, 975],
+          "seed": [925, 710],
+          "texto_box": [868, 510, 985, 920],
+          "shape": "explosivo",
+          "rol": "grito",
+          "panel": [59, 454, 1126, 1068],
+          "orig": "よくわかんない武術家高校生が…！",
+          "es": "¡Un estudiante artista marcial desconocido...!"
+        },
+        {
+          "id": "p002_b03",
+          "clip": [75, 535, 345, 1045],
+          "seed": [207, 790],
+          "texto_box": [125, 655, 300, 905],
+          "shape": "explosivo",
+          "rol": "grito",
+          "panel": [59, 454, 1126, 1068],
+          "orig": "「罵痴罰魑」チャンピオン鉄造を一蹴！！",
+          "es": "¡¡Aplastó por completo al campeón de \"Bachibachi\", Tetsuzo!!"
+        },
+        {
+          "id": "p002_b04",
+          "clip": [755, 1085, 1085, 1435],
+          "seed": [923, 1245],
+          "texto_box": [818, 1105, 1035, 1390],
+          "shape": "explosivo",
+          "rol": "emocion",
+          "panel": [372, 1085, 1126, 1599],
+          "orig": "コイツには資格があるかもしれない すなわち——",
+          "es": "Puede que este tipo tenga lo necesario. Es decir..."
+        },
+        {
+          "id": "p002_b05",
+          "clip": [245, 1120, 480, 1525],
+          "seed": [361, 1317],
+          "texto_box": [280, 1208, 440, 1418],
+          "shape": "explosivo",
+          "rol": "emocion",
+          "panel": [59, 1094, 480, 1599],
+          "orig": "オレたちの一虎と闘う資格ッ",
+          "es": "¡Lo necesario para pelear contra nuestro Kazutora!"
+        }
+      ],
+      "protegidos": [
+        {"id": "p002_sfx01", "role": "sfx", "box": [60, 40, 760, 380]}
+      ],
+      "inventario_raw": [
+        {"id": "p002_b01_texto", "texto_original": "こーれは驚いた！", "pos": [843, 122], "rol": "grito"},
+        {"texto_original": "ワァァァ", "pos": [355, 144], "estado": "conservar", "motivo": "SFX de ovación"},
+        {"id": "p002_b02_texto", "texto_original": "よくわかんない武術家高校生が…！", "pos": [822, 447], "rol": "grito"},
+        {"id": "p002_b03_texto", "texto_original": "「罵痴罰魑」チャンピオン鉄造を一蹴！！", "pos": [188, 488], "rol": "grito"},
+        {"id": "p002_b04_texto", "texto_original": "コイツには資格があるかもしれない すなわち——", "pos": [822, 780], "rol": "emocion"},
+        {"id": "p002_b05_texto", "texto_original": "オレたちの一虎と闘う資格ッ", "pos": [320, 821], "rol": "emocion"}
+      ]
+    },
+    "003": {
+      "margenes_blancos": [
+        [1052, 0, 1126, 1599]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p003_b01",
+          "clip": [740, 0, 1045, 362],
+          "seed": [843, 133],
+          "texto_box": [820, 75, 985, 345],
+          "shape": "explosivo",
+          "rol": "grito",
+          "orig": "史上最強のセキュリティ",
+          "es": "¡El guardia de seguridad más fuerte de la historia:"
+        },
+        {
+          "id": "p003_b02",
+          "clip": [715, 355, 1010, 825],
+          "seed": [845, 570],
+          "texto_box": [765, 405, 880, 785],
+          "shape": "explosivo",
+          "rol": "grito",
+          "orig": "蘇条一虎ッ！",
+          "es": "Kazutora Sojo!"
+        },
+        {
+          "id": "p003_b03",
+          "clip": [25, 675, 375, 1135],
+          "seed": [200, 900],
+          "texto_box": [115, 735, 325, 1075],
+          "shape": "explosivo",
+          "rol": "grito",
+          "orig": "鬼堂流？の使い手… 高校生がこんなとこにいいのか",
+          "es": "¿Un usuario del Estilo Kido...? ¿Qué hace un estudiante aquí?"
+        },
+        {
+          "id": "p003_b04",
+          "clip": [10, 1125, 290, 1545],
+          "seed": [192, 1434],
+          "texto_box": [105, 1170, 225, 1480],
+          "shape": "explosivo",
+          "rol": "grito",
+          "orig": "秋田正道ィ！",
+          "es": "¡Masamichi Akita!"
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p003_c01",
+          "role": "titulo_editorial",
+          "estilo": "generativa",
+          "box": [425, 1335, 1030, 1500]
+        },
+        {
+          "id": "p003_c02",
+          "role": "autor",
+          "estilo": "generativa",
+          "box": [415, 1500, 1045, 1580]
+        }
+      ],
+      "protegidos": [
+        {"id": "p003_sfx01", "role": "sfx", "box": [80, 50, 580, 480]},
+        {"id": "p003_sfx02", "role": "sfx", "box": [540, 815, 1005, 1360]}
+      ],
+      "inventario_raw": [
+        {"id": "p003_b01_texto", "texto_original": "史上最強のセキュリティ", "pos": [785, 131], "rol": "grito"},
+        {"id": "p003_b02_texto", "texto_original": "蘇条一虎ッ！", "pos": [730, 372], "rol": "grito"},
+        {"texto_original": "ワァァァアア", "pos": [302, 188], "estado": "conservar", "motivo": "SFX de ovación"},
+        {"id": "p003_b03_texto", "texto_original": "鬼堂流？の使い手… 高校生がこんなとこにいいのか", "pos": [195, 566], "rol": "grito"},
+        {"id": "p003_b04_texto", "texto_original": "秋田正道ィ！", "pos": [146, 828], "rol": "grito"},
+        {"texto_original": "暴力万歳", "pos": [645, 886], "estado": "solo_limpieza", "motivo": "Logo de título editorial"},
+        {"texto_original": "原作：河本ほむら 漫画：なだいにし", "pos": [648, 962], "estado": "solo_limpieza", "motivo": "Créditos de autores"}
+      ]
+    },
+    "004": {
+      "margenes_blancos": [
+        [0, 0, 71, 1599],
+        [71, 294, 1126, 324],
+        [71, 900, 1126, 932],
+        [0, 1543, 1126, 1599]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p004_b01",
+          "clip": [235, 405, 410, 635],
+          "seed": [320, 515],
+          "texto_box": [250, 455, 380, 580],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [74, 326, 1126, 898],
+          "orig": "よぉ後輩〜",
+          "es": "Oye, muchacho~"
+        },
+        {
+          "id": "p004_b02",
+          "clip": [105, 565, 275, 855],
+          "seed": [195, 700],
+          "texto_box": [145, 595, 255, 815],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [74, 326, 1126, 898],
+          "orig": "秋田だっけか？",
+          "es": "¿Eras Akita, verdad?"
+        },
+        {
+          "id": "p004_b03",
+          "clip": [860, 1005, 1090, 1320],
+          "seed": [926, 1253],
+          "texto_box": [900, 1060, 1050, 1270],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [74, 934, 1126, 1540],
+          "orig": "ひとつだけアドバイスしてやる",
+          "es": "Te daré solo un consejo."
+        }
+      ],
+      "rotulos": [
+        {
+          "id": "p004_t01",
+          "box": [745, 795, 1085, 880],
+          "rol": "titulo",
+          "estilo": "generativa",
+          "panel": [74, 326, 1126, 898],
+          "orig": "第79話 初撃",
+          "es": "CAPÍTULO 79: PRIMER GOLPE",
+          "extra": {"relleno_rgb": [255, 255, 255], "trazo_rgb": [0, 0, 0], "trazo_px": 5}
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p004_c01",
+          "role": "aviso_revista",
+          "estilo": "blanco",
+          "box": [80, 294, 835, 322]
+        },
+        {
+          "id": "p004_c02",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [72, 902, 92, 932]
+        }
+      ],
+      "protegidos": [
+        {"id": "p004_sfx01", "role": "sfx", "box": [180, 95, 1095, 285]}
+      ],
+      "inventario_raw": [
+        {"texto_original": "ワァアアアア", "pos": [550, 119], "estado": "conservar", "motivo": "SFX de ovación"},
+        {"texto_original": "※この物語はフィクションであり、登場する人物・団体等は実在のものといっさい関係ありません。", "pos": [406, 192], "estado": "solo_limpieza", "motivo": "Aviso editorial de ficción"},
+        {"id": "p004_b01_texto", "texto_original": "よぉ後輩〜", "pos": [279, 323], "rol": "normal"},
+        {"id": "p004_b02_texto", "texto_original": "秋田だっけか？", "pos": [177, 441], "rol": "normal"},
+        {"id": "p004_t01", "texto_original": "第79話 初撃", "pos": [812, 523], "rol": "titulo"},
+        {"texto_original": "4", "pos": [73, 573], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p004_b03_texto", "texto_original": "ひとつだけアドバイスしてやる", "pos": [865, 728], "rol": "normal"},
+        {"texto_original": "？", "pos": [705, 875], "estado": "conservar", "motivo": "Signo aislado en globo"}
+      ]
+    },
+    "005": {
+      "margenes_blancos": [
+        [312, 0, 333, 1152],
+        [0, 591, 312, 613],
+        [0, 1155, 1126, 1183],
+        [1068, 1183, 1126, 1527],
+        [0, 1530, 1126, 1599]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p005_b01",
+          "clip": [740, 130, 1040, 660],
+          "seed": [897, 397],
+          "texto_box": [855, 180, 945, 610],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [336, 0, 1126, 1152],
+          "orig": "「絶理」で来い",
+          "es": "Ven con el \"Zetsuri\"."
+        },
+        {
+          "id": "p005_b02",
+          "clip": [0, 95, 305, 525],
+          "seed": [142, 293],
+          "texto_box": [45, 125, 245, 445],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [0, 0, 309, 588],
+          "orig": "そしたら毛ほどの可能性は生まれるかもしれねーぞ",
+          "es": "Si haces eso, tal vez tengas una mínima oportunidad."
+        },
+        {
+          "id": "p005_b04",
+          "clip": [32, 770, 205, 985],
+          "seed": [120, 875],
+          "texto_box": [80, 790, 195, 965],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [0, 616, 309, 1152],
+          "orig": "使わなかったら？",
+          "es": "¿Y si no lo uso?"
+        },
+        {
+          "id": "p005_b05",
+          "clip": [372, 1242, 558, 1502],
+          "seed": [463, 1371],
+          "texto_box": [440, 1265, 495, 1475],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [0, 1186, 1065, 1527],
+          "orig": "クックック",
+          "es": "Je, je, je."
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p005_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [1045, 1156, 1070, 1185]
+        }
+      ],
+      "protegidos": [
+        {"id": "p005_sig01", "role": "sfx", "box": [220, 775, 270, 845]}
+      ],
+      "inventario_raw": [
+        {"id": "p005_b01_texto", "texto_original": "「絶理」で来い", "pos": [799, 247], "rol": "normal"},
+        {"id": "p005_b02_texto", "texto_original": "そしたら毛ほどの可能性は生まれるかもしれねーぞ", "pos": [129, 178], "rol": "normal"},
+        {"texto_original": "……", "pos": [217, 506], "estado": "conservar", "motivo": "Puntos suspensivos aislados en lóbulo"},
+        {"id": "p005_b04_texto", "texto_original": "使わなかったら？", "pos": [122, 548], "rol": "normal"},
+        {"texto_original": "5", "pos": [938, 731], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p005_b05_texto", "texto_original": "クックック", "pos": [414, 856], "rol": "normal"}
+      ]
+    },
+    "006": {
+      "margenes_blancos": [
+        [0, 0, 72, 1599],
+        [72, 1102, 1126, 1132],
+        [428, 1132, 437, 1599]
+      ],
+      "rotulos": [
+        {
+          "id": "p006_r01",
+          "box": [740, 100, 1045, 905],
+          "rol": "emocion",
+          "estilo": "halo_oscuro",
+          "panel": [75, 0, 1126, 1100],
+          "orig": "てめーは死ぬ",
+          "es": "Vas a morir.",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 5}
+        },
+        {
+          "id": "p006_r02",
+          "box": [265, 1175, 405, 1510],
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "panel": [75, 1135, 425, 1599],
+          "orig": "落ち着け 冷静に考えろ",
+          "es": "Cálmate. Piensa con la cabeza fría.",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        },
+        {
+          "id": "p006_r03",
+          "box": [990, 1315, 1090, 1485],
+          "rol": "grito",
+          "estilo": "negro",
+          "panel": [440, 1135, 1126, 1599],
+          "orig": "殺せー！",
+          "es": "¡Mátalo!",
+          "extra": {"relleno_rgb": [255, 255, 255], "trazo_px": 0}
+        },
+        {
+          "id": "p006_r04",
+          "box": [795, 1350, 895, 1505],
+          "rol": "grito",
+          "estilo": "negro",
+          "panel": [440, 1135, 1126, 1599],
+          "orig": "殺せー！",
+          "es": "¡Mátalo!",
+          "extra": {"relleno_rgb": [255, 255, 255], "trazo_px": 0}
+        },
+        {
+          "id": "p006_r05",
+          "box": [442, 1425, 530, 1560],
+          "rol": "grito",
+          "estilo": "negro",
+          "panel": [440, 1135, 1126, 1599],
+          "orig": "殺せ！",
+          "es": "¡Mátalo!",
+          "extra": {"relleno_rgb": [255, 255, 255], "trazo_px": 0}
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p006_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [72, 1104, 92, 1134]
+        }
+      ],
+      "protegidos": [
+        {"id": "p006_sfx01", "role": "sfx", "box": [520, 1140, 1085, 1390]}
+      ],
+      "inventario_raw": [
+        {"id": "p006_r01", "texto_original": "てめーは死ぬ", "pos": [792, 314], "rol": "emocion"},
+        {"texto_original": "6", "pos": [73, 699], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p006_r02", "texto_original": "落ち着け 冷静に考えろ", "pos": [297, 839], "rol": "fuera_globo"},
+        {"texto_original": "ワァァァ", "pos": [712, 791], "estado": "conservar", "motivo": "SFX de griterío"},
+        {"id": "p006_r03", "texto_original": "殺せー！", "pos": [923, 875], "rol": "grito"},
+        {"id": "p006_r04", "texto_original": "殺せー！", "pos": [750, 892], "rol": "grito"},
+        {"id": "p006_r05", "texto_original": "殺せ！", "pos": [431, 933], "rol": "grito"}
+      ]
+    },
+    "007": {
+      "margenes_blancos": [
+        [415, 0, 432, 1599],
+        [1058, 0, 1126, 1599],
+        [0, 708, 415, 732],
+        [0, 1268, 415, 1295]
+      ],
+      "rotulos": [
+        {
+          "id": "p007_r01",
+          "box": [885, 35, 1015, 495],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [435, 0, 1055, 1599],
+          "orig": "蘇条一虎",
+          "es": "Kazutora Sojo",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 4}
+        },
+        {
+          "id": "p007_r02",
+          "box": [455, 910, 650, 1510],
+          "rol": "fuera_globo",
+          "estilo": "negro",
+          "panel": [435, 0, 1055, 1599],
+          "orig": "格闘スタイルは鬼堂流…… 柔術ベースの何でもアリ",
+          "es": "Su estilo de combate es el Estilo Kido... Todo vale sobre una base de jiujitsu.",
+          "extra": {"relleno_rgb": [255, 255, 255], "trazo_px": 0}
+        },
+        {
+          "id": "p007_r03",
+          "box": [265, 65, 395, 330],
+          "rol": "fuera_globo",
+          "estilo": "negro",
+          "panel": [0, 0, 412, 705],
+          "orig": "師匠や功さんを真正面から倒し",
+          "es": "Derrotó de frente a mi maestro y a Isao-san...",
+          "extra": {"relleno_rgb": [255, 255, 255], "trazo_px": 0}
+        },
+        {
+          "id": "p007_r04",
+          "box": [55, 395, 160, 665],
+          "rol": "fuera_globo",
+          "estilo": "negro",
+          "panel": [0, 0, 412, 705],
+          "orig": "師匠はキララより強いと言っていた",
+          "es": "Mi maestro dijo que era más fuerte que Kirara.",
+          "extra": {"relleno_rgb": [255, 255, 255], "trazo_px": 0}
+        },
+        {
+          "id": "p007_r05",
+          "box": [290, 775, 380, 1185],
+          "rol": "fuera_globo",
+          "estilo": "negro",
+          "panel": [0, 735, 412, 1265],
+          "orig": "僕はキララにも師匠にも勝ったことがない",
+          "es": "Yo nunca he podido vencer ni a Kirara ni a mi maestro.",
+          "extra": {"relleno_rgb": [255, 255, 255], "trazo_px": 0}
+        },
+        {
+          "id": "p007_r06",
+          "box": [295, 1325, 385, 1515],
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "panel": [0, 1298, 412, 1599],
+          "orig": "…わかってたことだ…",
+          "es": "...Ya lo sabía...",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        },
+        {
+          "id": "p007_r07",
+          "box": [65, 1320, 165, 1560],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [0, 1298, 412, 1599],
+          "orig": "実力は圧倒的に蘇条一虎が上",
+          "es": "En fuerza real, Kazutora Sojo es muy superior.",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 5}
+        }
+      ],
+      "inventario_raw": [
+        {"id": "p007_r01", "texto_original": "蘇条一虎", "pos": [843, 166], "rol": "fuera_globo"},
+        {"id": "p007_r02", "texto_original": "格闘スタイルは鬼堂流…… 柔術ベースの何でもアリ", "pos": [490, 756], "rol": "fuera_globo"},
+        {"id": "p007_r03", "texto_original": "師匠や功さんを真正面から倒し", "pos": [293, 123], "rol": "fuera_globo"},
+        {"id": "p007_r04", "texto_original": "師匠はキララより強いと言っていた", "pos": [95, 331], "rol": "fuera_globo"},
+        {"id": "p007_r05", "texto_original": "僕はキララにも師匠にも勝ったことがない", "pos": [297, 613], "rol": "fuera_globo"},
+        {"id": "p007_r06", "texto_original": "…わかってたことだ…", "pos": [302, 888], "rol": "fuera_globo"},
+        {"id": "p007_r07", "texto_original": "実力は圧倒的に蘇条一虎が上", "pos": [102, 900], "rol": "fuera_globo"}
+      ]
+    },
+    "008": {
+      "margenes_blancos": [
+        [0, 0, 72, 1599],
+        [72, 740, 1126, 770],
+        [415, 770, 427, 1599],
+        [427, 1142, 1126, 1156]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p008_b01",
+          "clip": [495, 1100, 795, 1595],
+          "seed": [647, 1341],
+          "texto_box": [545, 1185, 745, 1520],
+          "shape": "explosivo",
+          "rol": "grito",
+          "panel": [430, 1100, 1126, 1599],
+          "orig": "それでは始めェエ！！",
+          "es": "¡¡Entonces, comiencen!!"
+        }
+      ],
+      "rotulos": [
+        {
+          "id": "p008_r01",
+          "box": [925, 60, 1045, 325],
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "panel": [75, 0, 1126, 738],
+          "orig": "初撃だ",
+          "es": "El primer golpe.",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        },
+        {
+          "id": "p008_r02",
+          "box": [120, 120, 355, 645],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [75, 0, 1126, 738],
+          "orig": "初撃で終わらせる",
+          "es": "Lo terminaré con el primer golpe.",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 5}
+        },
+        {
+          "id": "p008_r03",
+          "box": [880, 815, 1025, 1095],
+          "rol": "fuera_globo",
+          "estilo": "generativa",
+          "panel": [430, 773, 1126, 1140],
+          "orig": "僕が勝つにはそれしかない！",
+          "es": "¡Es la única forma de que gane!",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 4}
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p008_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [72, 742, 92, 770]
+        }
+      ],
+      "protegidos": [
+        {"id": "p008_sfx01", "role": "sfx", "box": [740, 1180, 1125, 1345]},
+        {"id": "p008_sfx02", "role": "sfx", "box": [435, 1345, 520, 1525]}
+      ],
+      "inventario_raw": [
+        {"id": "p008_r01", "texto_original": "初撃だ", "pos": [874, 120], "rol": "fuera_globo"},
+        {"id": "p008_r02", "texto_original": "初撃で終わらせる", "pos": [210, 239], "rol": "fuera_globo"},
+        {"texto_original": "8", "pos": [73, 472], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p008_r03", "texto_original": "僕が勝つにはそれしかない！", "pos": [845, 597], "rol": "fuera_globo"},
+        {"id": "p008_b01_texto", "texto_original": "それでは始めェエ！！", "pos": [572, 845], "rol": "grito"},
+        {"texto_original": "ワァアア", "pos": [827, 789], "estado": "conservar", "motivo": "SFX de ovación"}
+      ]
+    },
+    "009": {
+      "margenes_blancos": [
+        [1049, 0, 1126, 1599],
+        [316, 0, 327, 1008],
+        [0, 446, 316, 463],
+        [0, 1008, 1049, 1035]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p009_b02",
+          "clip": [25, 470, 315, 770],
+          "seed": [183, 611],
+          "texto_box": [50, 515, 300, 690],
+          "shape": "explosivo",
+          "rol": "grito",
+          "panel": [0, 466, 313, 1005],
+          "orig": "グローブタッチ！？ うわ バカだアイツ",
+          "es": "¿¡Choque de guantes!? ¡Uff, qué idiota!"
+        },
+        {
+          "id": "p009_n01",
+          "clip": [910, 1055, 1025, 1382],
+          "seed": [930, 1100],
+          "texto_box": [945, 1076, 996, 1352],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "panel": [0, 1038, 1046, 1599],
+          "orig": "グローブタッチ",
+          "es": "Choque de guantes"
+        },
+        {
+          "id": "p009_n02",
+          "clip": [690, 1146, 916, 1456],
+          "seed": [705, 1200],
+          "texto_box": [710, 1184, 894, 1427],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "panel": [0, 1038, 1046, 1599],
+          "orig": "試合開始時に相手と拳を合わせて敬意を示す行為",
+          "es": "Acto de chocar los puños con el rival al inicio del combate para mostrar respeto."
+        },
+        {
+          "id": "p009_n03",
+          "clip": [145, 1055, 310, 1335],
+          "seed": [226, 1196],
+          "texto_box": [170, 1070, 290, 1320],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "panel": [0, 1038, 1046, 1599],
+          "orig": "グローブタッチは任意であり要求に従う必要はない",
+          "es": "Es opcional y no hay obligación de aceptarlo."
+        },
+        {
+          "id": "p009_n04",
+          "clip": [64, 1370, 170, 1560],
+          "seed": [106, 1467],
+          "texto_box": [95, 1388, 142, 1548],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "panel": [0, 1038, 1046, 1599],
+          "orig": "そして——",
+          "es": "Y entonces..."
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p009_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [1025, 1010, 1045, 1038]
+        }
+      ],
+      "protegidos": [
+        {"id": "p009_sfx01", "role": "sfx", "box": [845, 195, 1005, 385]}
+      ],
+      "inventario_raw": [
+        {"texto_original": "ス…", "pos": [821, 181], "estado": "conservar", "motivo": "SFX de movimiento"},
+        {"texto_original": "……", "pos": [156, 102], "estado": "conservar", "motivo": "Puntos suspensivos aislados en globo"},
+        {"id": "p009_b02_texto", "texto_original": "グローブタッチ！？ うわ バカだアイツ", "pos": [155, 377], "rol": "grito"},
+        {"texto_original": "9", "pos": [918, 640], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p009_n01_texto", "texto_original": "グローブタッチ", "pos": [861, 759], "rol": "narrador"},
+        {"id": "p009_n02_texto", "texto_original": "試合開始時に相手と拳を合わせて敬意を示す行為", "pos": [712, 816], "rol": "narrador"},
+        {"id": "p009_n03_texto", "texto_original": "グローブタッチは任意であり要求に従う必要はない", "pos": [204, 747], "rol": "narrador"},
+        {"id": "p009_n04_texto", "texto_original": "そして——", "pos": [105, 918], "rol": "narrador"}
+      ]
+    },
+    "010": {
+      "margenes_blancos": [
+        [0, 437, 1126, 461],
+        [0, 1249, 1126, 1277],
+        [0, 1277, 72, 1599],
+        [72, 1568, 1126, 1599]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p010_n01",
+          "clip": [770, 75, 1065, 430],
+          "seed": [916, 255],
+          "texto_box": [810, 105, 1020, 405],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "panel": [0, 0, 1126, 434],
+          "orig": "鬼堂流相手に無防備に手を差し出すのは自殺行為である",
+          "es": "Extender la mano sin defensa ante el Estilo Kido es un suicidio."
+        },
+        {
+          "id": "p010_n02",
+          "clip": [740, 1310, 910, 1545],
+          "seed": [824, 1430],
+          "texto_box": [778, 1332, 875, 1525],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "panel": [75, 1280, 1126, 1565],
+          "orig": "初撃は一虎だった",
+          "es": "El primer golpe fue de Kazutora."
+        }
+      ],
+      "rotulos": [
+        {
+          "id": "p010_r01",
+          "box": [165, 675, 295, 1085],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [0, 464, 1126, 1246],
+          "orig": "小手投げ",
+          "es": "Kotenage",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 5}
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p010_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [74, 1250, 98, 1278]
+        }
+      ],
+      "protegidos": [
+        {"id": "p010_sfx01", "role": "sfx", "box": [250, 100, 500, 320]},
+        {"id": "p010_sfx02", "role": "sfx", "box": [60, 440, 980, 960]}
+      ],
+      "inventario_raw": [
+        {"id": "p010_n01_texto", "texto_original": "鬼堂流相手に無防備に手を差し出すのは自殺行為である", "pos": [812, 159], "rol": "narrador"},
+        {"texto_original": "ガツ", "pos": [333, 131], "estado": "conservar", "motivo": "SFX de agarre"},
+        {"texto_original": "ベオッ", "pos": [461, 437], "estado": "conservar", "motivo": "SFX de proyección"},
+        {"id": "p010_r01", "texto_original": "小手投げ", "pos": [204, 550], "rol": "fuera_globo"},
+        {"texto_original": "10", "pos": [76, 790], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p010_n02_texto", "texto_original": "初撃は一虎だった", "pos": [733, 892], "rol": "narrador"}
+      ]
+    },
+    "011": {
+      "margenes_blancos": [
+        [0, 517, 1126, 537],
+        [0, 1248, 1126, 1277],
+        [448, 1277, 462, 1599],
+        [1048, 1277, 1126, 1599]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p011_n01",
+          "clip": [770, 75, 945, 325],
+          "seed": [856, 201],
+          "texto_box": [830, 120, 885, 285],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "panel": [0, 0, 1126, 514],
+          "orig": "そして",
+          "es": "Y entonces..."
+        },
+        {
+          "id": "p011_b01",
+          "clip": [218, 28, 305, 185],
+          "seed": [235, 76],
+          "texto_box": [232, 57, 266, 145],
+          "shape": "pensamiento",
+          "rol": "pensamiento",
+          "panel": [0, 0, 1126, 514],
+          "orig": "着地！？",
+          "es": "¿¡De pie?!",
+          "extra": {"minimo_px": 9, "margen_revision_px": 2}
+        },
+        {
+          "id": "p011_b02",
+          "clip": [135, 78, 222, 275],
+          "seed": [170, 160],
+          "texto_box": [141, 86, 196, 256],
+          "shape": "pensamiento",
+          "rol": "pensamiento",
+          "panel": [0, 0, 1126, 514],
+          "orig": "投げられることを読んでた！？",
+          "es": "¿¡Previó el lance!?",
+          "extra": {"minimo_px": 9, "margen_revision_px": 2}
+        },
+        {
+          "id": "p011_b03",
+          "clip": [865, 1275, 1050, 1580],
+          "seed": [963, 1421],
+          "texto_box": [935, 1295, 998, 1550],
+          "shape": "explosivo",
+          "rol": "grito",
+          "panel": [465, 1280, 1045, 1599],
+          "orig": "着地した！？",
+          "es": "¡¿Aterrizó?!"
+        },
+        {
+          "id": "p011_b04",
+          "clip": [500, 1300, 625, 1540],
+          "seed": [560, 1412],
+          "texto_box": [538, 1332, 588, 1502],
+          "shape": "explosivo",
+          "rol": "grito",
+          "panel": [465, 1280, 1045, 1599],
+          "orig": "ウソだろ",
+          "es": "¡No puede ser!"
+        },
+        {
+          "id": "p011_n02",
+          "clip": [168, 1290, 325, 1545],
+          "seed": [244, 1418],
+          "texto_box": [202, 1312, 300, 1520],
+          "shape": "cuadrado",
+          "rol": "narrador",
+          "panel": [0, 1280, 445, 1599],
+          "orig": "……秋田の初撃が繰り出された",
+          "es": "...Se desató el primer golpe de Akita."
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p011_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [1025, 1250, 1048, 1278]
+        }
+      ],
+      "protegidos": [
+        {"id": "p011_sfx01", "role": "sfx", "box": [675, 275, 775, 450]},
+        {"id": "p011_sfx02", "role": "sfx", "box": [585, 535, 965, 1125]},
+        {"id": "p011_sfx03", "role": "sfx", "box": [30, 1280, 155, 1595]}
+      ],
+      "inventario_raw": [
+        {"id": "p011_n01_texto", "texto_original": "そして", "pos": [761, 126], "rol": "narrador"},
+        {"id": "p011_b01_texto", "texto_original": "着地！？", "pos": [225, 61], "rol": "pensamiento"},
+        {"id": "p011_b02_texto", "texto_original": "投げられることを読んでた！？", "pos": [154, 107], "rol": "pensamiento"},
+        {"texto_original": "ザッ", "pos": [643, 226], "estado": "conservar", "motivo": "SFX de aterrizaje"},
+        {"texto_original": "ダッ", "pos": [688, 519], "estado": "conservar", "motivo": "SFX de embestida"},
+        {"texto_original": "11", "pos": [919, 790], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p011_b03_texto", "texto_original": "着地した！？", "pos": [858, 888], "rol": "grito"},
+        {"id": "p011_b04_texto", "texto_original": "ウソだろ", "pos": [499, 886], "rol": "grito"},
+        {"id": "p011_n02_texto", "texto_original": "……秋田の初撃が繰り出された", "pos": [223, 885], "rol": "narrador"},
+        {"texto_original": "オオ", "pos": [82, 898], "estado": "conservar", "motivo": "SFX de impulso"}
+      ]
+    },
+    "012": {
+      "margenes_blancos": [
+        [0, 0, 72, 1599],
+        [72, 995, 1126, 1027],
+        [515, 1027, 527, 1599]
+      ],
+      "rotulos": [
+        {
+          "id": "p012_r01",
+          "box": [130, 290, 350, 710],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [75, 0, 1126, 992],
+          "orig": "電光",
+          "es": "¡Relámpago!",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 5}
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p012_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [72, 998, 98, 1026]
+        }
+      ],
+      "protegidos": [
+        {"id": "p012_sfx01", "role": "sfx", "box": [600, 0, 1060, 410]},
+        {"id": "p012_sfx02", "role": "sfx", "box": [715, 1090, 880, 1265]}
+      ],
+      "inventario_raw": [
+        {"id": "p012_r01", "texto_original": "電光", "pos": [213, 312], "rol": "fuera_globo"},
+        {"texto_original": "ボッ", "pos": [736, 128], "estado": "conservar", "motivo": "SFX de golpe veloz"},
+        {"texto_original": "12", "pos": [75, 632], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"texto_original": "キッ", "pos": [708, 736], "estado": "conservar", "motivo": "SFX de mirada aguda"},
+        {"texto_original": "！", "pos": [177, 871], "estado": "conservar", "motivo": "Signo aislado en globo"}
+      ]
+    },
+    "013": {
+      "margenes_blancos": [
+        [0, 1003, 1126, 1032]
+      ],
+      "rotulos": [
+        {
+          "id": "p013_r01",
+          "polygon": [[210, 45], [355, 45], [355, 875], [220, 995], [165, 995], [165, 860]],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [0, 0, 1126, 1000],
+          "orig": "クロスハイッ",
+          "es": "¡Cross High!",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 5}
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p013_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [1025, 1005, 1048, 1032]
+        }
+      ],
+      "protegidos": [
+        {"id": "p013_sfx01", "role": "sfx", "box": [420, 480, 1090, 990]},
+        {"id": "p013_sfx02", "role": "sfx", "box": [920, 1215, 1040, 1570]}
+      ],
+      "inventario_raw": [
+        {"id": "p013_r01", "texto_original": "クロスハイッ", "pos": [231, 325], "rol": "fuera_globo"},
+        {"texto_original": "ボォッ", "pos": [670, 459], "estado": "conservar", "motivo": "SFX de golpe"},
+        {"texto_original": "13", "pos": [920, 637], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"texto_original": "ヒュッ", "pos": [869, 870], "estado": "conservar", "motivo": "SFX de esquiva"},
+        {"texto_original": "！？", "pos": [112, 896], "estado": "conservar", "motivo": "Signos aislados en globo"}
+      ]
+    },
+    "014": {
+      "protegidos": [
+        {"id": "p014_sfx01", "role": "sfx", "box": [0, 760, 860, 1450]}
+      ],
+      "inventario_raw": [
+        {"texto_original": "ワァアア", "pos": [381, 691], "estado": "conservar", "motivo": "SFX de impacto y ovación"}
+      ]
+    },
+    "015": {
+      "protegidos": [
+        {"id": "p015_sfx01", "role": "sfx", "box": [65, 240, 600, 1520]}
+      ],
+      "inventario_raw": [
+        {"texto_original": "ドゴン", "pos": [295, 550], "estado": "conservar", "motivo": "SFX de golpe directo"}
+      ]
+    },
+    "016": {
+      "margenes_blancos": [
+        [0, 0, 72, 1599],
+        [72, 0, 1126, 62],
+        [72, 591, 1126, 619],
+        [72, 1217, 1126, 1247],
+        [455, 1247, 469, 1599]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p016_b01",
+          "clip": [945, 1295, 1072, 1512],
+          "seed": [1011, 1402],
+          "texto_box": [990, 1325, 1038, 1480],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [472, 1250, 1126, 1599],
+          "orig": "クックッ",
+          "es": "Je, je."
+        },
+        {
+          "id": "p016_b02",
+          "clip": [492, 1378, 628, 1570],
+          "seed": [551, 1474],
+          "texto_box": [530, 1400, 592, 1540],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [472, 1250, 1126, 1599],
+          "orig": "弱ェ弱ェ",
+          "es": "Qué débil, qué débil."
+        },
+        {
+          "id": "p016_b03",
+          "clip": [95, 1290, 262, 1568],
+          "seed": [176, 1428],
+          "texto_box": [130, 1325, 228, 1532],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [75, 1250, 452, 1599],
+          "orig": "時間の無駄だったな",
+          "es": "Fue una pérdida de tiempo."
+        }
+      ],
+      "rotulos": [
+        {
+          "id": "p016_r01",
+          "box": [840, 215, 920, 355],
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "panel": [75, 65, 1126, 588],
+          "orig": "え？",
+          "es": "¿Eh?",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        },
+        {
+          "id": "p016_r02",
+          "box": [165, 175, 260, 495],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [75, 65, 1126, 588],
+          "orig": "何をされた？",
+          "es": "¿Qué me hizo?",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 5}
+        },
+        {
+          "id": "p016_r03",
+          "box": [860, 645, 965, 935],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [75, 622, 1126, 1214],
+          "orig": "ヤバイ 力が入らない",
+          "es": "Maldición... No tengo fuerza.",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 4}
+        },
+        {
+          "id": "p016_r04",
+          "box": [145, 645, 240, 965],
+          "rol": "fuera_globo",
+          "estilo": "halo_oscuro",
+          "panel": [75, 622, 1126, 1214],
+          "orig": "動けない",
+          "es": "No puedo moverme.",
+          "extra": {"relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 5}
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p016_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [72, 1218, 98, 1245]
+        }
+      ],
+      "protegidos": [
+        {"id": "p016_sfx01", "role": "sfx", "box": [970, 815, 1110, 1045]},
+        {"id": "p016_sfx02", "role": "sfx", "box": [675, 1445, 855, 1595]},
+        {"id": "p016_sfx03", "role": "sfx", "box": [255, 1245, 390, 1335]}
+      ],
+      "inventario_raw": [
+        {"id": "p016_r01", "texto_original": "え？", "pos": [781, 178], "rol": "fuera_globo"},
+        {"id": "p016_r02", "texto_original": "何をされた？", "pos": [188, 209], "rol": "fuera_globo"},
+        {"id": "p016_r03", "texto_original": "ヤバイ 力が入らない", "pos": [810, 494], "rol": "fuera_globo"},
+        {"id": "p016_r04", "texto_original": "動けない", "pos": [171, 503], "rol": "fuera_globo"},
+        {"texto_original": "ペタッ", "pos": [923, 581], "estado": "conservar", "motivo": "SFX de caída"},
+        {"texto_original": "16", "pos": [75, 770], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p016_b01_texto", "texto_original": "クックッ", "pos": [900, 876], "rol": "normal"},
+        {"id": "p016_b02_texto", "texto_original": "弱ェ弱ェ", "pos": [498, 919], "rol": "normal"},
+        {"texto_original": "ザッ", "pos": [679, 950], "estado": "conservar", "motivo": "SFX de pasos"},
+        {"id": "p016_b03_texto", "texto_original": "時間の無駄だったな", "pos": [159, 892], "rol": "normal"},
+        {"texto_original": "ガッ", "pos": [286, 806], "estado": "conservar", "motivo": "SFX de agarre"}
+      ]
+    },
+    "017": {
+      "margenes_blancos": [
+        [0, 1088, 1048, 1109],
+        [1048, 0, 1126, 1109],
+        [961, 1109, 1126, 1599]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p017_b01",
+          "clip": [838, 65, 1022, 368],
+          "seed": [927, 213],
+          "texto_box": [878, 115, 982, 308],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [0, 0, 1045, 1085],
+          "orig": "死ね",
+          "es": "Muere."
+        },
+        {
+          "id": "p017_b02",
+          "clip": [45, 622, 305, 990],
+          "seed": [193, 810],
+          "texto_box": [115, 688, 240, 920],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [0, 0, 1045, 1085],
+          "orig": "凡人",
+          "es": "Mediocre."
+        },
+        {
+          "id": "p017_b03",
+          "clip": [55, 1178, 290, 1540],
+          "seed": [186, 1362],
+          "texto_box": [120, 1235, 210, 1472],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [0, 1112, 958, 1599],
+          "orig": "ダル…",
+          "es": "Qué fastidio..."
+        }
+      ],
+      "inventario_raw": [
+        {"id": "p017_b01_texto", "texto_original": "死ね", "pos": [825, 132], "rol": "normal"},
+        {"id": "p017_b02_texto", "texto_original": "凡人", "pos": [157, 502], "rol": "normal"},
+        {"id": "p017_b03_texto", "texto_original": "ダル…", "pos": [146, 846], "rol": "normal"}
+      ]
+    },
+    "018": {
+      "margenes_blancos": [
+        [0, 0, 1126, 112],
+        [0, 112, 65, 1599],
+        [1073, 112, 1126, 570],
+        [483, 112, 492, 568],
+        [958, 112, 967, 568],
+        [65, 570, 1126, 597]
+      ],
+      "globos_nuevos": [
+        {
+          "id": "p018_b02",
+          "clip": [510, 348, 660, 555],
+          "seed": [579, 451],
+          "texto_box": [555, 370, 606, 532],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [495, 115, 955, 565],
+          "orig": "てめェ…",
+          "es": "Tú..."
+        },
+        {
+          "id": "p018_b04",
+          "clip": [890, 622, 1094, 1098],
+          "seed": [954, 855],
+          "texto_box": [950, 675, 1028, 1045],
+          "shape": "explosivo",
+          "rol": "grito",
+          "panel": [72, 600, 1126, 1599],
+          "orig": "キララ…！",
+          "es": "¡Kirara...!"
+        },
+        {
+          "id": "p018_b05",
+          "clip": [105, 878, 365, 1165],
+          "seed": [235, 1015],
+          "texto_box": [175, 922, 295, 1135],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [72, 600, 1126, 1599],
+          "orig": "正道〜",
+          "es": "Masamichi~"
+        },
+        {
+          "id": "p018_b06",
+          "clip": [105, 1158, 345, 1545],
+          "seed": [225, 1345],
+          "texto_box": [148, 1185, 285, 1492],
+          "shape": "circular",
+          "rol": "normal",
+          "panel": [72, 600, 1126, 1599],
+          "orig": "なにあっさりやられてんの？",
+          "es": "¿Cómo es que te derrotaron tan fácil?"
+        }
+      ],
+      "solo_limpieza": [
+        {
+          "id": "p018_c01",
+          "role": "folio",
+          "estilo": "blanco",
+          "box": [72, 570, 98, 598]
+        },
+        {
+          "id": "p018_c02",
+          "role": "aviso_revista",
+          "estilo": "generativa",
+          "box": [920, 1095, 1045, 1480]
+        },
+        {
+          "id": "p018_c03",
+          "role": "aviso_revista",
+          "estilo": "generativa",
+          "box": [825, 1545, 1110, 1595]
+        }
+      ],
+      "inventario_raw": [
+        {"texto_original": "…！", "pos": [884, 141], "estado": "conservar", "motivo": "Signos aislados en globo"},
+        {"id": "p018_b02_texto", "texto_original": "てめェ…", "pos": [515, 282], "rol": "normal"},
+        {"texto_original": "…！", "pos": [354, 236], "estado": "conservar", "motivo": "Signos aislados en globo"},
+        {"texto_original": "18", "pos": [75, 365], "estado": "solo_limpieza", "motivo": "Folio de página"},
+        {"id": "p018_b04_texto", "texto_original": "キララ…！", "pos": [878, 538], "rol": "grito"},
+        {"id": "p018_b05_texto", "texto_original": "正道〜", "pos": [209, 643], "rol": "normal"},
+        {"id": "p018_b06_texto", "texto_original": "なにあっさりやられてんの？", "pos": [192, 837], "rol": "normal"},
+        {"texto_original": "時は来た——。満を持して真打ち登場ッ！", "pos": [872, 805], "estado": "solo_limpieza", "motivo": "Texto promocional editorial"},
+        {"texto_original": "次回、キララ戦に続く！", "pos": [858, 981], "estado": "solo_limpieza", "motivo": "Avance editorial de capítulo"}
+      ]
+    }
+  }
+}

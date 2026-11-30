@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.png",
+      "raw_sha256": "25fb0bcd82a4f2861e752b975eadb407f8639cd57dd6aba1fe6e997a4dd9f30c",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THERE'S A SPECIAL SPOT IN THE MOUNTAINS BEHIND THE VILLAGE WHERE THEY GROW!",
+          "traduccion_es": "¡Hay un lugar especial en las montañas detrás de la aldea donde crecen!",
+          "rol_fuente": "normal",
+          "pos": [
+            849,
+            178
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "YOU CAN FIND LOTS OF HIGH QUALITY MEDICINAL HERBS THERE, AS WELL!",
+          "traduccion_es": "¡También se pueden encontrar muchas hierbas medicinales de excelente calidad ahí!",
+          "rol_fuente": "normal",
+          "pos": [
+            698,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HERBS, TOO?! IF THE MAYOR ALLOWS IT, I'D LOVE TO GO THERE TO FORAGE!",
+          "traduccion_es": "¿Hierbas también?! ¡Si el alcalde me da permiso, me encantaría ir a recolectar!",
+          "rol_fuente": "normal",
+          "pos": [
+            188,
+            224
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHY DON'T I ASK HIM ONCE WE GET BACK?",
+          "traduccion_es": "¿Qué tal si le pregunto en cuanto volvamos?",
+          "rol_fuente": "normal",
+          "pos": [
+            854,
+            461
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OH, WOULD YOU?! THANK YOU SO MUCH!",
+          "traduccion_es": "¿Ah, en serio?! ¡Muchas gracias!",
+          "rol_fuente": "normal",
+          "pos": [
+            628,
+            454
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "SAY, SORA...",
+          "traduccion_es": "Oye, Sora...",
+          "rol_fuente": "normal",
+          "pos": [
+            484,
+            425
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I'VE NEVER SEEN THESE INGREDIENTS BEFORE.",
+          "traduccion_es": "Nunca había visto estos ingredientes.",
+          "rol_fuente": "normal",
+          "pos": [
+            456,
+            526
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "WHERE ARE THEY FROM?",
+          "traduccion_es": "¿De dónde son?",
+          "rol_fuente": "normal",
+          "pos": [
+            158,
+            508
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THE BACON I LEARNED TO MAKE IN CYE VILLAGE, A SMALL SETTLEMENT NEAR THE CAPITAL CITY OF ELESIA...",
+          "traduccion_es": "Aprendí a preparar el tocino en la aldea Cye, un pequeño asentamiento cerca de la capital, Elesia...",
+          "rol_fuente": "normal",
+          "pos": [
+            794,
+            749
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "...AND THE CHEESE AND TOMATOES CAME FROM FOUSSE, A VILLAGE I STUMBLED ACROSS WHEN TRAVELING FROM FETHYS!",
+          "traduccion_es": "...¡y el queso y los tomates vienen de Fousse, una aldea con la que me topé al viajar desde Fethys!",
+          "rol_fuente": "normal",
+          "pos": [
+            394,
+            775
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Let's see...",
+          "traduccion_es": "Veamos...",
+          "rol_fuente": "murmullo",
+          "pos": [
+            896,
+            639
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "THERE'S A SPECIAL SPOT IN THE MOUNTAINS BEHIND THE VILLAGE WHERE THEY GROW!",
+          "pos": [
+            849,
+            178
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "YOU CAN FIND LOTS OF HIGH QUALITY MEDICINAL HERBS THERE, AS WELL!",
+          "pos": [
+            698,
+            232
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HERBS, TOO?! IF THE MAYOR ALLOWS IT, I'D LOVE TO GO THERE TO FORAGE!",
+          "pos": [
+            188,
+            224
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "WHY DON'T I ASK HIM ONCE WE GET BACK?",
+          "pos": [
+            854,
+            461
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "OH, WOULD YOU?! THANK YOU SO MUCH!",
+          "pos": [
+            628,
+            454
+          ]
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "SAY, SORA...",
+          "pos": [
+            484,
+            425
+          ]
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "I'VE NEVER SEEN THESE INGREDIENTS BEFORE.",
+          "pos": [
+            456,
+            526
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "WHERE ARE THEY FROM?",
+          "pos": [
+            158,
+            508
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Let's see...",
+          "pos": [
+            896,
+            639
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THE BACON I LEARNED TO MAKE IN CYE VILLAGE, A SMALL SETTLEMENT NEAR THE CAPITAL CITY OF ELESIA...",
+          "pos": [
+            794,
+            749
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "...AND THE CHEESE AND TOMATOES CAME FROM FOUSSE, A VILLAGE I STUMBLED ACROSS WHEN TRAVELING FROM FETHYS!",
+          "pos": [
+            394,
+            775
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.png",
+      "raw_sha256": "48566c60955a8573884c96765a11d98ca5cd69949099a17be262257d8ffe962e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "AND THIS STEW! IT HAS THE SALTY-SAVORY BACON, PLUS THESE SOFT, CRUMBLY POTATOES! IT'S EXCELLENT!",
+          "traduccion_es": "¡Y este estofado! Tiene tocino saladito y sabroso, además de estas papas suaves que se deshacen. ¡Está excelente!",
+          "rol_fuente": "normal",
+          "pos": [
+            359,
+            207
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "THE ACIDITY OF THE SAUCE CREATES A PLEASANT DANCE WITH THE CHEESE IN MY MOUTH...",
+          "traduccion_es": "La acidez de la salsa baila en armonía con el queso en mi boca...",
+          "rol_fuente": "normal",
+          "pos": [
+            548,
+            163
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "NO MATTER HOW MANY TIMES I EAT IT, I JUST KEEP WANTING MORE!",
+          "traduccion_es": "¡Por más veces que lo coma, sigo queriendo más!",
+          "rol_fuente": "normal",
+          "pos": [
+            542,
+            363
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "I DON'T UNDERSTAND!",
+          "traduccion_es": "¡No lo entiendo!",
+          "rol_fuente": "normal",
+          "pos": [
+            901,
+            152
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "IT STRETCHES AND STRETCHES!",
+          "traduccion_es": "¡Se estira y se estira!",
+          "rol_fuente": "normal",
+          "pos": [
+            885,
+            330
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "I'M SO GLAD YOU LIKE IT!",
+          "traduccion_es": "¡Me alegra mucho que les guste!",
+          "rol_fuente": "normal",
+          "pos": [
+            818,
+            584
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "DON'T BE SHY! THERE'S PLENTY MORE!",
+          "traduccion_es": "¡No sean tímidas! ¡Hay muchísimo más!",
+          "rol_fuente": "normal",
+          "pos": [
+            172,
+            595
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WILD GREENS?",
+          "traduccion_es": "¿Hierbas silvestres?",
+          "rol_fuente": "normal",
+          "pos": [
+            512,
+            836
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "IF ONLY MY VILLAGE'S WILD GREENS COULD BE MADE THIS DELICIOUS...",
+          "traduccion_es": "Si tan solo las hierbas silvestres de mi aldea pudieran quedar así de deliciosas...",
+          "rol_fuente": "normal",
+          "pos": [
+            871,
+            853
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "YOUR VILLAGE HAS WILD GREENS?!",
+          "traduccion_es": "¿En tu aldea hay hierbas silvestres?!",
+          "rol_fuente": "normal",
+          "pos": [
+            127,
+            859
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "So warm and gooey!",
+          "traduccion_es": "¡Tan calentito y elástico!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            708,
+            51
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "So warm and gooey!",
+          "pos": [
+            708,
+            51
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "I DON'T UNDERSTAND!",
+          "pos": [
+            901,
+            152
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "IT STRETCHES AND STRETCHES!",
+          "pos": [
+            885,
+            330
+          ]
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "THE ACIDITY OF THE SAUCE CREATES A PLEASANT DANCE WITH THE CHEESE IN MY MOUTH...",
+          "pos": [
+            548,
+            163
+          ]
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "NO MATTER HOW MANY TIMES I EAT IT, I JUST KEEP WANTING MORE!",
+          "pos": [
+            542,
+            363
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "AND THIS STEW! IT HAS THE SALTY-SAVORY BACON, PLUS THESE SOFT, CRUMBLY POTATOES! IT'S EXCELLENT!",
+          "pos": [
+            359,
+            207
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "I'M SO GLAD YOU LIKE IT!",
+          "pos": [
+            818,
+            584
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "DON'T BE SHY! THERE'S PLENTY MORE!",
+          "pos": [
+            172,
+            595
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "IF ONLY MY VILLAGE'S WILD GREENS COULD BE MADE THIS DELICIOUS...",
+          "pos": [
+            871,
+            853
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "WILD GREENS?",
+          "pos": [
+            512,
+            836
+          ]
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "YOUR VILLAGE HAS WILD GREENS?!",
+          "pos": [
+            127,
+            859
+          ]
+        },
+        {
+          "texto_original": "ぼそ… MURMUR",
+          "pos": [
+            638,
+            787
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "キラーン GLINT",
+          "pos": [
+            406,
+            864
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

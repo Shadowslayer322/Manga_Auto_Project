@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.png",
+      "raw_sha256": "1046b466e8e4dc4dede88821327ae0e1fd0d8357af64e7041bb8c3931607be0b",
+      "bloques": [
+        {
+          "id": "globo_04_texto",
+          "texto_original": "LITTLE MISSY!",
+          "traduccion_es": "¡Jovencita!",
+          "rol_fuente": "emocion",
+          "pos": [
+            291,
+            767
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "WHAT'S WRONG WITH ME?",
+          "traduccion_es": "¿Qué me pasa?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            885,
+            76
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "THAT'S BASIC TEAMWORK!",
+          "traduccion_es": "¡Eso es trabajo en equipo básico!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            558,
+            70
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'M GETTING CARELESS BECAUSE I'M NERVOUS...",
+          "traduccion_es": "Me estoy descuidando por los nervios...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            358,
+            95
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "THINGS JUST AREN'T GOING WELL FOR ME.",
+          "traduccion_es": "Las cosas simplemente no me están saliendo bien.",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            160,
+            95
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "WHY DID MISS LAYLA...",
+          "traduccion_es": "¿Por qué la señorita Layla...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            833,
+            550
+          ]
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "...LEAVE ME BEHIND LIKE THIS?",
+          "traduccion_es": "...me dejó atrás así?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            182,
+            517
+          ]
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "WITHOUT THE OTHERS...",
+          "traduccion_es": "Sin las demás...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            896,
+            701
+          ]
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "...I'M HOPELESS...!",
+          "traduccion_es": "...no sirvo para nada...!",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            450,
+            701
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "rotulo_01",
+          "texto_original": "WHAT'S WRONG WITH ME?",
+          "pos": [
+            885,
+            76
+          ]
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "THAT'S BASIC TEAMWORK!",
+          "pos": [
+            558,
+            70
+          ]
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "I'M GETTING CARELESS BECAUSE I'M NERVOUS...",
+          "pos": [
+            358,
+            95
+          ]
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "THINGS JUST AREN'T GOING WELL FOR ME.",
+          "pos": [
+            160,
+            95
+          ]
+        },
+        {
+          "id": "rotulo_05",
+          "texto_original": "WHY DID MISS LAYLA...",
+          "pos": [
+            833,
+            550
+          ]
+        },
+        {
+          "id": "rotulo_06",
+          "texto_original": "...LEAVE ME BEHIND LIKE THIS?",
+          "pos": [
+            182,
+            517
+          ]
+        },
+        {
+          "id": "rotulo_07",
+          "texto_original": "WITHOUT THE OTHERS...",
+          "pos": [
+            896,
+            701
+          ]
+        },
+        {
+          "id": "rotulo_08",
+          "texto_original": "...I'M HOPELESS...!",
+          "pos": [
+            450,
+            701
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "LITTLE MISSY!",
+          "pos": [
+            291,
+            767
+          ]
+        }
+      ]
+    }
+  ]
+}

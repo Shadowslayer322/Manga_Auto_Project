@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.jpg",
+      "raw_sha256": "66b0519de296eb9db23f950baa30f0a03de6b14264284966bb7f673967b95ef1",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "みんなに置いてかれる〜〜〜!!",
+          "traduccion_es": "¡¡Todos se me están adelantandoo!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "助けてぇ〜〜〜!!!",
+          "traduccion_es": "¡¡¡Ayúdenmee!!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "うーん",
+          "traduccion_es": "Mmm...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "正直 俺…",
+          "traduccion_es": "La verdad, yo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "そういう気持ち分かんないので何て言えばいいか…",
+          "traduccion_es": "como no entiendo ese sentimiento, no sé qué decirle...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "…そっか…23かぁ…",
+          "traduccion_es": "...Claro... tienes 23...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "そ…そうだよね…！理人くんまだ23で超若いもん…！ごめんこんな話…",
+          "traduccion_es": "¡T-Tienes razón...! ¡Tú apenas tienes 23, estás súper joven...! Perdón por hablar de esto...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "4個下って超若いですかね…",
+          "traduccion_es": "¿Cuatro años menos es ser «súper joven»?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "いいなぁ……",
+          "traduccion_es": "Qué envidia...",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

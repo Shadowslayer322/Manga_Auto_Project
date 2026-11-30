@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.jpg",
+      "raw_sha256": "95f8768d6cb5ff01dd96be6001d42a6a37f5a6b1d11fe384fe86be9ac7710b0a",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あ…あは…",
+          "traduccion_es": "A... Ajá...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "やっぱキツかった〜……",
+          "traduccion_es": "Al final sí me quedaba apretado~...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "服ありますよ",
+          "traduccion_es": "Aquí tiene su ropa.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "…のあ先輩…その…",
+          "traduccion_es": "...Noa-senpai... este...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "気抜けすぎじゃないですか…",
+          "traduccion_es": "¿no cree que se descuida demasiado?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ありがと…",
+          "traduccion_es": "Gracias...",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "へへ……",
+          "traduccion_es": "Jeje...",
+          "rol_fuente": "murmullo"
+        }
+      ]
+    }
+  ]
+}

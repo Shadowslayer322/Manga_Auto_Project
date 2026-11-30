@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "15.jpg",
+      "raw_sha256": "984a6d9cb6ac07ffde644b20c406b4654f6299113d84d06984966253de63a980",
+      "bloques": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "DON'T WORRY.",
+          "traduccion_es": "No te preocupes.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "IT'S JUST A CAT ALLERGY.",
+          "traduccion_es": "Solo es alergia a los gatos.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "SARA-SEN— GYAAAH!",
+          "traduccion_es": "¡SARA-SEN— GYAAAH!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "WAIT A SE—!",
+          "traduccion_es": "¡Un seg—!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "WE'RE GONNA REACH IT ANY SECOND NOW!",
+          "traduccion_es": "¡Ya casi llegamos!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "THEN WHY'D YOU PICK IT UP?!",
+          "traduccion_es": "¿¡Entonces por qué lo recogiste?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "IT'S DESSERT.",
+          "traduccion_es": "Es el postre.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "YOU'RE GONNA EAT IT?!",
+          "traduccion_es": "¿¡LO VAS A COMER?!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

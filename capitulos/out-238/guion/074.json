@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "074.jpg",
+      "raw_sha256": "46eac65329786df413c66264a47f0bdf875c0d6ffc0c8406223a14bd915783ad",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そうだったのか...パニクってて、早く気づかなかった...",
+          "traduccion_es": "Así que fue eso... Me entró el pánico y no me di cuenta rápido...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "しゃあねェあんな事がありゃ誰でもそうなる...",
+          "traduccion_es": "Ni modo, con algo así pasando, cualquiera reaccionaría igual...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "その後俺はオメェを病院で見つける事ができた...",
+          "traduccion_es": "Después de eso, logré encontrarte en el hospital...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "だが...周りにゃ警官と少年係の萩原がいたので近づけなかった...",
+          "traduccion_es": "Pero... había policías y Hagihara, del equipo de menores, cerca, así que no pude acercarme...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "今斬人らは狂乱鬼と抗争してっからな...",
+          "traduccion_es": "Porque ahora los de Kirihito están en guerra con los Kyoranki...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "無駄に突かれたくねェだろうからよ...",
+          "traduccion_es": "Porque no querrías que te dieran un golpe sin razón, ¿verdad?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "無駄にどころじゃねェ...",
+          "traduccion_es": "No es solo una cuestión de \"no poder\"...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "絶対?",
+          "traduccion_es": "¿Seguro?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "その後俺は警官に絶対近づく訳にはいかなかった...",
+          "traduccion_es": "Después de eso, no tenía forma de acercarme a los policías...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

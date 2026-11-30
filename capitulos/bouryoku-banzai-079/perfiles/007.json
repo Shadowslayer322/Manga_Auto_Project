@@ -1,0 +1,399 @@
+{
+  "size": [
+    1127,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "p007_r01",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          885,
+          35
+        ],
+        [
+          1015,
+          35
+        ],
+        [
+          1015,
+          495
+        ],
+        [
+          885,
+          495
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    },
+    {
+      "id": "p007_r02",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          455,
+          910
+        ],
+        [
+          650,
+          910
+        ],
+        [
+          650,
+          1510
+        ],
+        [
+          455,
+          1510
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "p007_r03",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          265,
+          65
+        ],
+        [
+          395,
+          65
+        ],
+        [
+          395,
+          330
+        ],
+        [
+          265,
+          330
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "p007_r04",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          55,
+          395
+        ],
+        [
+          160,
+          395
+        ],
+        [
+          160,
+          665
+        ],
+        [
+          55,
+          665
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "p007_r05",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          290,
+          775
+        ],
+        [
+          380,
+          775
+        ],
+        [
+          380,
+          1185
+        ],
+        [
+          290,
+          1185
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            175,
+            255
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            32,
+            174
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "fill_holes": true,
+      "min_area": 2,
+      "limpieza": "negro"
+    },
+    {
+      "id": "p007_r06",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          295,
+          1325
+        ],
+        [
+          385,
+          1325
+        ],
+        [
+          385,
+          1515
+        ],
+        [
+          295,
+          1515
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "p007_r07",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          65,
+          1320
+        ],
+        [
+          165,
+          1320
+        ],
+        [
+          165,
+          1560
+        ],
+        [
+          65,
+          1560
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            150
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            151,
+            255
+          ]
+        }
+      ],
+      "halo_radius": 9,
+      "transition": 2,
+      "min_area": 45,
+      "fill_holes": true,
+      "margin": 2,
+      "limpieza": "generativa"
+    }
+  ],
+  "margenes_blancos": [
+    [
+      [
+        415,
+        0
+      ],
+      [
+        432,
+        0
+      ],
+      [
+        432,
+        1599
+      ],
+      [
+        415,
+        1599
+      ]
+    ],
+    [
+      [
+        1058,
+        0
+      ],
+      [
+        1126,
+        0
+      ],
+      [
+        1126,
+        1599
+      ],
+      [
+        1058,
+        1599
+      ]
+    ],
+    [
+      [
+        0,
+        708
+      ],
+      [
+        415,
+        708
+      ],
+      [
+        415,
+        732
+      ],
+      [
+        0,
+        732
+      ]
+    ],
+    [
+      [
+        0,
+        1268
+      ],
+      [
+        415,
+        1268
+      ],
+      [
+        415,
+        1295
+      ],
+      [
+        0,
+        1295
+      ]
+    ]
+  ]
+}

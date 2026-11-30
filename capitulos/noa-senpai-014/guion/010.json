@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "65d22e0b54a512d6b49b424264afe4464d78c68a92d5238fe43da228ca6fc817",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そうですか…",
+          "traduccion_es": "¿En serio...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そんでねっ",
+          "traduccion_es": "Y por eso,",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "色々考えたんだけど〜",
+          "traduccion_es": "estuve pensando mucho y~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_1",
+          "texto_original": "恋人って結婚しないといつか別れちゃうでしょ!?",
+          "traduccion_es": "las parejas, si no se casan, algún día terminan, ¿no?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_2",
+          "texto_original": "でも友情ってずっと続くじゃん！",
+          "traduccion_es": "¡Pero la amistad dura para siempre!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "だから友達がいる人生のが幸せかも！って思ったんだよね〜",
+          "traduccion_es": "¡Así que pensé que una vida con amigos quizá sea más feliz~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "ああ…",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

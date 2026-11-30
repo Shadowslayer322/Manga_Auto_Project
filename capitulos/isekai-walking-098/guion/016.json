@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.png",
+      "raw_sha256": "8022a19f95752a3caf12b9cef598bcd7f2b45359095a1baeaf01edfd6ee6b2cd",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S THE METEOR SHOWER!",
+          "traduccion_es": "¡Es la lluvia de estrellas!",
+          "rol_fuente": "normal",
+          "pos": [
+            815,
+            204
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "IT'S THE METEOR SHOWER!",
+          "pos": [
+            815,
+            204
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1076 @@
+{
+  "capitulo": "noa-senpai-015",
+  "serie": "noa-senpai",
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "orig": "うち 泊まろうよ！",
+          "es": "¡Quédate a dormir hoy!"
+        },
+        "globo_02": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "え… でも…",
+          "es": "Eh... pero..."
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "orig": "はい！ 理人くん用の布団！",
+          "es": "¡Toma! ¡El futón que compré para ti!",
+          "extra": {
+            "globo_unico_confirmado": true
+          }
+        },
+        "globo_04": {
+          "rol": "pensamiento",
+          "orig": "マジであるんだ…",
+          "es": "De verdad tenía uno..."
+        },
+        "globo_05": {
+          "rol": "normal",
+          "orig": "よし…",
+          "es": "Bien..."
+        },
+        "globo_06": {
+          "rol": "normal",
+          "orig": "じゃあ…",
+          "es": "entonces..."
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "titulo",
+          "estilo": "blanco",
+          "box": [
+            65,
+            80,
+            455,
+            140
+          ],
+          "orig": "FILE.015 のあ先輩とお泊まり",
+          "es": "Archivo 015: Noa-senpai y la pijamada",
+          "extra": {
+            "box_contenedor": [
+              65,
+              80,
+              455,
+              140
+            ],
+            "relleno_rgb": [
+              0,
+              0,
+              0
+            ],
+            "trazo_px": 0,
+            "alineacion": "centro"
+          }
+        }
+      ],
+      "margenes_blancos": [
+        [
+          965,
+          1538,
+          1176,
+          1574
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            66
+          ]
+        }
+      ]
+    },
+    "002": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "orig": "朝までププラトゥーンSSSランク昇格目指すぞっ!!",
+          "es": "¡¡Hasta el amanecer vamos por el ascenso a rango SSS en Pplatún!!"
+        },
+        "globo_02": {
+          "rol": "normal",
+          "orig": "え… もう疲れました…",
+          "es": "Eh... ya estoy cansado..."
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "orig": "でもこういうのって勢いが大事でしょ!!",
+          "es": "¡Pero en estas cosas el impulso lo es todo!!"
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "仕事と一緒だよ！",
+          "es": "¡Es igual que en el trabajo!"
+        },
+        "globo_05": {
+          "rol": "normal",
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "orig": "体で覚えるコツとかやり方ってあるでしょ",
+              "es": "Hay trucos y formas que se aprenden con el cuerpo, ¿sabes?"
+            },
+            {
+              "id": "globo_05_2",
+              "orig": "これは継続しないと忘れちゃう…",
+              "es": "Si no practicas seguido se te olvida..."
+            }
+          ]
+        },
+        "globo_06": {
+          "rol": "normal",
+          "orig": "筋トレみたいなものだと思うの…",
+          "es": "Es como entrenar los músculos..."
+        }
+      },
+      "margenes_blancos": [
+        [
+          965,
+          1538,
+          1176,
+          1574
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            237,
+            66
+          ]
+        }
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_02": {
+          "rol": "normal",
+          "orig": "理人くんは体が戦いを覚え始めてる…",
+          "es": "Tu cuerpo ya está empezando a recordar la batalla..."
+        },
+        "globo_01": {
+          "rol": "emocion",
+          "orig": "SSSランクに行くのは今しかないよ…",
+          "es": "¡Ahora es el momento de subir a SSS!",
+          "extra": {
+            "globo_unico_confirmado": true
+          }
+        },
+        "globo_03": {
+          "rol": "normal",
+          "orig": "なんでここでバリキャリ感出すんですか？",
+          "es": "¿Por qué saca ese aire de profesional imparable justo ahora?"
+        },
+        "globo_05": {
+          "rol": "emocion",
+          "partes": [
+            {
+              "id": "globo_05_1",
+              "orig": "いいからいいから！",
+              "es": "¡Ya, ya, da igual!"
+            },
+            {
+              "id": "globo_05_2",
+              "orig": "いくぞー!!",
+              "es": "¡¡Vamos!!"
+            }
+          ]
+        },
+        "globo_07": {
+          "rol": "pensamiento",
+          "orig": "ただのあ先輩がやりたいだけだろ…",
+          "es": "Solo quiere seguir jugando..."
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "orig": "ふぁいとっ ふぁいとっ",
+          "es": "¡Vamos, con fuerza!"
+        },
+        "globo_08": {
+          "rol": "normal",
+          "orig": "はぁ…",
+          "es": "Agh..."
+        }
+      },
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            965,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "004": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "orig": "楽しい…",
+          "es": "Qué divertido..."
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "orig": "こうやって友達と朝から晩までゲームするのも夢だったんだ…",
+          "es": "También era mi sueño pasarme todo el día jugando con un amigo así..."
+        },
+        "globo_04": {
+          "rol": "normal",
+          "orig": "よかったですね…",
+          "es": "Me alegro por usted..."
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "orig": "ピザパもできたし… お泊まりもできたし…",
+          "es": "Ya hicimos fiesta de pizza... y hasta pijamada..."
+        },
+        "globo_05": {
+          "rol": "emocion",
+          "orig": "友達がいないとできない楽しいこといっぱいしてる…",
+          "es": "Estoy haciendo muchas cosas divertidas que no se pueden hacer sin amigos..."
+        }
+      },
+      "margenes_blancos": [
+        [
+          965,
+          1538,
+          1176,
+          1574
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            237,
+            67
+          ]
+        }
+      ]
+    },
+    "005": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "orig": "今日はほんとに楽しい！",
+          "es": "¡Hoy me la estoy pasando increíble!"
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "orig": "おっ!! 理人くん いいねっ！",
+          "es": "¡Oh!! ¡Bien hecho, Rihito-kun!"
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "orig": "いい波きてる〜",
+          "es": "¡Traemos muy buena racha~!",
+          "extra": {
+            "globo_unico_confirmado": true
+          }
+        },
+        "globo_06": {
+          "rol": "emocion",
+          "orig": "あと一勝すればSSS行けるよ！",
+          "es": "¡Con una victoria más llegamos a SSS!"
+        },
+        "globo_07": {
+          "rol": "normal",
+          "orig": "……ですね…",
+          "es": "...Es verdad..."
+        }
+      },
+      "protegidos": [
+        {
+          "id": "prot_02",
+          "role": "signo_aislado",
+          "box": [
+            146,
+            186,
+            295,
+            417
+          ]
+        }
+      ],
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ],
+        [
+          965,
+          1538,
+          1176,
+          1574
+        ]
+      ],
+      "solo_limpieza": []
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "rol": "grito",
+          "orig": "えっ 寝るの!?",
+          "es": "¡¿Eh?! ¡¿Te vas a dormir?!"
+        },
+        "globo_02": {
+          "rol": "normal",
+          "orig": "ちょっと横に…",
+          "es": "Solo me recuesto un poco..."
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "orig": "えーっ やだやだ待って！",
+          "es": "¡Nooo, ni hablar, espera!"
+        },
+        "globo_04": {
+          "rol": "normal",
+          "orig": "ちょっとだけですよ…",
+          "es": "Es solo un momentito..."
+        },
+        "globo_06": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "昨日ドラマ見てて地味に寝不足で…",
+          "es": "Ayer vi una serie y me faltó algo de sueño..."
+        },
+        "globo_07": {
+          "rol": "emocion",
+          "orig": "えー…",
+          "es": "¿Ehh...?"
+        },
+        "globo_05": {
+          "rol": "normal",
+          "orig": "そもそも12時間ゲームやってるじゃないですか…",
+          "es": "Además, ya llevamos doce horas jugando..."
+        },
+        "globo_08": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "疲れませんか…？",
+          "es": "¿No está cansada...?"
+        },
+        "globo_09": {
+          "rol": "emocion",
+          "orig": "あたしまだまだ元気だよ!?",
+          "es": "¡Yo sigo llena de energía, ¿eh?!"
+        },
+        "globo_10": {
+          "rol": "normal",
+          "orig": "なんでそんな体力あるんですか…",
+          "es": "¿De dónde saca tanta resistencia...?"
+        },
+        "globo_11": {
+          "rol": "impreso",
+          "orig": "27歳",
+          "es": "27 años"
+        }
+      },
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "rol": "grito",
+          "orig": "だってまだ2時だよ!? 夜はこれからだよ!!",
+          "es": "¡Pero si apenas son las dos! ¡¡La noche recién empieza!!",
+          "extra": {
+            "globo_unico_confirmado": true
+          }
+        },
+        "globo_03": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "2時はほとんどの人間は寝てます…",
+          "es": "A las dos casi toda la humanidad está durmiendo..."
+        },
+        "globo_02": {
+          "rol": "pensamiento",
+          "orig": "えっ ホントに寝ちゃうの ねぇ〜っ!?",
+          "es": "¡¿Eh?! ¡¿De verdad se va a dormir?! ¡Oye~!!"
+        }
+      },
+      "margenes_blancos": [
+        [
+          30,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "orig": "うん？",
+          "es": "¿Mmh?"
+        },
+        "globo_02": {
+          "rol": "miedo",
+          "orig": "!? 何してんですか",
+          "es": "¡¿Eh?! ¿Qué está haciendo?",
+          "extra": {
+            "globo_unico_confirmado": true
+          }
+        },
+        "globo_03": {
+          "rol": "normal",
+          "orig": "寝顔撮ってる",
+          "es": "Te tomo fotos dormido."
+        },
+        "globo_06": {
+          "rol": "normal",
+          "orig": "寝てていいよ いっぱい撮るから",
+          "es": "Sigue durmiendo, voy a tomar muchas."
+        },
+        "globo_05": {
+          "rol": "normal",
+          "orig": "やめてください",
+          "es": "Por favor, pare."
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "orig": "いいじゃん 別に",
+          "es": "¿Qué tiene de malo?"
+        },
+        "globo_07": {
+          "rol": "normal",
+          "orig": "よくないです",
+          "es": "Claro que está mal."
+        },
+        "globo_08": {
+          "rol": "emocion",
+          "orig": "前一緒に撮ってくれたじゃん！ なんで!!",
+          "es": "¡Si el otro día nos tomamos fotos juntos! ¡¿Por qué ahora no?!"
+        }
+      },
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            965,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_02": {
+          "rol": "normal",
+          "orig": "…寝顔は…",
+          "es": "...Dormido..."
+        },
+        "globo_03": {
+          "rol": "normal",
+          "orig": "恥ずいので…",
+          "es": "me da vergüenza..."
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "orig": "理人くんかわいい",
+          "es": "Qué lindo te ves, Rihito-kun."
+        }
+      },
+      "protegidos": [
+        {
+          "id": "prot_01",
+          "role": "signo_aislado",
+          "box": [
+            797,
+            203,
+            1004,
+            428
+          ]
+        }
+      ],
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "orig": "は…",
+          "es": "Eh..."
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "今の顔もかわいー",
+          "es": "Esa cara también está súper linda~"
+        },
+        "globo_03": {
+          "rol": "normal",
+          "partes": [
+            {
+              "id": "globo_03_1",
+              "orig": "ちょ…",
+              "es": "Espe..."
+            },
+            {
+              "id": "globo_03_2",
+              "orig": "やめてください！",
+              "es": "¡por favor, pare!"
+            }
+          ]
+        },
+        "globo_05": {
+          "rol": "emocion",
+          "orig": "葱ちゃんとごはん行った時も撮ったんだよ 寝顔！",
+          "es": "También le tomé foto dormida a Negi-chan cuando salimos a comer.",
+          "extra": {
+            "globo_unico_confirmado": true
+          }
+        },
+        "globo_06": {
+          "rol": "miedo",
+          "orig": "は!?",
+          "es": "¡¿Qué?!"
+        },
+        "globo_04": {
+          "rol": "normal",
+          "orig": "いい加減に…",
+          "es": "Ya déjese de..."
+        },
+        "globo_07": {
+          "rol": "emocion",
+          "orig": "えへへへへ",
+          "es": "Ehehehe~"
+        }
+      },
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            965,
+            1538,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "011": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "orig": "理人く〜ん ムキになっちゃって〜",
+          "es": "Rihito-kun~ ya te pusiste todo serio~"
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "partes": [
+            {
+              "id": "globo_02_1",
+              "orig": "かわいいな〜",
+              "es": "Qué lindo eres~"
+            },
+            {
+              "id": "globo_02_2",
+              "orig": "あ",
+              "es": "Ah."
+            }
+          ]
+        },
+        "globo_03": {
+          "rol": "normal",
+          "orig": "捕まえた…",
+          "es": "Te atrapé..."
+        },
+        "globo_04": {
+          "rol": "grito",
+          "orig": "あっ!?",
+          "es": "¡¿Ah?!"
+        }
+      },
+      "margenes_blancos": [
+        [
+          118,
+          1500,
+          139,
+          1515
+        ],
+        [
+          140,
+          1500,
+          161,
+          1515
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "012": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "orig": "あ…",
+          "es": "Ah..."
+        }
+      },
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "013": {
+      "globos": {},
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            965,
+            1538,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "014": {
+      "globos": {
+        "globo_01": {
+          "rol": "miedo",
+          "orig": "ふぇ…",
+          "es": "¿Fueh...?"
+        }
+      },
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1177,
+            1575
+          ]
+        }
+      ]
+    },
+    "015": {
+      "globos": {
+        "globo_02": {
+          "rol": "normal",
+          "orig": "えっ!? ちょ…",
+          "es": "¡¿Eh?! Espe..."
+        },
+        "globo_03": {
+          "rol": "grito",
+          "orig": "返してよぉ!!",
+          "es": "¡¡Devuélvemelo!!"
+        },
+        "globo_04": {
+          "rol": "normal",
+          "orig": "嫌です",
+          "es": "Me niego."
+        },
+        "globo_05": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "俺の写真は削除しますから",
+          "es": "Voy a borrar mis fotos."
+        },
+        "globo_06": {
+          "rol": "miedo",
+          "orig": "いやあ",
+          "es": "¡Nooo!"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "prot_01",
+          "role": "signo_aislado",
+          "box": [
+            464,
+            640,
+            723,
+            962
+          ]
+        }
+      ],
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            965,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    },
+    "016": {
+      "globos": {
+        "globo_03": {
+          "rol": "grito",
+          "orig": "ちょっと待って カメラロール見てる!?",
+          "es": "¡Espera un segundo! ¡¿Estás viendo mi galería?!"
+        },
+        "globo_02": {
+          "rol": "normal",
+          "orig": "やめて 見ないで",
+          "es": "¡Para, no mires!"
+        },
+        "globo_04": {
+          "rol": "normal",
+          "orig": "でぇ",
+          "es": "¡Dámelo!"
+        }
+      },
+      "protegidos": [
+        {
+          "id": "prot_01",
+          "role": "signo_aislado",
+          "box": [
+            938,
+            801,
+            1086,
+            1027
+          ]
+        }
+      ],
+      "margenes_blancos": [
+        [
+          1033,
+          1491,
+          1096,
+          1518
+        ],
+        [
+          965,
+          1538,
+          1176,
+          1574
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            237,
+            66
+          ]
+        }
+      ]
+    },
+    "017": {
+      "globos": {
+        "globo_01": {
+          "rol": "grito",
+          "orig": "これ違うから!!",
+          "es": "¡¡Esto no es lo que parece!!"
+        },
+        "globo_02": {
+          "rol": "normal",
+          "orig": "え",
+          "es": "Eh..."
+        },
+        "globo_03": {
+          "rol": "grito",
+          "shape": "circular",
+          "orig": "絵描くときの資料用だからっ！",
+          "es": "¡Son fotos de referencia para cuando dibujo!"
+        },
+        "globo_04": {
+          "rol": "grito",
+          "orig": "自撮りが趣味とかじゃないからぁ!!",
+          "es": "¡¡No es que mi pasatiempo sea tomarme selfies!!"
+        },
+        "globo_05": {
+          "rol": "normal",
+          "orig": "メイド服描くんですか",
+          "es": "¿Va a dibujar trajes de maid?"
+        },
+        "globo_06": {
+          "rol": "grito",
+          "orig": "うるさい〜っ!!",
+          "es": "¡¡Cállate~!!"
+        },
+        "globo_07": {
+          "rol": "normal",
+          "orig": "プライバシー侵害!!",
+          "es": "¡¡Invasión a la privacidad!!"
+        },
+        "globo_08": {
+          "rol": "grito",
+          "orig": "痛ッ",
+          "es": "¡Ay!"
+        }
+      },
+      "margenes_blancos": [
+        [
+          31,
+          21,
+          236,
+          66
+        ]
+      ],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            965,
+            1538,
+            1176,
+            1574
+          ]
+        }
+      ]
+    },
+    "018": {
+      "globos": {
+        "globo_01": {
+          "rol": "grito",
+          "orig": "理人くんのスマホも見せてっ!!",
+          "es": "¡¡Ahora enséñame tu celular también, Rihito-kun!!"
+        },
+        "globo_02": {
+          "rol": "normal",
+          "orig": "絶対嫌です",
+          "es": "Ni hablar, jamás."
+        },
+        "globo_03": {
+          "rol": "grito",
+          "orig": "なんでぇ ずるいい!!",
+          "es": "¡¿Por qué?! ¡Eso es injusto!!"
+        },
+        "globo_04": {
+          "rol": "grito",
+          "orig": "もー いじわる!! ププラでボコボコにしてやる!!",
+          "es": "¡Ay, qué malo!! ¡¡Te voy a destrozar en Pplatún!!"
+        },
+        "globo_05": {
+          "rol": "narrador",
+          "orig": "結局朝までププラをやることになった……",
+          "es": "Al final terminamos jugando Pplatún hasta el amanecer..."
+        }
+      },
+      "margenes_blancos": [],
+      "solo_limpieza": [
+        {
+          "id": "limp_watermark_01",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            31,
+            21,
+            236,
+            66
+          ]
+        },
+        {
+          "id": "limp_watermark_02",
+          "role": "aviso_revista",
+          "estilo": "polygon_generativa",
+          "box": [
+            964,
+            1537,
+            1176,
+            1575
+          ]
+        }
+      ]
+    }
+  }
+}

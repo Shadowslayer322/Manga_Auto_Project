@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "08.jpg",
+      "bloques": [
+        {
+          "id": "p08_01",
+          "texto_original": "What am I supposed to do now?",
+          "traduccion_es": "¿Y ahora qué hago?",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "p08_02",
+          "texto_original": "Not gonna look for your key case?",
+          "traduccion_es": "¿No vas a buscar tu estuche de llaves?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p08_03",
+          "texto_original": "How am I—",
+          "traduccion_es": "¿Y cómo…?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p08_04",
+          "texto_original": "Don’t ask the impossible.",
+          "traduccion_es": "¡Eso es pedirme demasiado!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

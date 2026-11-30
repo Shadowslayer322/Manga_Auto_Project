@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "018.jpg",
+      "raw_sha256": "a5786759c41e4bfdf19239546905c8ecf0df7dcb3e5528b68e5e0388450efb5e",
+      "bloques": [
+        {
+          "id": "p018_b02_texto",
+          "texto_original": "てめェ…",
+          "traduccion_es": "Tú...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p018_b04_texto",
+          "texto_original": "キララ…！",
+          "traduccion_es": "¡Kirara...!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "p018_b05_texto",
+          "texto_original": "正道〜",
+          "traduccion_es": "Masamichi~",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p018_b06_texto",
+          "texto_original": "なにあっさりやられてんの？",
+          "traduccion_es": "¿Cómo es que te derrotaron tan fácil?",
+          "rol_fuente": "normal"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "texto_original": "…！",
+          "pos": [
+            884,
+            141
+          ],
+          "estado": "conservar",
+          "motivo": "Signos aislados en globo"
+        },
+        {
+          "id": "p018_b02_texto",
+          "texto_original": "てめェ…",
+          "pos": [
+            515,
+            282
+          ],
+          "rol": "normal"
+        },
+        {
+          "texto_original": "…！",
+          "pos": [
+            354,
+            236
+          ],
+          "estado": "conservar",
+          "motivo": "Signos aislados en globo"
+        },
+        {
+          "texto_original": "18",
+          "pos": [
+            75,
+            365
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p018_b04_texto",
+          "texto_original": "キララ…！",
+          "pos": [
+            878,
+            538
+          ],
+          "rol": "grito"
+        },
+        {
+          "id": "p018_b05_texto",
+          "texto_original": "正道〜",
+          "pos": [
+            209,
+            643
+          ],
+          "rol": "normal"
+        },
+        {
+          "id": "p018_b06_texto",
+          "texto_original": "なにあっさりやられてんの？",
+          "pos": [
+            192,
+            837
+          ],
+          "rol": "normal"
+        },
+        {
+          "texto_original": "時は来た——。満を持して真打ち登場ッ！",
+          "pos": [
+            872,
+            805
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Texto promocional editorial"
+        },
+        {
+          "texto_original": "次回、キララ戦に続く！",
+          "pos": [
+            858,
+            981
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Avance editorial de capítulo"
+        }
+      ]
+    }
+  ]
+}

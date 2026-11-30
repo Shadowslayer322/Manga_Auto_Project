@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "d1f755bec85f97df858deddbd66e2934272a8aa830fd8964c22dc22bc5535b8e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "FILE.017 のあ先輩と新卒",
+          "traduccion_es": "Archivo 017: Noa-senpai y la recién ingresada",
+          "rol_fuente": "titulo"
+        }
+      ]
+    }
+  ]
+}

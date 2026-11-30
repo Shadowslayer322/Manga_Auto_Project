@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "679610193bcccfb9bdc01dff941a4e167470a55756a673fa27b5c23705af74bd",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "…寝顔は…",
+          "traduccion_es": "...Dormido...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "恥ずいので…",
+          "traduccion_es": "me da vergüenza...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "理人くんかわいい",
+          "traduccion_es": "Qué lindo te ves, Rihito-kun.",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

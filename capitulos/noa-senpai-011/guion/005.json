@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "be1d27eeb5331b377da338e6a83e1a77a44fd5efdd96dbe6a3e3e48ad9f0c5a7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "えっ 俺…？",
+          "traduccion_es": "¿Eh? ¿Yo...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "神！大好き!!",
+          "traduccion_es": "¡Eres un dios! ¡¡Te quiero!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "3万…あげりゅ…",
+          "traduccion_es": "Te doy... treinta mil...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "ならやろっかな…",
+          "traduccion_es": "Entonces tal vez sí...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

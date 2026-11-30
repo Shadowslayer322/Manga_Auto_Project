@@ -1,0 +1,63 @@
+{
+  "size": [
+    1402,
+    2100
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "titulo_capitulo",
+      "role": "rotulo",
+      "rol_fuente": "titulo",
+      "method": "polygon",
+      "polygon": [
+        [
+          1295,
+          585
+        ],
+        [
+          1363,
+          585
+        ],
+        [
+          1363,
+          1149
+        ],
+        [
+          1295,
+          1149
+        ]
+      ],
+      "limpieza": "generativa",
+      "margin": 2
+    },
+    {
+      "id": "logo_serie",
+      "role": "rotulo",
+      "method": "polygon",
+      "polygon": [
+        [
+          748,
+          1712
+        ],
+        [
+          1356,
+          1712
+        ],
+        [
+          1356,
+          2062
+        ],
+        [
+          748,
+          2062
+        ]
+      ],
+      "rol_fuente": "titulo",
+      "limpieza": "generativa",
+      "fill_holes": true,
+      "margin": 4
+    }
+  ],
+  "margenes_blancos": []
+}

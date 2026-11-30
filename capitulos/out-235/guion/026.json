@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "026.jpg",
+      "raw_sha256": "899f1f097f691467dd2ba7fe8cb38f97253f1e233525c2f611cf35998a90ae06",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "テメェら全員手ェ出すんじゃねぇ!!!",
+          "traduccion_es": "¡Nadie más ponga sus manos encima!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "プッ...",
+          "traduccion_es": "Pff...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "コイツァ俺の獲物だァアアーーーッ!!",
+          "traduccion_es": "¡Esta es mi presa!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

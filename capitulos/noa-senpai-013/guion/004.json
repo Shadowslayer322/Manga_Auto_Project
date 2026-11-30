@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "004.jpg",
+      "raw_sha256": "e8fcf6c2c69c5347456cdead013b08e0ad0a9f3dc14dc6760b1f6a4ab155f35d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "時間無駄にした分払えやカス!!",
+          "traduccion_es": "¡¡Págame por el tiempo que perdí contigo, tarado!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ぶち飛ばすぞボケェ!!",
+          "traduccion_es": "¡Te voy a dar una paliza, idiota!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "久々の1人だ…",
+          "traduccion_es": "Por fin estoy\nsolo otra vez...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "なつかしい感じ",
+          "traduccion_es": "Qué nostalgia\nesta sensación.",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_03",
+          "texto_original": "たまには開拓でもするか…",
+          "traduccion_es": "De vez en cuando\nviene bien explorar...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_04",
+          "texto_original": "うわ ヤバイ人いる…",
+          "traduccion_es": "Agh...\nHay alguien\npeligroso...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

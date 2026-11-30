@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "03.jpg",
+      "width": 1401,
+      "height": 2100,
+      "raw_sha256": "b5ecc57014e9b8ce97e1e5ffc629c1bc6ca9d785b98f85cb6005c988f7288a30",
+      "zonas": [
+        {
+          "id": "marca_dulce",
+          "texto_original": "ポアロ",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            630,
+            738,
+            706,
+            779
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              20,
+              0
+            ],
+            [
+              1400,
+              0
+            ],
+            [
+              1400,
+              1314
+            ],
+            [
+              20,
+              1314
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "box_composicion": [
+            628,
+            745,
+            704,
+            781
+          ],
+          "tamano_px": 24,
+          "trazo_px": 0,
+          "margen_revision_px": 4,
+          "minimo_px": 12,
+          "rotacion": 4
+        },
+        {
+          "id": "chocolate",
+          "texto_original": "チョコレート",
+          "rol_revisado": "impreso",
+          "tipo_contenedor": "rotulo",
+          "box_contenedor": [
+            656,
+            778,
+            697,
+            793
+          ],
+          "poligono_globo": null,
+          "poligono_panel": [
+            [
+              20,
+              0
+            ],
+            [
+              1400,
+              0
+            ],
+            [
+              1400,
+              1314
+            ],
+            [
+              20,
+              1314
+            ]
+          ],
+          "forma_globo": null,
+          "metodo_limpieza": "blanco",
+          "globo_perfil": null,
+          "box_composicion": [
+            634,
+            778,
+            710,
+            805
+          ],
+          "tamano_px": 18,
+          "trazo_px": 0,
+          "margen_revision_px": 0,
+          "minimo_px": 8,
+          "rotacion": 3,
+          "margen": 0
+        },
+        {
+          "id": "asiento",
+          "texto_original": "WHY ARE YOU IN MY SEAT?",
+          "rol_revisado": "normal",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            448,
+            1666,
+            840,
+            1993
+          ],
+          "poligono_globo": [
+            [
+              534,
+              1667
+            ],
+            [
+              510,
+              1697
+            ],
+            [
+              492,
+              1737
+            ],
+            [
+              484,
+              1780
+            ],
+            [
+              485,
+              1818
+            ],
+            [
+              448,
+              1821
+            ],
+            [
+              448,
+              1823
+            ],
+            [
+              485,
+              1828
+            ],
+            [
+              487,
+              1830
+            ],
+            [
+              491,
+              1852
+            ],
+            [
+              498,
+              1873
+            ],
+            [
+              513,
+              1903
+            ],
+            [
+              530,
+              1927
+            ],
+            [
+              555,
+              1953
+            ],
+            [
+              583,
+              1973
+            ],
+            [
+              607,
+              1984
+            ],
+            [
+              635,
+              1991
+            ],
+            [
+              671,
+              1992
+            ],
+            [
+              702,
+              1986
+            ],
+            [
+              739,
+              1970
+            ],
+            [
+              764,
+              1953
+            ],
+            [
+              789,
+              1929
+            ],
+            [
+              811,
+              1898
+            ],
+            [
+              828,
+              1864
+            ],
+            [
+              839,
+              1822
+            ],
+            [
+              839,
+              1783
+            ],
+            [
+              831,
+              1744
+            ],
+            [
+              814,
+              1704
+            ],
+            [
+              787,
+              1667
+            ],
+            [
+              783,
+              1666
+            ]
+          ],
+          "poligono_panel": [
+            [
+              20,
+              1666
+            ],
+            [
+              1400,
+              1666
+            ],
+            [
+              1400,
+              2099
+            ],
+            [
+              20,
+              2099
+            ]
+          ],
+          "forma_globo": "circular",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "globo_asiento",
+          "box_composicion": [
+            521,
+            1706,
+            805,
+            1942
+          ],
+          "tamano_px": 30,
+          "trazo_px": 0,
+          "margen_revision_px": 4
+        }
+      ],
+      "zonas_protegidas": []
+    }
+  ]
+}

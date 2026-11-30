@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.png",
+      "raw_sha256": "d92ca0c16d6ed9d3b99ac499678d98af6e637affadfe56e5c399875337dc6c0f",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "TIE HIM UP JUST IN CASE!",
+          "traduccion_es": "¡Átenlo por si acaso!",
+          "rol_fuente": "normal",
+          "pos": [
+            826,
+            733
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "GOT IT!",
+          "traduccion_es": "¡Entendido!",
+          "rol_fuente": "normal",
+          "pos": [
+            385,
+            732
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "TIE HIM UP JUST IN CASE!",
+          "pos": [
+            826,
+            733
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "GOT IT!",
+          "pos": [
+            385,
+            732
+          ]
+        },
+        {
+          "texto_original": "ばちっ… CRACKLE",
+          "pos": [
+            455,
+            70
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "わああ WAAH ポーイ TOSS",
+          "pos": [
+            475,
+            395
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

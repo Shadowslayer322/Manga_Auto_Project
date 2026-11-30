@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "008.png",
+      "raw_sha256": "f28ed7939202911df461420b1b0119924df1342d7cd359d27938306e4a4053f0",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "I REMEMBER THESE \"CHEESE\" AND \"BACON\" THINGS...",
+          "traduccion_es": "Recuerdo eso del \"queso\" y el \"tocino\"...",
+          "rol_fuente": "normal",
+          "pos": [
+            844,
+            152
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "IT'S WHAT YOU FED US BEFORE WE ENTERED THE CAVERNS!",
+          "traduccion_es": "¡Es lo que nos diste de comer antes de entrar a las cavernas!",
+          "rol_fuente": "normal",
+          "pos": [
+            679,
+            174
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THE VERY SAME!",
+          "traduccion_es": "¡Justo eso!",
+          "rol_fuente": "normal",
+          "pos": [
+            154,
+            158
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "IT'S TASTY ENOUGH AS-IS...",
+          "traduccion_es": "Ya está delicioso así...",
+          "rol_fuente": "normal",
+          "pos": [
+            850,
+            408
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "KEEP IT WEAK!",
+          "traduccion_es": "¡Que salga débil!",
+          "rol_fuente": "emocion",
+          "pos": [
+            252,
+            383
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "\"SPELL OF FIRE-MAKING!\"",
+          "traduccion_es": "\"¡Hechizo para hacer fuego!\"",
+          "rol_fuente": "emocion",
+          "pos": [
+            621,
+            389
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...BUT WAIT FOR MY FINISHING TOUCH!",
+          "traduccion_es": "...¡pero esperen mi toque final!",
+          "rol_fuente": "normal",
+          "pos": [
+            740,
+            636
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THE CHEESE! IT'S MELTING!",
+          "traduccion_es": "¡El queso! ¡Se está derritiendo!",
+          "rol_fuente": "normal",
+          "pos": [
+            835,
+            848
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "AND IT'S GIVING OFF SUCH A DELICIOUS, APPETIZING SCENT...!",
+          "traduccion_es": "¡Y suelta un aroma tan delicioso y apetitoso...!",
+          "rol_fuente": "normal",
+          "pos": [
+            194,
+            843
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "I REMEMBER THESE \"CHEESE\" AND \"BACON\" THINGS...",
+          "pos": [
+            844,
+            152
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "IT'S WHAT YOU FED US BEFORE WE ENTERED THE CAVERNS!",
+          "pos": [
+            679,
+            174
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THE VERY SAME!",
+          "pos": [
+            154,
+            158
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "IT'S TASTY ENOUGH AS-IS...",
+          "pos": [
+            850,
+            408
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "\"SPELL OF FIRE-MAKING!\"",
+          "pos": [
+            621,
+            389
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "KEEP IT WEAK!",
+          "pos": [
+            252,
+            383
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "...BUT WAIT FOR MY FINISHING TOUCH!",
+          "pos": [
+            740,
+            636
+          ]
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "THE CHEESE! IT'S MELTING!",
+          "pos": [
+            835,
+            848
+          ]
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "AND IT'S GIVING OFF SUCH A DELICIOUS, APPETIZING SCENT...!",
+          "pos": [
+            194,
+            843
+          ]
+        },
+        {
+          "texto_original": "ボロ… DROOL",
+          "pos": [
+            286,
+            196
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ボウ… FWOOM",
+          "pos": [
+            208,
+            493
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "トロォ… MELT",
+          "pos": [
+            552,
+            639
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

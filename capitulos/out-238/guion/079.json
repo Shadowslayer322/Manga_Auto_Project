@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "079.jpg",
+      "raw_sha256": "f9047b23a0e6b3bdede7142d12d0f67c45994953339b2514198d578c9c96d8f7",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "なるほどな...",
+          "traduccion_es": "Ya veo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "萩原の前で会話の俺と要が遠和感から...何か勘付かれるかもしれねェ..",
+          "traduccion_es": "Si Kaname y yo hablábamos frente a Hagiwara, por la sensación de extrañeza... podrían sospechar algo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "オメェはそれを避けたかった訳だ...",
+          "traduccion_es": "Así que querías evitar eso...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ああ...そうだ...",
+          "traduccion_es": "Sí... así es...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

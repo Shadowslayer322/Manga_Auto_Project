@@ -1,0 +1,139 @@
+{
+  "serie": "salamander",
+  "aliases": [
+    "salamander"
+  ],
+  "titulo_es": "SALAMANDER",
+  "scan_referencia": "C:\\Users\\USER\\Desktop\\SCAN\\SALAMANDER",
+  "resolucion_estandar": [1389, 2100],
+  "resolucion_rango_ancho": [1360, 1470],
+  "resolucion_doble": [2844, 2100],
+  "roles_fuentes": {
+    "normal": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-KISSANDTELL-REGULAR.TTF",
+      "postscript": "CCKissAndTell",
+      "tamano_px_rango": [18, 34],
+      "interlineado_ratio": 1.11,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "grito": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCAbsolutelyFabulous.otf",
+      "postscript": "CCAbsolutelyFabulous",
+      "tamano_px_rango": [24, 90],
+      "interlineado_ratio": 0.91,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "emocion": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCAbsolutelyFabulous.otf",
+      "postscript": "CCAbsolutelyFabulous",
+      "alternativa_comica_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\KOMIKJ.ttf",
+      "alternativa_comica_postscript": "KomikaJam",
+      "tamano_px_rango": [24, 60],
+      "interlineado_ratio": 0.91,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "pensamiento": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-KISSANDTELL-BOLD-ITALIC.TTF",
+      "postscript": "CCKissAndTell-BoldItalic",
+      "tamano_px_rango": [24, 38],
+      "interlineado_ratio": 1.11,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 6,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "fuera_globo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-KISSANDTELL-BOLD-ITALIC.TTF",
+      "postscript": "CCKissAndTell-BoldItalic",
+      "tamano_px_rango": [24, 73],
+      "interlineado_ratio": 1.11,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 6,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "murmullo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\NeetsHand-Modificado.otf",
+      "postscript": "NeetsHandRegular",
+      "alternativa_italica_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-KISSANDTELL-ITALIC.TTF",
+      "alternativa_italica_postscript": "CCKissAndTell-Italic",
+      "tamano_px_rango": [18, 24],
+      "interlineado_ratio": 1.11,
+      "caso": "mixed_sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "narrador": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-KISSANDTELL-ITALIC.TTF",
+      "postscript": "CCKissAndTell-Italic",
+      "alternativa_ficha_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCAbsolutelyFabulous.otf",
+      "alternativa_ficha_postscript": "CCAbsolutelyFabulous",
+      "tamano_px_rango": [20, 42],
+      "interlineado_ratio": 1.11,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "cartel": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-Gantz-Black.ttf",
+      "postscript": "CCGantz---Black",
+      "tamano_px_rango": [34, 68],
+      "interlineado_ratio": 1.11,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0,
+      "trazo_px_sobre_trama": 4,
+      "trazo_rgb": [255, 255, 255]
+    },
+    "pantalla": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\TT LOAD V2.TTF",
+      "postscript": "TTLOADV2",
+      "encabezado_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-Gantz-Black.ttf",
+      "encabezado_postscript": "CCGantz---Black",
+      "ui_boton_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CCMegaCityUptown-Regular.ttf",
+      "ui_boton_postscript": "CCMegaCityUptown-Regular",
+      "post_redes_archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\CC-KISSANDTELL-BOLD-ITALIC.TTF",
+      "post_redes_postscript": "CCKissAndTell-BoldItalic",
+      "tamano_px_rango": [22, 68],
+      "interlineado_ratio": 0.91,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "impreso": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\TT LOAD V2.TTF",
+      "postscript": "TTLOADV2",
+      "tamano_px_rango": [22, 65],
+      "interlineado_ratio": 0.91,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    },
+    "titulo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\Deadhead Rough.ttf",
+      "postscript": "DeadheadRough",
+      "tamano_px_rango": [29, 46],
+      "interlineado_ratio": 0.91,
+      "caso": "lower",
+      "relleno_rgb": [255, 255, 255],
+      "trazo_px": 0
+    },
+    "miedo": {
+      "archivo": "%LOCALAPPDATA%\\Microsoft\\Windows\\Fonts\\DK_Display_Patrol_ES_completo_arreglao.otf",
+      "postscript": "DKDisplayPatrol-Regular",
+      "tamano_px_rango": [25, 94],
+      "interlineado_ratio": 0.80,
+      "caso": "sentence_case",
+      "relleno_rgb": [0, 0, 0],
+      "trazo_px": 0
+    }
+  }
+}

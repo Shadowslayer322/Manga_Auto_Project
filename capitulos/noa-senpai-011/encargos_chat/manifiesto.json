@@ -1,0 +1,1040 @@
+{
+  "version": 1,
+  "serie": "noa-senpai",
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "rol": "titulo",
+          "shape": "circular",
+          "orig": "のあ先輩と片付け",
+          "es": "Archivo 011: Noa-senpai y la limpieza",
+          "texto_box": [656, 98, 1068, 184],
+          "panel": [0, 0, 1200, 1600]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [30, 21, 236, 66]},
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [965, 1538, 1176, 1575]}
+      ],
+      "margenes_blancos": []
+    },
+    "002": {
+      "globos": {},
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [915, 140, 1070, 340],
+          "orig": "…のあ先輩忙しそうだな…",
+          "es": "...Parece que\nNoa-senpai está\nocupada...",
+          "panel": [890, 0, 1088, 1482],
+          "extra": {"box_contenedor": [915, 140, 1070, 340], "relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        },
+        {
+          "id": "rotulo_02",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [685, 965, 865, 1175],
+          "orig": "こうして見るとほんとに…",
+          "es": "Viéndola así,\nde verdad...",
+          "panel": [108, 945, 875, 1599],
+          "extra": {"box_contenedor": [685, 965, 865, 1175], "relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        },
+        {
+          "id": "rotulo_03",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [225, 1118, 415, 1340],
+          "orig": "しっかりしてる人に見える…",
+          "es": "parece alguien\nmuy responsable...",
+          "panel": [108, 945, 875, 1599],
+          "extra": {"box_contenedor": [225, 1118, 415, 1340], "relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        }
+      ],
+      "solo_limpieza": [],
+      "margenes_blancos": [
+        [31, 21, 236, 66],
+        [965, 1538, 1176, 1574]
+      ]
+    },
+    "003": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "あれ のあ先輩",
+          "es": "Ah, Noa-senpai.",
+          "texto_box": [864, 915, 996, 1110],
+          "panel": [552, 898, 1088, 1482]
+        },
+        "globo_02": {
+          "rol": "murmullo",
+          "shape": "circular",
+          "orig": "あ〜理人くん…",
+          "es": "Ah~ Rihito-kun...",
+          "texto_box": [590, 915, 706, 1122],
+          "panel": [552, 898, 1088, 1482]
+        },
+        "globo_03": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "ププラしすぎですか？",
+          "es": "¿Jugó demasiado Pplatoon?",
+          "texto_box": [116, 924, 272, 1094],
+          "panel": [108, 898, 535, 1218]
+        },
+        "globo_04": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "顔色ヤバいですよ",
+          "es": "Tiene una cara terrible.",
+          "texto_box": [358, 920, 522, 1058],
+          "panel": [108, 898, 535, 1218]
+        },
+        "globo_05": {
+          "rol": "murmullo",
+          "shape": "circular",
+          "orig": "う…",
+          "es": "Uh...",
+          "texto_box": [442, 1242, 492, 1332],
+          "panel": [108, 1234, 535, 1556]
+        },
+        "globo_06": {
+          "rol": "murmullo",
+          "shape": "circular",
+          "orig": "ちがう…",
+          "es": "No es eso...",
+          "texto_box": [145, 1246, 206, 1410],
+          "panel": [108, 1234, 535, 1556]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [965, 1538, 1176, 1574]}
+      ],
+      "margenes_blancos": [
+        [31, 21, 236, 66]
+      ]
+    },
+    "004": {
+      "globos": {
+        "globo_01": {
+          "rol": "murmullo",
+          "shape": "nube",
+          "orig": "引越しの荷解きが…",
+          "es": "Desempacar la mudanza...",
+          "texto_box": [958, 118, 1114, 366],
+          "panel": [644, 0, 1200, 816]
+        },
+        "globo_02": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "結構前に引越ししてませんでした？",
+          "es": "¿No se había mudado hace ya bastante tiempo?",
+          "texto_box": [168, 138, 366, 466],
+          "panel": [108, 0, 628, 816]
+        },
+        "globo_04": {
+          "rol": "murmullo",
+          "shape": "circular",
+          "orig": "そうですケド…",
+          "es": "Pues sí, pero...",
+          "texto_box": [178, 635, 276, 785],
+          "panel": [108, 0, 628, 816]
+        },
+        "globo_05": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "片付けって楽しくないじゃん！",
+          "es": "¡Es que ordenar no es nada divertido!",
+          "texto_box": [858, 838, 1046, 1078],
+          "panel": [108, 826, 1088, 1094]
+        },
+        "globo_06": {
+          "rol": "pensamiento",
+          "shape": "explosivo",
+          "orig": "さっきまでの威厳が…",
+          "es": "Y pensar que hace rato imponía respeto...",
+          "texto_box": [126, 884, 370, 1082],
+          "panel": [108, 826, 1088, 1094]
+        },
+        "globo_07": {
+          "rol": "miedo",
+          "shape": "nube",
+          "panel": [416, 1106, 1088, 1482],
+          "partes": [
+            {"id": "globo_07_1", "orig": "でも夏近いし段ボールからG出たらやだし", "es": "¡Pero ya casi es verano y qué asco si salen cucarachas de las cajas!"},
+            {"id": "globo_07_2", "orig": "やらなきゃあ〜…", "es": "Tengo que hacerlo~..."}
+          ]
+        },
+        "globo_08": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "手伝ってくれる人とかいないんですか？",
+          "es": "¿No tiene a nadie que le ayude?",
+          "texto_box": [438, 1122, 654, 1366],
+          "panel": [416, 1106, 1088, 1482]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [31, 21, 236, 66]}
+      ],
+      "protegidos": [
+        {"id": "signo_004_03", "role": "signo_aislado", "box": [494, 126, 631, 322]}
+      ],
+      "margenes_blancos": [
+        [1047, 1491, 1095, 1517],
+        [965, 1538, 1176, 1574]
+      ]
+    },
+    "005": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "えっ 俺…？",
+          "es": "¿Eh? ¿Yo...?",
+          "texto_box": [134, 334, 302, 534],
+          "panel": [0, 0, 1088, 578]
+        },
+        "globo_02": {
+          "rol": "grito",
+          "shape": "circular",
+          "orig": "神！大好き!!",
+          "es": "¡Eres un dios! ¡¡Te quiero!!",
+          "texto_box": [184, 642, 365, 870],
+          "panel": [108, 600, 1088, 868]
+        },
+        "globo_03": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "3万…あげりゅ…",
+          "es": "Te doy... treinta mil...",
+          "texto_box": [852, 628, 966, 828],
+          "panel": [108, 600, 1088, 868]
+        },
+        "globo_04": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "ならやろっかな…",
+          "es": "Entonces tal vez sí...",
+          "texto_box": [500, 650, 680, 804],
+          "panel": [108, 600, 1088, 868]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [30, 21, 237, 66]}
+      ],
+      "protegidos": [
+        {"id": "sfx_01", "role": "sfx", "box": [175, 125, 295, 285]}
+      ],
+      "margenes_blancos": [
+        [965, 1538, 1176, 1574]
+      ]
+    },
+    "006": {
+      "globos": {
+        "globo_01": {
+          "rol": "grito",
+          "shape": "explosivo",
+          "orig": "汚な…",
+          "es": "Qué asco...",
+          "texto_box": [935, 126, 1074, 430],
+          "panel": [108, 0, 1088, 742]
+        },
+        "globo_02": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "です…よね…",
+          "es": "¿Verdad que sí...?",
+          "texto_box": [188, 378, 302, 514],
+          "panel": [108, 0, 1088, 742]
+        },
+        "globo_03": {
+          "rol": "normal",
+          "shape": "circular",
+          "panel": [108, 762, 1088, 1088],
+          "partes": [
+            {"id": "globo_03_1", "orig": "引越しってこんな汚くなりますっけ？", "es": "¿Una mudanza deja todo tan sucio?"},
+            {"id": "globo_03_2", "orig": "年季入った汚部屋じゃないですか…", "es": "Si esto ya parece un chiquero de años..."}
+          ]
+        },
+        "globo_04": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "ふぇ…そおだけどぉ…",
+          "es": "Fueh... es que...",
+          "texto_box": [244, 884, 390, 1070],
+          "panel": [108, 762, 1088, 1088]
+        },
+        "globo_05": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "仕事と俺のせいにしないでください",
+          "es": "No nos eche la culpa ni al trabajo ni a mí.",
+          "texto_box": [392, 1134, 608, 1344],
+          "panel": [108, 1110, 622, 1599]
+        },
+        "globo_06": {
+          "rol": "miedo",
+          "shape": "circular",
+          "panel": [630, 1110, 1088, 1599],
+          "partes": [
+            {"id": "globo_06_1", "orig": "でも仕事あるし理人くんとも遊びたいし…", "es": "¡Pero tengo trabajo y también quiero pasar tiempo contigo, Rihito-kun...!"},
+            {"id": "globo_06_2", "orig": "社会人に引越しってムリ…", "es": "Mudarse teniendo trabajo es imposible..."}
+          ]
+        },
+        "globo_07": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "うぅ…ごめぇん…",
+          "es": "Ugh... Perdón...",
+          "texto_box": [150, 1146, 260, 1350],
+          "panel": [108, 1110, 622, 1599]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [31, 21, 237, 66]},
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [964, 1537, 1176, 1575]}
+      ],
+      "margenes_blancos": []
+    },
+    "007": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "とりあえず袋にでもまとめていきましょう",
+          "es": "Por lo pronto, vayamos juntando todo en bolsas.",
+          "texto_box": [632, 145, 834, 382],
+          "panel": [618, 0, 1088, 526]
+        },
+        "globo_02": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "理人くんピリピリしてる…？",
+          "es": "¿Rihito-kun está de mal humor...?",
+          "texto_box": [646, 562, 812, 770],
+          "panel": [618, 550, 1088, 888]
+        },
+        "globo_03": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "なんか…",
+          "es": "Oye...",
+          "texto_box": [966, 560, 1026, 706],
+          "panel": [618, 550, 1088, 888]
+        },
+        "globo_04": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "俺 散らかってるの落ち着かないんです",
+          "es": "El desorden me pone intranquilo.",
+          "texto_box": [45, 640, 340, 1026],
+          "panel": [0, 0, 600, 1078]
+        },
+        "globo_05": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "そうだ〜良かったら今度遊びに…",
+          "es": "Ah, cierto~ Si quieres, algún día puedes venir a...",
+          "texto_box": [230, 1118, 460, 1278],
+          "panel": [108, 1098, 490, 1599]
+        },
+        "globo_06": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "理人くんちめっちゃキレイそ〜！",
+          "es": "¡Seguro la casa de Rihito-kun está súper limpia~!",
+          "texto_box": [636, 1116, 785, 1328],
+          "panel": [508, 1098, 1088, 1599]
+        },
+        "globo_07": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "あっ ぽいぽい〜！",
+          "es": "¡Ah, al instante~!",
+          "texto_box": [934, 1114, 1038, 1324],
+          "panel": [508, 1098, 1088, 1599]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [965, 1537, 1176, 1575]}
+      ],
+      "margenes_blancos": [
+        [31, 21, 236, 66]
+      ]
+    },
+    "008": {
+      "globos": {
+        "globo_01": {
+          "rol": "grito",
+          "shape": "explosivo",
+          "orig": "いや―――――",
+          "es": "¡¡Nooo!!",
+          "texto_box": [235, 170, 426, 668],
+          "panel": [108, 120, 470, 1054]
+        },
+        "globo_02": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "自分でやるここは！",
+          "es": "¡Esta parte la hago yo sola!",
+          "texto_box": [925, 1092, 1046, 1300],
+          "panel": [610, 1078, 1088, 1482]
+        },
+        "globo_03": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "じゃあ俺こっちやるので",
+          "es": "Entonces yo me encargo de esto.",
+          "texto_box": [438, 1096, 582, 1252],
+          "panel": [108, 1078, 598, 1254]
+        },
+        "globo_04": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "ふぇえ〜",
+          "es": "Fueee~",
+          "texto_box": [186, 1090, 242, 1224],
+          "panel": [108, 1078, 598, 1254]
+        },
+        "globo_05": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "よくこの状態で俺呼びましたね",
+          "es": "Qué valor tuvo al invitarme con el cuarto así.",
+          "texto_box": [634, 1092, 796, 1374],
+          "panel": [610, 1078, 1088, 1482]
+        }
+      },
+      "solo_limpieza": [],
+      "margenes_blancos": [
+        [1047, 1491, 1096, 1518],
+        [31, 21, 236, 66],
+        [965, 1538, 1176, 1574]
+      ]
+    },
+    "009": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "段ボールもどんどん開けていきましょう",
+          "es": "Sigamos abriendo las cajas también.",
+          "texto_box": [126, 155, 312, 368],
+          "panel": [108, 0, 326, 646]
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "はい！",
+          "es": "¡Sí!",
+          "texto_box": [148, 510, 214, 654],
+          "panel": [108, 0, 326, 646]
+        },
+        "globo_03": {
+          "rol": "pensamiento",
+          "shape": "explosivo",
+          "orig": "にしても",
+          "es": "Aun así...",
+          "texto_box": [950, 705, 1030, 865],
+          "panel": [742, 672, 1088, 1038],
+          "extra": {"globo_unico_confirmado": true}
+        },
+        "globo_04": {
+          "rol": "pensamiento",
+          "shape": "explosivo",
+          "orig": "物が",
+          "es": "tiene tantas",
+          "texto_box": [535, 710, 625, 825],
+          "panel": [416, 672, 725, 1038],
+          "extra": {"globo_unico_confirmado": true}
+        },
+        "globo_05": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "のあ先輩…コレ…",
+          "es": "Noa-senpai... esto...",
+          "texto_box": [192, 1086, 328, 1286],
+          "panel": [108, 1062, 355, 1599]
+        },
+        "globo_06": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "ねえ見て〜",
+          "es": "Oye, mira~",
+          "texto_box": [55, 1282, 186, 1440],
+          "panel": [108, 1062, 355, 1599]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "fuera_globo",
+          "estilo": "generativa",
+          "box": [430, 225, 570, 505],
+          "orig": "よし…床は見えた…",
+          "es": "Bien... ya se ve\nel piso...",
+          "panel": [344, 0, 864, 646],
+          "extra": {"box_contenedor": [430, 225, 570, 505], "relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 4}
+        },
+        {
+          "id": "rotulo_02",
+          "rol": "pensamiento",
+          "estilo": "generativa",
+          "box": [270, 695, 365, 835],
+          "orig": "多…",
+          "es": "cosas...",
+          "panel": [108, 672, 400, 1038],
+          "extra": {"box_contenedor": [270, 695, 365, 835], "relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 4}
+        },
+        {
+          "id": "rotulo_03",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [905, 1125, 995, 1240],
+          "orig": "あ…",
+          "es": "Ah...",
+          "panel": [375, 1062, 1088, 1599],
+          "extra": {"box_contenedor": [905, 1125, 995, 1240], "relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        },
+        {
+          "id": "rotulo_04",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [400, 1120, 545, 1365],
+          "orig": "これ気になってたやつ…",
+          "es": "Este es el que\nquería leer...",
+          "panel": [375, 1062, 1088, 1599],
+          "extra": {"box_contenedor": [400, 1120, 545, 1365], "relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        }
+      ],
+      "solo_limpieza": [
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [965, 1537, 1176, 1575]}
+      ],
+      "protegidos": [
+        {"id": "sfx_01", "role": "sfx", "box": [870, 140, 965, 250]}
+      ],
+      "margenes_blancos": [
+        [31, 21, 236, 66]
+      ]
+    },
+    "010": {
+      "globos": {
+        "globo_02": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "はい…？",
+          "es": "¿Sí...?",
+          "texto_box": [176, 648, 260, 858],
+          "panel": [108, 0, 622, 916]
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "shape": "circular",
+          "panel": [108, 882, 622, 1599],
+          "partes": [
+            {"id": "globo_03_1", "orig": "大学のハロウィン用に買ったの！", "es": "¡Lo compré para Halloween en la universidad!"},
+            {"id": "globo_03_2", "orig": "その時は恥ずかしくて着れなかったけど 捨てるのもったいないから着ちゃった〜", "es": "En ese entonces me dio pena ponérmelo, ¡pero me daba lástima tirarlo, así que me lo puse~!"}
+          ]
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "shape": "nube",
+          "orig": "じゃん！",
+          "es": "¡Tarán!",
+          "texto_box": [960, 990, 1042, 1214],
+          "panel": [640, 0, 1088, 1599]
+        },
+        "globo_05": {
+          "rol": "pensamiento",
+          "shape": "explosivo",
+          "orig": "この人片付ける気あるのか…？",
+          "es": "¿De verdad piensa limpiar o no...?",
+          "texto_box": [126, 1305, 362, 1550],
+          "panel": [108, 882, 622, 1599]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [31, 21, 237, 66]},
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [964, 1537, 1176, 1575]}
+      ],
+      "protegidos": [
+        {"id": "signo_010_01", "role": "signo_aislado", "box": [331, 55, 591, 336]}
+      ],
+      "margenes_blancos": []
+    },
+    "011": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "ちょっとキツいけど",
+          "es": "Me queda un poco apretado...",
+          "texto_box": [588, 130, 698, 336],
+          "panel": [0, 0, 706, 616]
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "shape": "nube",
+          "panel": [726, 102, 1088, 616],
+          "partes": [
+            {"id": "globo_02_1", "orig": "ねえどお？", "es": "Oye, ¿qué tal?"},
+            {"id": "globo_02_2", "orig": "どお〜？", "es": "¿Qué te parece~?"}
+          ]
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "良くない!? どお!?",
+          "es": "¿Verdad que está lindo? ¡¿Cómo me queda?!",
+          "texto_box": [98, 182, 218, 396],
+          "panel": [0, 0, 706, 616]
+        },
+        "globo_04": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "……変な状況ですよね…",
+          "es": "...Es una situación muy rara, ¿no?",
+          "texto_box": [805, 720, 1042, 1038],
+          "panel": [108, 690, 1088, 1094]
+        },
+        "globo_05": {
+          "rol": "grito",
+          "shape": "explosivo",
+          "orig": "そーゆーことじゃなくてぇ！",
+          "es": "¡No me refería a eso!",
+          "texto_box": [125, 742, 372, 1096],
+          "panel": [108, 690, 1088, 1094]
+        },
+        "globo_06": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "はいはいかわいい",
+          "es": "Sí, sí, muy lindo.",
+          "texto_box": [718, 1146, 832, 1314],
+          "panel": [694, 1118, 1088, 1482]
+        },
+        "globo_07": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "かわいいし汚れてもいいしお掃除モードって感じで…",
+          "es": "Es lindo, no importa si se ensucia y me pone en modo limpieza...",
+          "texto_box": [426, 1138, 656, 1352],
+          "panel": [255, 1118, 676, 1482]
+        },
+        "globo_08": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "はい いいですね",
+          "es": "Sí, me parece bien.",
+          "texto_box": [284, 1152, 394, 1352],
+          "panel": [255, 1118, 676, 1482]
+        },
+        "globo_09": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "かわいいとかないの",
+          "es": "¿No vas a decir que se ve lindo?",
+          "texto_box": [892, 1142, 1056, 1312],
+          "panel": [694, 1118, 1088, 1482]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [31, 21, 236, 67]},
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [965, 1538, 1176, 1575]}
+      ],
+      "protegidos": [
+        {"id": "sfx_01", "role": "sfx", "box": [220, 440, 320, 610]},
+        {"id": "sfx_02", "role": "sfx", "box": [70, 1110, 165, 1215]}
+      ],
+      "margenes_blancos": [
+        [192, 1483, 218, 1497]
+      ]
+    },
+    "012": {
+      "globos": {
+        "globo_01": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "わかったよぉ…掃除するよぉ……",
+          "es": "Está bien... ya voy a limpiar...",
+          "texto_box": [930, 152, 1146, 334],
+          "panel": [828, 0, 1199, 772]
+        },
+        "globo_02": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "これ見てもいいですか？",
+          "es": "¿Puedo ver este libro?",
+          "texto_box": [166, 170, 364, 458],
+          "panel": [108, 0, 810, 772]
+        },
+        "globo_03": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "あっ のあ先輩",
+          "es": "Ah, Noa-senpai.",
+          "texto_box": [852, 328, 966, 500],
+          "panel": [828, 0, 1199, 772]
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "え！いいよ〜！それめっちゃおすすめ!!",
+          "es": "¡Eh, claro~! ¡Ese lo recomiendo un montón!!",
+          "texto_box": [860, 806, 1074, 1050],
+          "panel": [108, 788, 1088, 1060]
+        },
+        "globo_05": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "ありがとうございます…",
+          "es": "Muchas gracias...",
+          "texto_box": [188, 806, 315, 1050],
+          "panel": [108, 788, 1088, 1060]
+        },
+        "globo_06": {
+          "rol": "emocion",
+          "shape": "circular",
+          "panel": [666, 1076, 1088, 1482],
+          "partes": [
+            {"id": "globo_06_1", "orig": "そだ！理人くんキャラモデラーだから〜", "es": "¡Cierto! Como tú eres modelador de personajes~"},
+            {"id": "globo_06_2", "orig": "これもいいかも！", "es": "¡este también te podría servir!"}
+          ]
+        },
+        "globo_07": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "うわ…沢山ありますね",
+          "es": "Vaya... tiene un montón.",
+          "texto_box": [464, 1088, 632, 1300],
+          "panel": [108, 1076, 650, 1482]
+        },
+        "globo_08": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "うん",
+          "es": "Ajá.",
+          "texto_box": [184, 1142, 252, 1250],
+          "panel": [108, 1076, 650, 1482]
+        }
+      },
+      "solo_limpieza": [],
+      "margenes_blancos": [
+        [1048, 1491, 1095, 1517],
+        [31, 21, 236, 66],
+        [965, 1538, 1176, 1574]
+      ]
+    },
+    "013": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "てかあげるよそれー",
+          "es": "Es más, ¡te los regalo!",
+          "texto_box": [348, 118, 510, 292],
+          "panel": [108, 0, 526, 444]
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "shape": "circular",
+          "panel": [544, 0, 1088, 692],
+          "partes": [
+            {"id": "globo_02_1", "orig": "絵とか3Dとか上手くなりたくて", "es": "Hubo una época en que quería mejorar mucho en dibujo y 3D..."},
+            {"id": "globo_02_2", "orig": "めっちゃ読んでた時期あったんだ〜", "es": "y me leí todos estos sin parar~"}
+          ]
+        },
+        "globo_03": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "えっ！いいんですか？",
+          "es": "¡¿Eh?! ¿En serio me los da?",
+          "texto_box": [52, 500, 218, 674],
+          "panel": [0, 458, 526, 692]
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "理人くんの為になる",
+          "es": "si es por tu bien, Rihito-kun.",
+          "texto_box": [104, 1095, 224, 1300],
+          "panel": [0, 1076, 560, 1599]
+        },
+        "globo_05": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "他にも探してあげる！",
+          "es": "¡Te voy a buscar más!",
+          "texto_box": [896, 1095, 1062, 1260],
+          "panel": [578, 1076, 1088, 1599]
+        },
+        "globo_06": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "いいのいいの！",
+          "es": "¡No pasa nada, en serio!",
+          "texto_box": [504, 1106, 616, 1272],
+          "panel": [0, 1076, 560, 1599]
+        },
+        "globo_07": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "えっ！そんな…",
+          "es": "¡Eh, no hace falta...!",
+          "texto_box": [688, 1104, 798, 1270],
+          "panel": [578, 1076, 1088, 1599]
+        }
+      },
+      "solo_limpieza": [],
+      "margenes_blancos": [
+        [31, 21, 236, 66],
+        [965, 1538, 1176, 1574]
+      ]
+    },
+    "014": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "なら…",
+          "es": "Entonces...",
+          "texto_box": [996, 174, 1076, 355],
+          "panel": [0, 0, 1200, 1020]
+        },
+        "globo_02": {
+          "rol": "grito",
+          "shape": "circular",
+          "orig": "あっ!?",
+          "es": "¡¿Ay?!",
+          "texto_box": [668, 1056, 758, 1272],
+          "panel": [624, 1038, 1088, 1599]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [31, 21, 236, 66]},
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [964, 1537, 1176, 1575]}
+      ],
+      "protegidos": [
+        {"id": "signo_014_03", "role": "signo_aislado", "box": [394, 1040, 614, 1232]}
+      ],
+      "margenes_blancos": []
+    },
+    "015": {
+      "globos": {
+        "globo_02": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "あ…あは…",
+          "es": "A... Ajá...",
+          "texto_box": [895, 665, 1018, 815],
+          "panel": [108, 636, 1088, 1010]
+        },
+        "globo_03": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "やっぱキツかった〜……",
+          "es": "Al final sí me quedaba apretado~...",
+          "texto_box": [132, 666, 306, 948],
+          "panel": [108, 636, 1088, 1010]
+        },
+        "globo_04": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "服ありますよ",
+          "es": "Aquí tiene su ropa.",
+          "texto_box": [664, 1090, 776, 1294],
+          "panel": [472, 1068, 808, 1599]
+        },
+        "globo_05": {
+          "rol": "normal",
+          "shape": "circular",
+          "panel": [108, 1068, 456, 1599],
+          "partes": [
+            {"id": "globo_05_1", "orig": "…のあ先輩…その…", "es": "...Noa-senpai... este..."},
+            {"id": "globo_05_2", "orig": "気抜けすぎじゃないですか…", "es": "¿no cree que se descuida demasiado?"}
+          ]
+        },
+        "globo_06": {
+          "rol": "murmullo",
+          "shape": "circular",
+          "orig": "ありがと…",
+          "es": "Gracias...",
+          "texto_box": [525, 1102, 586, 1302],
+          "panel": [472, 1068, 808, 1599]
+        },
+        "globo_07": {
+          "rol": "murmullo",
+          "shape": "nube",
+          "orig": "へへ……",
+          "es": "Jeje...",
+          "texto_box": [128, 1345, 192, 1505],
+          "panel": [108, 1068, 456, 1599]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [31, 21, 236, 66]},
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [964, 1538, 1176, 1575]}
+      ],
+      "protegidos": [
+        {"id": "signo_015_01", "role": "signo_aislado", "box": [793, 108, 963, 306]}
+      ],
+      "margenes_blancos": []
+    },
+    "016": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "理人くんの前だと安心しちゃうのかも…",
+          "es": "Será que contigo me siento tan tranquila...",
+          "texto_box": [740, 962, 1112, 1370],
+          "panel": [0, 0, 1200, 1600]
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "あは…",
+          "es": "Ajá...",
+          "texto_box": [225, 1168, 478, 1412],
+          "panel": [0, 0, 1200, 1600]
+        }
+      },
+      "solo_limpieza": [
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [965, 1537, 1177, 1575]}
+      ],
+      "margenes_blancos": [
+        [31, 21, 236, 66]
+      ]
+    },
+    "017": {
+      "globos": {
+        "globo_01": {
+          "rol": "normal",
+          "shape": "circular",
+          "orig": "いいんだか悪いんだか…",
+          "es": "No sé si eso sea bueno o malo...",
+          "texto_box": [815, 140, 1004, 522],
+          "panel": [0, 0, 1200, 682]
+        },
+        "globo_02": {
+          "rol": "grito",
+          "shape": "flash_uni",
+          "orig": "いいでしょ!?",
+          "es": "¡Está bien, ¿no?!",
+          "texto_box": [110, 215, 295, 610],
+          "panel": [0, 0, 1200, 682],
+          "extra": {"globo_unico_confirmado": true}
+        },
+        "globo_03": {
+          "rol": "emocion",
+          "shape": "nube",
+          "orig": "友達なんだからさ〜!!",
+          "es": "¡¡Si somos amigos~!!",
+          "texto_box": [830, 720, 1022, 958],
+          "panel": [108, 704, 1088, 1076]
+        },
+        "globo_04": {
+          "rol": "miedo",
+          "shape": "circular",
+          "orig": "す…素の！素の関係ってやつでしょ!?",
+          "es": "Es una relación... ¡espontánea! De mostrarse tal cual eres, ¿no?!",
+          "texto_box": [118, 778, 434, 1032],
+          "panel": [108, 704, 1088, 1076]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "fuera_globo",
+          "estilo": "generativa",
+          "box": [485, 1110, 610, 1350],
+          "orig": "素の……？",
+          "es": "¿Tal cual...?",
+          "panel": [455, 1096, 1088, 1482],
+          "extra": {"box_contenedor": [485, 1110, 610, 1350], "relleno_rgb": [0, 0, 0], "trazo_rgb": [255, 255, 255], "trazo_px": 4}
+        },
+        {
+          "id": "rotulo_02",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [110, 1188, 290, 1375],
+          "orig": "…まあいいのか…",
+          "es": "...Bueno,\nsupongo que\nestá bien...",
+          "panel": [0, 1096, 436, 1482],
+          "extra": {"box_contenedor": [110, 1188, 290, 1375], "relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        }
+      ],
+      "solo_limpieza": [
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [965, 1537, 1176, 1575]}
+      ],
+      "protegidos": [
+        {"id": "sfx_01", "role": "sfx", "box": [400, 505, 475, 620]}
+      ],
+      "margenes_blancos": [
+        [110, 1492, 156, 1518],
+        [31, 21, 236, 66]
+      ]
+    },
+    "018": {
+      "globos": {
+        "globo_01": {
+          "rol": "emocion",
+          "shape": "nube",
+          "orig": "あ！そうだアイス!!",
+          "es": "¡Ah! ¡Cierto, helado!!",
+          "texto_box": [868, 702, 1080, 932],
+          "panel": [108, 620, 1088, 995]
+        },
+        "globo_02": {
+          "rol": "emocion",
+          "shape": "circular",
+          "orig": "アイスあるよ！食べない!?",
+          "es": "¡Tengo helado! ¿Quieres?!",
+          "texto_box": [145, 704, 364, 984],
+          "panel": [108, 620, 1088, 995]
+        },
+        "globo_03": {
+          "rol": "normal",
+          "shape": "explosivo",
+          "orig": "やっぱよくないのでは…",
+          "es": "Creo que esto no está bien...",
+          "texto_box": [172, 1022, 370, 1255],
+          "panel": [108, 1012, 428, 1599]
+        },
+        "globo_04": {
+          "rol": "emocion",
+          "shape": "explosivo",
+          "panel": [446, 1012, 1088, 1599],
+          "partes": [
+            {"id": "globo_04_1", "orig": "取ってくるね！", "es": "¡Voy por él!"},
+            {"id": "globo_04_2", "orig": "服も着替えてくる〜！", "es": "¡Y de paso me cambio de ropa~!"}
+          ]
+        }
+      },
+      "rotulos": [
+        {
+          "id": "rotulo_01",
+          "rol": "fuera_globo",
+          "estilo": "blanco",
+          "box": [855, 130, 1105, 455],
+          "orig": "いつもは気張ってるみたいだし…",
+          "es": "Normalmente\nse esfuerza\nmucho en el\ntrabajo...",
+          "panel": [0, 0, 1200, 605],
+          "extra": {"box_contenedor": [855, 130, 1105, 455], "relleno_rgb": [0, 0, 0], "trazo_px": 0}
+        }
+      ],
+      "solo_limpieza": [
+        {"id": "limp_watermark_01", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [31, 21, 236, 66]},
+        {"id": "limp_watermark_02", "role": "aviso_revista", "estilo": "polygon_generativa", "box": [965, 1537, 1176, 1574]}
+      ],
+      "protegidos": [
+        {"id": "sfx_01", "role": "sfx", "box": [475, 1380, 560, 1515]}
+      ],
+      "margenes_blancos": []
+    }
+  }
+}

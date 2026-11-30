@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "002.jpg",
+      "raw_sha256": "5f4198cc0f0bbf9daed168d7232b15d1711a72a438044aab7ad02078b3143f57",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "絶対弱点を探って",
+          "traduccion_es": "Encontraré su punto débil como sea",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あたしが世界を救…",
+          "traduccion_es": "y salvaré al mun...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "り… 理人くん!?",
+          "traduccion_es": "¿R-Rihito-kun?!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "のあ先輩",
+          "traduccion_es": "Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "何ですか そのコスプレ",
+          "traduccion_es": "¿Y ese cosplay?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "あ… ち… ちが… …っ！",
+          "traduccion_es": "Ah... n-no... ¡no es...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "この弊社 ゲーム会社と見せかけて",
+          "traduccion_es": "Esta empresa finge ser de juegos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "この国を牛耳る悪の組織！",
+          "traduccion_es": "¡es en realidad\nuna organización malvada\nque controla el país!",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

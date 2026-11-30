@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "96fa32bbc4a3f47f3d6167abc3dc815c5cd89290cca5f4b86092d73317542c5d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "GLAD TO BE BACK, HIKARI!",
+          "traduccion_es": "¡Qué bueno volver, Hikari!",
+          "rol_fuente": "normal",
+          "pos": [
+            339,
+            120
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YOU DID WELL!",
+          "traduccion_es": "¡Lo hiciste muy bien!",
+          "rol_fuente": "normal",
+          "pos": [
+            112,
+            105
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SORA!",
+          "traduccion_es": "¡SORA!",
+          "rol_fuente": "grito",
+          "pos": [
+            865,
+            200
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE'RE JUST GLAD TO SEE YOU AND MISS LAYLA SAFE!",
+          "traduccion_es": "¡Nos alegra ver que usted y la señorita Layla están a salvo!",
+          "rol_fuente": "normal",
+          "pos": [
+            85,
+            327
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "NICE WORK TAKING CARE OF THOSE FIVE ORCS!",
+          "traduccion_es": "¡Buen trabajo encargándote de esos cinco orcos!",
+          "rol_fuente": "normal",
+          "pos": [
+            328,
+            341
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "WELCOME BACK!",
+          "traduccion_es": "¡BIENVENIDO DE VUELTA!",
+          "rol_fuente": "grito",
+          "pos": [
+            458,
+            366
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Mm-hmm!",
+          "traduccion_es": "Mm-hm.",
+          "rol_fuente": "murmullo",
+          "pos": [
+            203,
+            98
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "91st Step: A Filling Meal",
+          "traduccion_es": "Paso 91: Una comida abundante",
+          "rol_fuente": "titulo",
+          "pos": [
+            161,
+            976
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "SORA!",
+          "pos": [
+            865,
+            200
+          ]
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "WELCOME BACK!",
+          "pos": [
+            458,
+            366
+          ]
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "GLAD TO BE BACK, HIKARI!",
+          "pos": [
+            339,
+            120
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "YOU DID WELL!",
+          "pos": [
+            112,
+            105
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "Mm-hmm!",
+          "pos": [
+            203,
+            98
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "NICE WORK TAKING CARE OF THOSE FIVE ORCS!",
+          "pos": [
+            328,
+            341
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WE'RE JUST GLAD TO SEE YOU AND MISS LAYLA SAFE!",
+          "pos": [
+            85,
+            327
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "91st Step: A Filling Meal",
+          "pos": [
+            161,
+            976
+          ]
+        },
+        {
+          "texto_original": "がばっ TACKLE",
+          "pos": [
+            714,
+            109
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "うと… GROGGY",
+          "pos": [
+            573,
+            566
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "あっ AH",
+          "pos": [
+            365,
+            737
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ダッ DASH",
+          "pos": [
+            292,
+            922
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

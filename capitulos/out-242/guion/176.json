@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "176.jpg",
+      "raw_sha256": "1d30fd70de5f5a15bda69723e4c15bf82ac45c935ec556761bc3b95479359e5b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "へ...へへ...オラどーした小僧...!?",
+          "traduccion_es": "Je... jeje... ¿Qué pasa, mocoso...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "こ...こんなモンか...楽崎のヤキに快楽だぜ比べりゃ..",
+          "traduccion_es": "¿Es... es solo esto? Comparado con el placer de la quema de Rakuzaki...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "コノヤロ...",
+          "traduccion_es": "Maldito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "よ...よせ沢村これ以上はやり過ぎだ!!",
+          "traduccion_es": "¡No... no lo hagas, Sawamura! ¡Esto ya es demasiado!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "フン...だったらこのオッさんはもういいや...",
+          "traduccion_es": "Hmph... En ese caso, este viejo ya terminó...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "こうなり全員に質問するしかねェなァ...",
+          "traduccion_es": "A estas alturas, no nos queda más que preguntarles a todos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "なァ大島先輩...",
+          "traduccion_es": "Oye, Oshima-senpai...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

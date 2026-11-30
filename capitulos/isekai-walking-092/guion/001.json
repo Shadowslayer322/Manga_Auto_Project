@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.png",
+      "raw_sha256": "b3c43d15b9021046a4f9bc13f8cf7bdb602f5d1ba6c26216bd281561a6686b11",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "BEFORE WE SET OUT FOR TITHE VILLAGE...",
+          "traduccion_es": "Antes de partir hacia la aldea Tithe...",
+          "rol_fuente": "normal",
+          "pos": [
+            826,
+            426
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...I'D LIKE TO SCOUT OUT THE SITUATION THERE.",
+          "traduccion_es": "...me gustaría explorar cómo está la situación allá.",
+          "rol_fuente": "normal",
+          "pos": [
+            693,
+            448
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "PLEASE DO, RUI-RUI.",
+          "traduccion_es": "Por favor hazlo, Rui-Rui.",
+          "rol_fuente": "normal",
+          "pos": [
+            166,
+            512
+          ]
+        },
+        {
+          "id": "titulo_01",
+          "texto_original": "92nd Step: Separation Anxiety",
+          "traduccion_es": "Paso 92: Ansiedad por separación",
+          "rol_fuente": "titulo",
+          "pos": [
+            740,
+            44
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"SYMPATHY!\"",
+          "traduccion_es": "\"¡Simpatía!\"",
+          "rol_fuente": "emocion",
+          "pos": [
+            810,
+            725
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "titulo_01",
+          "texto_original": "92nd Step: Separation Anxiety",
+          "pos": [
+            740,
+            44
+          ]
+        },
+        {
+          "id": "globo_01_1",
+          "texto_original": "BEFORE WE SET OUT FOR TITHE VILLAGE...",
+          "pos": [
+            826,
+            426
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "...I'D LIKE TO SCOUT OUT THE SITUATION THERE.",
+          "pos": [
+            693,
+            448
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "PLEASE DO, RUI-RUI.",
+          "pos": [
+            166,
+            512
+          ]
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "\"SYMPATHY!\"",
+          "pos": [
+            810,
+            725
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "11.jpg",
+      "raw_sha256": "28a90a14949797e744a50d2f9a24072ff4488fd383987068851d6c6de6f16562",
+      "bloques": [
+        {
+          "id": "globo_10_texto",
+          "texto_original": "SARA-SENPAAAI!",
+          "traduccion_es": "¡SARA-SENPAAAI!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "Y'KNOW, RYUGA-KUN...",
+          "traduccion_es": "Sabes, Ryuga-kun…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "HE'S LOUD AND CLUMSY, BUT...",
+          "traduccion_es": "Es gritón y torpe, pero…",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "...HE'S A GOOD GUY, RIGHT?",
+          "traduccion_es": "…es un buen chico, ¿no?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "SO TRUE.",
+          "traduccion_es": "Totalmente.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "rotulo_sign_council",
+          "texto_original": "*SIGN: STUDENT COUNCIL ROOM",
+          "traduccion_es": "*LETRERO: SALA DEL CONSEJO ESTUDIANTIL",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "HE MIGHT BE MY NEW FAVE.",
+          "traduccion_es": "Quizá sea mi nuevo ídolo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "SAME.",
+          "traduccion_es": "Igual.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "MORE THAN A FAVE, LESS THAN A CRUSH!☆",
+          "traduccion_es": "¡Más que un ídolo, menos que un crush! ☆",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

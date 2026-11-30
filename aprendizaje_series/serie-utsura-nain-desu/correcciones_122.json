@@ -1,0 +1,37 @@
+{
+  "lote": "cap-122",
+  "paginas": {
+    "002.jpg": {
+      "texto_04": {
+        "fondo": "blanco",
+        "tinta": "oscura"
+      }
+    },
+    "005.jpg": {
+      "texto_02": {
+        "fondo": "blanco",
+        "tinta": "oscura"
+      }
+    },
+    "008.jpg": {
+      "texto_03": {
+        "fondo": "blanco",
+        "tinta": "oscura"
+      },
+      "texto_04": {
+        "fondo": "blanco",
+        "tinta": "oscura"
+      },
+      "texto_06": {
+        "fondo": "blanco",
+        "tinta": "oscura"
+      }
+    },
+    "010.jpg": {
+      "texto_05": {
+        "fondo": "blanco",
+        "tinta": "oscura"
+      }
+    }
+  }
+}

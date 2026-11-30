@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "11.jpg",
+      "width": 1303,
+      "height": 2048,
+      "raw_sha256": "45834f7c77911d42856a61c0b40aced1cd289d6eb6bd624fdd536835e9f1ac1d",
+      "zonas": [
+        {
+          "id": "p11_01",
+          "texto_original": "気の炸裂による経絡の一時的遮断現象を狙った技だ！",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            887,
+            126,
+            1167,
+            446
+          ],
+          "poligono_globo": [
+            [
+              903,
+              126
+            ],
+            [
+              1150,
+              126
+            ],
+            [
+              1166,
+              141
+            ],
+            [
+              1166,
+              429
+            ],
+            [
+              1150,
+              445
+            ],
+            [
+              903,
+              445
+            ],
+            [
+              887,
+              429
+            ],
+            [
+              887,
+              141
+            ]
+          ],
+          "poligono_panel": [
+            [
+              90,
+              0
+            ],
+            [
+              1217,
+              0
+            ],
+            [
+              1217,
+              855
+            ],
+            [
+              90,
+              855
+            ]
+          ],
+          "forma_globo": "flash",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p11_01_area",
+          "box_composicion": [
+            891,
+            136,
+            1160,
+            441
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p11_02",
+          "texto_original": "…しかも前より明らかにパワーアップしてる!! こんなもの頭に喰らったら確実に…",
+          "rol_revisado": "pensamiento",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            883,
+            539,
+            1165,
+            839
+          ],
+          "poligono_globo": [
+            [
+              899,
+              539
+            ],
+            [
+              1148,
+              539
+            ],
+            [
+              1164,
+              555
+            ],
+            [
+              1164,
+              822
+            ],
+            [
+              1148,
+              838
+            ],
+            [
+              899,
+              838
+            ],
+            [
+              883,
+              822
+            ],
+            [
+              883,
+              555
+            ]
+          ],
+          "poligono_panel": [
+            [
+              90,
+              0
+            ],
+            [
+              1217,
+              0
+            ],
+            [
+              1217,
+              855
+            ],
+            [
+              90,
+              855
+            ]
+          ],
+          "forma_globo": "flash",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p11_02_area",
+          "box_composicion": [
+            887,
+            543,
+            1160,
+            832
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0
+        },
+        {
+          "id": "p11_03",
+          "texto_original": "終わりだ!!!",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            156,
+            470,
+            346,
+            745
+          ],
+          "poligono_globo": [
+            [
+              156,
+              470
+            ],
+            [
+              345,
+              470
+            ],
+            [
+              345,
+              744
+            ],
+            [
+              156,
+              744
+            ]
+          ],
+          "poligono_panel": [
+            [
+              90,
+              0
+            ],
+            [
+              1217,
+              0
+            ],
+            [
+              1217,
+              855
+            ],
+            [
+              90,
+              855
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "negro",
+          "globo_perfil": "p11_03_area",
+          "box_composicion": [
+            160,
+            474,
+            341,
+            736
+          ],
+          "tamano_px": 53,
+          "margen_revision_px": 5,
+          "trazo_px": 0,
+          "relleno_rgb": [
+            255,
+            255,
+            255
+          ]
+        },
+        {
+          "id": "p11_04",
+          "texto_original": "ぬおおお!!",
+          "rol_revisado": "grito",
+          "tipo_contenedor": "globo",
+          "box_contenedor": [
+            1019,
+            899,
+            1213,
+            1291
+          ],
+          "poligono_globo": [
+            [
+              1212,
+              1230
+            ],
+            [
+              1136,
+              1290
+            ],
+            [
+              1071,
+              1277
+            ],
+            [
+              1019,
+              1266
+            ],
+            [
+              1041,
+              978
+            ],
+            [
+              1045,
+              960
+            ],
+            [
+              1074,
+              908
+            ],
+            [
+              1076,
+              906
+            ],
+            [
+              1129,
+              899
+            ],
+            [
+              1212,
+              899
+            ]
+          ],
+          "poligono_panel": [
+            [
+              567,
+              896
+            ],
+            [
+              1217,
+              896
+            ],
+            [
+              1217,
+              1364
+            ],
+            [
+              567,
+              1364
+            ]
+          ],
+          "forma_globo": "explosivo",
+          "metodo_limpieza": "blanco",
+          "globo_perfil": "p11_04_area",
+          "box_composicion": [
+            1049,
+            932,
+            1203,
+            1241
+          ],
+          "tamano_px": 42,
+          "margen_revision_px": 5,
+          "trazo_px": 0,
+          "minimo_px": 15
+        }
+      ],
+      "zonas_protegidas": [
+        {
+          "id": "reserva_01",
+          "poligono": [
+            [
+              490,
+              939
+            ],
+            [
+              519,
+              939
+            ],
+            [
+              519,
+              983
+            ],
+            [
+              490,
+              983
+            ]
+          ]
+        },
+        {
+          "id": "reserva_02",
+          "poligono": [
+            [
+              1192,
+              859
+            ],
+            [
+              1221,
+              859
+            ],
+            [
+              1221,
+              891
+            ],
+            [
+              1192,
+              891
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

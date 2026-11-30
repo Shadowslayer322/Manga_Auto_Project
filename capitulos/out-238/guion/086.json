@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "086.jpg",
+      "raw_sha256": "b828c258a8c7a166bde808722ad04254a765456beafaefe95d51ed38a6b9b5da",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "起こっちまった事は今さらどうにもできねェ...",
+          "traduccion_es": "Lo que ya pasó no se puede arreglar ahora...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そして..",
+          "traduccion_es": "Y además...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺はもう部外者じゃねェ...",
+          "traduccion_es": "Ya no soy parte del grupo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "だろ...要?",
+          "traduccion_es": "¿Verdad, Kaname?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あ...いやそれは...",
+          "traduccion_es": "Ah... no, eso es...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "要...オメェらは今から連中に...",
+          "traduccion_es": "Kaname... ustedes van a...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "色々と話を聞くつもりなんだよな...",
+          "traduccion_es": "...interrogar a esos tipos ahora mismo.",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "111.jpg",
+      "raw_sha256": "3eefffa9429af7cbec0dccf81a8bede3d7f894d79db2a8cbed8cc20420403979",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "要...確かに俺が抗争に関わって欲しくない理由は分からこねえてなくもない...",
+          "traduccion_es": "Kaname... Es cierto que no sé bien por qué no quiero que se involucren en el conflicto...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "流石にこの抗争に首突っ込んだって俺を殺すなんてだけで...",
+          "traduccion_es": "Pero meterse en esta guerra y que solo intenten matarme...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "わかってる問題なのはこれから俺がこれがら聞く話す事だ...話は他言無用で頼む..",
+          "traduccion_es": "...es un problema que entiendo. Lo que voy a decirles ahora es lo importante... No quiero que digan nada de esto.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "理由はさっき言った俺ら斬人の生存競争の話に関わってくるからだ...",
+          "traduccion_es": "La razón tiene que ver con lo que dije antes sobre la lucha por la supervivencia de los Kirihito...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "ああ...",
+          "traduccion_es": "Sí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "わかってる......",
+          "traduccion_es": "Lo sé...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

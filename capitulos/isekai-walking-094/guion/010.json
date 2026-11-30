@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.png",
+      "raw_sha256": "8b26e916023fb689367d7c612c1c904f42683c752343145cad4b009e7de98a6d",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THAT WAS ME HOLDING BACK.",
+          "traduccion_es": "Eso fue conteniéndome.",
+          "rol_fuente": "normal",
+          "pos": [
+            610,
+            767
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "HOW DARE YOU...!",
+          "traduccion_es": "¡Cómo te atreves...!",
+          "rol_fuente": "emocion",
+          "pos": [
+            868,
+            751
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WHAT DO YOU THINK YOU'RE DOING?!",
+          "traduccion_es": "¡¿Qué demonios haces?!",
+          "rol_fuente": "emocion",
+          "pos": [
+            475,
+            779
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU SHOULD BE GRATEFUL. I'VE DONE NOTHING WORTH YOUR IRE.",
+          "traduccion_es": "Debería estar agradecido. No he hecho nada que merezca su ira.",
+          "rol_fuente": "normal",
+          "pos": [
+            150,
+            816
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_03_texto",
+          "texto_original": "HOW DARE YOU...!",
+          "pos": [
+            868,
+            751
+          ]
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "WHAT DO YOU THINK YOU'RE DOING?!",
+          "pos": [
+            475,
+            779
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "THAT WAS ME HOLDING BACK.",
+          "pos": [
+            610,
+            767
+          ]
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "YOU SHOULD BE GRATEFUL. I'VE DONE NOTHING WORTH YOUR IRE.",
+          "pos": [
+            150,
+            816
+          ]
+        },
+        {
+          "texto_original": "バ SMACK",
+          "pos": [
+            645,
+            65
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ぐうっ…… URGH",
+          "pos": [
+            245,
+            495
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        },
+        {
+          "texto_original": "ばっ FWIP",
+          "pos": [
+            835,
+            885
+          ],
+          "estado": "conservar",
+          "motivo": "SFX"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "092.jpg",
+      "raw_sha256": "47817b5dee9158147d76eab1da5d33b0f409d469742403d4caf7e18cec06701b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "最悪の場合達也...",
+          "traduccion_es": "En el peor de los casos, Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "オメェを殺してでもな...",
+          "traduccion_es": "Aunque tenga que matarte...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "俺を...",
+          "traduccion_es": "A mí...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "殺してでも......",
+          "traduccion_es": "Aunque tenga que matarme...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

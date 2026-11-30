@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "007.jpg",
+      "raw_sha256": "6e1dac548643648851a287bea99ea8e9b4b3a0b074f7dd518bef9fec2fb0ad62",
+      "bloques": [
+        {
+          "id": "globo_02_texto",
+          "texto_original": "…どうりで お二人 仲良さげで…",
+          "traduccion_es": "...Con razón se ven tan cercanos...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "そうですかね",
+          "traduccion_es": "¿Usted cree?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そ…そうですよ… 早乙女さん大塚さんの前だと雰囲気違いますし…",
+          "traduccion_es": "P-pues claro... Saotome-san actúa distinto cuando está frente a usted...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "外面なのバレてきてるな…",
+          "traduccion_es": "Ya empiezan a notar su fachada...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "えっと いつから…",
+          "traduccion_es": "Y... ¿desde cuándo...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "先月？",
+          "traduccion_es": "¿El mes pasado?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "先月……",
+          "traduccion_es": "El mes pasado...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "結構その… 遊んだり…",
+          "traduccion_es": "¿Salen... seguido...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "あ〜 ほぼ毎日飲みます",
+          "traduccion_es": "Ah~ casi todos los días salimos a beber.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_10_texto",
+          "texto_original": "ほぼ毎日…………",
+          "traduccion_es": "Casi todos los días...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_11_texto",
+          "texto_original": "……………… へえ… そっか… ふうん… なるほど…",
+          "traduccion_es": "...Vaya... ya veo... Con razón...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_13_texto",
+          "texto_original": "あ",
+          "traduccion_es": "Ah.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_12_texto",
+          "texto_original": "のあ先輩か",
+          "traduccion_es": "Es Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_14_texto",
+          "texto_original": "噂をすればで…",
+          "traduccion_es": "Hablando de la reina de Roma...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

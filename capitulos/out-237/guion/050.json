@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "050.jpg",
+      "raw_sha256": "badc06754f8fa1c4545c6e6ad2775d1cd23b9a85b1116a0c3ea87ad666a82ec6",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "グッ...",
+          "traduccion_es": "Guh...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "ゲホッ!!カハツ!!",
+          "traduccion_es": "¡Cof! ¡Cof!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "テメッ...?!!!",
+          "traduccion_es": "¡¿Tú...?!",
+          "rol_fuente": "grito"
+        }
+      ]
+    }
+  ]
+}

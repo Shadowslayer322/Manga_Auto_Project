@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "dca3930301855d84364fd48e380eb4b0b6c753dba9e0025396a0da71d7511f0c",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "友情も絶交とかありますけどね",
+          "traduccion_es": "Bueno, las amistades también se pueden romper para siempre.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "え!? なんでそんなこと言うの!?!?",
+          "traduccion_es": "¡¿Eh?! ¡¿Por qué dices algo así?!?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "え… のあ先輩いつも言ってますよね？",
+          "traduccion_es": "Eh... pero si usted siempre lo dice, Noa-senpai.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "今そういう流れじゃないじゃん!? やめてよぉ!!",
+          "traduccion_es": "¡¿No ves que ahora no iba por ahí el tema?! ¡¡Ya para!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あたし理人くんと絶対絶交しないからね!?",
+          "traduccion_es": "¡Yo jamás voy a romper nuestra amistad, ¿entendido?!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "メチャクチャだなこの人…",
+          "traduccion_es": "Qué exagerada es...",
+          "rol_fuente": "pensamiento"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "絶対だからねっ!?",
+          "traduccion_es": "¡De verdad lo digo, ¿eh?!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "はい すいません…",
+          "traduccion_es": "Sí, perdón...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

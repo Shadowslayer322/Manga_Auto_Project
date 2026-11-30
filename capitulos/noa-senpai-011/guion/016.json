@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "016.jpg",
+      "raw_sha256": "ae82489d095853e9824bcb48ea7e77d2342045d2fba89d48033015f688845057",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "理人くんの前だと安心しちゃうのかも…",
+          "traduccion_es": "Será que contigo me siento tan tranquila...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あは…",
+          "traduccion_es": "Ajá...",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

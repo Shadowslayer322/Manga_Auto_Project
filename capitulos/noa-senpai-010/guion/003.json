@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "8fb00d341ae2954f01294190ac0b7ed4352d7bf882a43513b9900796fa1a357a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "………ププラ…？",
+          "traduccion_es": "...¿Pplatoon...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "また……？",
+          "traduccion_es": "¿Otra vez...?",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "先週もやってたよね…",
+          "traduccion_es": "La semana pasada también jugaste...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "はい…まぁ…",
+          "traduccion_es": "Sí... bueno...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "じゃあ土日遊ぼうよ〜",
+          "traduccion_es": "Entonces juguemos el fin de semana~",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "土日はゲーム内でイベントが…",
+          "traduccion_es": "El fin de semana hay evento en el juego...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "通話しながらプレイしてて…",
+          "traduccion_es": "Jugamos en llamada...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "じゃあ通話は…",
+          "traduccion_es": "¿Y una llamada...?",
+          "rol_fuente": "emocion"
+        }
+      ]
+    }
+  ]
+}

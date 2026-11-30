@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "011.jpg",
+      "raw_sha256": "56252fcdc63c6099ba674fcf11d7db415c620dc83835a17ec107b8b690a37e2b",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "だってぇ…ゲームって楽しくやりたいのに…",
+          "traduccion_es": "¡Es que... se supone que los juegos son para divertirse...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "うっううっ",
+          "traduccion_es": "Snif...",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "これじゃあ理人くんにとって絶対ストレスじゃん…",
+          "traduccion_es": "¡Así solo te voy a causar puro estrés, Rihito-kun...!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "いや…",
+          "traduccion_es": "No...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "やっぱあたし出直すっ ごめんねっ",
+          "traduccion_es": "¡Mejor vuelvo a practicar y regreso luego! ¡Perdóname!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "うぅ―――っ",
+          "traduccion_es": "¡Buahhh!",
+          "rol_fuente": "miedo"
+        },
+        {
+          "id": "rotulo_01",
+          "texto_original": "のあ先輩って…なんか…",
+          "traduccion_es": "Noa-senpai es... como...",
+          "rol_fuente": "fuera_globo"
+        },
+        {
+          "id": "rotulo_02",
+          "texto_original": "“台風”って感じ…",
+          "traduccion_es": "como un «tifón»...",
+          "rol_fuente": "fuera_globo"
+        }
+      ]
+    }
+  ]
+}

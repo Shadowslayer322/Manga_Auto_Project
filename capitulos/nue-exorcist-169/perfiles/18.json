@@ -1,0 +1,33 @@
+{
+  "size": [
+    2740,
+    2000
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "folio_pie_01",
+      "role": "folio",
+      "method": "polygon",
+      "polygon": [
+        [
+          152,
+          1969
+        ],
+        [
+          170,
+          1969
+        ],
+        [
+          170,
+          1985
+        ],
+        [
+          152,
+          1985
+        ]
+      ],
+      "limpieza": "blanco"
+    }
+  ]
+}

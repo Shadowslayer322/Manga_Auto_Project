@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "010.jpg",
+      "raw_sha256": "b48eb76b384456c7e2fa38a6bb077eccc3d873c1ee72423000f9ac9347bd6596",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "えっ…2ショットですか…",
+          "traduccion_es": "¿Eh...? ¿Una foto juntos...?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "やだ？",
+          "traduccion_es": "¿No quieres?",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "いや…",
+          "traduccion_es": "No es eso...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

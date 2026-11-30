@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "015.png",
+      "raw_sha256": "55c35296f54fac5ffb9ed3c6f2878a4c94b45e7d6b76da97c044d0a0f6857778",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WHAT DO YOU THINK ABOUT ME BUILDING A WALL...",
+          "traduccion_es": "¿Qué le parecería que construyera una muralla...",
+          "rol_fuente": "normal",
+          "pos": [
+            810,
+            272
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...SURROUNDING THE ENTIRE VILLAGE?",
+          "traduccion_es": "...que rodee toda la aldea?",
+          "rol_fuente": "normal",
+          "pos": [
+            160,
+            274
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "WHAT DO YOU THINK ABOUT ME BUILDING A WALL...",
+          "pos": [
+            810,
+            272
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "...SURROUNDING THE ENTIRE VILLAGE?",
+          "pos": [
+            160,
+            274
+          ]
+        },
+        {
+          "texto_original": "...",
+          "pos": [
+            138,
+            875
+          ],
+          "estado": "conservar",
+          "motivo": "signo aislado"
+        }
+      ]
+    }
+  ]
+}

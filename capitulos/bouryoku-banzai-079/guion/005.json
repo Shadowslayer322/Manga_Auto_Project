@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "005.jpg",
+      "raw_sha256": "a6472c32621367561c236218e2b024e2f3730f21823b0fbca18a3bf057a0a3a3",
+      "bloques": [
+        {
+          "id": "p005_b01_texto",
+          "texto_original": "「絶理」で来い",
+          "traduccion_es": "Ven con el \"Zetsuri\".",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p005_b02_texto",
+          "texto_original": "そしたら毛ほどの可能性は生まれるかもしれねーぞ",
+          "traduccion_es": "Si haces eso, tal vez tengas una mínima oportunidad.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p005_b04_texto",
+          "texto_original": "使わなかったら？",
+          "traduccion_es": "¿Y si no lo uso?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "p005_b05_texto",
+          "texto_original": "クックック",
+          "traduccion_es": "Je, je, je.",
+          "rol_fuente": "normal"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "p005_b01_texto",
+          "texto_original": "「絶理」で来い",
+          "pos": [
+            799,
+            247
+          ],
+          "rol": "normal"
+        },
+        {
+          "id": "p005_b02_texto",
+          "texto_original": "そしたら毛ほどの可能性は生まれるかもしれねーぞ",
+          "pos": [
+            129,
+            178
+          ],
+          "rol": "normal"
+        },
+        {
+          "texto_original": "……",
+          "pos": [
+            217,
+            506
+          ],
+          "estado": "conservar",
+          "motivo": "Puntos suspensivos aislados en lóbulo"
+        },
+        {
+          "id": "p005_b04_texto",
+          "texto_original": "使わなかったら？",
+          "pos": [
+            122,
+            548
+          ],
+          "rol": "normal"
+        },
+        {
+          "texto_original": "5",
+          "pos": [
+            938,
+            731
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "Folio de página"
+        },
+        {
+          "id": "p005_b05_texto",
+          "texto_original": "クックック",
+          "pos": [
+            414,
+            856
+          ],
+          "rol": "normal"
+        }
+      ]
+    }
+  ]
+}

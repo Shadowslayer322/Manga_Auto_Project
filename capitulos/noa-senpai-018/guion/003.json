@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "003.jpg",
+      "raw_sha256": "b9a8f8f283be90cd4c46e4ace293873b02d436f68a7d7faf5622e06b4702651d",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "あたし肝臓強いもんっ!!",
+          "traduccion_es": "¡¡Yo tengo un hígado muy fuerte!!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そうなんですね",
+          "traduccion_es": "Qué bien por usted...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "さみしいっ!! 残業やだっ!!",
+          "traduccion_es": "¡¡Me siento sola!! ¡¡No quiero horas extras!!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "そう言われても仕方ないし",
+          "traduccion_es": "Aunque me diga eso, no hay remedio.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "のあ先輩はADなんだから働かないと",
+          "traduccion_es": "Usted es directora de arte, así que tiene que trabajar.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "ううう やだぁ〜 飲みたい〜",
+          "traduccion_es": "¡Buuu, no quiero~! ¡Quiero ir a beber~!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "じゃ 俺仕事戻りますね",
+          "traduccion_es": "Bueno, ya regreso a trabajar.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "理人くんのいじわるっ",
+          "traduccion_es": "¡Qué malo eres, Rihito-kun!",
+          "rol_fuente": "grito"
+        },
+        {
+          "id": "globo_09_texto",
+          "texto_original": "なんでだよ…",
+          "traduccion_es": "¿Y ahora por qué...?",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

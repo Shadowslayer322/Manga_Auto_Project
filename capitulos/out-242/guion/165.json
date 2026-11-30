@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "165.jpg",
+      "raw_sha256": "a893eb261cb1b47f6382f0963f67a28c549db3c83425d60688ed1d539aadc13e",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "やっぱオメェにゃこの役目は向いてねェ...",
+          "traduccion_es": "Definitivamente, este trabajo no es para ti...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "こっからは田口っさん仕込みの俺に任せとけ...",
+          "traduccion_es": "De aquí en adelante, déjaselo a mí, que aprendí de Tatsuya...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "沢村…",
+          "traduccion_es": "Sawamura…",
+          "rol_fuente": "murmullo"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "さァーーてそれではァ...",
+          "traduccion_es": "¡Bueno, entonces...!",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "一丁頑張りますかァ...",
+          "traduccion_es": "¡Vamos a darle con todo!",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

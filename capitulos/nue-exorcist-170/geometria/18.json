@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "estado": "revisada",
+  "paginas": [
+    {
+      "archivo": "18.jpg",
+      "width": 1370,
+      "height": 2000,
+      "raw_sha256": "75493916a186c8833daa2a53f2b33c425a65766ebe38e11897d8994ceb325df8",
+      "zonas": [],
+      "zonas_protegidas": []
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "126.jpg",
+      "raw_sha256": "facb6a8620ade831057996f0a1a879823b83b5d4c7da373f6c2e72c7f0214b3a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "この社会はニーズが無いものは基本的に海汰される",
+          "traduccion_es": "En esta sociedad, lo que no tiene demanda es básicamente descartado.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "そして人間の欲望という反社会的勢力は二ースが存在する。決してなくなら...",
+          "traduccion_es": "Y la demanda de los deseos humanos, esa fuerza antisocial, siempre existe. Nunca desaparecerá...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "ヤクザはこの社会に非合法な欲望を叶えるというニーズがあったからこそ共存できていたんだ...",
+          "traduccion_es": "La yakuza pudo coexistir porque había una demanda de satisfacer deseos ilegales en esta sociedad...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_91_texto",
+          "texto_original": "強盗",
+          "traduccion_es": "Robo",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_92_texto",
+          "texto_original": "恐喝",
+          "traduccion_es": "Extorsión",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_93_texto",
+          "texto_original": "薬物",
+          "traduccion_es": "Drogas",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_94_texto",
+          "texto_original": "売春",
+          "traduccion_es": "Prostitución",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_96_texto",
+          "texto_original": "賭博",
+          "traduccion_es": "Apuestas",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_95_texto",
+          "texto_original": "密売",
+          "traduccion_es": "Tráfico ilegal",
+          "rol_fuente": "impreso"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "薬物・賭博売春強盗恐喝密器電器売その他あらゆる違法行為",
+          "traduccion_es": "Drogas, apuestas, prostitución, robos, extorsión, pornografía, estafas y cualquier otro acto ilegal.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "だが今のヤクザは最対により締め付けられるわなくなり、その代わりの存在",
+          "traduccion_es": "Pero la yakuza actual está bajo un control más estricto que nunca, y en su lugar...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "現在は多くの半グレ組織がそのニーズに応えている...",
+          "traduccion_es": "Ahora, muchas organizaciones de \"han-gure\" están cubriendo esa demanda...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}

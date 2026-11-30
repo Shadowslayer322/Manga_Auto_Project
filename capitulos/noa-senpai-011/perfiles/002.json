@@ -1,0 +1,179 @@
+{
+  "size": [
+    1200,
+    1600
+  ],
+  "balloons": [],
+  "text": [
+    {
+      "id": "rotulo_01",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          915,
+          140
+        ],
+        [
+          1070,
+          140
+        ],
+        [
+          1070,
+          340
+        ],
+        [
+          915,
+          340
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "rotulo_02",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          685,
+          965
+        ],
+        [
+          865,
+          965
+        ],
+        [
+          865,
+          1175
+        ],
+        [
+          685,
+          1175
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    },
+    {
+      "id": "rotulo_03",
+      "role": "rotulo",
+      "rol_fuente": "fuera_globo",
+      "polygon": [
+        [
+          225,
+          1118
+        ],
+        [
+          415,
+          1118
+        ],
+        [
+          415,
+          1340
+        ],
+        [
+          225,
+          1340
+        ]
+      ],
+      "method": "ink_and_halo",
+      "ink_tones": [
+        {
+          "gray": [
+            0,
+            162
+          ]
+        }
+      ],
+      "halo_tones": [
+        {
+          "gray": [
+            163,
+            212
+          ]
+        }
+      ],
+      "halo_radius": 2,
+      "transition": 1,
+      "min_area": 2,
+      "limpieza": "blanco"
+    }
+  ],
+  "margenes_blancos": [
+    [
+      [
+        31,
+        21
+      ],
+      [
+        236,
+        21
+      ],
+      [
+        236,
+        66
+      ],
+      [
+        31,
+        66
+      ]
+    ],
+    [
+      [
+        965,
+        1538
+      ],
+      [
+        1176,
+        1538
+      ],
+      [
+        1176,
+        1574
+      ],
+      [
+        965,
+        1574
+      ]
+    ]
+  ]
+}

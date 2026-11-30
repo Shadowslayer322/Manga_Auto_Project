@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "009.jpg",
+      "raw_sha256": "b7af0f8469c011cdb806268c4ac4ae9fd22faf9efee55a60b63cd2db9c9ee77a",
+      "bloques": [
+        {
+          "id": "globo_01_texto",
+          "texto_original": "そうじゃなくて",
+          "traduccion_es": "No es eso.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_1",
+          "texto_original": "嬉しかったこととか悲しかったこととか…",
+          "traduccion_es": "Lo que pasó de bueno o de malo...",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_02_2",
+          "texto_original": "そーゆーのをじっくり話したいのっ",
+          "traduccion_es": "¡Quiero platicarlo con calma~!",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_04_texto",
+          "texto_original": "なるほど",
+          "traduccion_es": "Ya veo.",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_05_texto",
+          "texto_original": "あたしは今週理人くんと喋れなくてつまんなかった",
+          "traduccion_es": "Esta semana estuve súper aburrida sin poder hablar contigo, Rihito-kun.",
+          "rol_fuente": "emocion"
+        },
+        {
+          "id": "globo_07_texto",
+          "texto_original": "そうですか…",
+          "traduccion_es": "Ya veo...",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_06_texto",
+          "texto_original": "理人くんはなんかあった？",
+          "traduccion_es": "¿Y a ti te pasó algo bueno?",
+          "rol_fuente": "normal"
+        },
+        {
+          "id": "globo_08_texto",
+          "texto_original": "あー…",
+          "traduccion_es": "Ah...",
+          "rol_fuente": "normal"
+        }
+      ]
+    }
+  ]
+}
