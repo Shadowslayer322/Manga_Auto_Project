@@ -29,6 +29,8 @@ BALLOON_COLORS = {
 
 SHAPE_DEFAULTS = {
     "circular": "normal",
+    "doble": "normal",
+    "cadena": "normal",
     "explosivo": "grito",
     "nube": "nube",
     "ondulado": "ondulado",
