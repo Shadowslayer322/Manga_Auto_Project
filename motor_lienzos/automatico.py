@@ -195,10 +195,11 @@ def text_region(gray, mask, key, light_ratio, full_ink=None, rgb=None, forced_fo
         return None
 
     is_black = forced_fondo == "negro"
+    is_translucent = forced_fondo == "transparente"
     light = (not is_black) and light_ratio >= .58
     inner_bool = inner > 0
     max_area = max(90, round(np.count_nonzero(inner_bool) * .16))
-    raw_ink = (gray < 162) if light else (gray > 185)
+    raw_ink = (gray < 100) if is_translucent else ((gray < 162) if light else (gray > 185))
     strokes = raw_ink & inner_bool
     _, labels, stats, _ = cv2.connectedComponentsWithStats(np.uint8(strokes), 8)
     if len(stats) <= 1:
@@ -231,13 +232,18 @@ def text_region(gray, mask, key, light_ratio, full_ink=None, rgb=None, forced_fo
                               cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))) > 0
         union_ink = (clean_strokes & seed_ink) | (full_ink & inner_bool)
         pad = max(4, min(9, round(min(w, h) * .025)))
+        bridge = max(10, min(34, round(min(w, h) * .11)))
+    elif is_translucent:
+        union_ink = clean_strokes | ((full_ink & inner_bool) if full_ink is not None else False)
+        pad = max(3, min(8, round(min(w, h) * .025)))
+        bridge = max(6, min(18, round(min(w, h) * .06)))
     else:
         union_ink = clean_strokes | ((full_ink & inner_bool) if full_ink is not None else False)
         pad = max(8, min(26, round(min(w, h) * .075)))
+        bridge = max(10, min(34, round(min(w, h) * .11)))
     tight = cv2.dilate(np.uint8(union_ink), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (pad * 2 + 1, pad * 2 + 1)))
     tight = (tight * 255) & inner
     # Unir columnas cercanas en un solo polígono limpio por parte.
-    bridge = max(10, min(34, round(min(w, h) * .11)))
     closed = cv2.morphologyEx(tight, cv2.MORPH_CLOSE,
                               cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (bridge * 2 + 1, bridge * 2 + 1)))
     closed &= inner
@@ -262,6 +268,13 @@ def text_region(gray, mask, key, light_ratio, full_ink=None, rgb=None, forced_fo
             limpieza="negro", method="ink_and_halo",
             ink_tones=[{"gray": [175, 255]}], halo_tones=[{"gray": [32, 174]}],
             halo_radius=3, transition=1, fill_holes=True, min_area=2, max_area=max_area,
+        )
+    if is_translucent:
+        return dict(
+            id=key + "_texto", balloon=key, polygon=chosen_poly, role="dialogo",
+            limpieza="generativa", method="ink_and_halo",
+            ink_tones=[{"gray": [0, 95]}], halo_tones=[{"gray": [96, 145]}],
+            halo_radius=1, transition=1, min_area=3, max_area=max_area,
         )
     if light:
         return dict(
@@ -533,6 +546,111 @@ def _extract_yolo_proposals(gray, rgb, primary_frame, extra_seg_frame=None, extr
     return kept, notes
 
 
+def _extract_opencv_proposals(gray, rgb):
+    """Detector rápido en OpenCV (globos planos y translúcidos) cuando no hay modelo .pt local."""
+    height, width = gray.shape
+    img_area = height * width
+    kept = []
+    notes = []
+    accepted_union = np.zeros(gray.shape, dtype=bool)
+    k_ring = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7))
+
+    for thr in (215, 145):
+        binary = (gray >= thr).astype(np.uint8)
+        num, labels, stats, _ = cv2.connectedComponentsWithStats(binary, connectivity=4)
+        for idx in range(1, num):
+            x, y, bw, bh, area = [int(v) for v in stats[idx]]
+            if bw < 32 or bh < 32 or area < max(900, int(img_area * 0.002)) or area > int(img_area * 0.22):
+                continue
+            y0, x0 = max(0, y - 4), max(0, x - 4)
+            y1, x1 = min(height, y + bh + 4), min(width, x + bw + 4)
+            roi_lbl = labels[y0:y1, x0:x1]
+            comp = np.uint8(roi_lbl == idx) * 255
+            filled = fill_silhouette(comp)
+            filled_bool = filled > 0
+            filled_area = int(np.count_nonzero(filled_bool))
+            if filled_area > int(img_area * 0.24):
+                continue
+
+            # Descartar fondos abiertos que tocan >= 3 bordes de la página.
+            touches = (int(y == 0) + int(y + bh >= height - 1) +
+                       int(x == 0) + int(x + bw >= width - 1))
+            if touches >= 3:
+                continue
+
+            # Confirmar borde dibujado oscuro rodeando el globo.
+            ring = (cv2.dilate(filled, k_ring) > 0) & (~filled_bool)
+            if not ring.any() or float(np.mean(gray[y0:y1, x0:x1][ring] < 185)) < 0.50:
+                continue
+
+            # Verificar solidez y suavidad del contorno para descartar huecos irregulares del dibujo.
+            cnts, _ = cv2.findContours(filled, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+            if not cnts:
+                continue
+            hull = cv2.convexHull(cnts[0])
+            c_area = cv2.contourArea(cnts[0])
+            sol = c_area / max(1.0, cv2.contourArea(hull))
+            perim_ratio = cv2.arcLength(cnts[0], True) / max(1.0, cv2.arcLength(hull, True))
+            if sol < (0.90 if thr < 200 else 0.85) or (thr < 200 and perim_ratio >= 1.18):
+                continue
+
+            # Verificar tinta textual en el interior erosionado (evita caras, ropa o espacios vacíos).
+            erode_r = max(4, min(10, round(min(bw, bh) * 0.04)))
+            k_er = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (erode_r * 2 + 1, erode_r * 2 + 1))
+            inner = cv2.erode(filled, k_er, borderType=cv2.BORDER_CONSTANT, borderValue=0) > 0
+            inner_area = int(np.count_nonzero(inner))
+            if inner_area < 200:
+                continue
+            roi_gray = gray[y0:y1, x0:x1]
+            if float(np.mean(roi_gray[inner] < 160)) > 0.45:
+                continue
+
+            dark_ink = (roi_gray < 100) & inner
+            d_num, _, d_stats, _ = cv2.connectedComponentsWithStats(dark_ink.astype(np.uint8), connectivity=8)
+            char_ink_area = 0
+            char_count = 0
+            big6 = 0
+            max_blob = max(40, int(inner_area * 0.08))
+            max_span = max(14, int(min(bw, bh) * 0.55))
+            too_big = False
+            for di in range(1, d_num):
+                dw, dh, darea = int(d_stats[di, 2]), int(d_stats[di, 3]), int(d_stats[di, 4])
+                if darea > max_blob or max(dw, dh) > max_span:
+                    too_big = True
+                    break
+                # Ignorar trazos horizontales finos de ojos/cejas/boca en rostros.
+                if dw >= 12 and dw / max(1, dh) >= 2.8:
+                    continue
+                if darea >= 4:
+                    char_count += 1
+                    char_ink_area += darea
+                    if darea >= 6:
+                        big6 += darea
+            if too_big or char_count < 6:
+                continue
+            ink_frac = char_ink_area / inner_area
+            if not (0.018 <= ink_frac <= 0.38) or big6 < 180:
+                continue
+
+            if np.count_nonzero(filled_bool & accepted_union[y0:y1, x0:x1]) / max(1, filled_area) >= 0.45:
+                continue
+
+            full_mask = np.zeros(gray.shape, dtype=np.uint8)
+            full_mask[y0:y1, x0:x1] = filled
+            polygons = contours(full_mask, minimum=100, epsilon=1.0)
+            if not polygons:
+                continue
+
+            accepted_union[y0:y1, x0:x1] |= filled_bool
+            vals = roi_gray[filled_bool]
+            light_ratio = float(np.mean(vals > 224)) if vals.size else 0.0
+            mid_tone_ratio = float(np.mean((vals >= 80) & (vals <= 235))) if vals.size else 0.0
+            fondo = "transparente" if (mid_tone_ratio > 0.08 or light_ratio < 0.82) else "blanco"
+            kept.append((y, x, 0.85, light_ratio, full_mask, polygons, fondo))
+
+    return kept, notes
+
+
 def build_profile_from_frames(path, primary_frame, extra_seg_frame=None, extra_box_frame=None, dest=None):
     with Image.open(path) as source:
         page = source.convert("RGB")
@@ -550,7 +668,10 @@ def build_profile_from_frames(path, primary_frame, extra_seg_frame=None, extra_b
                 dest / "deteccion_tinta.png", compress_level=1
             )
 
-    proposals, notes = _extract_yolo_proposals(gray, rgb, primary_frame, extra_seg_frame, extra_box_frame)
+    if primary_frame is None and extra_seg_frame is None and extra_box_frame is None:
+        proposals, notes = _extract_opencv_proposals(gray, rgb)
+    else:
+        proposals, notes = _extract_yolo_proposals(gray, rgb, primary_frame, extra_seg_frame, extra_box_frame)
     margenes_blancos, zonas_margen = detectar_margenes_editoriales(gray, rgb)
 
     margin_mask = np.zeros(gray.shape, dtype=bool)
@@ -567,9 +688,10 @@ def build_profile_from_frames(path, primary_frame, extra_seg_frame=None, extra_b
         if np.count_nonzero((mask > 0) & margin_mask) > .85 * max(1, np.count_nonzero(mask)):
             continue
         original_shape = None
-        if fondo in {"blanco", "transparente"}:
+        if fondo == "blanco":
             main = polygon_mask(gray.shape, polygons[0])
-            interior = radial_balloon_interior(gray, main)
+            est_shape, _ = classify_balloon_shape(gray, mask, polygons, fondo)
+            interior = radial_balloon_interior(gray, main, shape=est_shape)
             if interior is not main:
                 core = contours(interior)
                 if core:
@@ -586,7 +708,7 @@ def build_profile_from_frames(path, primary_frame, extra_seg_frame=None, extra_b
             local = gray[piece > 0]
             part_ratio = float(np.mean(local > 224)) if local.size else ratio
             item = text_region(gray, piece, temp_key, part_ratio, full_ink=full_ink, rgb=rgb,
-                               forced_fondo="negro" if fondo == "negro" else None)
+                               forced_fondo=fondo if fondo in {"negro", "transparente"} else None)
             if item:
                 if part > 1:
                     item["id"] += f"_{part}"
@@ -778,23 +900,28 @@ def main():
             to_predict.append(page)
 
     frames_by_idx = {}
+    use_opencv_fallback = not args.modelo.is_file()
     if to_predict:
-        model, auto_device, companions = local_detector(args.modelo, load_companions=True)
-        seg_extra, box_extra = companions
-        dev = args.dispositivo or auto_device
-        batch_size = 8 if dev != "cpu" else 2
-        for start_i in range(0, len(to_predict), batch_size):
-            chunk = [str(p) for p in to_predict[start_i:start_i + batch_size]]
-            p_res = model.predict(source=chunk, imgsz=args.tamano, conf=args.confianza,
-                                  device=dev, retina_masks=True, verbose=False, max_det=80)
-            s_res = (seg_extra.predict(source=chunk, imgsz=args.tamano, conf=.45,
-                                       device=dev, retina_masks=True, verbose=False, max_det=80)
-                     if seg_extra is not None else [None] * len(chunk))
-            b_res = (box_extra.predict(source=chunk, imgsz=args.tamano, conf=.45,
-                                       device=dev, verbose=False, max_det=80)
-                     if box_extra is not None else [None] * len(chunk))
-            for offset, (pf, sf, bf) in enumerate(zip(p_res, s_res, b_res)):
-                frames_by_idx[start_i + offset] = (pf, sf, bf)
+        if use_opencv_fallback:
+            for idx in range(len(to_predict)):
+                frames_by_idx[idx] = (None, None, None)
+        else:
+            model, auto_device, companions = local_detector(args.modelo, load_companions=True)
+            seg_extra, box_extra = companions
+            dev = args.dispositivo or auto_device
+            batch_size = 8 if dev != "cpu" else 2
+            for start_i in range(0, len(to_predict), batch_size):
+                chunk = [str(p) for p in to_predict[start_i:start_i + batch_size]]
+                p_res = model.predict(source=chunk, imgsz=args.tamano, conf=args.confianza,
+                                      device=dev, retina_masks=True, verbose=False, max_det=80)
+                s_res = (seg_extra.predict(source=chunk, imgsz=args.tamano, conf=.45,
+                                           device=dev, retina_masks=True, verbose=False, max_det=80)
+                         if seg_extra is not None else [None] * len(chunk))
+                b_res = (box_extra.predict(source=chunk, imgsz=args.tamano, conf=.45,
+                                           device=dev, verbose=False, max_det=80)
+                         if box_extra is not None else [None] * len(chunk))
+                for offset, (pf, sf, bf) in enumerate(zip(p_res, s_res, b_res)):
+                    frames_by_idx[start_i + offset] = (pf, sf, bf)
 
     def process_item(entry):
         page, config, pred_idx = entry
@@ -807,7 +934,7 @@ def main():
             else:
                 pf, sf, bf = frames_by_idx[pred_idx]
                 profile, notes = build_profile_from_frames(page, pf, sf, bf, dest=dest)
-                origin = "detección local"
+                origin = "detección opencv" if use_opencv_fallback else "detección local"
             dest.mkdir(parents=True, exist_ok=True)
             profile_path = dest / "perfil.json"
             profile_path.write_text(json.dumps(profile, ensure_ascii=False, indent=2), encoding="utf-8")
