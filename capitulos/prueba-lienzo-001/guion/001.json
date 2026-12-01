@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "paginas": [
+    {
+      "archivo": "001.jpg",
+      "raw_sha256": "bfeff901e7d8ad0715ecf46247a53f3c3545c9d8b312a19b961619dd0ddd14e4",
+      "bloques": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "え… 余計なお世話だったかな…",
+          "traduccion_es": "Eh... ¿Me habré metido donde no me llaman...?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            736,
+            161
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "キモかったかな……",
+          "traduccion_es": "¿Habrá sido raro...?",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            577,
+            183
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あっ いや…",
+          "traduccion_es": "Ah... No...",
+          "rol_fuente": "normal",
+          "pos": [
+            160,
+            266
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あたし ただ…",
+          "traduccion_es": "Yo... solo...",
+          "rol_fuente": "pensamiento",
+          "pos": [
+            778,
+            429
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "理人くんに",
+          "traduccion_es": "Quería que Rihito-kun...",
+          "rol_fuente": "normal",
+          "pos": [
+            364,
+            511
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "喜んで ほしくて……",
+          "traduccion_es": "...se pusiera feliz...!",
+          "rol_fuente": "normal",
+          "pos": [
+            258,
+            604
+          ]
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "え… 余計なお世話だったかな…",
+          "pos": [
+            736,
+            161
+          ]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "キモかったかな……",
+          "pos": [
+            577,
+            183
+          ]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あっ いや…",
+          "pos": [
+            160,
+            266
+          ]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あたし ただ…",
+          "pos": [
+            778,
+            429
+          ]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "理人くんに",
+          "pos": [
+            364,
+            511
+          ]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "喜んで ほしくて……",
+          "pos": [
+            258,
+            604
+          ]
+        },
+        {
+          "texto_original": "RawLazy.Com",
+          "pos": [
+            177,
+            20
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "aviso_revista"
+        },
+        {
+          "texto_original": "DL-Raw.Se",
+          "pos": [
+            826,
+            980
+          ],
+          "estado": "solo_limpieza",
+          "motivo": "aviso_revista"
+        }
+      ]
+    }
+  ]
+}

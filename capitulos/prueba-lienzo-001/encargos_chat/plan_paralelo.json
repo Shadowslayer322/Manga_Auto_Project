@@ -1,0 +1,34 @@
+{
+  "capitulo": "prueba-lienzo-001",
+  "serie": "noa-senpai",
+  "modelo_estilos": null,
+  "perfil_tipografico": "C:\\Users\\USER\\Desktop\\MANGAIA\\skills\\mangas\\noa-senpai\\perfil_tipografico.json",
+  "skill_serie": "C:\\Users\\USER\\Desktop\\MANGAIA\\skills\\mangas\\noa-senpai\\SKILL.md",
+  "glosario_serie": "C:\\Users\\USER\\Desktop\\MANGAIA\\skills\\mangas\\noa-senpai\\glosario.md",
+  "carpeta": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\prueba-lienzo-001",
+  "raw_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\prueba-lienzo-001\\raw",
+  "perfiles_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\prueba-lienzo-001\\perfiles",
+  "geometria_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\prueba-lienzo-001\\geometria",
+  "guion_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\prueba-lienzo-001\\guion",
+  "propuestas_dir": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\prueba-lienzo-001\\encargos_chat\\propuestas",
+  "resumen_rapido": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\prueba-lienzo-001\\encargos_chat\\propuestas\\resumen_rapido.txt",
+  "glosario_borrador": "C:\\Users\\USER\\Desktop\\MANGAIA\\capitulos\\prueba-lienzo-001\\encargos_chat\\glosario_y_guion_base.json",
+  "total_paginas": 1,
+  "paginas_todas": [
+    "001"
+  ],
+  "pendientes_lienzos_geometria": [
+    "001"
+  ],
+  "pendientes_guion": [
+    "001"
+  ],
+  "pendientes_totales": [
+    "001"
+  ],
+  "lote_prioritario": [
+    "001"
+  ],
+  "lotes_paralelos": [],
+  "recortes_1a1": 0
+}

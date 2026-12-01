@@ -1,0 +1,126 @@
+{
+  "paginas": {
+    "001": {
+      "globos": {
+        "globo_01": {
+          "shape": "doble",
+          "partes": [
+            {
+              "id": "globo_01_1",
+              "orig": "え… 余計なお世話だったかな…",
+              "es": "Eh... ¿Me habré metido donde no me llaman...?",
+              "pos": [736, 161],
+              "rol": "pensamiento",
+              "box": [465, 74, 610, 258],
+              "texto_box": [474, 92, 587, 238]
+            },
+            {
+              "id": "globo_01_2",
+              "orig": "キモかったかな……",
+              "es": "¿Habrá sido raro...?",
+              "pos": [577, 183],
+              "rol": "pensamiento",
+              "box": [354, 100, 470, 258],
+              "texto_box": [386, 126, 445, 248]
+            }
+          ]
+        },
+        "globo_02": {
+          "orig": "あっ いや…",
+          "es": "Ah... No...",
+          "pos": [160, 266],
+          "rol": "normal",
+          "texto_box": [85, 234, 145, 311]
+        },
+        "globo_03": {
+          "orig": "あたし ただ…",
+          "es": "Yo... solo...",
+          "pos": [778, 429],
+          "rol": "pensamiento",
+          "texto_box": [530, 400, 590, 478]
+        },
+        "globo_04": {
+          "shape": "doble",
+          "partes": [
+            {
+              "id": "globo_04_1",
+              "orig": "理人くんに",
+              "es": "Quería que Rihito-kun...",
+              "pos": [364, 511],
+              "rol": "normal",
+              "box": [220, 450, 305, 590],
+              "texto_box": [242, 466, 274, 580]
+            },
+            {
+              "id": "globo_04_2",
+              "orig": "喜んで ほしくて……",
+              "es": "...se pusiera feliz...!",
+              "pos": [258, 604],
+              "rol": "normal",
+              "box": [124, 520, 245, 697],
+              "texto_poly": [[161, 553], [213, 553], [213, 624], [185, 624], [185, 685], [169, 685], [169, 640], [161, 640]]
+            }
+          ]
+        }
+      },
+      "solo_limpieza": [
+        {
+          "id": "watermark_01",
+          "role": "aviso_revista",
+          "box": [70, 14, 185, 27],
+          "estilo": "polygon_generativa"
+        },
+        {
+          "id": "watermark_02",
+          "role": "aviso_revista",
+          "box": [553, 997, 650, 1012],
+          "estilo": "generativa"
+        }
+      ],
+      "inventario_raw": [
+        {
+          "id": "globo_01_1",
+          "texto_original": "え… 余計なお世話だったかな…",
+          "pos": [736, 161]
+        },
+        {
+          "id": "globo_01_2",
+          "texto_original": "キモかったかな……",
+          "pos": [577, 183]
+        },
+        {
+          "id": "globo_02_texto",
+          "texto_original": "あっ いや…",
+          "pos": [160, 266]
+        },
+        {
+          "id": "globo_03_texto",
+          "texto_original": "あたし ただ…",
+          "pos": [778, 429]
+        },
+        {
+          "id": "globo_04_1",
+          "texto_original": "理人くんに",
+          "pos": [364, 511]
+        },
+        {
+          "id": "globo_04_2",
+          "texto_original": "喜んで ほしくて……",
+          "pos": [258, 604]
+        },
+        {
+          "texto_original": "RawLazy.Com",
+          "pos": [177, 20],
+          "estado": "solo_limpieza",
+          "motivo": "aviso_revista"
+        },
+        {
+          "texto_original": "DL-Raw.Se",
+          "pos": [826, 980],
+          "estado": "solo_limpieza",
+          "motivo": "aviso_revista"
+        }
+      ]
+    }
+  }
+}
